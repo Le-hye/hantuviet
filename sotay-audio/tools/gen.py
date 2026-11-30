@@ -2,7 +2,7 @@ import ssl, os, sys, asyncio, subprocess, time
 import edge_tts, edge_tts.communicate as _c
 from h import key
 _ca=os.path.expanduser("~/.ccr/ca-bundle.crt")
-if os.path.exists(_ca): _c._SSL_CTX=ssl.create_default_context(cafile=_ca)
+if os.path.exists(_ca): _c._SSL_CTX=_c.SSL_CTX=ssl.create_default_context(cafile=_ca)
 VOICE={"M":"zh-CN-YunyangNeural","L":"zh-CN-XiaoxiaoNeural"}
 RATE={"HSK1":"-5%","HSK2":"-2%","HSK3":"+1%","HSK4":"+4%","HSK5":"+7%","HSK6":"+10%","HSK7-9":"+13%"}
 OUT=sys.argv[2]; CONC=int(sys.argv[3]) if len(sys.argv)>3 else 10
