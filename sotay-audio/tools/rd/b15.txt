@@ -1,0 +1,58 @@
+@BD52
+A：请问，去火车站怎么走？|A: Xin hỏi, đến ga tàu đi thế nào?
+B：一直往前走，到路口往右走。|B: Cứ đi thẳng, đến ngã tư rẽ phải.
+A：离这儿远吗？|A: Có xa đây không?
+B：不太远，走路十分钟就到了。|B: Không xa lắm, đi bộ mười phút là tới.
+A：我第一次来这儿，不认识路。路口有什么？|A: Tôi mới đến đây lần đầu, không biết đường. Ở ngã tư có gì ạ?
+B：路口有一个大超市，很容易找。|B: Ở ngã tư có một siêu thị lớn, rất dễ tìm.
+A：我也可以坐公共汽车去吗？|A: Tôi cũng có thể đi xe buýt đến đó không?
+B：可以，坐三路公共汽车，两站就到。|B: Được, đi xe buýt số 3, hai bến là tới.
+A：车站在哪儿？|A: Bến xe ở đâu ạ?
+B：就在前边，银行的对面。|B: Ở ngay phía trước, đối diện ngân hàng.
+A：我的行李不多，还是走路去吧。|A: Hành lý của tôi không nhiều, thôi tôi đi bộ vậy.
+B：好。火车站旁边有一家饭馆，菜很好吃，你可以去看看。|B: Được. Cạnh ga tàu có một quán ăn, món ăn rất ngon, bạn có thể ghé xem thử.
+A：谢谢您！|A: Cảm ơn ông!
+B：不客气，祝你旅行快乐！|B: Không có gì, chúc bạn đi chơi vui vẻ!
+W=火车站|ga tàu hỏa; 往|về phía; 路口|ngã tư; 右|bên phải; 离|cách; 一直|thẳng, liên tục; 认识|quen, biết; 超市|siêu thị; 容易|dễ; 公共汽车|xe buýt; 站|bến, trạm; 银行|ngân hàng; 对面|đối diện; 行李|hành lý; 旅行|du lịch
+@BD53
+A：你怎么了？脸色不太好。|A: Bạn sao vậy? Sắc mặt không tốt lắm.
+B：我头疼，还有点儿发烧。|B: Tôi đau đầu, còn hơi sốt.
+A：你应该去医院看看。|A: Bạn nên đi bệnh viện khám đi.
+B：我已经吃药了，休息一下就好。|B: Tôi đã uống thuốc rồi, nghỉ một chút là khỏi.
+A：你发烧多长时间了？|A: Bạn sốt bao lâu rồi?
+B：从昨天晚上开始，今天早上还是三十八度。|B: Từ tối hôm qua, sáng nay vẫn còn ba mươi tám độ.
+A：已经一天了，还是去医院吧。我陪你去。|A: Đã một ngày rồi, tốt hơn là đi bệnh viện đi. Tôi đi cùng bạn.
+B：好吧。医院离这儿远吗？|B: Thôi được. Bệnh viện có xa đây không?
+A：不远，我们坐出租车去，十分钟就到。|A: Không xa, chúng ta đi taxi, mười phút là tới.
+B：可是我下午还有课。|B: Nhưng chiều nay tôi còn có tiết học.
+A：别担心，我帮你跟老师说一下。身体最重要。|A: Đừng lo, tôi nói với thầy giúp bạn. Sức khỏe là quan trọng nhất.
+B：谢谢你！你真是我的好朋友。|B: Cảm ơn bạn! Bạn đúng là bạn tốt của tôi.
+A：不客气。看完医生回来，多喝水，早点儿睡觉。|A: Không có gì. Khám xong về nhà thì uống nhiều nước, ngủ sớm một chút.
+W=头疼|đau đầu; 发烧|sốt; 应该|nên; 药|thuốc; 休息|nghỉ ngơi; 脸色|sắc mặt; 医院|bệnh viện; 度|độ; 陪|đi cùng; 出租车|taxi; 可是|nhưng; 担心|lo lắng; 身体|sức khỏe, cơ thể; 重要|quan trọng
+@BD54
+上个星期六是我的生日。|Thứ Bảy tuần trước là sinh nhật tôi.
+那天早上，我很早就起床了，因为朋友们要来我家玩儿。|Sáng hôm đó, tôi dậy từ rất sớm, vì các bạn sẽ đến nhà tôi chơi.
+中午，朋友们都来了，他们送给我很多礼物。|Buổi trưa, các bạn đều đến, họ tặng tôi rất nhiều quà.
+小王送给我一本中文书，小李送给我一件红色的衣服。|Tiểu Vương tặng tôi một cuốn sách tiếng Trung, Tiểu Lý tặng tôi một chiếc áo màu đỏ.
+妈妈给我做了一个大蛋糕，上面有很多水果。|Mẹ làm cho tôi một cái bánh kem lớn, bên trên có rất nhiều trái cây.
+吃蛋糕以前，大家一起给我唱生日歌。|Trước khi ăn bánh, mọi người cùng hát bài chúc mừng sinh nhật cho tôi.
+我们一起唱歌、跳舞，玩儿得非常高兴。|Chúng tôi cùng nhau hát, nhảy, chơi rất vui.
+晚上爸爸回来，送给我一块新手表。|Buổi tối bố về, tặng tôi một chiếc đồng hồ đeo tay mới.
+这是我最快乐的一天，我希望明年的生日也这么快乐。|Đó là ngày vui nhất của tôi, tôi mong sinh nhật năm sau cũng vui như vậy.
+W=礼物|quà; 蛋糕|bánh ngọt, bánh kem; 唱歌|hát; 跳舞|nhảy múa; 快乐|vui vẻ; 生日|sinh nhật; 起床|thức dậy; 送|tặng; 红色|màu đỏ; 水果|trái cây; 以前|trước khi, trước đây; 手表|đồng hồ đeo tay; 希望|hy vọng, mong
+@BD55
+A：你学汉语多长时间了？|A: Bạn học tiếng Trung bao lâu rồi?
+B：我学了一年了。|B: Tôi học được một năm rồi.
+A：你觉得汉语难吗？|A: Bạn thấy tiếng Trung có khó không?
+B：说汉语不太难，但是写汉字很难。|B: Nói tiếng Trung không khó lắm, nhưng viết chữ Hán rất khó.
+A：你每天都练习吗？|A: Ngày nào bạn cũng luyện tập à?
+B：是的，每天练习一个小时。|B: Đúng vậy, mỗi ngày luyện một tiếng.
+A：你怎么练习写汉字？|A: Bạn luyện viết chữ Hán thế nào?
+B：我每天写二十个汉字，第二天再写一次。|B: Mỗi ngày tôi viết hai mươi chữ Hán, hôm sau viết lại một lần nữa.
+A：听力呢？你听得懂中国人说话吗？|A: Còn kỹ năng nghe thì sao? Bạn có nghe hiểu người Trung Quốc nói không?
+B：说得慢的话，我能听懂一些。我常常看中国电影。|B: Nếu nói chậm thì tôi nghe hiểu được một phần. Tôi thường xem phim Trung Quốc.
+A：你为什么学汉语？|A: Tại sao bạn học tiếng Trung?
+B：因为我想去中国留学，以后还想当汉语老师。|B: Vì tôi muốn sang Trung Quốc du học, sau này còn muốn làm giáo viên tiếng Trung.
+A：你真努力！我也想学汉语。|A: Bạn thật chăm chỉ! Tôi cũng muốn học tiếng Trung.
+B：那我们一起学吧！|B: Vậy chúng ta cùng học nhé!
+W=时间|thời gian; 觉得|cảm thấy; 难|khó; 但是|nhưng; 练习|luyện tập; 汉字|chữ Hán; 小时|tiếng, giờ đồng hồ; 第二天|ngày hôm sau; 听懂|nghe hiểu; 电影|phim; 为什么|tại sao; 留学|du học; 当|làm, trở thành; 听力|kỹ năng nghe; 努力|chăm chỉ, cố gắng
