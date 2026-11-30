@@ -1,0 +1,81 @@
+@BD15
+星期天早上，猫妈妈带着小猫去河边钓鱼。|Sáng Chủ nhật, mèo mẹ dẫn mèo con ra bờ sông câu cá.
+一只蝴蝶飞过来，小猫就放下鱼竿去追蝴蝶。|Một con bướm bay tới, mèo con liền bỏ cần câu xuống, chạy đi đuổi bướm.
+蝴蝶飞走了，小猫只好回到河边。|Con bướm bay mất, mèo con đành quay lại bờ sông.
+过了一会儿，一只蜻蜓飞过来，小猫又去追蜻蜓。|Một lát sau, một con chuồn chuồn bay tới, mèo con lại đi đuổi chuồn chuồn.
+这时候，猫妈妈已经钓到了很多鱼，小猫一条也没钓到。|Lúc này, mèo mẹ đã câu được rất nhiều cá, còn mèo con chẳng câu được con nào.
+小猫很不高兴，问妈妈：“为什么我钓不到鱼呢？”|Mèo con rất buồn, hỏi mẹ: “Sao con không câu được cá ạ?”
+妈妈笑着说：“做事要一心一意，不能一会儿做这个，一会儿做那个。”|Mẹ cười nói: “Làm việc phải chuyên tâm, không được lúc thì làm việc này, lúc lại làm việc kia.”
+小猫听了妈妈的话，坐在河边认真地钓鱼，不久也钓到了一条大鱼。|Mèo con nghe lời mẹ, ngồi bên bờ sông chăm chú câu cá, không lâu sau cũng câu được một con cá to.
+W=钓鱼|câu cá; 河边|bờ sông; 蝴蝶|con bướm; 追|đuổi; 蜻蜓|chuồn chuồn; 一心一意|một lòng một dạ, chuyên tâm; 鱼竿|cần câu; 只好|đành phải; 一会儿|một lát; 认真|chăm chú, nghiêm túc; 不久|không lâu sau
+@BD19
+医生：你好，请坐。你哪儿不舒服？|Bác sĩ: Chào bạn, mời ngồi. Bạn thấy khó chịu ở đâu?
+我：我头疼，还有点儿发烧。|Tôi: Tôi đau đầu, còn hơi sốt.
+医生：从什么时候开始的？|Bác sĩ: Bắt đầu từ khi nào?
+我：昨天晚上。昨天下午下大雨，我没带伞，衣服都湿了。|Tôi: Từ tối hôm qua. Chiều qua trời mưa to, tôi không mang ô, quần áo ướt hết.
+医生：咳嗽吗？|Bác sĩ: Có ho không?
+我：有一点儿，嗓子也很疼。|Tôi: Có một chút, họng cũng rất đau.
+医生：我给你检查一下。你感冒了，吃点儿药，多喝水，好好休息。|Bác sĩ: Để tôi khám cho bạn. Bạn bị cảm rồi, uống chút thuốc, uống nhiều nước, nghỉ ngơi cho tốt.
+我：要打针吗？|Tôi: Có phải tiêm không ạ?
+医生：不用打针，不太严重。|Bác sĩ: Không cần tiêm, không nghiêm trọng lắm.
+我：这个药怎么吃？|Tôi: Thuốc này uống thế nào ạ?
+医生：一天三次，一次两片，饭后吃。|Bác sĩ: Ngày ba lần, mỗi lần hai viên, uống sau bữa ăn.
+我：我明天能去上班吗？|Tôi: Ngày mai tôi đi làm được không ạ?
+医生：最好在家休息两天，别喝冰水。|Bác sĩ: Tốt nhất là ở nhà nghỉ hai ngày, đừng uống nước đá.
+我：好的，谢谢医生！|Tôi: Vâng, cảm ơn bác sĩ!
+W=舒服|dễ chịu; 头疼|đau đầu; 发烧|sốt; 感冒|cảm cúm; 药|thuốc; 休息|nghỉ ngơi; 伞|ô, dù; 湿|ướt; 咳嗽|ho; 嗓子|cổ họng; 检查|kiểm tra, khám; 打针|tiêm; 严重|nghiêm trọng; 片|viên (lượng từ của thuốc); 最好|tốt nhất là
+@BD25
+A：今天晚上你有空吗？|A: Tối nay bạn rảnh không?
+B：有空，怎么了？|B: Rảnh, sao thế?
+A：我们去看电影吧，听说新电影很好看。|A: Mình đi xem phim đi, nghe nói phim mới hay lắm.
+B：好啊，是什么电影？|B: Được đấy, phim gì vậy?
+A：是一个中国电影，讲一个女孩去北京上大学的故事。|A: Là một bộ phim Trung Quốc, kể chuyện một cô gái lên Bắc Kinh học đại học.
+B：听起来不错。几点的？|B: Nghe hay đấy. Suất mấy giờ?
+A：七点半的，我已经买好票了。|A: Suất bảy rưỡi, mình mua vé rồi.
+B：太好了！我们在哪儿见面？|B: Tuyệt quá! Mình gặp nhau ở đâu?
+A：电影院在学校东边，我们六点半在学校门口见吧。|A: Rạp chiếu phim ở phía đông trường, sáu rưỡi mình gặp nhau ở cổng trường nhé.
+B：好。看电影以前，我们先去吃点儿东西，怎么样？|B: Được. Trước khi xem phim, mình đi ăn chút gì trước, thế nào?
+A：好主意！电影院旁边有一家面馆，听说很好吃。|A: Ý hay đấy! Cạnh rạp có một quán mì, nghe nói ngon lắm.
+B：那就这么说定了，晚上见！|B: Vậy quyết định thế nhé, tối gặp!
+W=有空|rảnh; 电影|phim; 听说|nghe nói; 好看|hay, đẹp; 票|vé; 故事|câu chuyện; 听起来|nghe có vẻ; 见面|gặp mặt; 电影院|rạp chiếu phim; 门口|cổng, cửa; 主意|ý kiến, ý tưởng; 面馆|quán mì
+@BD32
+服务员：您好，几位？|Phục vụ: Xin chào, mấy người ạ?
+我：两位。请给我们菜单。|Tôi: Hai người. Cho chúng tôi xem thực đơn.
+服务员：请坐这儿。这是我们的菜单。今天的鱼很新鲜。|Phục vụ: Mời ngồi đây ạ. Đây là thực đơn của quán. Cá hôm nay rất tươi.
+我：鱼怎么做？辣不辣？|Tôi: Cá nấu thế nào? Có cay không?
+服务员：是红烧的，有一点儿辣，很多客人都喜欢。|Phục vụ: Là cá om kiểu hồng thiêu, hơi cay một chút, nhiều khách rất thích.
+我：那我们要一条鱼，一个青菜，两碗米饭。|Tôi: Vậy cho chúng tôi một con cá, một đĩa rau, hai bát cơm.
+服务员：还要别的吗？我们的饺子也很好吃。|Phục vụ: Anh chị còn gọi gì nữa không ạ? Sủi cảo của quán cũng rất ngon.
+我：再来一盘饺子吧。有什么喝的？|Tôi: Cho thêm một đĩa sủi cảo nhé. Có đồ uống gì?
+服务员：有茶，有果汁，还有啤酒。|Phục vụ: Có trà, có nước hoa quả, còn có bia.
+我：我们要两杯绿茶。菜能快一点儿吗？我们一点还要上班。|Tôi: Cho chúng tôi hai cốc trà xanh. Món ăn lên nhanh một chút được không? Một giờ chúng tôi còn phải đi làm.
+服务员：好的，请稍等，菜十分钟就来。|Phục vụ: Vâng, xin đợi một chút, mười phút nữa món sẽ lên ạ.
+我：服务员，买单！一共多少钱？|Tôi: Em ơi, thanh toán! Tất cả bao nhiêu tiền?
+服务员：一共一百二十八块。|Phục vụ: Tất cả một trăm hai mươi tám tệ ạ.
+W=服务员|phục vụ; 菜单|thực đơn; 新鲜|tươi; 青菜|rau xanh; 稍等|đợi chút; 辣|cay; 红烧|om kiểu hồng thiêu (kho với xì dầu, đường); 客人|khách; 碗|bát; 饺子|sủi cảo; 盘|đĩa; 果汁|nước hoa quả; 啤酒|bia; 买单|thanh toán, tính tiền; 一共|tổng cộng
+@BD34
+售货员：欢迎光临！您想买什么？|Người bán: Chào mừng quý khách! Quý khách muốn mua gì ạ?
+我：我想买一件衣服，下个星期我要去参加朋友的生日晚会。|Tôi: Tôi muốn mua một chiếc áo, tuần sau tôi phải đi dự tiệc sinh nhật của bạn.
+售货员：您看看这件，这是今年最新的。|Người bán: Quý khách xem chiếc này, đây là mẫu mới nhất năm nay.
+我：这件衣服多少钱？|Tôi: Chiếc áo này bao nhiêu tiền?
+售货员：两百块。|Người bán: Hai trăm tệ.
+我：太贵了，便宜一点儿吧。|Tôi: Đắt quá, rẻ hơn chút đi.
+售货员：一百八，不能再便宜了。|Người bán: Một trăm tám, không thể rẻ hơn nữa.
+我：我可以试试吗？|Tôi: Tôi mặc thử được không?
+售货员：当然可以，那边有试衣间。|Người bán: Tất nhiên rồi, phòng thử đồ ở đằng kia.
+我：这件有点儿小，有没有大一点儿的？|Tôi: Chiếc này hơi nhỏ, có chiếc nào cỡ lớn hơn không?
+售货员：有，这件是大号的，还有白色和红色的。|Người bán: Có ạ, chiếc này là cỡ lớn, còn có màu trắng và màu đỏ.
+我：好吧，我要一件红色的。可以用手机付钱吗？|Tôi: Thôi được, tôi lấy một chiếc màu đỏ. Có thể trả tiền bằng điện thoại không?
+售货员：可以。欢迎下次再来！|Người bán: Được ạ. Hẹn gặp lại quý khách lần sau!
+W=衣服|quần áo; 贵|đắt; 便宜|rẻ; 售货员|người bán hàng; 红色|màu đỏ; 欢迎光临|chào mừng quý khách; 参加|tham gia, dự; 晚会|buổi tiệc tối, dạ hội; 试|thử; 当然|tất nhiên; 试衣间|phòng thử đồ; 大号|cỡ lớn; 白色|màu trắng; 付钱|trả tiền
+@BD51
+我每天早上六点半起床。|Mỗi sáng tôi dậy lúc sáu giờ rưỡi.
+起床以后，我先去公园跑步，然后吃早饭。|Sau khi dậy, tôi ra công viên chạy bộ trước, sau đó ăn sáng.
+我的早饭很简单，一般是一碗面条或者一个面包。|Bữa sáng của tôi rất đơn giản, thường là một bát mì hoặc một cái bánh mì.
+七点半我坐公共汽车去公司，路上要四十分钟。|Bảy rưỡi tôi đi xe buýt đến công ty, đi đường mất bốn mươi phút.
+我八点半开始工作，上午很忙，要回很多电子邮件。|Tám rưỡi tôi bắt đầu làm việc, buổi sáng rất bận, phải trả lời rất nhiều email.
+中午我和同事一起在公司附近吃饭，吃完饭休息一会儿。|Buổi trưa tôi cùng đồng nghiệp ăn cơm gần công ty, ăn xong thì nghỉ một lát.
+下午五点半下班，下班以后，我常常和同事去打篮球。|Năm rưỡi chiều tôi tan làm, sau khi tan làm, tôi thường đi chơi bóng rổ với đồng nghiệp.
+回家以后，我做晚饭，然后学一个小时汉语。|Về đến nhà, tôi nấu cơm tối, sau đó học tiếng Trung một tiếng.
+晚上十一点我就睡觉了。|Mười một giờ đêm là tôi đi ngủ rồi.
+W=起床|thức dậy; 跑步|chạy bộ; 公共汽车|xe buýt; 同事|đồng nghiệp; 睡觉|ngủ; 简单|đơn giản; 一般|thường, thông thường; 面条|mì sợi; 面包|bánh mì; 电子邮件|thư điện tử, email; 附近|gần đây, lân cận; 打篮球|chơi bóng rổ
