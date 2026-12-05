@@ -246,3 +246,4 @@ H3191|gậy; côn; giỏi, tuyệt (khẩu ngữ)
 3193|=|=|请帮我把这件礼物包装一下。|Làm ơn gói giúp tôi món quà này.
 #SET 3048|B|我一再提醒他带伞，他还是忘了。|Tôi đã nhắc đi nhắc lại anh ấy mang ô, vậy mà anh ấy vẫn quên.
 #SET 3175|B|总之，这次旅行非常愉快。|Tóm lại, chuyến du lịch lần này vô cùng vui vẻ.
+#SET 3175|B|总之，不管多忙都要按时吃饭。|Tóm lại, dù bận đến mấy cũng phải ăn uống đúng giờ.
