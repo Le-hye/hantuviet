@@ -1,0 +1,248 @@
+3001|=|Ông làm trong ngành Đông y ở Anh bao lâu rồi?|=|Công ty này đứng thứ hai trong ngành dầu mỏ.
+3002|我不知道该怎么形容我现在的心情。|Tôi không biết nên miêu tả tâm trạng hiện giờ của mình thế nào.|你能形容一下那个人的样子吗？|Bạn có thể miêu tả dáng vẻ của người đó không?
+3003|现在的经济形势比去年好一些。|Tình hình kinh tế hiện nay khá hơn năm ngoái một chút.|我们要根据形势的变化调整计划。|Chúng ta phải điều chỉnh kế hoạch theo sự thay đổi của tình hình.
+3004|我是A型血，你呢？|Tôi nhóm máu A, còn bạn?|他换了个发型，看起来很有型。|Anh ấy đổi kiểu tóc, trông rất phong cách.
+3005|=|Tôi đã ghi lại số model của bộ sạc.|=|Xin cho tôi biết model của máy in.
+3006|我今天早上六点就醒了。|Sáng nay mới sáu giờ tôi đã tỉnh giấc.|孩子还在睡，别把他吵醒了。|Đứa bé vẫn đang ngủ, đừng làm cháu thức giấc.
+3007|=|Đây là lần đầu tiên tôi đến Bắc Kinh, tôi cảm thấy vô cùng phấn khích.|听到这个好消息，孩子们兴奋得跳了起来。|Nghe được tin vui này, bọn trẻ phấn khích nhảy cẫng lên.
+3008|我对中国文化很感兴趣。|Tôi rất hứng thú với văn hóa Trung Quốc.|他的兴趣是画画和听音乐。|Sở thích của anh ấy là vẽ tranh và nghe nhạc.
+3009|这两件事的性质完全不同。|Bản chất của hai việc này hoàn toàn khác nhau.|=|Chúng ta cần làm rõ bản chất của vấn đề trước đã.
+3010|=|Tuy họ là anh em nhưng tính cách hoàn toàn khác nhau.|我没有兄弟，只有一个姐姐。|Tôi không có anh em trai, chỉ có một người chị gái.
+3011|=|Ngực tôi hơi đau, tôi muốn đến bệnh viện kiểm tra.|医生让他做一个胸部检查。|Bác sĩ bảo anh ấy làm một cuộc kiểm tra vùng ngực.
+3012|我的电脑坏了，得拿去修理。|Máy tính của tôi hỏng rồi, phải mang đi sửa.|=|Tôi sẽ sửa xong đồng hồ của bạn trước ngày mai.
+3013|你可以选择今天去，也可以明天去。|Bạn có thể chọn đi hôm nay, cũng có thể đi ngày mai.|=|Bố mẹ anh ấy rất cởi mở, ủng hộ anh ấy tự chọn công việc của mình.
+3014|=|Môn học này có ba tín chỉ.|他还差两个学分才能毕业。|Anh ấy còn thiếu hai tín chỉ nữa mới tốt nghiệp được.
+3015|=|Năm học mới ở Nhật Bản bắt đầu vào tháng Tư.|这个学年我们要学六门课。|Năm học này chúng tôi phải học sáu môn.
+3016|这门课一共有三十二个学时。|Môn học này tổng cộng có ba mươi hai tiết học.|每个学时是四十五分钟。|Mỗi tiết học kéo dài bốn mươi lăm phút.
+3017|他在学术会议上作了一个报告。|Ông ấy đã trình bày một bản báo cáo tại hội nghị học thuật.|这本杂志主要发表学术文章。|Tạp chí này chủ yếu đăng các bài viết học thuật.
+3018|他是一个很有学问的人。|Ông ấy là một người rất có học vấn.|做饭也是一门学问。|Nấu ăn cũng là cả một môn học vấn.
+3019|医生们正在寻找治疗这种病的好办法。|Các bác sĩ đang tìm kiếm phương pháp tốt để chữa căn bệnh này.|我们花了一个小时寻找丢失的钥匙。|Chúng tôi mất một tiếng đồng hồ để tìm chiếc chìa khóa bị mất.
+3020|=|Khi xảy ra hỏa hoạn, mọi người phải nhanh chóng sơ tán đến nơi an toàn.|这几年这座城市发展得很迅速。|Mấy năm nay thành phố này phát triển rất nhanh chóng.
+3021|我的牙有点儿疼，得去看牙医。|Răng tôi hơi đau, phải đi khám nha sĩ.|=|Phần lớn mọi người đánh răng ít nhất hai lần mỗi ngày.
+3022|=|Hằng ngày tôi dùng bàn chải để đánh răng.|牙刷最好三个月换一次。|Bàn chải đánh răng tốt nhất nên thay ba tháng một lần.
+3023|=|Tôi rất thích xem Đại hội Thể thao châu Á.|他在亚运会上得了一枚金牌。|Anh ấy đã giành được một huy chương vàng tại Đại hội Thể thao châu Á.
+3024|你怎么才来呀？我们等了半天了。|Sao giờ bạn mới đến vậy? Chúng tôi đợi mãi rồi.|=|Chúng tôi còn tưởng là ai, hóa ra là ông!
+3025|=|Tôi cũng không biết tại sao buổi tụ họp lại bị hoãn.|=|Công ty thiếu nhân lực, dự án có thể sẽ bị lùi thời hạn.
+3026|=|Chúng ta phải tiếp nối truyền thống này.|这种炎热的天气还会延续一个星期。|Thời tiết nóng bức thế này sẽ còn kéo dài thêm một tuần nữa.
+3027|这次展览延长了一个星期。|Cuộc triển lãm lần này được kéo dài thêm một tuần.|=|Chúng tôi quyết định kéo dài giờ mở cửa của thư viện.
+3028|数学老师对我们要求很严，但大家都很喜欢他。|Thầy dạy toán rất nghiêm khắc với chúng tôi, nhưng mọi người đều rất quý thầy.|瓶子的盖子没盖严，水都流出来了。|Nắp chai đậy không kín nên nước chảy ra hết rồi.
+3029|我们公司对上班时间要求很严格。|Công ty chúng tôi yêu cầu rất nghiêm ngặt về giờ giấc làm việc.|她父母对她很严格，晚上十点前必须回家。|Bố mẹ cô ấy rất nghiêm khắc với cô, buổi tối phải về nhà trước mười giờ.
+3030|=|Chúng ta phải mau đưa anh ấy đến bệnh viện, anh ấy bị thương rất nặng!|=|Sự việc nghiêm trọng hơn chúng tôi tưởng lúc đầu.
+3031|=|Những nhà khoa học này đang nghiên cứu các vấn đề khoa học mới.|他在大学里研究中国历史。|Ông ấy nghiên cứu lịch sử Trung Quốc ở trường đại học.
+3032|=|Sau khi tốt nghiệp đại học, tôi cũng muốn thi cao học.|她现在是北京大学的研究生。|Hiện giờ cô ấy là học viên cao học của Đại học Bắc Kinh.
+3033|=|Chúng tôi đang nghiên cứu chế tạo loại pin kiểu mới.|这种新药是我国科学家研制的。|Loại thuốc mới này do các nhà khoa học nước ta nghiên cứu chế tạo.
+3034|汤有点儿淡，再加点儿盐吧。|Canh hơi nhạt, cho thêm chút muối nữa đi.|吃太多盐对身体不好。|Ăn quá nhiều muối không tốt cho sức khỏe.
+3035|你看见我的眼镜了吗？|Bạn có thấy kính của tôi đâu không?|他从小就戴眼镜。|Anh ấy đeo kính từ nhỏ.
+3036|看完这部电影，很多人都流下了眼泪。|Xem xong bộ phim này, nhiều người đã rơi nước mắt.|=|Lần cuối cùng bạn lau nước mắt cho người khác là khi nào?
+3037|=|Nghe tin này, mắt cô ấy đầy nước mắt.|在妈妈眼里，我永远是个孩子。|Trong mắt mẹ, tôi mãi mãi là một đứa trẻ.
+3038|可惜我没来得及听他的演讲。|Tiếc là tôi không kịp nghe bài diễn thuyết của ông ấy.|=|Khi ông ấy diễn thuyết, sinh viên đều nghe say sưa.
+3039|=|Đừng dựa vào lan can ban công, rất nguy hiểm.|妈妈在阳台上种了很多花。|Mẹ trồng rất nhiều hoa trên ban công.
+3040|=|Cha mẹ phải làm gương thì con cái mới hình thành được thói quen tốt.|我养成了每天早上跑步的习惯。|Tôi đã hình thành thói quen chạy bộ mỗi sáng.
+3041|他搬了一天东西，腰很疼。|Anh ấy khuân đồ cả ngày nên đau lưng lắm.|=|Mảnh đất này rất hoang vu, cỏ dại mọc cao đến ngang lưng.
+3042|他摇了摇头，说不知道。|Anh ấy lắc đầu, nói là không biết.|小狗看见主人，高兴得直摇尾巴。|Chú chó con thấy chủ thì mừng rỡ vẫy đuôi liên hồi.
+3043|这种药物有一定的副作用。|Loại thuốc này có một số tác dụng phụ nhất định.|有些药物不能和酒一起服用。|Có một số loại thuốc không được uống cùng với rượu.
+3044|=|Cô ấy dành toàn bộ thời gian rảnh để đi câu cá.|=|Sở thích lúc rảnh rỗi của tôi là chụp ảnh hoa dại.
+3045|=|Lá của những bông hoa này đều héo cả rồi, phải tưới nước cho chúng thôi.|秋天到了，树上的叶子都黄了。|Mùa thu đến rồi, lá trên cây đều đã vàng.
+3046|一般来说，南方比北方暖和。|Nói chung, miền Nam ấm áp hơn miền Bắc.|一般来说，周末去商场的人比较多。|Nói chung, cuối tuần người đi trung tâm thương mại khá đông.
+3047|=|Công ty quy định, hễ đi làm muộn là đều bị trừ lương.|本店商品一律八折。|Tất cả hàng hóa của cửa hàng đều giảm giá 20%.
+3048|=|Anh ấy nhiều lần đi muộn, xem ra anh ấy không coi trọng thời gian lắm.|我一再告诉他要小心，他就是不听。|Tôi đã nhắc đi nhắc lại là anh ấy phải cẩn thận, nhưng anh ấy cứ không nghe.
+3049|大家的意见很一致。|Ý kiến của mọi người rất thống nhất.|我们一致同意这个计划。|Chúng tôi nhất trí đồng ý kế hoạch này.
+3050|这里的医疗条件越来越好了。|Điều kiện y tế ở đây ngày càng tốt hơn.|现在很多人都买了医疗保险。|Hiện nay nhiều người đã mua bảo hiểm y tế.
+3051|她大学学的是医学。|Hồi đại học cô ấy học ngành y.|他对医学很感兴趣，想当一名医生。|Cậu ấy rất hứng thú với y học, muốn trở thành bác sĩ.
+3052|=|Được rồi, đừng lo, bạn có thể hoàn toàn dựa vào tôi.|他从小就学会了依靠自己。|Từ nhỏ cậu ấy đã học được cách dựa vào chính mình.
+3053|=|Hôm nay tuy trời âm u nhưng tâm trạng của chúng tôi vẫn rất tốt.|=|Đến giờ tôi vẫn cho rằng thế giới mạng không phù hợp với trẻ nhỏ.
+3054|我们把桌子往左边移一点儿吧。|Chúng ta dịch cái bàn sang bên trái một chút đi.|请把车移开，别挡着大门。|Xin hãy dời xe đi, đừng chắn cổng.
+3055|请不要随便移动这些东西。|Xin đừng tùy tiện di chuyển những đồ vật này.|前面的车开始慢慢移动了。|Xe phía trước bắt đầu từ từ di chuyển.
+3056|他们一家十年前移民到了加拿大。|Gia đình họ đã di cư sang Canada từ mười năm trước.|这个城市有很多来自各地的移民。|Thành phố này có rất nhiều người nhập cư đến từ khắp nơi.
+3057|这座古城是世界文化遗产。|Tòa cổ thành này là di sản văn hóa thế giới.|他把爷爷留下的遗产都捐给了学校。|Anh ấy đã quyên góp toàn bộ di sản ông nội để lại cho trường học.
+3058|他的身高遗传了他爸爸。|Chiều cao của anh ấy là di truyền từ bố.|这种病会遗传吗？|Bệnh này có di truyền không?
+3059|=|Ở một mức độ nào đó bạn đúng, nhưng tôi vẫn còn thắc mắc.|如果有疑问，可以随时问我。|Nếu có thắc mắc, bạn có thể hỏi tôi bất cứ lúc nào.
+3060|他喜欢唱歌、跳舞以及画画。|Anh ấy thích ca hát, nhảy múa và vẽ tranh.|=|Chúng tôi cần họ tên, số điện thoại và địa chỉ của bạn.
+3061|这条路上车速要控制在每小时六十公里以内。|Trên con đường này, tốc độ xe phải giữ trong vòng 60 km/giờ.|请在三天以内完成这项工作。|Hãy hoàn thành công việc này trong vòng ba ngày.
+3062|周末他常去社区做义务劳动。|Cuối tuần anh ấy thường đến khu dân cư làm công việc tình nguyện.|=|Mỗi vận động viên đều có nghĩa vụ tuân thủ luật lệ.
+3063|大家都在议论这件事。|Mọi người đều đang bàn tán về chuyện này.|=|Tôi không thích người khác bàn tán sau lưng mình.
+3064|他讲了个笑话，引得大家哈哈大笑。|Anh ấy kể một câu chuyện cười, khiến mọi người cười ầm lên.|服务员把我们引到了座位上。|Nhân viên phục vụ dẫn chúng tôi đến chỗ ngồi.
+3065|=|Thầy giáo kiên nhẫn hướng dẫn chúng tôi suy nghĩ vấn đề.|我们要正确引导孩子使用手机。|Chúng ta phải hướng dẫn trẻ sử dụng điện thoại đúng cách.
+3066|这个城市引进了很多外国企业。|Thành phố này đã thu hút nhiều doanh nghiệp nước ngoài vào đầu tư.|=|Công ty dự định áp dụng phương pháp quản lý mới.
+3067|=|Lời bình luận của tôi đã gây ra cuộc tranh luận trong nhóm.|=|Tin này đã gây ra sự bàn luận rộng rãi trên cả nước.
+3068|学生应按时完成作业。|Học sinh nên hoàn thành bài tập đúng hạn.|=|Tiền tiêu vặt cho con không nên vượt quá mức cần thiết.
+3069|消防队员英勇地救出了被困的孩子。|Lính cứu hỏa đã anh dũng cứu đứa trẻ bị mắc kẹt.|大家都被他英勇的行为感动了。|Mọi người đều cảm động trước hành động anh dũng của anh ấy.
+3070|=|Cửa hàng này mở cửa kinh doanh từ thứ Hai đến thứ Bảy.|=|Trước cửa hàng có dán thông báo, hôm nay tạm ngừng kinh doanh.
+3071|他的努力赢得了大家的尊重。|Sự nỗ lực của anh ấy đã giành được sự tôn trọng của mọi người.|我们队赢得了这场比赛。|Đội chúng tôi đã giành chiến thắng trong trận đấu này.
+3072|太阳下山的时候，影子会变得很长。|Khi mặt trời lặn, bóng sẽ trở nên rất dài.|=|Bóng của hai người họ chồng lên nhau.
+3073|你要勇敢一点儿，说出自己的想法。|Bạn phải dũng cảm lên một chút, nói ra suy nghĩ của mình.|=|Cô ấy rất dũng cảm, gặp khó khăn cũng không sợ.
+3074|他终于鼓起勇气向她道歉了。|Cuối cùng anh ấy đã lấy hết can đảm để xin lỗi cô ấy.|承认错误需要很大的勇气。|Thừa nhận sai lầm cần rất nhiều can đảm.
+3075|你知道这个东西的用途吗？|Bạn có biết công dụng của thứ này không?|=|Loại vật liệu này có công dụng rất rộng rãi.
+3076|=|Chúng ta phải phát huy truyền thống tốt đẹp.|=|Chất lượng của sản phẩm này rất tốt.
+3077|=|Cuốn tiểu thuyết này không chỉ có cốt truyện hấp dẫn mà ngôn ngữ cũng rất trau chuốt.|这里的风景非常优美。|Phong cảnh ở đây vô cùng đẹp.
+3078|=|Công ty quyết định khen thưởng những nhân viên có thành tích xuất sắc.|=|Lý tưởng cuộc đời của anh ấy là trở thành một bác sĩ giỏi.
+3079|我要去邮局寄一个包裹。|Tôi phải ra bưu điện gửi một bưu kiện.|=|Bạn có thể mua tem ở bất kỳ bưu điện nào.
+3080|=|Anh ấy làm việc rất hăng hái.|你的手真有劲儿，握得我好疼。|Tay bạn khỏe thật, nắm làm tôi đau quá.
+3081|这本书很有趣，我看了两遍。|Cuốn sách này rất thú vị, tôi đã đọc hai lần.|=|Mẹ tôi đã kể cho chúng tôi nghe một câu chuyện thú vị.
+3082|名额有限，请尽快报名。|Số suất có hạn, xin hãy nhanh chóng đăng ký.|=|Hiểu biết của chúng ta về vũ trụ vẫn còn rất hạn chế.
+3083|我每天早上送女儿去幼儿园。|Sáng nào tôi cũng đưa con gái đến nhà trẻ.|我弟弟今年开始上幼儿园了。|Năm nay em trai tôi đã bắt đầu đi mẫu giáo.
+3084|他觉得她说得很有道理，于是接受了她的建议。|Anh ấy thấy cô ấy nói rất có lý, thế là chấp nhận đề nghị của cô.|=|Anh ấy không biết nên làm thế nào, thế là tìm tôi giúp đỡ.
+3085|汉语的语法其实不太难。|Ngữ pháp tiếng Trung thực ra không khó lắm.|这个句子有语法错误。|Câu này có lỗi ngữ pháp.
+3086|他的汉语语音很标准。|Phát âm tiếng Trung của anh ấy rất chuẩn.|=|Anh ấy gửi cho tôi một tin nhắn thoại.
+3087|=|Miếng ngọc này rất đáng giá.|妈妈送给我一块玉。|Mẹ tặng tôi một miếng ngọc.
+3088|=|Nông sản chính của vùng này là lúa mì và ngô.|我最喜欢吃煮玉米。|Tôi thích ăn ngô luộc nhất.
+3089|=|Mô hình này có thể dự báo thời tiết ngày mai.|谁也无法预测未来会发生什么。|Không ai có thể dự đoán tương lai sẽ xảy ra chuyện gì.
+3090|=|Chúng tôi phải đặt cọc trước một nghìn tệ mới có thể đặt phòng.|=|Chúng tôi đã đặt trước hai phòng ở khách sạn này.
+3091|遇事要冷静，不要着急。|Gặp chuyện thì phải bình tĩnh, đừng sốt ruột.|我从来没遇过这样的问题。|Tôi chưa bao giờ gặp vấn đề như thế này.
+3092|她在国外弄丢了护照，遇到了大麻烦。|Cô ấy làm mất hộ chiếu ở nước ngoài, gặp phải rắc rối lớn.|学习中遇到问题可以问老师。|Trong học tập gặp vấn đề thì có thể hỏi thầy cô.
+3093|我在超市遇见了以前的同学。|Tôi tình cờ gặp bạn học cũ ở siêu thị.|真巧，在这儿遇见你！|Thật trùng hợp, gặp bạn ở đây!
+3094|=|Nhựa đã thay thế nhiều nguyên liệu truyền thống.|做这道菜的原料很简单。|Nguyên liệu để nấu món này rất đơn giản.
+3095|他做事很有原则。|Anh ấy làm việc rất có nguyên tắc.|=|Hút thuốc trong văn phòng là trái với nguyên tắc của chúng tôi.
+3096|地球是圆的。|Trái Đất hình tròn.|=|Trăng tối nay vừa tròn vừa sáng, chiếu sáng cả bầu trời đêm.
+3097|这次比赛取得了圆满成功。|Cuộc thi lần này đã thành công tốt đẹp.|=|Cuộc họp đã kết thúc tốt đẹp.
+3098|=|Tối nay bạn có hẹn ở đâu?|他们第一次约会是在一家咖啡馆。|Lần hẹn hò đầu tiên của họ là ở một quán cà phê.
+3099|=|Chúng ta phải cố gắng hoàn thành dự án trước cuối tháng.|=|Hãy nộp báo cáo học kỳ của bạn trước cuối tháng Tư.
+3100|=|Phụ huynh hoặc giáo viên nên để trẻ tận hưởng niềm vui đọc sách.|=|Tôi dành toàn bộ thời gian rảnh cho việc đọc sách.
+3101|=|Phần lớn học sinh đều tham gia hội thao của trường.|=|Thành tích của anh ấy tại hội thao rất xuất sắc.
+3102|=|Trận đấu sắp kết thúc rồi, chúng ta cùng cổ vũ cho các vận động viên nào!|=|Anh ấy trông giống vận động viên, nhưng thực ra là một nhà văn.
+3103|=|Nếu tôi đủ may mắn thì không chừng sẽ thắng.|今天运气真不好，刚出门就下雨了。|Hôm nay xui thật, vừa ra khỏi nhà thì trời đổ mưa.
+3104|=|Chúng ta phải vận dụng phương pháp này để giải quyết vấn đề.|=|Anh ấy có thể sử dụng tiếng Anh một cách thành thạo.
+3105|=|Thầy giáo nhắc đi nhắc lại chúng tôi không được đến muộn.|我再三考虑，还是决定不去了。|Tôi suy nghĩ đi suy nghĩ lại, cuối cùng vẫn quyết định không đi.
+3106|=|Tôi không quan tâm người khác nghĩ gì về cách ăn mặc của tôi.|只要你开心，别的我都不在乎。|Chỉ cần bạn vui, những thứ khác tôi đều không để tâm.
+3107|我们和动物的差别在于能够用语言沟通。|Sự khác biệt giữa chúng ta và động vật nằm ở chỗ có thể giao tiếp bằng ngôn ngữ.|=|Thành công của buổi biểu diễn là nhờ sự đoàn kết nỗ lực của mọi người.
+3108|我赞成你的看法。|Tôi tán thành quan điểm của bạn.|你赞成还是反对？|Bạn tán thành hay phản đối?
+3109|他的画得到了大家的赞赏。|Tranh của anh ấy được mọi người khen ngợi.|=|Thầy giáo rất đánh giá cao sự nỗ lực của cậu ấy.
+3110|=|Chúng tôi đã nhận được sự tài trợ mạnh mẽ của công ty này.|这场比赛由一家银行赞助。|Cuộc thi này do một ngân hàng tài trợ.
+3111|=|Kiểu dáng của chiếc điện thoại này rất đẹp.|她今天的造型很时尚。|Tạo hình của cô ấy hôm nay rất thời trang.
+3112|经过三天三夜的战斗，大火终于被扑灭了。|Sau ba ngày ba đêm chiến đấu, đám cháy cuối cùng đã được dập tắt.|很多医生日夜战斗在第一线。|Nhiều bác sĩ ngày đêm chiến đấu ở tuyến đầu.
+3113|=|Đội bóng của chúng tôi đã đánh bại đối thủ trong trận chung kết.|她终于战胜了自己的恐惧。|Cuối cùng cô ấy đã chiến thắng nỗi sợ hãi của chính mình.
+3114|消防战士冒着大火救出了三个人。|Các chiến sĩ cứu hỏa đã xông vào biển lửa cứu ra ba người.|他是一名勇敢的战士。|Anh ấy là một chiến sĩ dũng cảm.
+3115|我们都希望世界上没有战争。|Chúng ta đều mong thế giới không có chiến tranh.|这部电影讲的是战争时期的一个爱情故事。|Bộ phim này kể về một câu chuyện tình yêu thời chiến.
+3116|我们坐了十个小时的长途汽车。|Chúng tôi đã đi xe khách đường dài mười tiếng đồng hồ.|长途旅行很累，要注意休息。|Đi đường dài rất mệt, cần chú ý nghỉ ngơi.
+3117|她丈夫是一名老师。|Chồng cô ấy là giáo viên.|她打电话给丈夫，让他马上过来。|Cô ấy gọi điện cho chồng, bảo anh ấy đến ngay.
+3118|=|Đứa bé này rất ngoan, gặp khách là chủ động chào hỏi.|你先坐，我去招呼一下客人。|Bạn ngồi trước đi, tôi đi tiếp khách một chút.
+3119|公司明天上午召开会议。|Sáng mai công ty sẽ tổ chức cuộc họp.|=|Hôm nay lớp chúng tôi đã tổ chức họp phụ huynh.
+3120|=|Dạy tôi gấp hạc giấy đi, tôi quên cách gấp rồi.|这件衣服打八折，很划算。|Chiếc áo này giảm giá 20%, rất hời.
+3121|小心！锅里的油着火了！|Cẩn thận! Dầu trong chảo bắt lửa rồi!|那栋楼昨晚着火了，幸好没人受伤。|Tòa nhà đó tối qua bị cháy, may mà không ai bị thương.
+3122|别着急，慢慢说。|Đừng vội, cứ từ từ nói.|=|Lúc ra ngoài tôi quên mang điện thoại, điều đó khiến tôi rất sốt ruột.
+3123|=|Chúng tôi dự định cuối tuần sau đi tham quan bảo tàng nổi tiếng đó.|=|Trong công viên có một bức tượng điêu khắc nổi tiếng.
+3124|=|Tác phẩm này rất nổi tiếng.|很多人都读过鲁迅的著作。|Rất nhiều người đã đọc tác phẩm của Lỗ Tấn.
+3125|=|Cây kim này rất nhọn, cẩn thận đừng để đâm vào tay.|你有针和线吗？我的扣子掉了。|Bạn có kim chỉ không? Cúc áo của tôi bị rơi rồi.
+3126|=|Chúng ta nên cấm quảng cáo nhắm vào trẻ em.|=|Chính sách này nhắm vào người trẻ tuổi.
+3127|=|Vừa rồi có một trận mưa lớn, bây giờ trời lại nắng rồi.|窗外吹来一阵凉风。|Ngoài cửa sổ thổi vào một làn gió mát.
+3128|他们为这个问题争论了很久。|Họ đã tranh luận rất lâu về vấn đề này.|=|Đã đến nước này rồi, tranh luận với anh ấy cũng vô ích.
+3129|他的歌声征服了所有观众。|Giọng hát của anh ấy đã chinh phục tất cả khán giả.|=|Bạn có biết ai là người đầu tiên chinh phục đỉnh Everest không?
+3130|他做决定前总会征求父母的意见。|Trước khi quyết định, anh ấy luôn hỏi ý kiến bố mẹ.|学校正在征求学生对食堂的建议。|Nhà trường đang lấy ý kiến góp ý của học sinh về nhà ăn.
+3131|政府打算在这里建一所新医院。|Chính phủ dự định xây một bệnh viện mới ở đây.|这个问题需要政府来解决。|Vấn đề này cần chính phủ giải quyết.
+3132|我对政治不太感兴趣。|Tôi không mấy hứng thú với chính trị.|这本书讲的是古代的政治和经济。|Cuốn sách này nói về chính trị và kinh tế thời cổ đại.
+3133|吃完饭之后，我们去散步吧。|Ăn cơm xong, chúng ta đi dạo nhé.|=|Sau cuộc thảo luận kéo dài, cuối cùng họ đã đưa ra được một kế hoạch.
+3134|=|Quan hệ giữa các bạn học trong trường chúng tôi rất thân thiện.|我家和学校之间有一个公园。|Giữa nhà tôi và trường học có một công viên.
+3135|睡觉之前不要喝咖啡。|Trước khi ngủ đừng uống cà phê.|=|Tôi phải hoàn thành hết bài tập trước ngày mai.
+3136|他是我最好的朋友之一。|Anh ấy là một trong những người bạn thân nhất của tôi.|熊猫是中国最受欢迎的动物之一。|Gấu trúc là một trong những loài động vật được yêu thích nhất ở Trung Quốc.
+3137|植物需要阳光和水才能生长。|Thực vật cần ánh nắng và nước mới có thể sinh trưởng.|我家里养了很多绿色植物。|Nhà tôi trồng rất nhiều cây xanh.
+3138|交通警察正在路口指挥交通。|Cảnh sát giao thông đang điều khiển giao thông ở ngã tư.|他是这个乐队的指挥。|Anh ấy là nhạc trưởng của dàn nhạc này.
+3139|=|Công ty đang xây dựng quy định mới.|我们为这次旅行制订了详细的计划。|Chúng tôi đã lập kế hoạch chi tiết cho chuyến du lịch này.
+3140|这种病能治好吗？|Bệnh này có chữa khỏi được không?|这位医生专门治眼病。|Vị bác sĩ này chuyên chữa bệnh về mắt.
+3141|他的腿伤需要治疗一段时间。|Vết thương ở chân của anh ấy cần điều trị một thời gian.|=|Các nhà khoa học vẫn chưa tìm ra phương pháp điều trị ung thư.
+3142|=|Đồ ở siêu thị này rất rẻ, chất lượng cũng không tệ.|=|Mục tiêu chính của kế hoạch này là nâng cao chất lượng cuộc sống của mọi người.
+3143|=|Bác sĩ nói trí lực của đứa trẻ phát triển bình thường.|下棋可以开发孩子的智力。|Chơi cờ có thể phát triển trí tuệ của trẻ.
+3144|=|Căn phòng này có đèn thông minh, có thể điều khiển bằng điện thoại.|现在几乎每个人都有智能手机。|Bây giờ hầu như ai cũng có điện thoại thông minh.
+3145|=|Hôm qua anh ấy mua xổ số và trúng thưởng.|听说你中奖了？中了多少钱？|Nghe nói bạn trúng thưởng à? Trúng bao nhiêu tiền?
+3146|=|Nghe nói anh đã liên hệ với công ty môi giới rồi.|=|Tôi thuê nhà thông qua môi giới.
+3147|=|Ở siêu thị có rất nhiều loại trái cây, lại vô cùng tươi.|这家商店的商品种类很齐全。|Hàng hóa ở cửa hàng này có đầy đủ các chủng loại.
+3148|=|Họ trồng dâu tây trong nhà kính của họ.|这里的农民主要种植水稻。|Nông dân ở đây chủ yếu trồng lúa.
+3149|这个箱子的重量超过了二十公斤。|Trọng lượng của chiếc thùng này vượt quá hai mươi ki-lô-gam.|坐飞机时，行李的重量有限制。|Khi đi máy bay, trọng lượng hành lý có giới hạn.
+3150|=|Chúng tôi sẽ từng bước giải quyết vấn đề này.|=|Bệnh nhân đó đang dần dần hồi phục.
+3151|=|Nhờ sự giúp đỡ của cô ấy, tiếng Pháp của tôi dần dần tiến bộ.|天气逐渐变冷了。|Thời tiết dần dần trở lạnh.
+3152|=|Chủ đề của cuốn tiểu thuyết cuối cùng của ông ấy là gì?|=|Câu hỏi của bạn không liên quan đến chủ đề này.
+3153|他被选为学生会主席。|Anh ấy được bầu làm chủ tịch hội sinh viên.|主席宣布会议开始。|Chủ tọa tuyên bố cuộc họp bắt đầu.
+3154|新年到了，我给朋友们发了祝福短信。|Năm mới đến, tôi gửi tin nhắn chúc mừng cho bạn bè.|=|Tôi thật lòng chúc bạn mọi điều thuận lợi.
+3155|=|Ngày thi đến gần rồi, chúng ta phải tranh thủ ôn tập.|=|Nếu bạn không nhanh lên thì sẽ lỡ chuyến tàu.
+3156|上课的时候要专心听讲。|Trong giờ học phải chuyên tâm nghe giảng.|他正在专心地看书，没听见我叫他。|Anh ấy đang chăm chú đọc sách, không nghe thấy tôi gọi.
+3157|他轻轻转动了一下钥匙，门开了。|Anh ấy khẽ xoay chìa khóa, cánh cửa mở ra.|=|Bánh xe bắt đầu từ từ quay.
+3158|你有什么话，我可以帮你转告他。|Bạn có gì muốn nói, tôi có thể chuyển lời giúp bạn.|=|Nhờ bạn nhắn với anh ấy là hôm nay tôi không đi được.
+3159|=|Anh ấy cười chào tạm biệt tôi, rồi quay người rời đi.|=|Cô ấy vỗ vỗ tôi, tôi quay người lại nhìn, thì ra là cô giáo.
+3160|=|Khi lái xe, bạn nên giảm tốc độ ở chỗ rẽ.|=|Phía trước có khúc cua gấp, xin giảm tốc độ.
+3161|=|Công ty quyết định chuyển dây chuyền sản xuất đến nơi khác.|他想转移话题，不想回答我的问题。|Anh ấy muốn lảng sang chuyện khác, không muốn trả lời câu hỏi của tôi.
+3162|等新房子装修好了，我们就搬家。|Đợi nhà mới sửa sang xong, chúng tôi sẽ chuyển nhà.|=|Nhà chúng tôi đang sửa sang, tạm thời không ở được.
+3163|我给自行车安装了防盗装置。|Tôi đã lắp thiết bị chống trộm cho xe đạp.|=|Thông qua thiết bị này có thể biến nước biển thành nước ngọt.
+3164|他一直在追求自己的梦想。|Anh ấy luôn theo đuổi ước mơ của mình.|=|Sống trên đời, ai cũng phải có mục tiêu và điều mình theo đuổi.
+3165|明天的会议请大家准时参加。|Cuộc họp ngày mai xin mọi người tham dự đúng giờ.|火车准时到达了北京。|Tàu hỏa đã đến Bắc Kinh đúng giờ.
+3166|你可以在网上查到更多资料。|Bạn có thể tra thêm nhiều tài liệu trên mạng.|=|Chúng tôi cần tư liệu trực tiếp để viết bản báo cáo này.
+3167|我们要节约水资源。|Chúng ta phải tiết kiệm tài nguyên nước.|=|Chúng ta hãy dùng các nguồn lực hiện có để hoàn thành công việc này trước.
+3168|请按照字母顺序排列这些名字。|Hãy sắp xếp những cái tên này theo thứ tự chữ cái.|英语一共有二十六个字母。|Tiếng Anh có tổng cộng hai mươi sáu chữ cái.
+3169|本次列车自北京开往上海。|Chuyến tàu này chạy từ Bắc Kinh đi Thượng Hải.|自那以后，他每天都坚持跑步。|Kể từ đó, ngày nào anh ấy cũng kiên trì chạy bộ.
+3170|她对自己的能力很自信。|Cô ấy rất tự tin vào năng lực của mình.|他说话的时候很自信。|Anh ấy nói chuyện rất tự tin.
+3171|我们要综合考虑各方面的情况。|Chúng ta phải xem xét tổng hợp tình hình các mặt.|=|Trường này coi trọng tố chất toàn diện của học sinh.
+3172|=|Lớp chúng tôi có tổng cộng ba mươi người.|=|Hôm nay tôi mua tổng cộng mười cuốn sách.
+3173|总理今天访问了这所学校。|Hôm nay thủ tướng đã đến thăm ngôi trường này.|总理在会上讲了话。|Thủ tướng đã phát biểu tại hội nghị.
+3174|=|Tối qua chúng tôi đã nghe bài phát biểu của tổng thống trên TV.|法国总统下个月将访问中国。|Tổng thống Pháp sẽ thăm Trung Quốc vào tháng tới.
+3175|=|Sự việc rất phức tạp, tóm lại chúng ta hãy bình tĩnh lại trước đã.|总之，这次旅行非常愉快。|Tóm lại, chuyến du lịch lần này vô cùng vui vẻ.
+3176|妈妈阻止我晚上一个人出去。|Mẹ ngăn không cho tôi ra ngoài một mình vào buổi tối.|=|Một khi anh ấy đã quyết định thì không ai có thể ngăn cản được.
+3177|张开嘴巴，让医生看看。|Há miệng ra cho bác sĩ xem nào.|这个小孩的嘴巴很甜。|Đứa trẻ này miệng rất ngọt.
+3178|他最初不同意，后来才答应了。|Lúc đầu anh ấy không đồng ý, về sau mới nhận lời.|我最初来中国的时候，一句汉语也不会说。|Lúc mới đến Trung Quốc, tôi không biết nói một câu tiếng Trung nào.
+3179|他终于作出了决定。|Cuối cùng anh ấy đã đưa ra quyết định.|他为公司作出了很大的贡献。|Anh ấy đã có đóng góp to lớn cho công ty.
+3180|作为学生，我们应该认真学习。|Là học sinh, chúng ta nên học hành chăm chỉ.|=|Với tư cách là chủ nhà, chúng tôi đã sắp xếp chỗ ăn ở và phương tiện đi lại.
+3181|他睡觉的时候经常做梦。|Anh ấy thường nằm mơ khi ngủ.|=|Nằm mơ tôi cũng không ngờ có thể gặp cô ấy ở đó.
+3182|=|Cô ấy an ủi anh ấy rằng mọi chuyện rồi sẽ ổn.|=|Tôi không biết nên nói gì để an ủi bạn.
+3183|船慢慢地靠岸了。|Con thuyền từ từ cập bờ.|他游了很久，终于上了岸。|Anh ấy bơi rất lâu, cuối cùng cũng lên được bờ.
+3184|孩子们在水里玩，大人们在岸上看着。|Bọn trẻ chơi dưới nước, người lớn đứng trên bờ trông chừng.|=|Chúng tôi đợi bạn trên bờ.
+3185|累了一天，我想去按摩一下。|Mệt cả ngày rồi, tôi muốn đi mát-xa một chút.|我每天晚上给妈妈按摩肩膀。|Tối nào tôi cũng xoa bóp vai cho mẹ.
+3186|我今天去医院拔了一颗牙。|Hôm nay tôi đến bệnh viện nhổ một chiếc răng.|周末我们去田里帮爷爷拔草。|Cuối tuần chúng tôi ra đồng giúp ông nhổ cỏ.
+3187|中国人请客时常常喝白酒。|Người Trung Quốc thường uống rượu trắng khi mời khách.|=|Cô ấy thích uống rượu vang đỏ, không thích uống rượu trắng.
+3188|=|Hồi tôi còn nhỏ, ông ấy thường đến thăm chúng tôi.|明天我要去拜访一位老教授。|Ngày mai tôi sẽ đi thăm một vị giáo sư lớn tuổi.
+3189|这本书已经出到第三版了。|Cuốn sách này đã ra đến lần xuất bản thứ ba rồi.|=|Tôi đã nghe phiên bản tiếng Pháp của bài hát này.
+3190|=|Thiên nhiên đóng vai trò quan trọng trong cuộc sống của chúng ta.|她在这部电影里扮演一位老师。|Trong bộ phim này cô ấy đóng vai một giáo viên.
+3191|=|Để tạo bất ngờ cho sinh nhật anh ấy, tôi đã chuẩn bị một chiếc bánh tuyệt vời.|老人手里拿着一根木棒。|Ông lão cầm trong tay một cây gậy gỗ.
+3192|这个小村子被群山包围着。|Ngôi làng nhỏ này được núi non bao quanh.|歌手一出来，就被记者们包围了。|Ca sĩ vừa xuất hiện đã bị các phóng viên vây kín.
+3193|这个礼物的包装很漂亮。|Bao bì của món quà này rất đẹp.|=|Để kiểm soát chi phí, công ty đã giảm bớt bao bì.
+3194|=|Nền tảng tiếng Anh của anh ấy rất yếu, cần luyện tập nhiều.|数学是我最薄弱的科目。|Toán là môn học yếu nhất của tôi.
+3195|这些警察负责保卫大会的安全。|Những cảnh sát này phụ trách bảo vệ an ninh cho đại hội.|保卫地球，人人有责。|Bảo vệ Trái Đất là trách nhiệm của mọi người.
+3196|她很会保养，看起来很年轻。|Cô ấy rất biết chăm sóc bản thân, trông rất trẻ.|=|Hãy bảo dưỡng xe ô tô của bạn đúng định kỳ.
+3197|=|Anh ấy đã giúp tôi rất nhiều, tôi nhất định phải tìm cách báo đáp anh ấy.|父母的爱是无法报答的。|Tình yêu của cha mẹ là không gì đền đáp được.
+3198|看到有人在河里喊救命，他马上报警了。|Thấy có người kêu cứu dưới sông, anh ấy lập tức báo cảnh sát.|=|Phát hiện mất ví thì phải nhanh chóng báo cảnh sát.
+3199|=|Công nhân phàn nàn rằng thời gian làm việc của họ bị kéo dài.|他总是抱怨工作太累。|Anh ấy lúc nào cũng phàn nàn công việc quá mệt.
+3200|=|Vụ tai nạn này là một bi kịch đối với gia đình này.|这部电影是一部悲剧，很多人看哭了。|Bộ phim này là một bi kịch, nhiều người xem đã khóc.
+H3017|học thuật
+H3023|Đại hội Thể thao châu Á (ASIAD)
+H3037|trong mắt; theo cách nhìn của (ai)
+H3045|lá; lá cây
+H3062|nghĩa vụ; tình nguyện, không lấy công (义务劳动)
+H3064|dẫn; dẫn dắt; gây ra, khiến; trích dẫn; kéo (cung)
+H3066|nhập, du nhập; đưa vào (vốn, kỹ thuật, nhân tài… từ bên ngoài)
+H3068|nên, cần (yīng); đáp lại; đồng ý; ứng phó (yìng)
+H3080|có sức, khỏe; hăng hái; thú vị
+H3106|để ý; quan tâm; để tâm
+H3120|bẻ, gãy; gấp (giấy, quần áo); rẽ, quay lại; chiết khấu (打八折: giảm 20%)
+H3127|trận; cơn; đợt; làn (lượng từ); một lúc
+H3140|chữa (bệnh); trị; quản lý, cai trị
+H3144|thông minh; trí tuệ (智能手机: điện thoại thông minh)
+H3153|chủ tịch; chủ tọa
+H3159|quay người; xoay người
+H3177|miệng; mồm
+H3180|với tư cách là; coi là, làm; hành vi, việc làm
+H3189|bản in; lần xuất bản; phiên bản; trang (báo)
+H3191|gậy; côn; giỏi, tuyệt (khẩu ngữ)
+3001|=|=|他在旅游行业工作了十多年。|Anh ấy đã làm việc trong ngành du lịch hơn mười năm.
+3008|他对数学一点儿兴趣也没有。|Anh ấy chẳng có chút hứng thú nào với môn toán.|=|=
+3010|他们兄弟俩长得很像。|Hai anh em họ trông rất giống nhau.|=|=
+3021|=|=|爷爷的牙不好，只能吃软的东西。|Răng của ông không tốt, chỉ ăn được đồ mềm.
+3027|=|=|这条地铁线明年将延长到机场。|Tuyến tàu điện ngầm này năm sau sẽ được kéo dài đến sân bay.
+3030|=|=|这个城市的空气污染很严重。|Ô nhiễm không khí ở thành phố này rất nghiêm trọng.
+3036|=|=|他擦干眼泪，又笑了起来。|Cậu ấy lau khô nước mắt rồi lại bật cười.
+3037|他眼里只有工作，从来不休息。|Trong mắt anh ấy chỉ có công việc, chẳng bao giờ chịu nghỉ ngơi.|=|=
+3053|=|=|十年过去了，他依然住在那个小村子里。|Mười năm đã trôi qua, ông ấy vẫn sống ở ngôi làng nhỏ ấy.
+3060|=|=|会议讨论了工资、假期以及其他问题。|Cuộc họp đã thảo luận về tiền lương, ngày nghỉ cùng các vấn đề khác.
+3079|=|=|请问，最近的邮局在哪儿？|Xin hỏi, bưu điện gần nhất ở đâu ạ?
+3099|这个月底我要搬家了。|Cuối tháng này tôi sẽ chuyển nhà.|=|=
+3100|每天阅读半小时是个好习惯。|Mỗi ngày đọc sách nửa tiếng là một thói quen tốt.|=|=
+3101|=|=|下个月学校要举行运动会。|Tháng sau trường sẽ tổ chức hội thao.
+3102|这名运动员在比赛中获得了金牌。|Vận động viên này đã giành huy chương vàng trong cuộc thi.|=|=
+3103|我运气不错，买到了最后一张票。|Tôi gặp may, mua được tấm vé cuối cùng.|=|=
+3106|他很在乎你的意见。|Anh ấy rất coi trọng ý kiến của bạn.|=|=
+3107|=|=|学好外语的关键在于多练习。|Chìa khóa để học giỏi ngoại ngữ nằm ở việc luyện tập nhiều.
+3113|我们班以三比一战胜了二班。|Lớp chúng tôi đã thắng lớp 2 với tỉ số 3–1.|=|=
+3155|过马路的时候，要抓紧妈妈的手。|Khi qua đường, con phải nắm chặt tay mẹ.|=|=
+3161|台风来之前，村民们都被转移到了安全的地方。|Trước khi bão đến, người dân trong làng đều đã được sơ tán đến nơi an toàn.|=|=
+3163|=|=|这座大楼里安装了自动灭火装置。|Tòa nhà này đã được lắp đặt thiết bị chữa cháy tự động.
+3181|=|=|你别做梦了，这么好的事不会发生的。|Bạn đừng mơ nữa, chuyện tốt như vậy sẽ không xảy ra đâu.
+3187|=|=|白酒的度数一般比较高。|Rượu trắng thường có nồng độ cồn khá cao.
+3190|孩子们在游戏里扮演医生和病人。|Bọn trẻ đóng vai bác sĩ và bệnh nhân trong trò chơi.|=|=
+3193|=|=|请帮我把这件礼物包装一下。|Làm ơn gói giúp tôi món quà này.
+#SET 3048|B|我一再提醒他带伞，他还是忘了。|Tôi đã nhắc đi nhắc lại anh ấy mang ô, vậy mà anh ấy vẫn quên.
+#SET 3175|B|总之，这次旅行非常愉快。|Tóm lại, chuyến du lịch lần này vô cùng vui vẻ.
