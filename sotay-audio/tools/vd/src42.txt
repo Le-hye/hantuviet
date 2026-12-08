@@ -1,205 +1,328 @@
-8201|这一带的居民楼非常密集。|Các khu nhà ở vùng này rất dày đặc.|=|Giờ cao điểm buổi sáng tàu điện ngầm rất đông người, phải chú ý an toàn.
-8202|=|Tôi thích cho một chút mật ong vào trà.|他说话甜得像蜜一样。|Anh ấy nói chuyện ngọt như mật.
-8203|小心，蜜蜂会蜇人。|Cẩn thận, ong sẽ đốt người đấy.|花园里有很多蜜蜂在采蜜。|Trong vườn có rất nhiều ong đang hút mật.
-8204|蜜月旅行回来后，他们搬进了新家。|Đi tuần trăng mật về, họ chuyển vào nhà mới.|=|Ngày càng nhiều cặp vợ chồng ra nước ngoài hưởng tuần trăng mật.
-8205|=|Chiếc gối này được nhồi bông, rất mềm.|这里的农民主要种棉花。|Nông dân ở đây chủ yếu trồng bông.
-8206|=|Hoạt động lần này học sinh được miễn vé vào cửa.|闲人免进。|Người không phận sự miễn vào.
-8207|=|Lần đầu lên sân khấu, cậu ấy khó tránh khỏi hơi hồi hộp.|刚到新地方，免不了会想家。|Mới đến nơi ở mới, khó tránh khỏi nhớ nhà.
-8208|=|Nhà trường miễn học phí cho học sinh có hoàn cảnh khó khăn.|他被免除了一切职务。|Ông ấy bị miễn nhiệm mọi chức vụ.
-8209|经常运动可以提高免疫力。|Thường xuyên tập thể dục có thể nâng cao sức miễn dịch.|=|Vắc-xin có thể giúp cơ thể tạo ra miễn dịch.
-8210|=|Ông ấy bị cách chức vì vi phạm kỷ luật.|因为管理不善，校长被免职了。|Vì quản lý kém, hiệu trưởng đã bị cách chức.
-8211|=|Kỹ thuật lái xe của anh ấy rất kém nhưng cũng miễn cưỡng qua được kỳ thi lái xe.|他不想去，你就别勉强他了。|Anh ấy không muốn đi thì bạn đừng ép anh ấy nữa.
-8212|=|Tiết Thanh minh, mọi người tưởng nhớ người thân đã khuất.|我们在这里缅怀为国牺牲的英雄。|Chúng ta ở đây tưởng nhớ những anh hùng đã hy sinh vì đất nước.
-8213|=|Bác sĩ đã kiểm tra vùng mặt của anh ấy.|这种面霜可以保护面部皮肤。|Loại kem dưỡng này có thể bảo vệ da mặt.
-8214|=|Bánh mì được làm từ bột mì và nước, đôi khi còn cho thêm bột nở.|=|Dịp Tết, cơ quan của Tiểu Lưu phát cho mỗi nhân viên một bao bột mì.
-8215|两个人为了一点小事争得面红耳赤。|Hai người vì một chuyện nhỏ mà cãi nhau đỏ mặt tía tai.|=|Họ cãi nhau đỏ mặt tía tai.
-8216|=|Anh ấy làm việc lúc nào cũng chu đáo mọi mặt, khiến người ta yên tâm.|写文章不必面面俱到，要突出重点。|Viết văn không cần đề cập mọi mặt, phải làm nổi bật trọng tâm.
-8217|=|Mười năm tôi không về nhà, con phố cũ đã thay đổi hoàn toàn.|这辆车撞得面目全非。|Chiếc xe này bị đâm biến dạng hoàn toàn.
-8218|春天到了，田里的苗长得很好。|Mùa xuân đến, mạ ngoài đồng mọc rất tốt.|雨后，菜地里冒出了一片小苗。|Sau cơn mưa, trong vườn rau nhú lên một đám mầm non.
-8219|=|Hồi trẻ bà tôi có thân hình rất thon thả, giờ có tuổi thì phát tướng.|她每天跑步，身材越来越苗条。|Cô ấy chạy bộ mỗi ngày, vóc dáng ngày càng thon thả.
-8220|=|Chúng tôi đã thấy dấu hiệu của thành công.|发现有不好的苗头，要及时处理。|Phát hiện dấu hiệu không tốt thì phải xử lý kịp thời.
-8221|=|Cuốn tiểu thuyết này miêu tả sinh động cuộc sống nông thôn.|这幅画描绘了江南的春天。|Bức tranh này khắc họa mùa xuân Giang Nam.
-8222|他瞄准球门，一脚把球踢了进去。|Anh ấy nhắm vào khung thành, sút một phát bóng vào lưới.|这家公司瞄准了年轻人市场。|Công ty này nhắm vào thị trường giới trẻ.
-8223|在大自然面前，人类是多么渺小。|Trước thiên nhiên, con người thật nhỏ bé biết bao.|他觉得自己的力量太渺小了。|Anh ấy cảm thấy sức lực của mình quá nhỏ bé.
-8224|=|Gần nhà tôi có một ngôi miếu.|山上有一座很古老的庙。|Trên núi có một ngôi miếu rất cổ.
-8225|=|Dịp Tết, trong công viên có hội chùa, chúng ta cùng đi dạo nhé.|庙会上有很多好吃的小吃。|Ở hội chùa có rất nhiều món ăn vặt ngon.
-8226|恐龙早在几千万年前就灭绝了。|Khủng long đã tuyệt chủng từ mấy chục triệu năm trước.|很多动物正面临灭绝的危险。|Nhiều loài động vật đang đứng trước nguy cơ tuyệt chủng.
-8227|这个古老的王国最终灭亡了。|Vương quốc cổ xưa này cuối cùng đã diệt vong.|历史上很多国家因为腐败而灭亡。|Trong lịch sử, nhiều quốc gia đã diệt vong vì tham nhũng.
-8228|=|Gần chúng tôi có một trường dân lập, học phí cao hơn trường công một chút.|他在一家民办医院当医生。|Anh ấy làm bác sĩ ở một bệnh viện tư nhân.
-8229|=|Trung Quốc có rất nhiều phong tục dân gian, như dán câu đối và ăn sủi cảo dịp Tết.|他对各地的民俗文化很感兴趣。|Anh ấy rất hứng thú với văn hóa dân gian các vùng.
-8230|这座机场主要供民用航班使用。|Sân bay này chủ yếu phục vụ các chuyến bay dân dụng.|这项技术已经从军用转为民用。|Công nghệ này đã chuyển từ quân sự sang dân dụng.
-8231|政府应该多听取民众的意见。|Chính phủ nên lắng nghe ý kiến của người dân nhiều hơn.|=|Nhiều người dân ủng hộ quyết định này.
-8232|=|Con mèo này rất nhanh nhẹn, nhảy một cái đã lên bậu cửa sổ.|他虽然年纪大了，但思维仍然很敏捷。|Tuy ông ấy đã có tuổi nhưng tư duy vẫn rất nhanh nhạy.
-8233|=|Nhờ khả năng quan sát nhạy bén, cô ấy rất hợp làm nhiếp ảnh gia.|记者对新闻要有敏锐的嗅觉。|Phóng viên phải có khứu giác nhạy bén với tin tức.
-8234|=|Mọi người đều nói nhà hàng này ngon, hương vị đúng là không tệ, thật danh xứng với thực.|他是一位名副其实的好医生。|Ông ấy là một bác sĩ giỏi đúng nghĩa.
-8235|=|Chiếc đồng hồ này rất quý giá, xin cầm cẩn thận.|这是一种名贵的中药材。|Đây là một loại dược liệu Đông y quý hiếm.
-8236|=|Anh ấy không hứng thú với danh lợi.|他一生不追求名利，只想做好学问。|Cả đời ông ấy không theo đuổi danh lợi, chỉ muốn làm tốt việc học thuật.
-8237|他的名气越来越大了。|Danh tiếng của anh ấy ngày càng lớn.|=|Cửa hàng này rất có tiếng ở địa phương.
-8238|这家店的名声很好。|Cửa hàng này có tiếng tăm rất tốt.|=|Anh ta tiếng tăm không tốt vì sống không trung thực.
-8239|=|Thầy giáo trích dẫn một câu danh ngôn.|他把这句名言写在了笔记本上。|Anh ấy chép câu danh ngôn này vào sổ tay.
-8240|=|Cuốn sách này là tác phẩm nổi tiếng thế giới.|我最喜欢读中国古典名著。|Tôi thích đọc các tác phẩm kinh điển cổ của Trung Quốc nhất.
-8241|=|Bầu trời hôm nay rất trong sáng, chúng ta đi công viên đi.|事情的真相渐渐明朗了。|Sự thật của vụ việc dần dần sáng tỏ.
-8242|三月的江南，春光明媚。|Giang Nam tháng ba, cảnh xuân tươi đẹp.|=|Hôm nay nắng đẹp rạng rỡ, chúng ta đi dạo công viên đi.
-8243|=|Cô ấy đi nhờ anh ta giúp, thật không phải là một việc làm sáng suốt.|你做了一个明智的选择。|Bạn đã có một lựa chọn sáng suốt.
-8244|=|Tôi sẽ khắc ghi sự giúp đỡ của bạn.|=|Chuyện này anh ấy khắc ghi trong lòng.
-8245|这颗小行星以一位中国科学家的名字命名。|Tiểu hành tinh này được đặt theo tên một nhà khoa học Trung Quốc.|这个新公园还没有命名。|Công viên mới này vẫn chưa được đặt tên.
-8246|=|Một mệnh đề không đúng nghe có thể vẫn hợp logic.|这次作文是命题作文，题目是《我的家乡》。|Bài văn lần này là bài văn theo đề cho sẵn, đề bài là "Quê hương em".
-8247|=|Chúng tôi vẫn đang mò mẫm tìm phương pháp làm việc mới.|他在黑暗中摸索着找电灯开关。|Anh ấy mò mẫm trong bóng tối tìm công tắc đèn.
-8248|=|Phần mềm này có thể mô phỏng sự thay đổi thời tiết thực tế.|=|Phi công tương lai sẽ được huấn luyện trong phòng điều khiển mô phỏng.
-8249|=|Giày mới mới đi cần mấy ngày cho quen chân.|新同事之间需要一段时间来磨合。|Các đồng nghiệp mới cần một thời gian để hòa hợp với nhau.
-8250|=|Hồi trẻ anh ấy đã trải qua rất nhiều gian truân.|经历了种种磨难，他变得更坚强了。|Trải qua bao gian khổ, anh ấy trở nên kiên cường hơn.
-8251|=|Đôi giày này đi lâu dễ bị mòn.|这台机器的零件磨损得很厉害。|Linh kiện của chiếc máy này bị mài mòn rất nặng.
-8252|妈妈做了一道蘑菇炒肉。|Mẹ nấu một món thịt xào nấm.|=|Sau mưa, trong rừng mọc lên rất nhiều nấm.
-8253|故事里的魔鬼最后被打败了。|Con quỷ trong truyện cuối cùng đã bị đánh bại.|教练对我们进行了魔鬼式训练。|Huấn luyện viên cho chúng tôi tập luyện kiểu "địa ngục".
-8254|他给孩子们表演了一个魔术。|Anh ấy biểu diễn một màn ảo thuật cho bọn trẻ.|我朋友的爸爸是一名魔术师。|Bố của bạn tôi là một ảo thuật gia.
-8255|她在面包上抹了一层果酱。|Cô ấy phết một lớp mứt lên bánh mì.|他用手抹去了脸上的眼泪。|Anh ấy lấy tay lau nước mắt trên mặt.
-8256|这部电影讲的是世界末日的故事。|Bộ phim này kể câu chuyện về ngày tận thế.|=|Có người nói ngày tận thế sắp đến rồi.
-8257|不要随便给陌生人开门。|Đừng tùy tiện mở cửa cho người lạ.|刚到这个城市，一切都很陌生。|Mới đến thành phố này, mọi thứ đều rất xa lạ.
-8258|=|Lẽ nào bạn quên mang chìa khóa?|他还没来，莫非出了什么事？|Anh ấy vẫn chưa đến, lẽ nào đã xảy ra chuyện gì?
-8259|=|Đối với tôi, việc vui nhất không gì bằng được gặp gia đình.|学习语言最好的方法莫过于多说多练。|Cách học ngôn ngữ tốt nhất không gì bằng nói nhiều luyện nhiều.
-8260|他莫名其妙地生气了。|Anh ấy nổi giận một cách khó hiểu.|这个问题问得我莫名其妙。|Câu hỏi này khiến tôi chẳng hiểu ra sao.
-8261|听到这个消息，他漠然地点了点头。|Nghe tin này, anh ấy thờ ơ gật đầu.|他对别人的痛苦表现得很漠然。|Anh ta tỏ ra rất lãnh đạm trước nỗi đau của người khác.
-8262|=|Viết thư pháp phải dùng mực tốt.|他的衣服上沾了一块墨。|Áo anh ấy dính một vết mực.
-8263|=|Thầy giáo bảo chúng tôi đọc thầm bài khóa.|请大家先默读一遍题目。|Mời mọi người đọc thầm đề bài một lượt trước.
-8264|他在这个小村庄里默默无闻地工作了三十年。|Ông ấy âm thầm làm việc ở ngôi làng nhỏ này suốt ba mươi năm.|=|Ông ấy là một thầy giáo vô danh thầm lặng.
-8265|=|Nhờ sự phối hợp ăn ý của họ, nhiệm vụ đã hoàn thành hoàn hảo.|=|Họ hợp tác nhiều năm, đã rất ăn ý với nhau.
-8266|小说里，坏人想谋害国王，但没有成功。|Trong tiểu thuyết, kẻ xấu muốn mưu hại nhà vua nhưng không thành.|警方调查后确认，他是被人谋害的。|Sau khi điều tra, cảnh sát xác nhận ông ấy đã bị người khác mưu hại.
-8267|=|Công ty đang tìm kiếm cơ hội hợp tác mới.|两国都在谋求共同发展。|Hai nước đều đang tìm kiếm sự phát triển chung.
-8268|他年轻时靠卖菜谋生。|Hồi trẻ ông ấy kiếm sống bằng nghề bán rau.|=|Anh ấy làm thuê ở thành phố để kiếm sống.
-8269|=|Nhà anh ấy có mười mẫu ruộng, lúa và rau trồng hằng năm đều bán rất chạy.|这块地大约有五亩。|Mảnh đất này rộng khoảng năm mẫu.
-8270|=|Mẫu đơn Lạc Dương rất nổi tiếng.|牡丹被称为“花中之王”。|Mẫu đơn được gọi là "vua của các loài hoa".
-8271|=|Chúng tôi dùng ván gỗ đóng một cái giá sách.|=|Tấm ván này rất thô ráp, dễ xước tay.
-8272|这种木材很硬，适合做家具。|Loại gỗ này rất cứng, thích hợp đóng đồ nội thất.|这些木材都是从国外进口的。|Số gỗ này đều được nhập khẩu từ nước ngoài.
-8273|=|Bác thợ mộc trong làng đã đóng cho chúng tôi một cái bàn.|他爷爷是一位手艺很好的木匠。|Ông của anh ấy là một thợ mộc tay nghề rất giỏi.
+8201|这一带的人口很密集。|Khu vực này dân cư rất đông đúc.|=|Giờ cao điểm buổi sáng tàu điện ngầm rất đông người, phải chú ý an toàn.
+H8201|dày đặc; đông đúc; (lao động, vốn) tập trung
+8202|=|Tôi thích cho một chút mật ong vào trà.|这种蜜是从花里采来的。|Loại mật này được lấy từ hoa.
+H8202|mật ong; mật; ngọt ngào
+8203|小心，别被蜜蜂蜇了。|Cẩn thận, đừng để bị ong đốt.|花园里有很多蜜蜂在采蜜。|Trong vườn có rất nhiều ong đang hút mật.
+8204|他们结婚后去海边度蜜月。|Sau khi cưới họ đi biển hưởng tuần trăng mật.|蜜月期间，他们去了很多地方旅游。|Trong tuần trăng mật, họ đã đi du lịch nhiều nơi.
+8205|=|Chiếc gối này nhồi bông, rất mềm.|新疆的棉花质量很好。|Bông ở Tân Cương chất lượng rất tốt.
+H8205|bông; cây bông
+8206|=|Hoạt động lần này học sinh được miễn vé vào cửa.|这件事你就免了吧，我自己来。|Việc này bạn khỏi làm, để tôi tự làm.
+H8206|miễn; khỏi, không cần; tránh
+8207|=|Lần đầu lên sân khấu, anh ấy khó tránh khỏi hơi hồi hộp.|刚到一个新地方，免不了会想家。|Mới đến một nơi xa lạ, khó tránh khỏi nhớ nhà.
+8208|老人乘坐公交车可以免除车费。|Người già đi xe buýt được miễn vé.|他的债务已经被免除了。|Khoản nợ của anh ấy đã được xóa bỏ.
+H8208|miễn; xóa bỏ; tránh khỏi
+8209|打疫苗可以提高人体的免疫力。|Tiêm vắc-xin có thể nâng cao sức đề kháng của cơ thể.|=|Vắc-xin giúp cơ thể sinh ra miễn dịch.
+H8209|miễn dịch
+8210|=|Ông ta bị cách chức vì vi phạm kỷ luật.|这位官员因工作失职被免职了。|Vị quan chức này bị cách chức vì lơ là nhiệm vụ.
+H8210|cách chức; miễn nhiệm
+8211|他勉强笑了笑，什么也没说。|Anh ấy gượng cười, không nói gì.|他不想去，你就别勉强他了。|Anh ấy không muốn đi thì bạn đừng ép anh ấy nữa.
+H8211|miễn cưỡng; gượng ép; ép buộc; vừa đủ, sát nút
+8212|=|Tiết Thanh minh, mọi người tưởng nhớ người thân đã khuất.|我们缅怀为国家牺牲的英雄。|Chúng ta tưởng nhớ những anh hùng đã hy sinh vì đất nước.
+H8212|tưởng nhớ; hoài niệm
+8213|=|Bác sĩ đã kiểm tra vùng mặt của anh ấy.|这种面霜可以保护面部皮肤。|Loại kem này có thể bảo vệ da mặt.
+8214|饺子皮是用面粉做的。|Vỏ sủi cảo được làm từ bột mì.|=|Dịp Tết, đơn vị của Tiểu Lưu phát cho mỗi nhân viên một bao bột mì.
+8215|=|Hai người này vì bất đồng ý kiến mà cãi nhau đỏ mặt tía tai, rồi không vui mà chia tay.|他被老师问得面红耳赤。|Cậu ấy bị thầy giáo hỏi đến đỏ mặt tía tai.
+H8215|đỏ mặt tía tai (thành ngữ)
+8216|=|Anh ấy làm việc luôn chu toàn mọi mặt, khiến người ta yên tâm.|时间有限，我们不可能面面俱到。|Thời gian có hạn, chúng ta không thể chu toàn mọi mặt.
+H8216|chu toàn mọi mặt (thành ngữ)
+8217|=|Mười năm tôi không về nhà, phố cũ đã thay đổi hoàn toàn.|这本书被雨淋得面目全非。|Cuốn sách này bị mưa làm ướt đến không còn nhận ra.
+H8217|thay đổi hoàn toàn, không còn nhận ra (thành ngữ)
+8218|=|Nông dân đang trồng cây con trên ruộng, mong vài năm sau nơi đây sẽ thành một khu rừng.|雨后，田里的苗长得很快。|Sau mưa, mạ trên ruộng lớn rất nhanh.
+H8218|mầm, mạ, cây non
+8219|她身材苗条，穿什么都好看。|Cô ấy dáng người thon thả, mặc gì cũng đẹp.|我奶奶年轻的时候身材很苗条。|Hồi trẻ bà tôi dáng người rất thon thả.
+H8219|thon thả; mảnh mai
+8220|=|Chúng tôi đã thấy dấu hiệu của thành công.|发现有不好的苗头，要及时处理。|Phát hiện có dấu hiệu không tốt thì phải xử lý kịp thời.
+H8220|dấu hiệu ban đầu; manh mối
+8221|他用简单的语言描绘了家乡的美景。|Anh ấy dùng ngôn ngữ giản dị miêu tả cảnh đẹp quê hương.|这幅画描绘了江南水乡的美景。|Bức tranh này khắc họa cảnh đẹp vùng sông nước Giang Nam.
+8222|他瞄准篮筐，把球投了出去。|Anh ấy nhắm vào rổ rồi ném bóng.|公司把目标瞄准了年轻消费者。|Công ty nhắm mục tiêu vào người tiêu dùng trẻ tuổi.
+H8222|nhắm vào; nhằm vào (mục tiêu)
+8223|站在大海边，我觉得自己很渺小。|Đứng bên bờ biển lớn, tôi thấy mình thật nhỏ bé.|和宇宙相比，地球显得多么渺小。|So với vũ trụ, Trái Đất trông thật nhỏ bé.
+H8223|nhỏ bé; nhỏ nhoi
+8224|=|Gần nhà tôi có một ngôi miếu.|山上的庙已经有几百年历史了。|Ngôi miếu trên núi đã có mấy trăm năm lịch sử.
+H8224|miếu, đền; chùa
+8225|小时候，我最喜欢跟爷爷去逛庙会。|Hồi nhỏ, tôi thích nhất là theo ông đi hội chợ chùa.|庙会上有很多好吃的小吃。|Ở hội chợ chùa có nhiều món ăn vặt ngon.
+H8225|hội chợ chùa (lễ hội dân gian)
+8226|如果不保护雨林，很多稀有物种将会灭绝。|Nếu không bảo vệ rừng mưa, nhiều loài quý hiếm sẽ tuyệt chủng.|恐龙已经灭绝了几千万年。|Khủng long đã tuyệt chủng mấy chục triệu năm.
+8227|这个古老的王国早就灭亡了。|Vương quốc cổ xưa này đã diệt vong từ lâu.|一个民族如果失去了文化，就会慢慢灭亡。|Một dân tộc nếu đánh mất văn hóa thì sẽ dần diệt vong.
+8228|=|Gần nhà chúng tôi có một trường dân lập, học phí cao hơn trường công một chút.|这家医院是民办的。|Bệnh viện này là bệnh viện dân lập.
+H8228|dân lập; tư thục
+8229|=|Trung Quốc có nhiều phong tục dân gian, như dán câu đối xuân và ăn sủi cảo dịp Tết.|这个博物馆展示了当地的民俗文化。|Bảo tàng này trưng bày văn hóa dân gian địa phương.
+H8229|phong tục dân gian; văn hóa dân gian
+8230|这个机场原来是军用的，现在改成了民用。|Sân bay này trước đây dùng cho quân sự, nay chuyển sang dân dụng.|民用电和工业用电价格不一样。|Giá điện sinh hoạt và điện công nghiệp khác nhau.
+H8230|dân dụng
+8231|政府应该听取民众的意见。|Chính phủ nên lắng nghe ý kiến của người dân.|=|Rất nhiều người dân ủng hộ quyết định này.
+H8231|dân chúng; người dân
+8232|这位老人虽然八十岁了，动作还很敏捷。|Cụ già này tuy đã tám mươi tuổi nhưng động tác vẫn rất nhanh nhẹn.|他思维敏捷，回答问题很快。|Anh ấy suy nghĩ nhanh nhạy, trả lời câu hỏi rất nhanh.
+8233|他对市场的变化非常敏锐。|Anh ấy rất nhạy bén với những thay đổi của thị trường.|记者对新闻要有敏锐的嗅觉。|Phóng viên phải có khứu giác nhạy bén với tin tức.
+8234|=|Mọi người đều nói nhà hàng này ngon, hương vị đúng là không tệ, thật là danh xứng với thực.|他是一个名副其实的足球迷。|Anh ấy là một người hâm mộ bóng đá đúng nghĩa.
+H8234|danh xứng với thực (thành ngữ)
+8235|=|Chiếc đồng hồ này rất quý giá, xin cầm cẩn thận.|这种花很名贵，价格很高。|Loài hoa này rất quý hiếm, giá rất cao.
+H8235|quý giá; quý hiếm, nổi tiếng
+8236|=|Ông ấy không hứng thú với danh lợi.|她一心做学问，不追求名利。|Bà ấy một lòng nghiên cứu học vấn, không chạy theo danh lợi.
+H8236|danh lợi
+8237|他是一位很有名气的画家。|Ông ấy là một họa sĩ rất có tiếng.|=|Cửa hàng này rất có tiếng ở địa phương.
+8238|他在这一带名声很好。|Ở vùng này anh ấy có tiếng tốt.|=|Anh ta mang tiếng xấu vì sống không trung thực.
+8239|=|Thầy giáo đã trích dẫn một câu danh ngôn.|“书山有路勤为径”是一句名言。|“Núi sách có đường, chăm chỉ là lối đi” là một câu danh ngôn.
+H8239|danh ngôn
+8240|=|Cuốn sách này là danh tác thế giới.|《红楼梦》是中国古典文学名著。|“Hồng Lâu Mộng” là danh tác văn học cổ điển Trung Quốc.
+H8240|danh tác; tác phẩm nổi tiếng
+8241|雨过天晴，天空变得十分明朗。|Mưa tạnh trời quang, bầu trời trở nên vô cùng trong sáng.|事情的真相已经明朗了。|Sự thật của vụ việc đã sáng tỏ.
+H8241|trong sáng, quang đãng; sáng tỏ, rõ ràng; (tính cách) cởi mở
+8242|春天到了，阳光明媚。|Mùa xuân đến, nắng vàng rực rỡ.|这里风景明媚，吸引了很多游客。|Phong cảnh nơi đây tươi đẹp, thu hút rất nhiều du khách.
+H8242|tươi sáng; đẹp rực rỡ (ánh nắng, phong cảnh)
+8243|你的选择很明智。|Lựa chọn của bạn rất sáng suốt.|在这种情况下，最明智的办法是先冷静下来。|Trong tình huống này, cách sáng suốt nhất là bình tĩnh lại trước.
+8244|=|Tôi sẽ ghi nhớ sự giúp đỡ của bạn.|=|Chuyện này anh ấy khắc ghi trong lòng.
+8245|这颗新发现的星星以一位科学家的名字命名。|Ngôi sao mới được phát hiện này được đặt tên theo tên một nhà khoa học.|这条路被命名为“人民路”。|Con đường này được đặt tên là “đường Nhân Dân”.
+H8245|đặt tên
+8246|这次作文是命题作文。|Bài văn lần này là bài văn theo đề cho sẵn.|这是一个真命题。|Đây là một mệnh đề đúng.
+H8246|mệnh đề; ra đề, đề bài
+8247|=|Chúng tôi vẫn đang tìm tòi phương pháp làm việc mới.|房间里很黑，他摸索着找到了开关。|Trong phòng rất tối, anh ấy mò mẫm tìm được công tắc.
+H8247|mò mẫm; tìm tòi, dò dẫm
+8248|=|Phần mềm này có thể mô phỏng sự thay đổi thời tiết thực tế.|考试前我们做了一次模拟考试。|Trước kỳ thi chúng tôi đã làm một bài thi thử.
+H8248|mô phỏng; (thi) thử
+8249|=|Giày mới mới đi cần vài ngày cho quen chân.|新同事和大家还在磨合中。|Đồng nghiệp mới vẫn đang trong giai đoạn làm quen hòa hợp với mọi người.
+H8249|chạy rô-đa; làm quen, thích nghi với nhau
+8250|=|Hồi trẻ ông ấy đã trải qua nhiều gian truân.|经历了这些磨难，她变得更坚强了。|Trải qua những gian truân này, cô ấy trở nên kiên cường hơn.
+H8250|gian truân; khổ nạn
+8251|=|Đôi giày này đi lâu dễ bị mòn.|机器用久了，零件会有磨损。|Máy dùng lâu, linh kiện sẽ bị mài mòn.
+H8251|mài mòn; hao mòn
+8252|妈妈做了一道蘑菇炒肉。|Mẹ nấu món thịt xào nấm.|=|Sau mưa, trong rừng mọc lên rất nhiều nấm.
+H8252|nấm; (khẩu ngữ) lề mề, dây dưa
+8253|故事里的魔鬼最后被打败了。|Con quỷ trong câu chuyện cuối cùng đã bị đánh bại.|他平时很温和，生起气来像个魔鬼。|Bình thường anh ấy rất hiền, nổi giận lên thì như ác quỷ.
+H8253|ma quỷ; ác quỷ
+8254|他会变很多魔术。|Anh ấy biết làm nhiều trò ảo thuật.|=|Tôi có một người bạn có bố là ảo thuật gia.
+8255|她在面包上抹了一层果酱。|Cô ấy phết một lớp mứt lên bánh mì.|他用手抹了抹脸上的汗。|Anh ấy lấy tay lau mồ hôi trên mặt.
+H8255|(mǒ) bôi, phết; lau; xóa; (mā) lau chùi
+8256|有人说世界末日就要来了。|Có người nói ngày tận thế sắp đến.|对他来说，失业就像世界末日一样。|Với anh ấy, thất nghiệp giống như ngày tận thế.
+H8256|ngày tận thế; ngày cuối cùng
+8257|=|Có một người lạ vỗ vai tôi từ phía sau. Tôi chắc anh ta nhận nhầm người.|刚到这个城市，一切都很陌生。|Mới đến thành phố này, mọi thứ đều rất lạ lẫm.
+8258|=|Lẽ nào bạn quên mang chìa khóa?|他今天没来，莫非生病了？|Hôm nay anh ấy không đến, chẳng lẽ bị ốm rồi?
+H8258|lẽ nào; chẳng lẽ
+8259|=|Với tôi, việc vui nhất không gì bằng được gặp gia đình.|学习语言最好的方法莫过于多说多练。|Cách học ngôn ngữ tốt nhất không gì bằng nói nhiều luyện nhiều.
+H8259|không gì bằng; không gì hơn
+8260|他莫名其妙地发了一顿脾气。|Anh ta nổi giận một cách vô cớ.|=|Thật vô lý! Sao lại trách tôi chứ!
+H8260|khó hiểu; vô cớ, không hiểu ra sao (thành ngữ)
+8261|=|Anh ấy thờ ơ với chuyện này, không nói gì cả.|面对别人的求助，他漠然地走开了。|Trước lời cầu cứu của người khác, anh ta thờ ơ bỏ đi.
+H8261|thờ ơ; lãnh đạm
+8262|=|Viết thư pháp phải dùng mực tốt.|他不小心把墨弄到了衣服上。|Anh ấy vô ý làm dây mực lên áo.
+H8262|mực (tàu); thỏi mực
+8263|=|Thầy giáo bảo chúng tôi đọc thầm bài khóa.|默读的速度比朗读快。|Tốc độ đọc thầm nhanh hơn đọc to.
+8264|他是一位默默无闻的老师。|Ông ấy là một thầy giáo lặng lẽ không danh tiếng.|他默默无闻地工作了三十年。|Ông ấy lặng lẽ làm việc suốt ba mươi năm.
+H8264|vô danh, lặng lẽ không ai biết đến (thành ngữ)
+8265|他们俩一个眼神就知道对方想什么，很有默契。|Hai người họ chỉ cần một ánh mắt là biết đối phương nghĩ gì, rất ăn ý.|两个人配合得很有默契。|Hai người phối hợp rất ăn ý.
+H8265|sự ăn ý; hiểu nhau không cần nói
+8266|小说里的坏人想谋害国王。|Kẻ xấu trong tiểu thuyết muốn mưu hại nhà vua.|警方发现了一个谋害证人的计划。|Cảnh sát phát hiện một kế hoạch mưu hại nhân chứng.
+H8266|mưu hại; âm mưu sát hại
+8267|=|Công ty đang tìm kiếm cơ hội hợp tác mới.|两国都在谋求和平发展。|Hai nước đều đang tìm kiếm sự phát triển hòa bình.
+8268|他在城市里打工谋生。|Anh ấy làm thuê ở thành phố để kiếm sống.|他靠卖水果谋生。|Ông ấy kiếm sống bằng nghề bán trái cây.
+H8268|mưu sinh; kiếm sống
+8269|=|Nhà ông ấy có mười mẫu ruộng, lúa và rau trồng mỗi năm đều bán rất chạy.|这块地大约有三亩。|Mảnh đất này rộng khoảng ba mẫu.
+H8269|mẫu (đơn vị diện tích ruộng đất, ≈ 666,7 m²)
+8270|=|Mẫu đơn Lạc Dương rất nổi tiếng.|牡丹被称为“花中之王”。|Mẫu đơn được gọi là “vua của các loài hoa”.
+H8270|hoa mẫu đơn
+8271|=|Chúng tôi dùng ván gỗ làm một giá sách.|=|Tấm ván này rất thô ráp, dễ xước tay.
+8272|这些木材是用来做家具的。|Số gỗ này dùng để làm đồ nội thất.|这个地区的木材资源很丰富。|Tài nguyên gỗ của khu vực này rất phong phú.
+8273|=|Người thợ mộc trong làng đóng cho chúng tôi một cái bàn.|他爷爷是个有名的木匠。|Ông nội anh ấy là một thợ mộc nổi tiếng.
 8274|=|Trong tay anh ấy cầm một con rối.|孩子们很喜欢看木偶戏。|Bọn trẻ rất thích xem múa rối.
-8275|=|Đứa trẻ xem phim hoạt hình không chớp mắt.|=|Anh ấy nhìn cô ấy không rời mắt.
-8276|我们终于到达了目的地。|Cuối cùng chúng tôi đã đến nơi.|这次旅行的第一个目的地是北京。|Điểm đến đầu tiên của chuyến đi này là Bắc Kinh.
-8277|看到魔术师的表演，大家都目瞪口呆。|Xem màn biểu diễn của ảo thuật gia, mọi người đều sững sờ.|=|Nghe tin này, anh ấy lập tức chết lặng.
-8278|他亲眼目睹了这场交通事故。|Anh ấy tận mắt chứng kiến vụ tai nạn giao thông này.|我们目睹了这座城市的巨大变化。|Chúng tôi đã chứng kiến sự thay đổi to lớn của thành phố này.
-8279|=|Bạn có thể xem mục lục trước để tìm chương mình cần.|这本书的目录在第二页。|Mục lục của cuốn sách này ở trang thứ hai.
-8280|=|Anh ta quá coi thường người khác, chẳng nghe lời ai cả.|别因为取得一点成绩就目中无人。|Đừng vì đạt được chút thành tích mà coi thường người khác.
-8281|=|Làm ơn mua giúp tôi một chai sữa tắm.|这款沐浴露的味道很好闻。|Loại sữa tắm này có mùi rất thơm.
-8282|=|Trang trại này nuôi rất nhiều bò và cừu.|他在内蒙古经营一家牧场。|Anh ấy kinh doanh một trang trại chăn nuôi ở Nội Mông.
-8283|牧民们骑着马赶着羊群。|Những người chăn nuôi cưỡi ngựa lùa đàn cừu.|=|Người chăn nuôi thả cừu trên thảo nguyên.
-8284|同学们在街头为灾区募捐。|Các bạn học sinh quyên góp trên phố cho vùng bị thiên tai.|这次募捐活动一共筹到了十万元。|Đợt quyên góp lần này thu được tổng cộng một trăm nghìn tệ.
-8285|=|Trên bia mộ khắc tên của bà ấy.|墓碑前摆着一束鲜花。|Trước bia mộ đặt một bó hoa tươi.
-8286|=|Tiết Thanh minh chúng tôi ra nghĩa trang cúng tế tổ tiên.|=|Ngoài thành có một nghĩa trang yên tĩnh.
-8287|=|Khi tiếng nhạc vang lên, tấm màn lớn trên sân khấu từ từ kéo ra, buổi diễn chính thức bắt đầu.|这部话剧一共有三幕。|Vở kịch nói này có tất cả ba màn.
-8288|=|Anh ấy luôn ủng hộ dự án này từ phía sau hậu trường.|幕后工作人员也很辛苦。|Nhân viên hậu trường cũng rất vất vả.
-8289|很多穆斯林不吃猪肉。|Nhiều người Hồi giáo không ăn thịt lợn.|这家餐厅专门为穆斯林顾客提供清真食品。|Nhà hàng này chuyên cung cấp đồ ăn Halal cho khách hàng Hồi giáo.
-H8289|người Hồi giáo; tín đồ Hồi giáo
-8290|红烧肉是妈妈的拿手菜。|Thịt kho tàu là món tủ của mẹ.|唱歌是她最拿手的。|Ca hát là sở trường nhất của cô ấy.
-8291|=|Tôi tưởng hôm nay không mưa, ai ngờ vừa ra khỏi cửa đã mưa to.|我本想给他一个惊喜，哪知道他早就知道了。|Tôi định tạo bất ngờ cho anh ấy, ai ngờ anh ấy biết từ lâu rồi.
-8292|=|Nghe nói anh ấy không đến, tôi hơi thắc mắc.|他怎么还没来？我正纳闷儿呢。|Sao anh ấy vẫn chưa đến nhỉ? Tôi đang thấy lạ đây.
-H8292|thấy khó hiểu; thắc mắc; lấy làm lạ
-8293|=|Chúng tôi đưa dự án này vào kế hoạch năm sau.|这门课已经被纳入必修课程。|Môn học này đã được đưa vào chương trình bắt buộc.
-8294|每个公民都有依法纳税的义务。|Mỗi công dân đều có nghĩa vụ nộp thuế theo pháp luật.|公司每年按时纳税。|Công ty nộp thuế đúng hạn hằng năm.
-8295|=|Mỗi người nộp thuế đều phải nộp thuế đúng hạn.|政府应该把纳税人的钱用在正确的地方。|Chính phủ nên dùng tiền của người nộp thuế vào đúng chỗ.
-8296|失败乃成功之母。|Thất bại là mẹ thành công.|诚实乃做人之本。|Trung thực là gốc rễ của đạo làm người.
-H8296|(văn viết) là, chính là; bèn, thế là
-8297|=|Có rất nhiều người tham gia hoạt động lần này: học sinh, giáo viên, thậm chí cả hiệu trưởng cũng đến.|这项发明影响了全国乃至全世界。|Phát minh này đã ảnh hưởng đến cả nước, thậm chí toàn thế giới.
-8298|=|Đôi giày này rất bền, tôi đã đi ba năm rồi mà trông vẫn như mới.|这种植物很耐旱。|Loại cây này chịu hạn rất tốt.
-8299|=|Đoạn kết của cuốn tiểu thuyết này rất đáng suy ngẫm.|他的话耐人寻味。|Lời của ông ấy đáng để nghiền ngẫm.
+8275|小猫目不转睛地盯着鱼缸里的金鱼。|Con mèo con nhìn chằm chằm không rời mắt vào con cá vàng trong bể.|学生们目不转睛地看着老师做实验。|Học sinh chăm chú nhìn thầy giáo làm thí nghiệm.
+8276|经过十个小时的飞行，我们终于到达了目的地。|Sau mười tiếng bay, cuối cùng chúng tôi đã đến nơi.|这次旅行的目的地是云南。|Điểm đến của chuyến đi lần này là Vân Nam.
+8277|听到这个消息，他一下子目瞪口呆。|Nghe tin này, anh ấy lập tức sững sờ.|魔术师的表演让观众目瞪口呆。|Màn biểu diễn của ảo thuật gia khiến khán giả trố mắt há mồm.
+H8277|trố mắt há mồm; sững sờ (thành ngữ)
+8278|他亲眼目睹了这场车祸。|Anh ấy tận mắt chứng kiến vụ tai nạn xe này.|我们目睹了这座城市的巨大变化。|Chúng tôi đã chứng kiến sự thay đổi lớn lao của thành phố này.
+8279|=|Bạn có thể xem mục lục trước để tìm chương mình cần.|请把文件保存在这个目录下。|Hãy lưu tệp vào thư mục này.
+H8279|mục lục; danh mục; thư mục (máy tính)
+8280|=|Anh ta quá coi trời bằng vung, lời ai cũng không nghe.|有了一点成绩就目中无人，这样不好。|Có chút thành tích đã coi trời bằng vung, như vậy không tốt.
+H8280|coi trời bằng vung; không coi ai ra gì (thành ngữ)
+8281|=|Mua giúp tôi một chai sữa tắm nhé.|这种沐浴露的味道很好闻。|Loại sữa tắm này có mùi rất thơm.
+8282|=|Trang trại này nuôi rất nhiều bò và cừu.|夏天，牧场上到处是绿油油的草。|Mùa hè, khắp đồng cỏ toàn cỏ xanh mướt.
+8283|牧民在草原上放羊。|Người chăn nuôi chăn cừu trên thảo nguyên.|草原上的牧民热情地招待了我们。|Những người chăn nuôi trên thảo nguyên nhiệt tình tiếp đãi chúng tôi.
+8284|学校为灾区募捐。|Nhà trường quyên góp cho vùng thiên tai.|他们在街上为孤儿院募捐。|Họ quyên góp trên phố cho trại trẻ mồ côi.
+H8284|quyên góp; kêu gọi quyên góp
+8285|=|Trên bia mộ khắc tên bà ấy.|他在父亲的墓碑前放了一束花。|Anh ấy đặt một bó hoa trước bia mộ của cha.
+8286|他每年都去墓地看望去世的奶奶。|Năm nào anh ấy cũng ra nghĩa trang thăm người bà đã mất.|这片墓地已经有几百年的历史了。|Nghĩa trang này đã có mấy trăm năm lịch sử.
+8287|随着音乐响起，舞台上的大幕慢慢拉开了。|Khi tiếng nhạc vang lên, tấm màn lớn trên sân khấu từ từ kéo ra.|这部话剧一共有三幕。|Vở kịch nói này có tổng cộng ba màn.
+H8287|màn (sân khấu, màn hình); màn (lượng từ cho vở kịch, cảnh)
+8288|=|Anh ấy luôn âm thầm ủng hộ dự án này ở phía sau.|这部纪录片讲述了电影的幕后故事。|Bộ phim tài liệu này kể câu chuyện hậu trường của bộ phim.
+H8288|hậu trường; phía sau (bí mật)
+8289|穆斯林不吃猪肉。|Người Hồi giáo không ăn thịt lợn.|这家餐厅专门为穆斯林顾客提供清真食品。|Nhà hàng này chuyên cung cấp đồ ăn Halal cho khách Hồi giáo.
+H8289|người Hồi giáo
+8290|红烧鱼是妈妈的拿手菜。|Cá kho là món tủ của mẹ.|画画是他的拿手好戏。|Vẽ tranh là sở trường của anh ấy.
+H8290|sở trường; giỏi, thạo
+8291|=|Tôi tưởng hôm nay không mưa, ai ngờ vừa ra khỏi cửa trời đã mưa to.|我以为他会很高兴，哪知道他生气了。|Tôi cứ nghĩ anh ấy sẽ vui, ai ngờ anh ấy lại giận.
+H8291|ai ngờ; nào ngờ
+8292|=|Nghe nói anh ấy không đến, tôi hơi thắc mắc.|他为什么一直不回消息？我真纳闷儿。|Sao anh ấy cứ không trả lời tin nhắn nhỉ? Tôi thật thắc mắc.
+H8292|thắc mắc; khó hiểu, băn khoăn
+8293|=|Chúng tôi đưa dự án này vào kế hoạch năm sau.|这门课已经被纳入了必修课。|Môn học này đã được đưa vào môn bắt buộc.
+8294|依法纳税是每个公民的义务。|Nộp thuế theo pháp luật là nghĩa vụ của mỗi công dân.|这家公司每年纳税上千万元。|Công ty này mỗi năm nộp thuế hơn chục triệu tệ.
+8295|=|Mỗi người nộp thuế đều phải nộp thuế đúng hạn.|政府应该合理使用纳税人的钱。|Chính phủ nên sử dụng hợp lý tiền của người nộp thuế.
+8296|失败乃成功之母。|Thất bại là mẹ thành công.|这里乃是我的故乡。|Nơi đây chính là quê hương của tôi.
+H8296|là, chính là (văn viết); bèn, mới
+8297|=|Người tham gia hoạt động lần này rất đông: học sinh, giáo viên, thậm chí cả hiệu trưởng cũng đến.|这项发明对中国乃至世界都有重要影响。|Phát minh này có ảnh hưởng quan trọng đối với Trung Quốc và thậm chí cả thế giới.
+8298|这种鞋子很耐穿。|Loại giày này đi rất bền.|仙人掌很耐旱。|Cây xương rồng chịu hạn rất tốt.
+H8298|chịu được; bền
+8299|这部电影的结局耐人寻味。|Kết cục của bộ phim này khiến người ta phải suy ngẫm.|他的话耐人寻味。|Lời anh ấy nói khiến người ta phải suy ngẫm.
 8300|=|Thầy giáo rất kiên nhẫn với chúng tôi.|=|Học tiếng Anh cần sự kiên nhẫn.
-8301|=|Ở triển lãm chúng tôi đã thấy một quả bí ngô khổng lồ.|=|Tôi thích ăn súp bí ngô.
-8302|每个人都有自己的难处。|Mỗi người đều có cái khó của riêng mình.|=|Có khó khăn gì cứ nói với tôi.
-8303|=|Cảnh sắc này hiếm khi thấy được ở thành phố.|这么大的雪在南方是难得一见的。|Tuyết lớn thế này ở miền Nam là hiếm thấy.
-8304|汉字是学习汉语的难点之一。|Chữ Hán là một trong những điểm khó khi học tiếng Trung.|=|Điểm khó của bài này nằm ở việc hiểu công thức.
-8305|=|Hai giờ sáng bạn mới đi ngủ à? Thảo nào hôm nay trông bạn mệt mỏi thế.|他学了五年汉语，难怪说得这么好。|Anh ấy học tiếng Trung năm năm rồi, thảo nào nói giỏi thế.
-8306|=|Trước khó khăn, chúng ta đồng lòng cùng nhau vượt qua cửa ải.|公司正面临一个大难关。|Công ty đang đối mặt với một cửa ải lớn.
-8307|=|Anh ấy phê bình tôi trước mặt mọi người, khiến tôi rất bẽ mặt.|他的问题让我很难堪，不知道怎么回答。|Câu hỏi của anh ấy khiến tôi rất khó xử, không biết trả lời thế nào.
-8308|明天会不会下雨还很难说。|Mai có mưa hay không vẫn khó nói lắm.|=|Thắng thua của trận đấu này rất khó nói.
-8309|第一次上台唱歌，她觉得很难为情。|Lần đầu lên sân khấu hát, cô ấy cảm thấy rất ngại.|=|Anh ấy khen tôi trước mặt mọi người, tôi hơi ngượng.
-8310|=|Mùa hè ở đây nóng đến mức khó mà tưởng tượng.|没有手机的生活真是难以想象。|Cuộc sống không có điện thoại thật khó mà tưởng tượng.
-H8310|khó mà tưởng tượng; không thể tưởng tượng nổi
-8311|他一个人完成了这么多工作，真让人难以置信。|Một mình anh ấy hoàn thành nhiều việc như vậy, thật khó tin.|他竟然考了满分，简直难以置信。|Cậu ấy vậy mà thi được điểm tuyệt đối, đúng là khó tin.
-8312|他不好意思地挠了挠头。|Anh ấy ngượng ngùng gãi đầu.|蚊子咬的地方别用手挠。|Chỗ muỗi đốt đừng lấy tay gãi.
-8313|=|Bị chỉ ra lỗi sai trước mặt mọi người, anh ta xấu hổ quá hóa giận.|他说不过别人，就恼羞成怒了。|Cãi không lại người ta, anh ta liền xấu hổ quá hóa giận.
-8314|小时候的事情常常浮现在我的脑海里。|Những chuyện hồi nhỏ thường hiện lên trong tâm trí tôi.|这个想法一直在我脑海中出现。|Ý nghĩ này cứ hiện lên trong đầu tôi.
-8315|这个问题真让人伤脑筋。|Vấn đề này thật khiến người ta đau đầu.|你动动脑筋，一定能想出办法。|Bạn động não một chút, nhất định sẽ nghĩ ra cách.
-8316|=|Đừng gây rối ở đây.|几个年轻人喝醉了酒在饭店闹事。|Mấy thanh niên say rượu gây rối trong nhà hàng.
-8317|=|Vừa nãy tôi đùa với bạn thôi, bạn đừng tưởng thật.|这可不是闹着玩儿的，你要认真对待。|Đây không phải chuyện đùa đâu, bạn phải nghiêm túc.
-8318|=|Người hâm mộ hò hét ầm ĩ bên ngoài sân.|他在心里呐喊：“我一定能成功！”|Anh ấy gào lên trong lòng: "Mình nhất định sẽ thành công!"
-8319|=|Bộ nhớ máy tính không đủ, vui lòng đóng bớt một số chương trình.|这部手机的内存很大。|Bộ nhớ trong của chiếc điện thoại này rất lớn.
-8320|首相宣布了新的内阁名单。|Thủ tướng công bố danh sách nội các mới.|=|Nội các mới hôm nay đã công bố chính sách mới.
-8321|=|Hàm ý của câu nói này rất phong phú.|这部电影很有文化内涵。|Bộ phim này có chiều sâu văn hóa.
-8322|=|Anh ấy biết nội tình của chuyện này.|记者揭露了这家公司的内幕。|Phóng viên đã vạch trần nội tình của công ty này.
-8323|=|Anh ấy tính cách khá hướng nội, không thích nói chuyện lắm.|内向的人不一定不喜欢交朋友。|Người hướng nội chưa chắc đã không thích kết bạn.
-8324|在修车方面他是内行。|Về sửa xe thì anh ấy là dân trong nghề.|=|Anh ấy rất thạo về máy tính.
-8325|扩大内需能促进经济增长。|Mở rộng nhu cầu nội địa có thể thúc đẩy tăng trưởng kinh tế.|旅游业可以拉动内需。|Ngành du lịch có thể kích cầu nội địa.
-8326|这块牛肉很嫩。|Miếng thịt bò này rất mềm.|这些小白菜又嫩又新鲜。|Mớ cải thìa này vừa non vừa tươi.
-8327|=|Chiếc điều hòa này tiêu thụ năng lượng rất thấp, bật lâu cũng không tốn điện mấy.|工厂正在想办法降低能耗。|Nhà máy đang tìm cách giảm mức tiêu hao năng lượng.
-8328|别小看他，他可有能耐了。|Đừng coi thường anh ấy, anh ấy giỏi lắm đấy.|=|Anh ấy rất có năng lực, vấn đề gì cũng giải quyết được.
-8329|=|Cô ấy là người giỏi của phòng chúng tôi, việc gì cũng làm tốt.|村里出了个能人，带领大家致富。|Làng có một người tài, dẫn dắt mọi người làm giàu.
-8330|太阳能是一种清洁能源。|Năng lượng mặt trời là một nguồn năng lượng sạch.|我们应该节约能源。|Chúng ta nên tiết kiệm năng lượng.
-8331|=|Chiếc áo mưa này làm bằng nylon, không sợ nước.|这种尼龙绳很结实。|Loại dây nylon này rất chắc.
-8332|=|Sau mưa, con đường nhỏ này thành vũng lầy.|他陷入了债务的泥潭。|Anh ấy sa vào vũng lầy nợ nần.
-8333|=|Rất lâu trước đây, người ta sống trong những ngôi nhà làm bằng đất và rơm.|雨后，空气中有泥土的香味。|Sau mưa, trong không khí có mùi thơm của đất.
-8334|=|Công ty dự định họp vào tuần sau.|他拟了一份合作计划。|Anh ấy soạn thảo một bản kế hoạch hợp tác.
-H8334|dự định; soạn thảo; phỏng theo, mô phỏng
-8335|=|Công ty đang lập dự toán ngân sách năm sau.|双方共同拟定了合作协议。|Hai bên cùng soạn thảo thỏa thuận hợp tác.
-8336|逆水行舟，不进则退。|Như thuyền đi ngược dòng, không tiến ắt sẽ lùi.|他不想逆着父母的意思做事。|Anh ấy không muốn làm trái ý bố mẹ.
-8337|有人匿名给学校捐了一大笔钱。|Có người giấu tên quyên góp cho trường một khoản tiền lớn.|=|Bạn có thể tham gia khảo sát ẩn danh.
-8338|=|Dịp Tết, bà dán hai bức tranh Tết lên tường.|年画是中国的传统民间艺术。|Tranh Tết là nghệ thuật dân gian truyền thống của Trung Quốc.
-8339|年迈的奶奶依然每天坚持散步。|Bà tôi tuổi đã cao vẫn kiên trì đi dạo mỗi ngày.|=|Bố mẹ anh ấy đã già, cần được chăm sóc.
-8340|=|Chiếc xe buýt cũ này đã hết niên hạn sử dụng, phải thanh lý.|=|Thời hạn của hợp đồng này là ba năm.
-8341|=|Lương năm nay của anh ấy là hai trăm nghìn tệ.|这份工作年薪很高。|Công việc này có lương năm rất cao.
-8342|年夜饭一定要有鱼，表示年年有余。|Bữa cơm tất niên nhất định phải có cá, tượng trưng cho năm nào cũng dư dả.|=|Hôm nay là đêm giao thừa, cả nhà chúng tôi cùng ăn bữa cơm tất niên.
-8343|年终总结要在下周五前交。|Báo cáo tổng kết cuối năm phải nộp trước thứ Sáu tuần sau.|=|Sắp đến cuối năm rồi, công ty sẽ phát thưởng.
-8344|糯米做的年糕很黏。|Bánh tổ làm từ gạo nếp rất dẻo dính.|=|Cơm này hơi dính.
-8345|=|Anh ấy luôn ghi nhớ sự giúp đỡ của thầy giáo.|他对家乡的小吃念念不忘。|Anh ấy luôn nhớ mãi những món ăn vặt quê nhà.
-8346|=|Hiện tôi đang học đại học.|她十八岁去城里念书。|Năm mười tám tuổi cô ấy lên thành phố đi học.
-8347|=|Cô ấy đột nhiên nảy ra ý định muốn đi du lịch.|=|Bạn nên từ bỏ ý nghĩ nực cười như vậy.
-8348|=|Nhà máy này chuyên sản xuất bia.|这种酱油是用传统方法酿造的。|Loại xì dầu này được ủ theo phương pháp truyền thống.
-8349|=|Ở quê tôi, nhiều người gọi mẹ là "nương", nghe đặc biệt thân thương.|娘，我回来了！|Mẹ ơi, con về rồi!
-8350|=|Trên cây có một tổ chim.|北京奥运会的主体育场叫“鸟巢”。|Sân vận động chính của Olympic Bắc Kinh được gọi là "Tổ chim".
-8351|宝宝又尿床了。|Em bé lại tè dầm rồi.|医生让他去验一下尿。|Bác sĩ bảo anh ấy đi xét nghiệm nước tiểu.
-8352|奶奶捏了捏孩子胖胖的小脸。|Bà véo véo khuôn mặt bầu bĩnh của đứa trẻ.|她用面团捏了一只小兔子。|Cô ấy dùng bột nặn một chú thỏ con.
-8353|我宁可走路，也不想挤公交车。|Tôi thà đi bộ còn hơn chen chúc trên xe buýt.|他宁可自己吃亏，也不愿意麻烦别人。|Anh ấy thà mình chịu thiệt chứ không muốn làm phiền người khác.
-8354|我宁愿在家看书，也不想出去逛街。|Tôi thà ở nhà đọc sách còn hơn ra ngoài dạo phố.|她宁愿少赚点钱，也要多陪陪孩子。|Cô ấy thà kiếm ít tiền hơn để dành nhiều thời gian cho con.
-8355|=|Cái nắp chai này chặt quá, tôi vặn mãi không mở được, bạn giúp tôi được không?|他用力拧干了毛巾。|Anh ấy dùng sức vắt khô chiếc khăn.
-8356|=|Bên ngoài lạnh quá, nước trên đường nhanh chóng đông lại thành băng.|有人说，建筑是凝固的音乐。|Có người nói, kiến trúc là âm nhạc đông cứng.
-8357|=|Chúng ta phải tập hợp sức mạnh của mọi người.|这本书凝聚了他十年的心血。|Cuốn sách này kết tinh mười năm tâm huyết của ông ấy.
-8358|这根铁丝已经扭曲变形了。|Sợi dây thép này đã bị xoắn biến dạng.|=|Anh ta cố tình bóp méo sự thật.
-8359|=|Cô ấy nghe thấy tiếng động, quay đầu nhìn.|他扭头就走，一句话也没说。|Anh ấy quay đầu bỏ đi, không nói một lời.
-8360|=|Chúng ta phải nhanh chóng xoay chuyển tình hình này.|这一球扭转了整场比赛的局面。|Pha bóng này đã xoay chuyển cục diện cả trận đấu.
-8361|=|Ngôn ngữ là sợi dây gắn kết giữa người với người.|这座大桥成为连接两岸的纽带。|Cây cầu lớn này trở thành sợi dây nối liền hai bờ.
-8362|=|Chiếc áo khoác này thiếu một chiếc cúc.|=|Áo sơ mi của bạn bị rơi cúc rồi.
-8363|他们一家在农场里养了很多奶牛。|Gia đình họ nuôi rất nhiều bò sữa ở trang trại.|暑假我去爷爷的农场帮忙。|Kỳ nghỉ hè tôi đến trang trại của ông giúp việc.
-8364|农历正月初一是春节。|Mùng một tháng Giêng âm lịch là Tết Nguyên đán.|=|Hôm nay là ngày rằm tháng tám âm lịch.
-8365|=|Nhiều lao động nhập cư làm việc ở các công trường trong thành phố.|春节前，很多农民工回家过年。|Trước Tết, nhiều lao động nhập cư về quê ăn Tết.
-8366|=|Cây trồng chính của vùng này là lúa mì và ngô.|干旱影响了农作物的生长。|Hạn hán ảnh hưởng đến sự sinh trưởng của cây trồng.
-8367|这个小镇有浓厚的文化气息。|Thị trấn nhỏ này mang đậm không khí văn hóa.|=|Anh ấy có hứng thú sâu sắc với lịch sử.
-8368|=|Để tiện vận chuyển, nhà máy cô đặc nước ép rồi mới đóng chai.|这部电影浓缩了他的一生。|Bộ phim này đã cô đọng cả cuộc đời ông ấy.
-8369|=|Ly cà phê này có hương vị rất đậm đà.|花园里散发着浓郁的花香。|Trong vườn tỏa ra hương hoa nồng nàn.
-8370|他说话带着浓重的口音。|Anh ấy nói chuyện mang giọng địa phương rất nặng.|房间里有一股浓重的烟味。|Trong phòng có mùi khói thuốc rất nồng.
-8371|=|Chúng tôi kiên quyết phản đối gian dối, làm giả.|考试时弄虚作假是不允许的。|Gian lận khi thi là không được phép.
-8372|=|Con người có quyền lựa chọn, còn nô lệ thì chỉ có phục tùng.|不要做金钱的奴隶。|Đừng làm nô lệ của đồng tiền.
+8301|万圣节的时候，孩子们用南瓜做灯笼。|Vào dịp Halloween, bọn trẻ dùng bí ngô làm đèn lồng.|=|Tôi thích uống canh bí đỏ.
+8302|他刚到外地工作，有很多难处。|Anh ấy mới đến nơi khác làm việc, có nhiều khó khăn.|=|Có khó khăn gì cứ nói với tôi.
+H8302|khó khăn; nỗi khó xử
+8303|=|Cảnh sắc này hiếm khi thấy ở thành phố.|这么大的雪在南方难得一见。|Tuyết lớn như vậy ở phương Nam rất hiếm thấy.
+H8303|hiếm thấy; khó gặp
+8304|学习汉语的难点是汉字。|Điểm khó của việc học tiếng Trung là chữ Hán.|这篇课文的难点在哪里？|Điểm khó của bài khóa này nằm ở đâu?
+H8304|điểm khó; chỗ khó
+8305|他昨晚熬夜了，难怪今天这么困。|Tối qua anh ấy thức khuya, thảo nào hôm nay buồn ngủ thế.|下雪了，难怪这么冷。|Tuyết rơi rồi, thảo nào lạnh thế.
+8306|公司遇到了难关，大家都很着急。|Công ty gặp khó khăn, mọi người đều rất lo lắng.|=|Chúng ta cùng cố gắng, nhất định sẽ vượt qua được cửa ải này.
+H8306|cửa ải; khó khăn
+8307|=|Anh ta phê bình tôi trước mặt mọi người, khiến tôi rất khó xử.|这个问题让他很难堪。|Câu hỏi này khiến anh ấy rất bẽ mặt.
+H8307|khó xử; bẽ mặt, ngượng
+8308|明天会不会下雨还很难说。|Ngày mai có mưa hay không còn khó nói lắm.|他到底会不会来，现在还很难说。|Rốt cuộc anh ấy có đến hay không, bây giờ vẫn khó nói.
+H8308|khó nói; khó đoán
+8309|她是第一次上台，有点难为情。|Cô ấy lần đầu lên sân khấu nên hơi ngượng.|说起小时候的糗事，他有点难为情。|Nhắc đến chuyện xấu hổ hồi nhỏ, anh ấy hơi ngượng.
+H8309|ngượng ngùng; xấu hổ; làm khó
+8310|=|Mùa hè ở đây nóng đến mức khó tưởng tượng.|十年前，这样的生活是难以想象的。|Mười năm trước, cuộc sống như thế này là điều khó tưởng tượng.
+H8310|khó tưởng tượng
+8311|他一个人搬动了这么重的箱子，真让人难以置信。|Một mình anh ấy chuyển được chiếc thùng nặng như vậy, thật khó tin.|=|Mẹ bạn nói được sáu thứ tiếng, thật khó tin!
+8312|蚊子咬的地方别用手挠。|Chỗ muỗi đốt đừng lấy tay gãi.|小猫用爪子挠门。|Con mèo con lấy móng cào cửa.
+H8312|gãi; cào
+8313|他被问得答不上来，有点恼羞成怒。|Bị hỏi không trả lời được, anh ta có chút xấu hổ hóa giận.|你别说了，他已经恼羞成怒了。|Bạn đừng nói nữa, anh ta đã xấu hổ quá hóa giận rồi.
+8314|那一幕一直留在我的脑海里。|Cảnh đó mãi in đậm trong tâm trí tôi.|一个好主意突然出现在他的脑海中。|Một ý hay đột nhiên xuất hiện trong đầu anh ấy.
+H8314|tâm trí; trí óc
+8315|遇到问题要多动脑筋。|Gặp vấn đề phải chịu khó động não.|这件事真让人伤脑筋。|Chuyện này thật khiến người ta đau đầu.
+H8315|đầu óc; trí óc; suy nghĩ
+8316|=|Đừng gây rối ở đây.|几个喝醉的人在酒吧闹事，被警察带走了。|Mấy người say rượu gây rối ở quán bar, bị cảnh sát đưa đi.
+8317|=|Vừa rồi là tôi đùa với bạn thôi, bạn đừng tưởng thật.|这件事很重要，可不是闹着玩儿的。|Việc này rất quan trọng, không phải chuyện đùa đâu.
+H8317|đùa; đùa giỡn
+8318|=|Cổ động viên hò reo cổ vũ lớn tiếng ngoài sân.|大家为运动员呐喊加油。|Mọi người hò reo cổ vũ cho các vận động viên.
+8319|我的电脑内存太小了，经常卡。|Bộ nhớ máy tính của tôi quá nhỏ, thường xuyên bị đơ.|这部手机的内存很大。|Chiếc điện thoại này có bộ nhớ rất lớn.
+H8319|bộ nhớ trong; RAM
+8320|新的内阁成员已经确定了。|Thành viên nội các mới đã được xác định.|=|Nội các mới hôm nay đã công bố chính sách mới.
+8321|=|Nội hàm của câu nói này rất phong phú.|他是一个很有内涵的人。|Anh ấy là một người rất có chiều sâu.
+H8321|nội hàm; ý nghĩa sâu xa; chiều sâu (con người)
+8322|=|Anh ấy biết nội tình của chuyện này.|记者揭开了这件事的内幕。|Phóng viên đã vạch trần nội tình của chuyện này.
+H8322|nội tình; bí mật bên trong
+8323|=|Tính cách anh ấy khá hướng nội, không thích nói nhiều.|内向的人往往更喜欢安静。|Người hướng nội thường thích yên tĩnh hơn.
+8324|在这方面他是内行。|Trong lĩnh vực này anh ấy là người trong nghề.|=|Anh ấy rất thạo về máy tính.
+H8324|người trong nghề; thành thạo, sành
+8325|政府正在想办法扩大内需。|Chính phủ đang tìm cách mở rộng nhu cầu trong nước.|内需对经济增长很重要。|Nhu cầu nội địa rất quan trọng đối với tăng trưởng kinh tế.
+8326|这块牛肉很嫩。|Miếng thịt bò này rất mềm.|春天，柳树长出了嫩绿的叶子。|Mùa xuân, cây liễu ra những chiếc lá xanh non.
+H8326|non; mềm; (màu) nhạt, non
+8327|=|Chiếc điều hòa này tiêu thụ năng lượng rất thấp, bật lâu cũng không tốn điện.|工厂正在想办法降低能耗。|Nhà máy đang tìm cách giảm mức tiêu hao năng lượng.
+H8327|mức tiêu hao năng lượng
+8328|他很有能耐，什么问题都能解决。|Anh ấy rất có bản lĩnh, vấn đề gì cũng giải quyết được.|你有能耐就自己去做吧。|Bạn có bản lĩnh thì tự đi mà làm.
+8329|=|Cô ấy là người giỏi giang của phòng chúng tôi, việc gì cũng làm tốt.|村里的能人带着大家一起致富。|Những người giỏi giang trong làng dẫn dắt mọi người cùng làm giàu.
+H8329|người tài giỏi; người giỏi giang
+8330|太阳能是一种清洁能源。|Năng lượng mặt trời là một nguồn năng lượng sạch.|我们要节约能源。|Chúng ta phải tiết kiệm năng lượng.
+8331|这种尼龙布又轻又结实。|Loại vải nylon này vừa nhẹ vừa bền.|尼龙绳很结实。|Dây nylon rất chắc.
+8332|=|Sau mưa, con đường nhỏ này trở thành vũng lầy.|他陷入了债务的泥潭。|Anh ấy sa vào vũng lầy nợ nần.
+H8332|vũng lầy; (nghĩa bóng) tình cảnh khó thoát
+8333|雨后，空气里有泥土的香味。|Sau mưa, trong không khí có mùi thơm của đất.|孩子们在院子里玩泥土。|Bọn trẻ nghịch đất trong sân.
+8334|=|Công ty dự định họp vào tuần sau.|他拟了一份合作计划。|Anh ấy đã thảo một bản kế hoạch hợp tác.
+H8334|dự định; soạn thảo, thảo; mô phỏng
+8335|=|Công ty đang soạn thảo ngân sách năm sau.|我们已经拟定了详细的方案。|Chúng tôi đã soạn thảo một phương án chi tiết.
+8336|逆水行舟，不进则退。|Như thuyền đi ngược nước, không tiến ắt lùi.|他逆着人群向前走。|Anh ấy đi ngược dòng người về phía trước.
+H8336|ngược; trái; chống lại
+8337|=|Ông ấy quyên góp ẩn danh một khoản tiền lớn cho Hội Chữ thập đỏ.|=|Bạn có thể tham gia khảo sát ẩn danh.
+8338|=|Dịp Tết, bà dán hai bức tranh Tết lên tường.|年画是中国传统的民间艺术。|Tranh Tết là nghệ thuật dân gian truyền thống của Trung Quốc.
+H8338|tranh Tết
+8339|他照顾年迈的父母。|Anh ấy chăm sóc cha mẹ già.|=|Bố mẹ anh ấy đã già, cần được chăm sóc.
+8340|这种电池的使用年限是五年。|Thời hạn sử dụng của loại pin này là năm năm.|=|Thời hạn của hợp đồng này là ba năm.
+H8340|niên hạn; thời hạn (tính theo năm)
+8341|=|Lương năm nay của anh ấy là hai trăm nghìn tệ.|这份工作的年薪很高。|Lương năm của công việc này rất cao.
+8342|除夕晚上，全家人一起吃年夜饭。|Tối giao thừa, cả nhà cùng ăn bữa cơm tất niên.|年夜饭一般都有鱼，表示“年年有余”。|Bữa cơm tất niên thường có cá, mang ý nghĩa “năm nào cũng dư dả”.
+8343|年终总结写好了吗？|Bản tổng kết cuối năm viết xong chưa?|=|Cuối năm sắp đến, công ty sẽ phát thưởng.
+8344|手上的胶水很黏。|Keo dính trên tay rất dính.|=|Cơm này hơi dính.
+H8344|dính; nhớt
+8345|=|Anh ấy luôn ghi nhớ sự giúp đỡ của thầy giáo.|她对那次旅行念念不忘。|Cô ấy mãi nhớ về chuyến đi lần đó.
+8346|=|Hiện tôi đang học đại học.|=|Con trai lớn của tôi đang đi học.
+H8346|đi học; học bài; đọc sách
+8347|=|Cô ấy chợt nảy ra ý định muốn đi du lịch.|=|Tốt nhất bạn hãy dẹp bỏ cái ý nghĩ nực cười đó đi.
+8348|=|Nhà máy này chuyên ủ bia.|这种酱油是用传统方法酿造的。|Loại nước tương này được ủ theo phương pháp truyền thống.
+H8348|ủ, cất (rượu, tương, giấm… bằng lên men)
+8349|=|Ở quê tôi, nhiều người gọi mẹ là “nương”, nghe rất thân thương.|爹娘为了供我上学，吃了很多苦。|Cha mẹ đã chịu nhiều khổ cực để nuôi tôi ăn học.
+H8349|mẹ; cô gái, bà (trong 姑娘, 大娘…)
+8350|=|Trên cây có một tổ chim.|“鸟巢”是北京奥运会的主体育场。|“Tổ chim” là sân vận động chính của Thế vận hội Bắc Kinh.
+8351|小狗在地毯上尿了。|Con chó con tè lên thảm.|医生让他去做个尿检。|Bác sĩ bảo anh ấy đi xét nghiệm nước tiểu.
+H8351|(niào) đi tiểu; nước tiểu
+8352|=|Bà véo nhẹ khuôn mặt bầu bĩnh của đứa trẻ, cười nói cháu lại cao lên rồi.|孩子们用泥捏了几个小动物。|Bọn trẻ nặn mấy con vật nhỏ bằng đất sét.
+H8352|véo; cầm, nhón; nặn
+8353|我宁可走路，也不坐他的车。|Tôi thà đi bộ còn hơn ngồi xe của anh ta.|他宁可自己吃亏，也不愿意麻烦别人。|Anh ấy thà mình chịu thiệt chứ không muốn làm phiền người khác.
+H8353|thà; thà rằng
+8354|我宁愿在家看书，也不想出去逛街。|Tôi thà ở nhà đọc sách còn hơn đi dạo phố.|=|Tôi thà đi làm ở một công ty mình không thích còn hơn sống vật vờ thêm một năm.
+H8354|thà; thà rằng
+8355|=|Nắp chai này chặt quá, tôi vặn mãi không mở được, bạn giúp tôi được không?|她拧干毛巾，挂在了阳台上。|Cô ấy vắt khô khăn rồi phơi ngoài ban công.
+H8355|(nǐng) vặn; (níng) vắt, véo; (nìng) bướng bỉnh
+8356|=|Bên ngoài lạnh quá, nước trên đường nhanh chóng đông cứng thành băng.|水泥一凝固就很难再改了。|Xi măng một khi đông cứng thì rất khó sửa lại.
+8357|=|Chúng ta phải tập hợp sức mạnh của mọi người.|这本书凝聚了他十年的心血。|Cuốn sách này kết tinh tâm huyết mười năm của ông ấy.
+H8357|ngưng tụ; tập hợp; kết tinh
+8358|热水把塑料杯烫得扭曲变形了。|Nước nóng làm cốc nhựa bị cong vênh biến dạng.|=|Anh ta cố tình bóp méo sự thật.
+H8358|vặn vẹo, cong vênh; bóp méo
+8359|=|Cô ấy nghe thấy tiếng động, quay đầu nhìn.|他扭头就走，一句话也没说。|Anh ấy quay ngoắt đi, không nói một lời.
+8360|=|Chúng ta phải nhanh chóng xoay chuyển tình hình này.|他进了一个球，扭转了比赛的局面。|Anh ấy ghi một bàn, xoay chuyển cục diện trận đấu.
+H8360|xoay chuyển; đảo ngược (tình thế)
+8361|=|Ngôn ngữ là sợi dây gắn kết giữa người với người.|这条铁路是两国友谊的纽带。|Tuyến đường sắt này là cầu nối tình hữu nghị giữa hai nước.
+H8361|sợi dây gắn kết; cầu nối
+8362|=|Chiếc áo khoác này thiếu một chiếc cúc.|你的衬衫掉了一个纽扣。|Áo sơ mi của bạn bị rơi mất một chiếc cúc.
+8363|这个农场种了很多蔬菜和水果。|Trang trại này trồng rất nhiều rau và trái cây.|周末我们带孩子去农场摘草莓。|Cuối tuần chúng tôi đưa con đến trang trại hái dâu tây.
+8364|今天是农历八月十五。|Hôm nay là ngày rằm tháng tám âm lịch.|他的生日是按农历算的。|Sinh nhật của anh ấy được tính theo âm lịch.
+8365|这些农民工为城市建设做出了很大贡献。|Những lao động nhập cư này đã đóng góp rất lớn cho việc xây dựng thành phố.|春节前，很多农民工回家过年。|Trước Tết, nhiều lao động nhập cư về quê ăn Tết.
+H8365|lao động nhập cư (từ nông thôn ra thành phố làm việc)
+8366|农民们正在收割农作物。|Nông dân đang thu hoạch cây trồng.|今年雨水少，农作物长得不好。|Năm nay ít mưa, cây trồng phát triển không tốt.
+8367|他对历史有浓厚的兴趣。|Anh ấy có hứng thú sâu sắc với lịch sử.|山里起了浓厚的雾。|Trong núi nổi lên sương mù dày đặc.
+H8367|đậm đặc, dày đặc; (hứng thú, bầu không khí) nồng hậu, sâu đậm
+8368|=|Để tiện vận chuyển, nhà máy cô đặc nước ép rồi mới đóng chai.|这篇文章是他多年经验的浓缩。|Bài viết này là sự cô đọng kinh nghiệm nhiều năm của ông ấy.
+H8368|cô đặc; cô đọng
+8369|=|Ly cà phê này có vị rất đậm đà.|花园里充满了浓郁的花香。|Khu vườn tràn ngập hương hoa nồng nàn.
+H8369|nồng nàn; đậm đà
+8370|=|Trà này vị rất đậm.|他说话带着浓重的口音。|Anh ấy nói chuyện mang giọng địa phương rất nặng.
+H8370|đậm, nặng (mùi, giọng, màu); dày đặc
+8371|=|Chúng tôi kiên quyết phản đối gian dối.|考试中弄虚作假是不允许的。|Gian lận trong thi cử là không được phép.
+H8371|gian dối; làm giả, lừa đảo (thành ngữ)
+8372|古代有很多奴隶。|Thời cổ đại có rất nhiều nô lệ.|别让自己成为金钱的奴隶。|Đừng để bản thân trở thành nô lệ của đồng tiền.
 8373|=|Căn nhà này là chỗ con gái và con rể tôi ở.|=|Hôm nay con rể tôi đến nhà ăn cơm.
-8374|=|Trong nhà ấm áp, rất dễ chịu.|冬天晒完太阳的被子暖烘烘的。|Mùa đông, chăn phơi nắng xong ấm áp dễ chịu.
-8375|=|Tôi không chịu nổi cảm giác nhìn động vật bị ngược đãi.|=|Anh ta ngược đãi con chó đó suốt thời gian dài, hàng xóm đã báo cảnh sát.
-8376|请帮我把桌子往左挪一下。|Làm ơn giúp tôi xê cái bàn sang trái một chút.|=|Xê cái ghế lại gần bàn một chút.
-8377|=|Cô ấy hứa với tôi rằng sau này sẽ thường đến thăm tôi.|=|Anh ấy ít nói nhưng luôn giữ lời hứa.
-8378|哦，原来是这样！|Ồ, hóa ra là vậy!|明天早点来哦，别迟到。|Mai đến sớm nhé, đừng muộn đấy.
-8379|殴打他人是违法行为。|Hành hung người khác là hành vi vi phạm pháp luật.|无论有什么矛盾，都不能殴打别人。|Dù có mâu thuẫn gì cũng không được đánh người khác.
-8380|你有没有恶心、呕吐的感觉？|Bạn có cảm thấy buồn nôn, nôn mửa không?|=|Anh ấy đột nhiên nôn trên xe.
-8381|孩子趴在桌子上睡着了。|Đứa trẻ gục xuống bàn ngủ thiếp đi.|小狗趴在门口等主人回家。|Chú chó con nằm bò ở cửa chờ chủ về.
-8382|=|Ông chủ đã chốt rồi, dự án này tuần sau bắt đầu.|这件事最后由校长拍板。|Chuyện này cuối cùng do hiệu trưởng quyết định.
-8383|=|Những món đồ không ai nhận đã được bán đấu giá.|这幅画在拍卖会上卖了一百万元。|Bức tranh này được bán với giá một triệu tệ tại buổi đấu giá.
-8384|=|Gần đây anh ấy đang đóng phim ở Bắc Kinh.|演员们每天拍戏到很晚。|Các diễn viên ngày nào cũng quay phim đến rất khuya.
-8385|=|Anh ấy đi đi lại lại ở cửa, không dám vào.|气温一直在零度左右徘徊。|Nhiệt độ cứ dao động quanh mức không độ.
-8386|=|Đừng vì anh ấy là người nơi khác mà bài xích anh ấy.|同种电荷相互排斥。|Các điện tích cùng loại đẩy nhau.
-8387|汽车排放的尾气污染空气。|Khí thải do ô tô thải ra làm ô nhiễm không khí.|=|Nhà máy xả nước thải sẽ làm ô nhiễm sông ngòi.
-8388|演员们正在排练新节目。|Các diễn viên đang tập dượt tiết mục mới.|晚会前我们排练了好几次。|Trước buổi dạ hội, chúng tôi đã tập dượt mấy lần.
-8389|=|Bạn có nhìn rõ biển số chiếc xe đó không?|这辆车没有牌照，不能上路。|Chiếc xe này không có biển số, không được chạy trên đường.
-8390|中国画有很多不同的派别。|Tranh Trung Quốc có nhiều trường phái khác nhau.|公司里不要搞派别。|Trong công ty đừng chia bè kéo cánh.
-8391|=|Công ty cử tôi đi Bắc Kinh họp.|政府派遣医疗队前往灾区。|Chính phủ cử đội y tế đến vùng thiên tai.
-8392|=|Anh ấy nắm dây thừng từ từ leo lên.|猴子攀着树枝爬到了树顶。|Con khỉ bám cành cây leo lên ngọn.
-8393|=|Thực tế, giá cả tuần nào cũng tăng.|今年的销售额不断攀升。|Doanh số năm nay liên tục tăng lên.
-8394|=|Anh ấy tính toán trong đầu xem ngày mai sẽ làm gì.|他盘算着怎么省下这笔钱。|Anh ấy tính toán xem làm sao để tiết kiệm khoản tiền này.
-8395|=|Tòa án tuyên phạt anh ta ba năm tù giam.|法官判处被告罚款五千元。|Thẩm phán tuyên phạt bị cáo năm nghìn tệ.
-8396|=|Bác sĩ căn cứ kết quả kiểm tra xác định anh ấy cần nhập viện.|=|Trọng tài thổi còi, xác định anh ấy để bóng chạm tay.
-8397|法院将在下周作出判决。|Tòa án sẽ đưa ra phán quyết vào tuần sau.|他对法院的判决不服，决定上诉。|Anh ấy không phục phán quyết của tòa, quyết định kháng cáo.
-8398|=|Đứa trẻ này hơi nổi loạn nhưng rất tốt bụng.|很多孩子在青春期会有叛逆心理。|Nhiều đứa trẻ ở tuổi dậy thì có tâm lý nổi loạn.
-8399|=|Chúng tôi ngày ngày mong bạn trở về.|孩子们盼着过年。|Bọn trẻ mong đến Tết.
-8400|这家公司有一个庞大的销售网络。|Công ty này có một mạng lưới bán hàng khổng lồ.|这个工程规模庞大，需要五年才能完成。|Công trình này có quy mô đồ sộ, cần năm năm mới hoàn thành.
+H8373|con rể
+8374|=|Trong nhà ấm áp, rất dễ chịu.|太阳晒得被子暖烘烘的。|Nắng phơi làm chăn ấm sực.
+8375|他长期虐待那只狗，邻居报警了。|Anh ta ngược đãi con chó đó trong thời gian dài, hàng xóm đã báo cảnh sát.|虐待动物是违法的。|Ngược đãi động vật là phạm pháp.
+8376|把椅子挪一挪，靠近桌子。|Kéo chiếc ghế lại gần bàn một chút.|我们把桌子挪到窗边吧。|Chúng ta dời chiếc bàn ra cạnh cửa sổ nhé.
+H8376|dời; xê dịch
+8377|=|Cô ấy hứa với tôi rằng sau này sẽ thường đến thăm tôi.|=|Anh ấy không nói nhiều nhưng luôn giữ lời hứa.
+8378|哦，我明白了。|Ồ, tôi hiểu rồi.|别迟到哦！|Đừng đến muộn đấy nhé!
+H8378|(ò) ồ (chợt hiểu); (ó) ồ (nghi ngờ); (o) nhé, đấy (cuối câu)
+8379|=|Anh ta lại đánh người qua đường trên phố, bị cảnh sát đưa đi.|殴打他人是违法行为。|Đánh người khác là hành vi phạm pháp.
+H8379|đánh đập; hành hung
+8380|=|Bạn có cảm giác buồn nôn hay nôn mửa không?|=|Anh ấy đột nhiên nôn trên xe.
+8381|=|Đứa trẻ nằm gục trên bàn ngủ thiếp đi, mẹ nhẹ nhàng đắp cho nó một chiếc áo.|小狗趴在地上晒太阳。|Con chó nhỏ nằm sấp trên đất phơi nắng.
+H8381|nằm sấp; gục, tựa (lên bàn…)
+8382|=|Ông chủ đã quyết định, dự án này tuần sau bắt đầu.|这件事我说了不算，要经理拍板。|Việc này tôi nói không tính, phải để giám đốc quyết định.
+H8382|quyết định (người có thẩm quyền); gõ búa (đấu giá)
+8383|这幅画在拍卖会上卖了一百万元。|Bức tranh này được bán một triệu tệ tại buổi đấu giá.|=|Công ty quyết định bán đấu giá những chiếc máy tính cũ.
+H8383|bán đấu giá
+8384|=|Gần đây anh ấy đang đóng phim ở Bắc Kinh.|拍戏很辛苦，常常要工作到半夜。|Đóng phim rất vất vả, thường phải làm đến nửa đêm.
+8385|=|Anh ấy đi đi lại lại trước cửa, không dám vào.|最近气温一直在零度上下徘徊。|Gần đây nhiệt độ cứ dao động quanh mức không độ.
+H8385|đi đi lại lại; do dự, lưỡng lự; dao động
+8386|=|Đừng vì anh ấy là người nơi khác mà bài xích anh ấy.|同性的磁极互相排斥。|Các cực cùng tên của nam châm đẩy nhau.
+H8386|bài xích; loại trừ; đẩy nhau
+8387|汽车排放的尾气会污染空气。|Khí thải từ ô tô sẽ gây ô nhiễm không khí.|=|Nhà máy xả nước thải sẽ làm ô nhiễm sông ngòi.
+H8387|thải ra; xả thải
+8388|我们正在排练新年晚会的节目。|Chúng tôi đang tập dượt tiết mục cho đêm hội năm mới.|演出前大家排练了很多次。|Trước buổi diễn mọi người đã tập dượt rất nhiều lần.
+H8388|tập dượt; diễn tập
+8389|=|Bạn có nhìn rõ biển số của chiếc xe đó không?|在这里开店需要先办营业牌照。|Mở cửa hàng ở đây cần làm giấy phép kinh doanh trước.
+H8389|biển số xe; giấy phép (kinh doanh)
+8390|这位画家的作品属于哪个派别？|Tác phẩm của họa sĩ này thuộc trường phái nào?|中国武术有很多派别。|Võ thuật Trung Quốc có rất nhiều môn phái.
+H8390|phái; trường phái; môn phái
+8391|=|Công ty cử tôi đi Bắc Kinh họp.|学校派遣了一批老师到农村支教。|Nhà trường cử một nhóm giáo viên về nông thôn dạy học.
+H8391|phái, cử đi; điều động
+8392|=|Anh ấy bám dây thừng từ từ leo lên.|孩子们攀着树枝往上爬。|Bọn trẻ bám cành cây leo lên.
+H8392|leo, bám leo; trèo cao (quan hệ)
+8393|=|Thực tế, giá cả tuần nào cũng leo thang.|这首歌的下载量不断攀升。|Lượt tải bài hát này không ngừng tăng lên.
+H8393|leo lên; tăng lên (giá cả, số lượng)
+8394|=|Anh ấy tính toán trong đầu ngày mai sẽ làm gì.|他一直在盘算着怎么开一家小店。|Anh ấy cứ tính toán xem làm sao mở một cửa hàng nhỏ.
+H8394|tính toán; trù tính
+8395|=|Tòa án tuyên phạt anh ta ba năm tù có thời hạn.|他因诈骗被判处五年有期徒刑。|Anh ta bị tuyên phạt năm năm tù có thời hạn vì tội lừa đảo.
+H8395|tuyên phạt; xử (án)
+8396|=|Căn cứ kết quả kiểm tra, bác sĩ xác định anh ấy cần nhập viện.|=|Trọng tài thổi còi, xác định anh ấy để bóng chạm tay.
+H8396|phán định; xác định; quyết định
+8397|法院的判决是公正的。|Phán quyết của tòa án là công bằng.|法官将在下周作出判决。|Thẩm phán sẽ đưa ra phán quyết vào tuần sau.
+8398|=|Đứa trẻ này hơi nổi loạn nhưng rất tốt bụng.|很多孩子在青春期都有叛逆心理。|Nhiều trẻ có tâm lý nổi loạn ở tuổi dậy thì.
+H8398|nổi loạn; phản nghịch
+8399|=|Ngày nào chúng tôi cũng mong bạn trở về.|孩子们盼着放暑假。|Bọn trẻ mong đến kỳ nghỉ hè.
+H8399|mong; trông mong; ngóng
+8400|这家公司的规模非常庞大。|Quy mô của công ty này vô cùng đồ sộ.|这项工程需要一笔庞大的资金。|Công trình này cần một khoản vốn khổng lồ.
