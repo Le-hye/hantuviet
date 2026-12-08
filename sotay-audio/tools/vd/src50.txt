@@ -1,0 +1,216 @@
+9801|=|Đừng dọa tôi, tôi biết bạn đang đùa mà.|=|Tôi không cố ý dọa bạn đâu.
+9802|你别这样看着我，真吓人。|Bạn đừng nhìn tôi như vậy, đáng sợ thật.|春节时，火车站的人多得吓人。|Dịp Tết, ga tàu đông người đến phát sợ.
+9803|=|Kỳ nghỉ hè tôi đã tham gia một trại hè.|夏令营的孩子们每天都很开心。|Bọn trẻ ở trại hè ngày nào cũng rất vui.
+9804|=|Trước đây công ty chưa từng có tiền lệ như vậy.|这件事在历史上没有先例。|Việc này trong lịch sử chưa có tiền lệ.
+H9805|bẩm sinh; tiên thiên (trái với hậu thiên)
+9805|=|Bệnh tim của đứa trẻ là bẩm sinh.|=|Cô bé đó bị mù bẩm sinh.
+9806|多吃含膳食纤维的食物对身体好。|Ăn nhiều thực phẩm chứa chất xơ rất tốt cho cơ thể.|=|Loại vật liệu này là sợi tổng hợp.
+9807|=|Cô ấy mở nắp nồi ra xem, sủi cảo bên trong đã chín, mùi thơm lập tức bay ra.|风把帘子掀了起来。|Gió thổi tung tấm rèm lên.
+9808|=|Chính sách mới đã dấy lên một làn sóng thảo luận trên mạng.|=|Làn gió nhẹ làm mặt hồ gợn lên những vòng sóng lăn tăn.
+9809|=|Cá ở chợ này rất tươi sống.|这本小说里的人物形象很鲜活。|Hình tượng nhân vật trong cuốn tiểu thuyết này rất sống động.
+9810|这条鱼肉质鲜美。|Thịt con cá này rất ngon ngọt.|这汤味道很鲜美。|Canh này có vị rất ngon.
+9811|=|Tay anh ấy bị cứa rách, máu chảy ròng ròng.|鲜血从他的膝盖上流了下来。|Máu từ đầu gối anh ấy chảy xuống.
+9812|=|Dây của cây đàn guitar này bị đứt rồi, cần thay dây mới.|小提琴有四根弦。|Đàn violin có bốn dây.
+9813|=|Môn học này và môn tiếp theo được nối tiếp rất tốt.|这两段话衔接得不太自然。|Hai đoạn văn này nối với nhau không được tự nhiên lắm.
+9814|=|Đừng chê anh ấy nghèo, anh ấy rất chăm chỉ.|我家很小，你别嫌弃。|Nhà tôi nhỏ, bạn đừng chê nhé.
+9815|警方排除了他的嫌疑。|Cảnh sát đã loại trừ nghi vấn đối với anh ấy.|这名男子有盗窃嫌疑，已被警方带走。|Người đàn ông này bị nghi trộm cắp, đã bị cảnh sát đưa đi.
+9816|=|Đáp án của câu hỏi này rất hiển nhiên.|=|Thất bại của anh ta là điều hiển nhiên.
+9817|=|Ông ấy có danh tiếng lẫy lừng trong ngành.|他出生在一个显赫的家族。|Anh ấy sinh ra trong một gia tộc hiển hách.
+9818|=|Tôi đã mua một chiếc màn hình mới.|这台显示器的画面很清晰。|Hình ảnh của chiếc màn hình này rất rõ nét.
+9819|这种药的效果要几天后才能显现。|Tác dụng của loại thuốc này phải vài ngày sau mới thể hiện ra.|=|Mưa tạnh trời quang, cầu vồng hiện ra.
+9820|把通知贴在显眼的地方。|Hãy dán thông báo ở chỗ dễ thấy.|=|Bộ quần áo màu đỏ này rất nổi bật.
+9821|=|Siêu thị có nhiều món ăn làm sẵn, mua về là ăn được ngay.|家里有现成的材料，不用去买了。|Ở nhà có sẵn nguyên liệu rồi, không cần đi mua nữa.
+9822|他是我们公司的现任经理。|Anh ấy là giám đốc đương nhiệm của công ty chúng tôi.|现任校长以前是一位数学老师。|Hiệu trưởng đương nhiệm trước đây là một giáo viên toán.
+9823|现行规定不允许在这里吸烟。|Quy định hiện hành không cho phép hút thuốc ở đây.|现行的法律对此有明确规定。|Luật pháp hiện hành có quy định rõ ràng về việc này.
+9824|=|Anh ấy có những đường nét cơ bắp rõ rệt.|=|Đường nét của bức tranh này rất mềm mại.
+9825|限你三天内完成。|Hạn cho bạn hoàn thành trong vòng ba ngày.|每人限买两件。|Mỗi người chỉ được mua tối đa hai món.
+9826|=|Hoàn thành nhiệm vụ trong thời gian quy định là tố chất cơ bản của một nhân viên.|=|Số người tham gia hoạt động giới hạn ở năm mươi người.
+9827|=|Đối với chúng tôi, đây đã là sự nhượng bộ ở mức tối đa rồi.|我的耐心是有限度的。|Sự kiên nhẫn của tôi là có giới hạn.
+9828|=|Hoạt động chỉ giới hạn cho học sinh của trường tham gia.|本次优惠仅限于新用户。|Ưu đãi lần này chỉ dành cho người dùng mới.
+9829|宪法是国家的根本大法。|Hiến pháp là đạo luật cơ bản của nhà nước.|公民的基本权利受宪法保护。|Quyền cơ bản của công dân được hiến pháp bảo vệ.
+H9830|lún, sa vào, mắc kẹt; hõm xuống; cạm bẫy
+9830|=|Bánh xe bị lún vào bùn, mấy người chúng tôi cùng đẩy mãi mới đẩy ra được.|他的双脚陷在雪里，拔不出来。|Hai chân anh ấy lún trong tuyết, không rút ra được.
+9831|=|Một con cáo sẽ không rơi vào cùng một cái bẫy hai lần.|=|Người thợ săn đặt mấy cái bẫy trong rừng.
+H9832|nhân (bánh bao, sủi cảo…)
+9832|=|Nhân của chiếc bánh bao này là thịt lợn và cải thảo.|我喜欢吃韭菜馅儿的饺子。|Tôi thích ăn sủi cảo nhân hẹ.
+9833|大家都很羡慕他的好成绩。|Mọi người đều rất ngưỡng mộ thành tích tốt của cậu ấy.|=|Tôi chẳng hề ghen tị với cuộc sống của bạn.
+9834|献血对健康的人没有坏处。|Hiến máu không có hại gì đối với người khỏe mạnh.|=|Năm nào anh ấy cũng đi hiến máu.
+9835|=|Bác sĩ nói tuyến giáp của anh ấy có chút vấn đề, cần đến bệnh viện kiểm tra định kỳ.|人的皮肤上有很多汗腺。|Trên da người có rất nhiều tuyến mồ hôi.
+9836|=|Trong tranh Trung Quốc thường có hạc, mang ý nghĩa trường thọ.|公园的湖边站着两只仙鹤。|Bên hồ trong công viên có hai con hạc đang đứng.
+9837|=|Trong câu chuyện, nàng tiên từ trên trời bay xuống giúp người nông dân.|她穿上白裙子，像个仙女一样。|Cô ấy mặc chiếc váy trắng vào, trông như một nàng tiên.
+9838|=|Anh ấy là người đồng hương của tôi, chúng tôi cùng một làng.|他回到村里，乡亲们都来看他。|Anh ấy về làng, bà con lối xóm đều đến thăm.
+9839|我小时候在乡下长大。|Hồi nhỏ tôi lớn lên ở nông thôn.|周末我们去乡下看望奶奶。|Cuối tuần chúng tôi về quê thăm bà.
+9840|=|Chúng tôi cùng nhau đi bộ về nhà.|有音乐相伴，旅途不再寂寞。|Có âm nhạc đồng hành, chuyến đi không còn cô đơn.
+9841|=|So ra thì cách này đơn giản hơn.|北方冬天很冷，相比之下，南方暖和多了。|Mùa đông miền Bắc rất lạnh, so ra thì miền Nam ấm hơn nhiều.
+9842|=|Chúng tôi chênh nhau hai tuổi.|两个答案相差不大。|Hai đáp án chênh lệch không nhiều.
+9843|=|Những phong tục cổ xưa này đều được truyền lại từ đời này sang đời khác.|=|Tương truyền cây cầu này được xây vào đời nhà Minh.
+9844|这台电脑的价格相当于我三个月的工资。|Giá chiếc máy tính này tương đương ba tháng lương của tôi.|一公里相当于一千米。|Một kilômét tương đương với một nghìn mét.
+9845|这里的房价相对便宜。|Giá nhà ở đây tương đối rẻ.|他们俩相对而坐，谁也不说话。|Hai người họ ngồi đối diện nhau, không ai nói gì.
+9846|相对而言，坐高铁比坐飞机方便。|Nói một cách tương đối, đi tàu cao tốc tiện hơn đi máy bay.|=|Nói một cách tương đối, cách này an toàn hơn.
+9847|=|Học tập và thực hành bổ trợ lẫn nhau.|健康的饮食和运动是相辅相成的。|Ăn uống lành mạnh và vận động bổ trợ cho nhau.
+9848|=|Mấy đồng nghiệp lần lượt rời khỏi công ty.|春天到了，各种花相继开放。|Mùa xuân đến, các loài hoa lần lượt nở.
+9849|两个村子由一座桥相连。|Hai ngôi làng được nối với nhau bằng một cây cầu.|=|Hai thành phố này được nối với nhau bằng đường cao tốc.
+9850|=|Chúng tôi vốn không quen biết, nhưng anh ấy vẫn giúp tôi.|=|Khuôn mặt anh ấy khiến tôi cảm thấy như đã từng quen biết.
+9851|=|Quản lý một công ty và sở hữu một công ty là hai chuyện không thể đánh đồng.|=|Quy mô của hai công ty này khác nhau, không thể đặt ngang hàng.
+9852|这两个房间是相通的。|Hai căn phòng này thông nhau.|人类的感情是相通的。|Tình cảm của con người là tương thông.
+9853|=|Cô ấy và bà nội nương tựa vào nhau mà sống.|父亲去世后，母子俩相依为命。|Sau khi cha mất, hai mẹ con nương tựa vào nhau mà sống.
+9854|我们在一次旅行中相遇。|Chúng tôi gặp nhau trong một chuyến du lịch.|没想到我们会在这里相遇。|Không ngờ chúng ta lại gặp nhau ở đây.
+9855|=|Chúng tôi hẹn nhau ngày mai gặp ở ga tàu điện ngầm.|老同学相约十年后再聚会。|Các bạn học cũ hẹn nhau mười năm sau sẽ họp mặt.
+9856|这道菜放了很多香料。|Món này cho rất nhiều gia vị.|=|Khi hầm thịt bò, tôi sẽ cho thêm vài loại gia vị.
+9857|她每天出门都喷一点香水。|Ngày nào ra ngoài cô ấy cũng xịt một chút nước hoa.|这瓶香水是朋友送的。|Lọ nước hoa này là bạn tặng.
+9858|=|Sau khi tắm, lông mèo mềm mại, bông xốp, lại còn có mùi thơm thoang thoảng.|=|Mùa thu trong khu dân cư hoa quế nở rộ, mùi thơm rất nồng.
+9859|商店不能把香烟卖给未成年人。|Cửa hàng không được bán thuốc lá cho người chưa thành niên.|屋里到处都是香烟的味道。|Trong nhà chỗ nào cũng có mùi thuốc lá.
+9860|=|Hãy nhỏ vài giọt dầu mè vào canh.|拌凉菜时放点香油更香。|Khi trộn món nguội, cho chút dầu mè sẽ thơm hơn.
+9861|=|Người thợ kim hoàn đã gắn một viên ngọc trai lớn lên chiếc trâm cài.|这扇窗户上镶着彩色玻璃。|Cánh cửa sổ này được lắp kính màu.
+9862|墙上镶嵌着精美的图案。|Trên tường được khảm những hoa văn tinh xảo.|=|Chiếc nhẫn này được nạm một viên kim cương.
+9863|=|Người báo cáo đã trình bày chi tiết phương pháp nghiên cứu của mình.|=|Bản báo cáo này viết rất chi tiết, kết luận cũng rõ ràng.
+9864|春节期间，到处一片祥和的气氛。|Dịp Tết, đâu đâu cũng tràn ngập không khí an lành.|=|Người dân trong làng sống một cuộc sống yên bình.
+9865|有福同享，有难同当。|Có phúc cùng hưởng, có họa cùng chịu.|老人们在这里享清福。|Các cụ già ở đây hưởng cuộc sống an nhàn.
+9866|每个公民都享有受教育的权利。|Mọi công dân đều được hưởng quyền được giáo dục.|这位作家在国内外享有很高的声誉。|Nhà văn này có danh tiếng rất cao trong và ngoài nước.
+9867|他回答得很响亮。|Cậu ấy trả lời rất to và rõ.|这家公司的名字又好记又响亮。|Tên của công ty này vừa dễ nhớ vừa vang dội.
+9868|=|Tiếng còi vang lên, con tàu bắt đầu từ từ rời cảng.|我正要出门的时候，电话响起了。|Tôi vừa định ra ngoài thì điện thoại reo.
+9869|大家积极响应学校的号召。|Mọi người tích cực hưởng ứng lời kêu gọi của nhà trường.|他的建议得到了大家的响应。|Đề nghị của anh ấy được mọi người hưởng ứng.
+9870|她想方设法帮助那个孩子。|Cô ấy tìm mọi cách giúp đỡ đứa trẻ đó.|=|Chúng tôi tìm mọi cách để giải quyết vấn đề này.
+9871|他向来很守时。|Anh ấy xưa nay luôn đúng giờ.|=|Anh ấy xưa nay không uống rượu.
+9872|很多年轻人向往大城市的生活。|Nhiều người trẻ khao khát cuộc sống ở thành phố lớn.|=|Cô ấy khao khát một cuộc sống tự do.
+9873|向日葵总是向着太阳。|Hoa hướng dương luôn hướng về phía mặt trời.|妈妈总是向着弟弟。|Mẹ lúc nào cũng bênh em trai.
+9874|=|Chị đã có nhẫn rồi, có muốn phối thêm một sợi dây chuyền bạch kim không?|=|Cô ấy thích trang sức đơn giản, chẳng hạn như hoa tai và dây chuyền.
+9875|=|Anh ấy ăn mặc rất tươm tất.|他终于找到了一份像样的工作。|Cuối cùng anh ấy đã tìm được một công việc ra hồn.
+9876|=|Đôi găng tay này được làm bằng cao su.|轮胎是用橡胶做的。|Lốp xe được làm bằng cao su.
+9877|我可以借一下你的橡皮吗？|Tôi mượn cục tẩy của bạn một chút được không?|他用橡皮把写错的字擦掉了。|Cậu ấy dùng tẩy xóa chữ viết sai.
+H9878|tan, mất đi (sưng, giận…); tiêu trừ; tiêu tốn
+9878|他的气还没消。|Cơn giận của anh ấy vẫn chưa nguôi.|过了几天，脚上的肿就消了。|Qua vài ngày, chỗ sưng ở chân đã xẹp.
+9879|=|Cả ngày hôm nay tôi thấy rất chán nản.|=|Dạo này anh ấy cứ ủ rũ mãi.
+9880|=|Chơi bài là một cách giải trí phổ biến.|=|Sau giờ làm, anh ấy thích chơi game để giải trí.
+9881|经济萧条时，很多人找不到工作。|Khi kinh tế suy thoái, nhiều người không tìm được việc làm.|秋天的田野显得有些萧条。|Cánh đồng mùa thu trông có phần tiêu điều.
+H9882|bán, tiêu thụ (hàng); tiêu hủy; xóa bỏ; nấu chảy (kim loại)
+9882|=|Mẫu điện thoại mới này vừa ra mắt đã bán rất chạy, nhiều cửa hàng đều bán hết.|这批货很好销。|Lô hàng này rất dễ bán.
+9883|这些假药已经全部被销毁。|Số thuốc giả này đã bị tiêu hủy toàn bộ.|=|Công ty đã tiêu hủy các tài liệu hết hạn theo quy định.
+9884|这本书上周的销量最高。|Tuần trước cuốn sách này có lượng bán cao nhất.|=|Năm nay doanh số của chúng tôi đã tăng gấp đôi.
+9885|他穿上西装，看起来很潇洒。|Anh ấy mặc vest vào trông rất phong độ.|辞职后，他潇洒地去旅行了一年。|Sau khi nghỉ việc, anh ấy thong dong đi du lịch một năm.
+9886|=|Trong rạp xiếc, chú hề chọc mọi người cười ha ha.|=|Chú hề làm mặt xấu.
+9887|=|Bên đường có nhiều người bán hàng rong bán trái cây và đồ uống.|小贩在街上大声叫卖。|Người bán rong rao to trên phố.
+9888|=|Đừng coi thường bản thân, vì con người có khả năng vô hạn.|=|Đừng coi thường cậu ấy, cậu ấy rất chăm chỉ và cũng rất thông minh.
+9889|=|Cuộc sống của gia đình chúng tôi đã đạt mức khá giả.|这个村子的农民已经过上了小康生活。|Nông dân ở làng này đã có cuộc sống khá giả.
+9890|一条小路通向山顶。|Một con đường nhỏ dẫn lên đỉnh núi.|=|Chúng tôi đi qua con đường nhỏ yên tĩnh đó để về nhà.
+9891|=|Họ đã diễn một tiểu phẩm trong buổi dạ hội.|春节晚会上的小品很好笑。|Tiểu phẩm trong chương trình đón Tết rất buồn cười.
+9892|他太小气了，从来不请客。|Anh ta keo kiệt quá, chưa bao giờ mời ai.|别这么小气，借我用一下嘛。|Đừng hẹp hòi thế, cho tôi mượn dùng một chút đi mà.
+9893|我们小区环境很好。|Môi trường khu dân cư chúng tôi rất tốt.|小区里有健身房和图书馆。|Trong khu dân cư có phòng gym và thư viện.
+9894|=|Anh ấy vừa nấu cơm vừa ngâm nga một điệu hát.|奶奶会唱很多家乡的小曲。|Bà biết hát nhiều điệu hát dân gian quê nhà.
+9895|宁可得罪君子，也不要得罪小人。|Thà đắc tội với người quân tử còn hơn đắc tội với kẻ tiểu nhân.|=|Anh ta luôn nói xấu người khác sau lưng, đúng là kẻ tiểu nhân.
+9896|她从五岁开始学小提琴。|Cô ấy bắt đầu học violin từ năm tuổi.|=|Người đàn ông đang kéo violin kia là ai?
+9897|一条小溪从村前流过。|Một con suối nhỏ chảy qua trước làng.|=|Sau nhà anh ấy có con suối nhỏ, trong vắt nhìn thấy cả đáy.
+9898|她小心翼翼地把花瓶放在桌上。|Cô ấy cẩn thận đặt chiếc bình hoa lên bàn.|=|Cảnh sát thận trọng nhấc chiếc hộp lên.
+9899|=|Anh ta chẳng qua chỉ là một kẻ vô danh tiểu tốt mà thôi.|=|Ở công ty, anh ấy chỉ là một nhân viên quèn.
+9900|=|Anh ấy luôn hiếu kính cha mẹ, mua trái cây cho họ.|过年时，他给爷爷奶奶买了礼物孝敬他们。|Dịp Tết, anh ấy mua quà biếu ông bà để tỏ lòng hiếu kính.
+9901|=|Anh ấy rất hiếu thảo, luôn chăm sóc cha mẹ.|她是个孝顺的女儿。|Cô ấy là một người con gái hiếu thảo.
+9902|这位画家擅长画肖像。|Họa sĩ này giỏi vẽ chân dung.|墙上挂着一幅爷爷的肖像。|Trên tường treo một bức chân dung của ông nội.
+H9903|bắt chước; noi theo
+9903|=|Nhiều công ty bắt chước cách làm của công ty này.|孩子很容易效仿大人的行为。|Trẻ con rất dễ bắt chước hành vi của người lớn.
+9904|=|Hiệu lực của loại thuốc này rất mạnh.|他在这家俱乐部效力了十年。|Anh ấy đã thi đấu cho câu lạc bộ này mười năm.
+9905|这项改革提高了工厂的效益。|Cuộc cải cách này đã nâng cao hiệu quả của nhà máy.|=|Hiệu quả kinh tế của công ty năm nay rất tốt.
+9906|名人广告往往能产生很大的效应。|Quảng cáo dùng người nổi tiếng thường tạo ra hiệu ứng rất lớn.|=|Nghiên cứu phát hiện caffeine có tác động rõ rệt đến sự tập trung.
+9907|两国签订了贸易协定。|Hai nước đã ký kết hiệp định thương mại.|双方经过谈判达成了协定。|Hai bên qua đàm phán đã đạt được thỏa thuận.
+9908|=|Hai bộ phận phải phối hợp làm việc.|警方和医院协同处理了这起事故。|Cảnh sát và bệnh viện đã phối hợp xử lý vụ tai nạn này.
+9909|=|Chúng ta cần làm việc nhóm phối hợp mới hoàn thành được dự án này.|这次活动需要各部门密切协作。|Hoạt động lần này cần các bộ phận phối hợp chặt chẽ.
+H9910|tà, bất chính; kỳ quái, lạ lùng; tà khí, ma quỷ
+9910|他不信邪，非要试一试。|Anh ấy không tin chuyện quái gở, nhất định phải thử một lần.|这件事真有点邪，怎么找也找不到。|Chuyện này thật hơi lạ, tìm thế nào cũng không thấy.
+9911|童话里的巫师非常邪恶。|Phù thủy trong truyện cổ tích vô cùng độc ác.|=|Hắn đã làm nhiều chuyện xấu xa vì tiền.
+9912|=|Tên côn đồ đã khống chế hai hành khách.|警察成功救出了被挟持的人质。|Cảnh sát đã giải cứu thành công con tin bị bắt giữ.
+H9913|mang theo (bên người); dìu dắt
+9913|=|Chiếc vali này rất nhẹ, mang theo rất tiện.|乘客不能携带危险物品上飞机。|Hành khách không được mang vật phẩm nguy hiểm lên máy bay.
+9914|=|Chúng ta cùng chung tay giải quyết vấn đề này.|让我们携手共建美好家园。|Hãy cùng nhau chung tay xây dựng mái nhà tươi đẹp.
+9915|=|Bộ phim này là bức tranh chân thực về cuộc sống của người trẻ.|这首诗是作者一生的写照。|Bài thơ này là bức chân dung về cả cuộc đời tác giả.
+H9916|rò ra, thoát ra; tiết lộ; trút (giận)
+9916|听到这个消息，他一下子泄了气。|Nghe tin này, anh ấy lập tức xẹp hẳn tinh thần.|球被扎了一个洞，气全泄了。|Quả bóng bị đâm thủng một lỗ, hơi xì ra hết.
+9917|煤气泄漏是很危险的。|Rò rỉ khí ga là rất nguy hiểm.|=|Công nhân phát hiện đường ống bị rò rỉ, lập tức báo cáo.
+9918|他不小心把秘密泄露了出去。|Anh ấy vô ý làm lộ bí mật ra ngoài.|=|Đừng để những thông tin này bị lộ ra ngoài.
+9919|=|Anh ấy vô ý làm lộ bí mật trong nhóm chat.|公司规定员工不得泄密。|Công ty quy định nhân viên không được làm lộ bí mật.
+9920|=|Đừng nản lòng, chúng ta thử thêm lần nữa.|失败了一次，他就泄气了。|Mới thất bại một lần, anh ấy đã nản chí.
+H9921|chảy xiết, đổ xuống; tiêu chảy
+9921|=|Hôm qua anh ấy ăn quá nhiều đồ lạnh, kết quả hôm nay vừa nôn vừa tiêu chảy, đành phải đến bệnh viện khám.|阳光从窗户泻进屋里。|Ánh nắng từ cửa sổ tràn vào phòng.
+9922|=|Công nhân đang dỡ những thùng hàng trên xe tải xuống, chuyển vào kho.|回家后她先卸了妆。|Về đến nhà, cô ấy tẩy trang trước tiên.
+H9923|yêu quý, quý báu (người hoặc vật)
+9923|这是我最心爱的玩具。|Đây là món đồ chơi tôi yêu quý nhất.|他不小心打破了妈妈心爱的花瓶。|Cậu ấy vô ý làm vỡ chiếc bình hoa mẹ yêu quý.
+9924|=|Chỉ cần bạn không làm gì sai, bạn có thể yên tâm thanh thản.|拿了不该拿的钱，他怎么能心安理得？|Lấy tiền không nên lấy, sao anh ta có thể thản nhiên được?
+9925|=|Anh ấy có một nỗi lo canh cánh, cứ nghĩ đến là không ngủ được.|孩子的学习成了她的一块心病。|Việc học của con đã trở thành nỗi lo canh cánh của cô ấy.
+9926|=|Cô ấy rất mềm lòng, luôn sẵn lòng giúp đỡ.|=|Anh ta có trái tim sắt đá.
+9927|我想分享一些学习心得。|Tôi muốn chia sẻ một vài kinh nghiệm học tập.|读完这本书，请写一篇心得。|Đọc xong cuốn sách này, hãy viết một bài cảm nhận.
+9928|=|Sắp thi rồi, tôi hơi hoảng.|一个人走夜路，我有点心慌。|Đi đường đêm một mình, tôi hơi hoảng.
+9929|=|Đứa trẻ bị lạc, cha mẹ nóng ruột như lửa đốt.|飞机迟迟不起飞，他心急如焚。|Máy bay mãi không cất cánh, anh ấy sốt ruột như lửa đốt.
+9930|=|Hãy nói cho tôi biết những điều thật lòng của bạn.|=|Tôi đã nói ra những lời thật lòng.
+9931|=|Cô ấy khéo tay hay làm, vừa biết đánh đàn cổ cầm vừa biết kéo đàn nhị.|=|Cô ấy khéo tay hay làm, thường tự may quần áo.
+H9932|trong lòng, trong suy nghĩ (của ai)
+9932|在我心目中，她是最好的医生。|Trong lòng tôi, cô ấy là bác sĩ giỏi nhất.|他在孩子们心目中是个英雄。|Trong mắt bọn trẻ, anh ấy là một người anh hùng.
+9933|=|Cuối cùng cô ấy đã nói ra tiếng lòng của mình với bố mẹ.|这首歌唱出了很多年轻人的心声。|Bài hát này đã nói lên tiếng lòng của nhiều người trẻ.
+9934|=|Bạn có chuyện gì lo nghĩ phải không? Nào, kể cho tôi nghe đi.|=|Dạo này cô ấy có tâm sự, trông không được vui lắm.
+9935|我猜不透他的心思。|Tôi không đoán được suy nghĩ của anh ấy.|他把心思都放在学习上。|Cậu ấy dồn hết tâm trí vào việc học.
+9936|听了他的经历，我很心酸。|Nghe chuyện của anh ấy, tôi thấy rất xót xa.|看到爷爷一个人吃饭，我很心酸。|Thấy ông nội ăn cơm một mình, tôi thấy rất chạnh lòng.
+9937|=|Nhờ nỗ lực, cuối cùng cô ấy đã đạt được điều mình mong ước.|祝你新年快乐，心想事成！|Chúc bạn năm mới vui vẻ, vạn sự như ý!
+9938|=|Anh ấy có tấm lòng rộng mở, luôn hiểu cho người khác.|做人要心胸宽广。|Làm người phải có tấm lòng rộng lượng.
+9939|这本书花了他十年的心血。|Cuốn sách này đã tốn mười năm tâm huyết của ông ấy.|=|Vì dự án này, anh ấy đã bỏ ra rất nhiều tâm huyết.
+H9940|tấm lòng; sự lanh lợi, tinh ý; lòng dạ (hẹp hòi)
+9940|他心眼儿好，常常帮助别人。|Anh ấy tốt bụng, thường giúp đỡ người khác.|这孩子有心眼儿，什么都明白。|Đứa trẻ này lanh lợi, cái gì cũng hiểu.
+9941|一点小礼物，是我的一点心意。|Món quà nhỏ này là chút tấm lòng của tôi.|我试着改变她的心意，但没有成功。|Tôi đã thử thay đổi ý định của cô ấy nhưng không thành công.
+9942|=|Con chip của chiếc điện thoại này rất mạnh.|芯片是电脑最重要的部件之一。|Chip là một trong những bộ phận quan trọng nhất của máy tính.
+9943|感谢老师们的辛勤付出。|Cảm ơn sự cống hiến cần mẫn của các thầy cô.|他的成功要归功于他的辛勤工作。|Thành công của anh ấy là nhờ sự làm việc chăm chỉ.
+9944|=|Anh ấy có một tuổi thơ cay đắng.|他讲述了自己创业的辛酸。|Anh ấy kể lại những cay đắng khi khởi nghiệp.
+9945|=|Thấy các con trở về bình an, cha mẹ rất mãn nguyện.|看到你进步这么大，我感到很欣慰。|Thấy bạn tiến bộ nhiều như vậy, tôi cảm thấy rất vui lòng.
+9946|=|Nghe tin này, anh ấy vô cùng vui mừng.|收到礼物，她脸上满是欣喜。|Nhận được quà, gương mặt cô ấy tràn đầy niềm vui.
+9947|=|Mùa xuân đến, sân trường tràn đầy sức sống.|这座城市的经济欣欣向荣。|Kinh tế của thành phố này đang phát triển thịnh vượng.
+9948|她总是穿得很新潮。|Cô ấy lúc nào cũng ăn mặc rất thời thượng.|=|Bộ quần áo này rất hợp mốt.
+9949|=|Anh ấy trao đổi chất khá nhanh, ăn nhiều cũng không béo.|多运动能促进新陈代谢。|Vận động nhiều có thể thúc đẩy quá trình trao đổi chất.
+9950|他们刚买了新房，正在装修。|Họ vừa mua nhà mới, đang sửa sang.|新房里贴满了红色的“囍”字。|Trong phòng tân hôn dán đầy chữ "Song Hỷ" màu đỏ.
+9951|=|Mẫu điện thoại mới này rất được ưa chuộng, trên thị trường cung không đủ cầu.|=|Mẫu điện thoại mới chưa về hàng, cửa hàng đã bắt đầu bán đặt trước.
+9952|第一次来中国，一切都觉得很新奇。|Lần đầu đến Trung Quốc, cái gì cũng thấy mới lạ.|=|Trẻ con rất hứng thú với những thứ mới lạ.
+9953|每年九月，大学都会迎来一批新生。|Tháng chín hằng năm, các trường đại học đều đón một lứa tân sinh viên.|经过治疗，他获得了新生。|Sau khi điều trị, anh ấy như được tái sinh.
+9954|这是一种新式的教学方法。|Đây là một phương pháp giảng dạy kiểu mới.|=|Cửa hàng này có nhiều loại điện thoại kiểu mới.
+9955|我是新手，请多指教。|Tôi là người mới, mong mọi người chỉ bảo thêm.|新手开车一定要小心。|Người mới lái xe nhất định phải cẩn thận.
+H9956|mới mẻ và độc đáo
+9956|=|Mọi người nghe xong đều rất vui, cảm thấy hôn lễ này vừa mới mẻ vừa ý nghĩa.|这本书的设计很新颖。|Thiết kế của cuốn sách này rất mới lạ.
+9957|=|Ngân hàng cung cấp tín dụng cho doanh nghiệp nhỏ.|这家银行的信贷业务发展很快。|Nghiệp vụ tín dụng của ngân hàng này phát triển rất nhanh.
+9958|=|Cảm ơn ông đã dành thời gian trong lúc bận rộn để trả lời thư của tôi.|我每天都要处理很多信件。|Ngày nào tôi cũng phải xử lý rất nhiều thư từ.
+9959|=|Anh ấy tuy trẻ nhưng rất đáng tin cậy.|他是我最信赖的朋友。|Anh ấy là người bạn tôi tin cậy nhất.
+9960|做生意最重要的是信誉。|Làm ăn quan trọng nhất là uy tín.|=|Cửa hàng này rất có uy tín nên khách hàng rất đông.
+9961|=|Bạn thuộc cung hoàng đạo nào?|天上的星座有八十八个。|Trên bầu trời có tám mươi tám chòm sao.
+H9962|đười ươi; vượn người
+9962|猩猩是一种很聪明的动物。|Đười ươi là một loài động vật rất thông minh.|这只猩猩会用树枝找吃的。|Con đười ươi này biết dùng cành cây để tìm thức ăn.
+9963|=|Con cá này hơi tanh, khi nấu có thể cho một ít gừng và rượu nấu ăn để khử tanh.|这条鱼一点儿也不腥。|Con cá này không tanh chút nào.
+9964|=|Ở đại học anh ấy học luật hình sự.|盗窃是违反刑法的行为。|Trộm cắp là hành vi vi phạm luật hình sự.
+9965|他是修车的行家。|Anh ấy là người sành sỏi về sửa xe.|一看就知道你是行家。|Nhìn qua là biết bạn là người trong nghề.
+9966|=|Anh ấy đã gia nhập hàng ngũ tình nguyện viên.|越来越多的人加入了环保的行列。|Ngày càng nhiều người gia nhập hàng ngũ bảo vệ môi trường.
+9967|=|Gần đây tình hình thị trường chứng khoán rất tốt.|买房前要先了解一下市场行情。|Trước khi mua nhà phải tìm hiểu tình hình thị trường trước.
+9968|法官依法行使职权。|Thẩm phán thực thi chức quyền theo pháp luật.|=|Mọi công dân đều có thể thực hiện quyền bỏ phiếu.
+9969|她在一家公司做行政工作。|Cô ấy làm công việc hành chính ở một công ty.|学校的行政楼在操场旁边。|Tòa nhà hành chính của trường ở cạnh sân vận động.
+9970|=|Thạch sùng có thể bò trên tường, thậm chí trên trần nhà.|=|Đó là lần đầu tiên con người đi bộ trên Mặt Trăng.
+9971|=|Trên tàu hỏa bạn sẽ gặp đủ loại người.|=|Trong thành phố có đủ hạng người.
+9972|=|Hai người họ lúc nào cũng như hình với bóng.|这只小狗和主人形影不离。|Chú chó nhỏ này luôn quấn quýt bên chủ như hình với bóng.
+9973|我早上醒来时已经八点了。|Sáng nay lúc tôi tỉnh dậy đã tám giờ rồi.|=|Nếu không đi ngủ sớm, mai thức dậy sẽ bị quầng thâm mắt.
+9974|=|Biển hiệu màu đỏ của cửa hàng này rất bắt mắt.|=|Chiếc áo nhiều màu của bạn rất nổi bật.
+9975|=|Trải qua chuyện này, cuối cùng anh ấy đã tỉnh ngộ, biết mình sai.|直到考试失败，他才醒悟过来。|Mãi đến khi thi trượt, cậu ấy mới tỉnh ngộ.
+9976|=|Anh ta chắc chắn đã dùng chất kích thích nên mới chạy nhanh như thế.|=|Caffeine là một chất kích thích phổ biến.
+9977|=|Chúng tôi thắng trận, mọi người vui mừng phấn khởi.|孩子们兴高采烈地去郊游了。|Bọn trẻ hớn hở đi dã ngoại.
+9978|=|Chính phủ có kế hoạch xây một cây cầu mới bên sông.|=|Tòa nhà này đang được xây dựng.
+9979|这几年，网购在中国兴起。|Mấy năm nay, mua sắm trực tuyến nổi lên ở Trung Quốc.|最近城里兴起了一股跑步热。|Gần đây trong thành phố nổi lên phong trào chạy bộ.
+9980|他今天兴致很高，唱了好几首歌。|Hôm nay anh ấy rất hứng khởi, hát liền mấy bài.|=|Bọn trẻ hào hứng tham quan bảo tàng.
+H9981|họ (tên họ)
+9981|=|Vui lòng điền họ của bạn vào bảng.|=|Họ của bạn đọc thế nào?
+9982|这场大火中，只有他一人幸存。|Trong trận hỏa hoạn này, chỉ có một mình anh ấy sống sót.|=|Trong vụ tai nạn giao thông lần này, chỉ có một cậu bé sống sót.
+9983|幸好我带了伞，不然就淋湿了。|May mà tôi mang ô, không thì đã ướt hết rồi.|幸好有人及时把他救了上来。|May mà có người kịp thời cứu cậu ấy lên.
+9984|=|May mà bạn nhắc tôi, không thì tôi đã đến muộn rồi.|幸亏有你帮忙，我们才能按时完成。|May có bạn giúp, chúng tôi mới hoàn thành đúng hạn.
+9985|=|Nhờ kịp thời sơ tán, dân làng đã thoát nạn.|整栋楼都被淹了，只有我家幸免。|Cả tòa nhà đều bị ngập, chỉ có nhà tôi thoát được.
+9986|=|Chiếc điện thoại này có giá trị so với giá tiền rất cao.|买东西的时候，我比较看重性价比。|Khi mua đồ, tôi khá coi trọng chất lượng so với giá.
+9987|事故差点让他丢了性命。|Tai nạn suýt nữa khiến anh ấy mất mạng.|开车不能拿性命开玩笑。|Lái xe không được đùa với tính mạng.
+9988|她性情温和，从不发脾气。|Cô ấy tính tình hiền hòa, không bao giờ nổi nóng.|=|Tính khí của anh ta rất kỳ quặc.
+9989|=|Kẻ xấu đó rất tàn bạo, mọi người đều không dám lại gần.|狼是一种凶残的动物。|Sói là một loài động vật hung tàn.
+9990|=|Tên côn đồ đó vô cùng hung ác.|那条狗看起来很凶恶。|Con chó đó trông rất dữ tợn.
+9991|他凶狠地瞪了我一眼。|Anh ta hung hăng trừng mắt nhìn tôi.|=|Anh ta rất hung dữ, mọi người đều sợ.
+9992|=|Hổ rất hung dữ.|这条河水流凶猛，不能游泳。|Dòng nước sông này chảy rất xiết, không thể bơi.
+9993|=|Hôm nay gió to, trên biển sóng cuộn trào, đừng xuống nước.|人群像潮水一样汹涌而来。|Đám đông ùn ùn kéo đến như thủy triều.
+9994|=|Bác sĩ đã khám ngực cho anh ấy.|他挺起胸膛，大步走上台。|Anh ấy ưỡn ngực, sải bước lên sân khấu.
+9995|=|Đối mặt với kỳ thi lần này, cậu ấy đã nắm chắc trong tay.|他胸有成竹地回答了所有问题。|Anh ấy tự tin trả lời tất cả các câu hỏi.
+9996|=|Thực lực của công ty này rất hùng hậu.|这所大学的师资力量很雄厚。|Đội ngũ giảng viên của trường đại học này rất hùng hậu.
+9997|=|Bệnh nhân rơi vào trạng thái sốc do mất máu quá nhiều.|他因为过敏突然休克了。|Anh ấy đột nhiên bị sốc vì dị ứng.
+9998|=|Máy tính không thao tác một thời gian sẽ tự động chuyển sang chế độ ngủ.|这座火山已经休眠了几百年。|Ngọn núi lửa này đã ngủ yên mấy trăm năm.
+9999|=|Anh muốn lừa tôi à? Đừng hòng!|不完成作业，休想出去玩。|Không làm xong bài tập thì đừng hòng ra ngoài chơi.
+10000|=|Bác sĩ bảo anh ấy nghỉ dưỡng ở nhà hai tuần.|出院后，他在乡下休养了一段时间。|Sau khi xuất viện, anh ấy về quê tĩnh dưỡng một thời gian.

@@ -1,0 +1,202 @@
+9001|她在歌唱比赛中胜出。|Cô ấy đã giành chiến thắng trong cuộc thi hát.|经过三轮投票，他最终胜出。|Qua ba vòng bỏ phiếu, cuối cùng anh ấy đã thắng.
+9002|他完全能胜任这份工作。|Anh ấy hoàn toàn đủ năng lực đảm nhận công việc này.|我担心自己不能胜任这个职位。|Tôi lo mình không đủ sức đảm đương vị trí này.
+9003|=|Để tôi xới giúp bạn.|妈妈给我盛了一碗汤。|Mẹ múc cho tôi một bát canh.
+9004|学校举行了盛大的毕业典礼。|Nhà trường đã tổ chức lễ tốt nghiệp long trọng.|=|Họ đã tổ chức cho tôi một bữa tiệc hoành tráng.
+9005|=|Lễ hội âm nhạc lần này là một sự kiện lớn, rất nhiều người tham gia.|奥运会是全世界的体育盛会。|Thế vận hội là đại hội thể thao của toàn thế giới.
+9006|桃花盛开的时候，这里特别美。|Khi hoa đào nở rộ, nơi đây đặc biệt đẹp.|=|Mùa xuân, hoa trong công viên đều nở rộ.
+9007|=|Anh ta nói chuyện lúc nào cũng hống hách, mọi người đều không muốn để ý đến anh ta.|当了经理以后，他变得盛气凌人。|Sau khi làm giám đốc, anh ta trở nên hống hách.
+9008|=|Anh ấy đã tận dụng triệt để thời gian còn lại.|=|Vé vào cửa hôm nay vẫn còn.
+9009|科学家在冰川里发现了一具古代动物的尸体。|Các nhà khoa học đã phát hiện xác một con vật thời cổ đại trong sông băng.|=|Cảnh sát đã phát hiện một thi thể bên bờ sông.
+9010|=|Nghề thủ công cổ xưa này đã thất truyền.|很多传统技艺正面临失传的危险。|Nhiều kỹ nghệ truyền thống đang đứng trước nguy cơ thất truyền.
+9011|局面差点儿失控。|Tình hình suýt nữa mất kiểm soát.|=|Chiếc ô tô đột nhiên mất lái.
+9012|=|Đội bóng của chúng tôi đã thua trong trận chung kết.|虽然这次失利了，但我们不会放弃。|Tuy lần này thất bại nhưng chúng tôi sẽ không bỏ cuộc.
+9013|失恋以后，她很久都不想说话。|Sau khi thất tình, rất lâu cô ấy không muốn nói chuyện.|=|Anh ấy bị thất tình, dạo này rất buồn.
+9014|我的手机屏幕突然失灵了，怎么点都没反应。|Màn hình điện thoại của tôi đột nhiên bị liệt, bấm thế nào cũng không phản hồi.|车的刹车失灵了，太危险了。|Phanh xe mất tác dụng rồi, nguy hiểm quá.
+9015|=|Thua trận, anh ấy rất hụt hẫng.|毕业以后离开朋友，她心里有些失落。|Tốt nghiệp xong phải xa bạn bè, trong lòng cô ấy có chút hụt hẫng.
+9016|他最近压力很大，经常失眠。|Dạo này anh ấy áp lực rất lớn, thường xuyên mất ngủ.|=|Tối qua tôi bị mất ngủ, gần như không ngủ được.
+9017|他在一次事故中双目失明。|Anh ấy bị mù cả hai mắt trong một vụ tai nạn.|虽然失明了，她依然坚持学习音乐。|Tuy đã mất thị lực, cô ấy vẫn kiên trì học âm nhạc.
+9018|=|Phiếu giảm giá này đã hết hiệu lực.|这瓶药已经过期失效了。|Lọ thuốc này đã quá hạn, mất tác dụng rồi.
+9019|疫情过后，这个地区的失业率明显上升。|Sau dịch bệnh, tỷ lệ thất nghiệp ở khu vực này tăng rõ rệt.|政府采取措施降低失业率。|Chính phủ áp dụng các biện pháp để giảm tỷ lệ thất nghiệp.
+9020|=|Họ triển khai tìm kiếm cứu nạn trên núi và đã tìm thấy hai du khách mất tích.|=|Anh ấy đã mất tích ba ngày, cảnh sát vẫn đang tìm tung tích.
+9021|她毕业于北京师范大学。|Cô ấy tốt nghiệp Đại học Sư phạm Bắc Kinh.|=|Anh ấy học tiếng Trung ở trường cao đẳng sư phạm.
+9022|我们要尊敬师长。|Chúng ta phải kính trọng thầy cô và người lớn tuổi.|他在部队里当过师长。|Ông ấy từng làm sư đoàn trưởng trong quân đội.
+9023|这所学校师资力量很强。|Đội ngũ giáo viên của trường này rất mạnh.|农村学校缺乏师资。|Các trường ở nông thôn thiếu giáo viên.
+9024|=|Đây là khu vực cấm đang thi công, xin đừng đi vào.|=|Đường phía trước đang thi công, xe cộ vui lòng đi đường vòng.
+9025|=|Anh ta đã gây áp lực rất lớn lên cô ấy.|父母不应该给孩子施加太大的压力。|Cha mẹ không nên tạo áp lực quá lớn cho con cái.
+9026|=|Chính phủ quyết định thi hành biện pháp quản lý giao thông mới.|这部法律从明年一月一日起施行。|Luật này có hiệu lực thi hành từ ngày một tháng một năm sau.
+9027|=|Sếp gây áp lực bắt chúng tôi làm thêm giờ.|客户不断向公司施压，要求降价。|Khách hàng liên tục gây sức ép lên công ty, đòi giảm giá.
+9028|动物园里有两头狮子。|Trong vườn thú có hai con sư tử.|狮子被称为“百兽之王”。|Sư tử được gọi là “chúa sơn lâm”.
+9029|=|Hôm nay độ ẩm rất cao, quần áo khó khô.|这台机器可以测量空气的湿度。|Chiếc máy này có thể đo độ ẩm không khí.
+9030|=|Vì khí hậu vừa ấm áp vừa ẩm ướt nên Quảng Châu quanh năm đều có hoa.|=|Không khí mùa xuân khá ẩm.
+9031|在下一个十字路口往左拐。|Đến ngã tư tiếp theo thì rẽ trái.|=|Ngã tư này rất đông xe, qua đường phải cẩn thận.
+9032|我和父亲时不时去钓鱼。|Tôi và bố thỉnh thoảng đi câu cá.|她时不时地看一下手表。|Cô ấy chốc chốc lại nhìn đồng hồ.
+9033|早上七点到九点是交通高峰时段。|Từ bảy đến chín giờ sáng là khung giờ cao điểm giao thông.|这个节目在黄金时段播出。|Chương trình này phát sóng vào khung giờ vàng.
+9034|=|Cách hai năm, chúng tôi lại gặp nhau.|时隔多年，他又回到了家乡。|Sau nhiều năm, anh ấy lại trở về quê hương.
+9035|=|Hôm nay mạng lúc được lúc không, tôi không làm việc được.|=|Tình trạng của bố tôi lúc tốt lúc xấu.
+9036|请把考试时间表发给我。|Vui lòng gửi cho tôi lịch thi.|=|Theo lịch trình, nhiệm vụ này phải xong trong tuần này.
+9037|=|Bộ phim này kể câu chuyện xuyên không.|音乐可以跨越时空，打动人心。|Âm nhạc có thể vượt qua thời gian và không gian để chạm đến lòng người.
+9038|她总是穿得很时髦。|Cô ấy lúc nào cũng ăn mặc rất hợp mốt.|=|Bộ quần áo này rất thời trang.
+9039|她很喜欢看时尚杂志。|Cô ấy rất thích đọc tạp chí thời trang.|这家店的衣服又时尚又便宜。|Quần áo của cửa hàng này vừa thời trang vừa rẻ.
+9040|这辆车的最高时速是两百公里。|Tốc độ tối đa của chiếc xe này là hai trăm km một giờ.|在市区开车，时速不能超过六十公里。|Lái xe trong nội thành, tốc độ không được vượt quá sáu mươi km một giờ.
+9041|我们下周去工厂实地考察。|Tuần sau chúng tôi đến nhà máy khảo sát thực tế.|记者到现场进行了实地采访。|Phóng viên đã đến hiện trường phỏng vấn trực tiếp.
+9042|说实话，我不太喜欢这部电影。|Nói thật, tôi không thích bộ phim này lắm.|你跟我说实话，到底发生了什么？|Bạn nói thật với tôi đi, rốt cuộc đã xảy ra chuyện gì?
+9043|=|Nói thật lòng, kỳ thi lần này không dễ.|你就实话实说吧，我不会生气的。|Bạn cứ nói thật đi, tôi sẽ không giận đâu.
+9044|=|Chúng ta tìm hiểu tình hình thực tế ở địa phương trước rồi hãy quyết định.|电视台正在直播比赛实况。|Đài truyền hình đang truyền hình trực tiếp trận đấu.
+9045|=|Chúng ta làm việc phải thực sự cầu thị.|写报告要实事求是，不能夸大。|Viết báo cáo phải đúng sự thật, không được phóng đại.
+9046|很多网店也开了实体店。|Nhiều cửa hàng online cũng đã mở cửa hàng thực tế.|我们要大力发展实体经济。|Chúng ta phải ra sức phát triển nền kinh tế thực.
+9047|=|Ảnh chụp và hàng thật có hơi khác nhau.|这次奖品是实物，不是现金。|Giải thưởng lần này là hiện vật, không phải tiền mặt.
+9048|这两个方案没有实质的区别。|Hai phương án này không có khác biệt về thực chất.|他的话看起来很多，实质内容很少。|Anh ấy nói có vẻ nhiều nhưng nội dung thực chất rất ít.
+9049|=|Trường lo cả ăn ở.|参加会议的人员食宿自理。|Người tham dự hội nghị tự lo chi phí ăn ở.
+9050|这种蘑菇有毒，不能食用。|Loại nấm này có độc, không được ăn.|这些水果洗干净后可以直接食用。|Những loại quả này rửa sạch rồi có thể ăn trực tiếp.
+9051|=|Hoạt động lần này là chưa từng có trong trường.|今年的高温天气是史无前例的。|Đợt nắng nóng năm nay là chưa từng có.
+9052|=|Anh ta cứ sai tôi chạy việc vặt.|别老是使唤别人，自己的事自己做。|Đừng lúc nào cũng sai bảo người khác, việc của mình thì tự làm.
+9053|教师的使命是教书育人。|Sứ mệnh của nhà giáo là dạy chữ, dạy người.|他觉得保护环境是自己的使命。|Anh ấy cho rằng bảo vệ môi trường là sứ mệnh của mình.
+9054|=|Chính phủ cử sứ giả đi đàm phán.|熊猫被称为“友谊的使者”。|Gấu trúc được gọi là “sứ giả hữu nghị”.
+9055|=|Bài phát biểu của giám đốc đã nâng cao tinh thần của mọi người.|连续输了几场比赛，球队的士气很低。|Thua liền mấy trận, tinh thần của đội bóng rất thấp.
+9056|这一家人世代住在这个村子里。|Gia đình này nhiều đời sống ở ngôi làng này.|这个手艺他们家世代相传。|Nghề thủ công này được gia đình họ truyền qua nhiều thế hệ.
+9057|=|Anh ấy rất thạo đời, giao tiếp với người khác rất có cách.|他不懂人情世故，经常得罪人。|Anh ấy không hiểu sự đời, thường làm mất lòng người khác.
+9058|这是一座世界级的博物馆。|Đây là một bảo tàng đẳng cấp thế giới.|=|Anh ấy là vận động viên đẳng cấp thế giới.
+9059|=|Thời cổ đại, ngôi vua thường được cha truyền con nối.|现代社会，官职不能世袭。|Trong xã hội hiện đại, chức quan không được cha truyền con nối.
+9060|=|Trong nền kinh tế thị trường, giá cả do cung cầu quyết định.|中国从计划经济转向了市场经济。|Trung Quốc đã chuyển từ kinh tế kế hoạch sang kinh tế thị trường.
+9061|工人们在工厂门口示威，要求提高工资。|Công nhân biểu tình trước cổng nhà máy, đòi tăng lương.|狮子大吼一声，向对手示威。|Con sư tử gầm lên một tiếng để thị uy với đối thủ.
+9062|老师示意我坐下。|Thầy giáo ra hiệu cho tôi ngồi xuống.|他点点头，示意我们可以开始了。|Anh ấy gật đầu, ra hiệu chúng tôi có thể bắt đầu.
+9063|=|Gương mặt anh ấy cho tôi cảm giác như đã từng quen.|这个地方给我一种似曾相识的感觉。|Nơi này cho tôi cảm giác như đã từng đến.
+9064|=|Câu này nghe có vẻ đúng nhưng thực ra là sai.|网上有很多似是而非的说法。|Trên mạng có rất nhiều cách nói nghe thì đúng mà thực ra sai.
+9065|他的感人事迹上了报纸。|Những việc làm cảm động của anh ấy đã lên báo.|=|Những sự tích của các anh hùng này thật đáng ca ngợi và rơi lệ.
+9066|=|Tình hình hiện nay rất phức tạp.|政府正在密切关注事态的发展。|Chính phủ đang theo dõi sát diễn biến của tình hình.
+9067|她负责公司的日常事务。|Cô ấy phụ trách công việc hằng ngày của công ty.|他退休以后不再过问公司的事务。|Sau khi nghỉ hưu, ông ấy không còn hỏi han đến công việc của công ty nữa.
+9068|=|Anh ấy làm việc ở một văn phòng luật sư.|她在一家会计师事务所上班。|Cô ấy làm việc ở một công ty kế toán.
+9069|出发前请仔细阅读注意事项。|Trước khi xuất phát, vui lòng đọc kỹ những điều cần lưu ý.|=|Những việc này cần hoàn thành trong hôm nay.
+9070|=|Mọi việc liên quan đến hoạt động xin liên hệ thầy cô.|他负责处理会议的相关事宜。|Anh ấy phụ trách xử lý các công việc liên quan đến hội nghị.
+9071|她在医院侍候生病的母亲。|Cô ấy chăm sóc người mẹ ốm ở bệnh viện.|他从小被人侍候惯了。|Từ nhỏ anh ta đã quen được người khác hầu hạ.
+9072|=|Nếu không sửa, vấn đề này chắc chắn sẽ lại xảy ra.|不注意休息，势必影响健康。|Không chú ý nghỉ ngơi thì chắc chắn sẽ ảnh hưởng đến sức khỏe.
+9073|=|Đợt tấn công của họ không gì cản nổi, không ai chặn được.|这家公司发展迅速，势不可当。|Công ty này phát triển nhanh chóng, không gì cản nổi.
+9074|=|Đội bóng thắng liền ba trận, phong độ rất tốt.|今年经济增长势头良好。|Năm nay đà tăng trưởng kinh tế rất tốt.
+9075|市长来我们工厂视察。|Thị trưởng đến thị sát nhà máy chúng tôi.|=|Các cán bộ đã đến thị sát trường chúng tôi.
+9076|这本书从孩子的视角讲述了一个故事。|Cuốn sách này kể một câu chuyện từ góc nhìn của trẻ em.|=|Chúng ta nên nhìn nhận vấn đề từ những góc độ khác nhau.
+9077|这部电影给观众带来了强烈的视觉冲击。|Bộ phim này mang lại cho khán giả hiệu ứng thị giác mạnh mẽ.|人类主要通过视觉获取信息。|Con người chủ yếu tiếp nhận thông tin qua thị giác.
+9078|要是你老打游戏，视力会下降的。|Nếu bạn cứ chơi game suốt, thị lực sẽ giảm đấy.|他的视力很好，能看清很远的东西。|Thị lực của anh ấy rất tốt, nhìn rõ được những thứ ở rất xa.
+9079|前面的大树挡住了我的视线。|Cái cây lớn phía trước che khuất tầm nhìn của tôi.|孩子一直没有离开妈妈的视线。|Đứa trẻ luôn ở trong tầm mắt của mẹ.
+9080|=|Tôi thích những căn nhà có tầm nhìn đẹp.|=|Đứng ở trên cao, tầm nhìn rộng mở hơn.
+9081|=|Tôi thăm dò suy nghĩ của anh ấy trước đã.|他试探着问了一句。|Anh ấy dò hỏi một câu.
+9082|=|Quy định mới sẽ được thí điểm trước ở ba thành phố.|这个办法试行了半年，效果不错。|Cách làm này đã được thử nghiệm nửa năm, hiệu quả khá tốt.
+9083|这款软件可以免费试用七天。|Phần mềm này có thể dùng thử miễn phí bảy ngày.|你可以先试用一下，满意再买。|Bạn có thể dùng thử trước, hài lòng rồi hãy mua.
+9084|试用期满后，工资会提高。|Sau khi hết thời gian thử việc, lương sẽ tăng.|=|Thời gian thử việc ở công ty chúng tôi là ba tháng.
+9085|孩子还小，不太懂得是非。|Đứa trẻ còn nhỏ, chưa phân biệt được đúng sai.|他不喜欢在背后说别人的是非。|Anh ấy không thích nói chuyện thị phi của người khác sau lưng.
+9086|树上的柿子都红了。|Hồng trên cây đều đã chín đỏ.|=|Hồng mùa thu rất ngọt.
+9087|喝酒要适度。|Uống rượu phải có chừng mực.|=|Vận động vừa phải là cần thiết cho sức khỏe.
+9088|=|Khi nấu ăn nên cho muối vừa phải.|每天适量运动对身体有好处。|Mỗi ngày vận động vừa phải có lợi cho cơ thể.
+9089|老师适时地鼓励了他。|Thầy giáo đã kịp thời động viên cậu ấy.|天气变冷了，要适时添加衣服。|Trời trở lạnh rồi, phải kịp thời mặc thêm áo.
+9090|=|Bộ quần áo này thích hợp mặc vào mùa hè.|这里气候温和，适宜居住。|Ở đây khí hậu ôn hòa, thích hợp để sinh sống.
+9091|那位著名作家昨天逝世了。|Nhà văn nổi tiếng ấy đã qua đời hôm qua.|他逝世以后，人们一直怀念他。|Sau khi ông qua đời, mọi người vẫn luôn tưởng nhớ ông.
+9092|运动可以帮助释放压力。|Vận động có thể giúp giải tỏa áp lực.|植物在白天释放氧气。|Thực vật thải ra khí oxy vào ban ngày.
+9093|他唯一的嗜好就是钓鱼。|Sở thích duy nhất của anh ấy là câu cá.|=|Sở thích của bố tôi là trồng hoa hồng.
+9094|=|Điện thoại có thể nhận diện khuôn mặt bạn.|这个软件能识别中文手写。|Phần mềm này có thể nhận dạng chữ viết tay tiếng Trung.
+9095|=|Quân đội đã giành lại thành phố này.|球队在下半场收复了失地，扳平了比分。|Đội bóng đã lấy lại thế trận ở hiệp hai và gỡ hòa tỷ số.
+9096|=|Vui lòng giữ kỹ biên lai, khi trả hàng cần dùng.|麻烦给我开一张收据。|Phiền anh viết cho tôi một tờ biên lai.
+9097|被批评以后，他收敛了很多。|Sau khi bị phê bình, anh ấy đã bớt đi nhiều.|他说话时收敛了笑容。|Khi nói chuyện, anh ấy thu lại nụ cười.
+9098|=|Chúng tôi đã nhận nuôi một con mèo hoang.|好心的老人收留了这个迷路的孩子。|Cụ già tốt bụng đã cho đứa trẻ bị lạc ở nhờ.
+9099|=|Anh ta muốn dùng tiền mua chuộc nhân chứng.|你别想用小恩小惠收买我。|Anh đừng hòng dùng chút ân huệ nhỏ để mua chuộc tôi.
+9100|=|Tỷ suất người xem của bộ phim truyền hình này rất cao.|春节晚会的收视率每年都很高。|Tỷ suất người xem của chương trình Gala Tết năm nào cũng rất cao.
+9101|=|Khi trời lạnh, nhựa sẽ co lại.|运动时，肌肉会不断收缩和放松。|Khi vận động, cơ bắp liên tục co lại và giãn ra.
+9102|=|Công ty công bố tình hình thu chi hằng tháng.|我们家每个月收支平衡。|Nhà chúng tôi tháng nào cũng cân đối được thu chi.
+9103|他的手臂受伤了。|Cánh tay anh ấy bị thương.|她张开手臂抱住了孩子。|Cô ấy dang tay ôm lấy đứa trẻ.
+9104|请先阅读使用手册。|Vui lòng đọc sách hướng dẫn sử dụng trước.|=|Nhân viên mới sẽ nhận được một cuốn sổ tay công ty.
+9105|这辆车是手动挡的。|Chiếc xe này là xe số sàn.|=|Phần mềm này cần cập nhật thủ công.
+9106|=|Cô ấy chân tay rất nhanh nhẹn, mấy phút đã dọn xong phòng.|有人在账目上做了手脚。|Có người đã giở trò gian lận trong sổ sách.
+9107|她用手帕擦了擦眼泪。|Cô ấy dùng khăn tay lau nước mắt.|=|Chiếc khăn tay này luôn khiến tôi nhớ đến bố.
+9108|这把古老的手枪现在放在博物馆里。|Khẩu súng lục cổ này hiện được trưng bày trong bảo tàng.|=|Cảnh sát đã phát hiện một khẩu súng lục tại hiện trường.
+9109|=|Tôi ra hiệu cho cô ấy ngồi xuống.|他用手势示意我们安静。|Anh ấy dùng cử chỉ ra hiệu cho chúng tôi im lặng.
+9110|=|Bệnh nhân được đưa vào phòng mổ.|手术室外，家人焦急地等待着。|Bên ngoài phòng mổ, người nhà sốt ruột chờ đợi.
+9111|我最近手头有点紧。|Dạo này tôi hơi kẹt tiền.|你现在手头有钱吗？先借我点儿。|Bây giờ bạn có sẵn tiền không? Cho tôi mượn tạm một ít.
+9112|她的手腕上戴着一块手表。|Trên cổ tay cô ấy đeo một chiếc đồng hồ.|=|Hôm qua tôi bị ngã, bây giờ cổ tay rất đau.
+9113|爷爷的木工手艺很好。|Tay nghề mộc của ông nội rất giỏi.|=|Tay nghề may đo của cửa hàng nhỏ này rất tốt.
+9114|他的手掌又大又厚。|Bàn tay anh ấy vừa to vừa dày.|=|Tôi không cần gập gối cũng đặt được lòng bàn tay sát đất.
+9115|=|Tôi đã chờ ở cửa rất lâu.|记者们在门外守候了一整夜。|Các phóng viên chờ đợi bên ngoài suốt cả đêm.
+9116|他像哥哥一样守护着妹妹。|Cậu ấy bảo vệ em gái như một người anh.|=|Y tá túc trực bên bệnh nhân suốt đêm.
+9117|=|Chúng ta không thể ôm cây đợi thỏ, nên chủ động đi tìm việc.|学习要主动，不能守株待兔。|Học tập phải chủ động, không thể ngồi chờ sung rụng.
+9118|=|Anh ấy là người đầu tiên sáng tạo ra cách làm này.|这种技术是我国首创的。|Công nghệ này do nước ta khởi xướng đầu tiên.
+9119|呼和浩特是内蒙古自治区的首府。|Hohhot là thủ phủ của Khu tự trị Nội Mông.|南宁是广西壮族自治区的首府。|Nam Ninh là thủ phủ của Khu tự trị dân tộc Choang Quảng Tây.
+9120|=|Lô sách mới đầu tiên đã về hôm nay.|首批志愿者已经到达灾区。|Nhóm tình nguyện viên đầu tiên đã đến vùng thiên tai.
+9121|=|Cô ấy thích trang sức đơn giản, như hoa tai và dây chuyền.|她把首饰放在一个小盒子里。|Cô ấy cất đồ trang sức vào một chiếc hộp nhỏ.
+9122|=|An toàn là nhiệm vụ hàng đầu của chúng ta.|现在首要的问题是解决资金困难。|Vấn đề quan trọng nhất hiện nay là giải quyết khó khăn về vốn.
+9123|抽烟会缩短人的寿命。|Hút thuốc sẽ làm giảm tuổi thọ con người.|科学养狗可以延长狗的寿命。|Nuôi chó một cách khoa học có thể kéo dài tuổi thọ của chó.
+9124|我不能让你替我受过。|Tôi không thể để bạn chịu tội thay tôi.|明明是他的错，却让别人代他受过。|Rõ ràng là lỗi của anh ta, vậy mà lại để người khác chịu tội thay.
+9125|在这次诈骗中，有很多老人受害。|Trong vụ lừa đảo này có rất nhiều người già bị hại.|吸烟不仅自己受害，还会影响家人。|Hút thuốc không chỉ bản thân bị hại mà còn ảnh hưởng đến người nhà.
+9126|=|Cảnh sát đã xác nhận danh tính nạn nhân.|法院判决他赔偿受害人的损失。|Tòa án tuyên anh ta phải bồi thường thiệt hại cho nạn nhân.
+9127|那名官员因受贿被判刑。|Viên quan chức đó bị kết án vì nhận hối lộ.|=|Anh ta bị điều tra vì nhận hối lộ.
+9128|=|Đứa bé bị hoảng sợ, cứ khóc mãi.|马受惊了，突然跑了起来。|Con ngựa bị giật mình, đột nhiên chạy lồng lên.
+9129|父母不想让孩子受苦。|Cha mẹ không muốn con cái phải chịu khổ.|看到小动物受苦，她很难过。|Thấy những con vật nhỏ chịu khổ, cô ấy rất buồn.
+9130|这类案件由当地法院受理。|Những vụ án loại này do tòa án địa phương thụ lý.|=|Chúng tôi chỉ tiếp nhận hồ sơ trực tuyến.
+9131|很多老人在电话诈骗中受骗。|Nhiều người già bị lừa trong các vụ lừa đảo qua điện thoại.|=|Anh ấy bị lừa khi mua hàng trên mạng.
+9132|读了这本书，我受益匪浅。|Đọc cuốn sách này, tôi thu được rất nhiều lợi ích.|=|Người thông minh sẽ học được điều bổ ích từ sai lầm của chính mình.
+9133|=|Giá bán của mẫu điện thoại này là ba nghìn chín trăm chín mươi chín tệ.|草莓冬天的售价比较高。|Giá bán dâu tây vào mùa đông khá cao.
+9134|很多人在售票处排队。|Rất nhiều người xếp hàng ở quầy bán vé.|=|Họ bắt đầu bán vé lúc tám giờ.
+9135|=|Công ty ủy quyền cho anh ấy quản lý dự án này.|没有授权，任何人不得使用这些照片。|Không có sự cho phép, không ai được sử dụng những bức ảnh này.
+9136|他被授予“优秀教师”称号。|Ông ấy được trao tặng danh hiệu “Giáo viên xuất sắc”.|大学授予他名誉博士学位。|Trường đại học trao tặng ông ấy học vị tiến sĩ danh dự.
+9137|=|Trong tủ sách bày đầy sách.|他家客厅里有一个很大的书橱。|Phòng khách nhà anh ấy có một tủ sách rất lớn.
+9138|图书馆里有各种各样的书籍。|Thư viện có đủ loại sách.|读一些好的书籍对孩子很有帮助。|Đọc những cuốn sách hay rất có ích cho trẻ.
+9139|新上任的书记很关心老百姓的生活。|Vị bí thư mới nhậm chức rất quan tâm đến đời sống người dân.|=|Bí thư thôn đến nhà thăm hỏi người già.
+9140|请用书面形式提交申请。|Vui lòng nộp đơn bằng văn bản.|这个词多用于书面语。|Từ này chủ yếu dùng trong văn viết.
+9141|请用黑色的笔书写。|Vui lòng viết bằng bút màu đen.|他书写工整，老师很满意。|Cậu ấy viết chữ ngay ngắn, thầy giáo rất hài lòng.
+9142|=|Bài hát này rất trữ tình, khiến người nghe rất xúc động.|我喜欢读抒情诗。|Tôi thích đọc thơ trữ tình.
+9143|=|Thượng Hải là đầu mối giao thông quan trọng.|这座城市是南北交通的枢纽。|Thành phố này là đầu mối giao thông Nam Bắc.
+9144|出门前，把头发梳一梳。|Trước khi ra ngoài, chải tóc một chút.|妈妈每天早上给女儿梳辫子。|Sáng nào mẹ cũng tết tóc cho con gái.
+9145|=|Chúng ta sắp xếp lại các nhiệm vụ hôm nay trước đã.|写文章前要先梳理一下思路。|Trước khi viết bài phải sắp xếp lại mạch suy nghĩ.
+9146|你看见我的梳子了吗？|Bạn có thấy cái lược của tôi không?|=|Tôi dùng lược chải đầu.
+9147|=|Cảnh sát giao thông đang phân luồng xe cộ.|老师耐心地疏导学生的情绪。|Thầy giáo kiên nhẫn khai thông cảm xúc cho học sinh.
+9148|这次是我的疏忽，对不起。|Lần này là do tôi sơ suất, xin lỗi.|=|Do sơ suất của tôi mà tai nạn đã xảy ra.
+9149|警察正在疏散围观的人群。|Cảnh sát đang giải tán đám đông hiếu kỳ.|消防人员很快疏散了大楼里的人。|Lính cứu hỏa nhanh chóng sơ tán người trong tòa nhà.
+9150|=|Chúng tôi thuê người đến thông cống.|工人们正在疏通河道。|Công nhân đang nạo vét lòng sông.
+9151|=|Hôm nay trời đẹp, tâm trạng tôi rất thoải mái.|散步以后，他觉得心情舒畅多了。|Đi dạo xong, anh ấy thấy tâm trạng thư thái hơn nhiều.
+9152|=|Bên thua trong trận đấu này là đội chúng tôi.|吵架没有赢家，双方都是输家。|Cãi nhau không có người thắng, cả hai bên đều thua.
+H9152|người thua cuộc; bên thua
+9153|=|Nhà máy mỗi ngày vận chuyển hàng hóa đi các nơi.|这条管道把天然气输送到城市。|Đường ống này dẫn khí đốt thiên nhiên đến thành phố.
+9154|=|Bác sĩ nói anh ấy cần truyền máu.|病人失血过多，需要马上输血。|Bệnh nhân mất quá nhiều máu, cần truyền máu ngay.
+9155|他发高烧，医生让他输液。|Anh ấy sốt cao, bác sĩ cho anh ấy truyền dịch.|护士正在给病人输液。|Y tá đang truyền dịch cho bệnh nhân.
+9156|=|Anh ấy dùng tiền chuộc lại chiếc đồng hồ.|他想做些好事来赎自己的过错。|Anh ấy muốn làm vài việc tốt để chuộc lại lỗi lầm của mình.
+9157|每种材料都有自己的属性。|Mỗi loại vật liệu đều có thuộc tính riêng.|这个文件的属性显示它是昨天创建的。|Thuộc tính của tệp này cho thấy nó được tạo hôm qua.
+9158|我申请了一份暑期实习。|Tôi đã xin một suất thực tập hè.|=|Kỳ nghỉ hè chúng tôi đi du lịch Bắc Kinh.
+9159|=|Sáng sớm, nơi chân trời xuất hiện ánh bình minh.|经过多年的研究，治疗这种病终于看到了曙光。|Sau nhiều năm nghiên cứu, việc chữa trị căn bệnh này cuối cùng đã thấy tia hy vọng.
+9160|=|Những quy định này trói buộc sự tự do của học sinh.|不要被传统观念束缚。|Đừng để quan niệm truyền thống trói buộc.
+9161|父母应该给孩子树立好的榜样。|Cha mẹ nên làm tấm gương tốt cho con cái.|我们要树立正确的人生观。|Chúng ta phải xây dựng nhân sinh quan đúng đắn.
+9162|山上的树木越来越多了。|Cây cối trên núi ngày càng nhiều.|树木能吸收二氧化碳，释放氧气。|Cây cối có thể hấp thụ khí CO2 và thải ra oxy.
+9163|=|Chú chim nhỏ đậu trên ngọn cây.|月亮慢慢升上了树梢。|Mặt trăng từ từ lên cao ngang ngọn cây.
+9164|=|Trưa nay nắng như thiêu đốt, chúng tôi trú dưới bóng cây.|夏天，老人们喜欢在树荫下下棋。|Mùa hè, các cụ già thích chơi cờ dưới bóng cây.
+9165|风把树枝吹断了。|Gió làm gãy cành cây.|小鸟在树枝上唱歌。|Chim nhỏ hót trên cành cây.
+9166|他竖起大拇指说：“真棒！”|Anh ấy giơ ngón cái lên nói: “Tuyệt quá!”|门口竖着一块牌子。|Trước cửa dựng một tấm biển.
+9167|这笔钱的数额不大。|Số tiền này không lớn.|他们借款的数额超过了一百万元。|Số tiền họ vay đã vượt quá một triệu tệ.
+9168|公司的客户信息都保存在数据库里。|Thông tin khách hàng của công ty đều được lưu trong cơ sở dữ liệu.|这个数据库里有十万多条记录。|Cơ sở dữ liệu này có hơn một trăm nghìn bản ghi.
+9169|=|Anh ấy đã phá kỷ lục thế giới chạy cự ly một trăm mét.|页面没有反应，你刷新一下试试。|Trang không phản hồi, bạn thử làm mới xem.
+9170|别耍小聪明了，好好学习吧。|Đừng giở trò khôn vặt nữa, chăm chỉ học đi.|你是不是在耍我？|Có phải bạn đang trêu tôi không?
+9171|=|Anh ta lúc nào cũng chây ì, không chịu nhận lỗi.|输了就是输了，不许耍赖！|Thua là thua, không được ăn vạ!
+9172|离得越远，信号衰减得越厉害。|Càng ở xa, tín hiệu suy giảm càng mạnh.|随着年龄增长，人的听力会逐渐衰减。|Tuổi càng cao, thính lực của con người sẽ dần suy giảm.
+9173|=|Ông ấy nhập viện vì suy tim.|长期过度劳累可能导致身体机能衰竭。|Làm việc quá sức trong thời gian dài có thể dẫn đến suy kiệt chức năng cơ thể.
+9174|=|Cha mẹ dần già đi, chúng ta phải dành nhiều thời gian bên họ.|=|Không ai có thể thoát khỏi tuổi già.
+9175|生病以后，他的身体很衰弱。|Sau khi ốm, cơ thể anh ấy rất suy nhược.|长期失眠让他神经衰弱。|Mất ngủ kéo dài khiến anh ấy bị suy nhược thần kinh.
+9176|经济衰退导致很多人失业。|Suy thoái kinh tế khiến nhiều người mất việc.|年纪大了，记忆力会慢慢衰退。|Tuổi cao, trí nhớ sẽ dần suy giảm.
+9177|=|Anh ấy không cẩn thận bị vấp ngã trên đường.|他从小练摔跤，力气很大。|Anh ấy tập đấu vật từ nhỏ, sức rất khỏe.
+9178|他甩了甩手上的水。|Anh ấy vẩy vẩy nước trên tay.|她把书包往床上一甩，就出去玩了。|Cô bé quăng cặp sách lên giường rồi chạy đi chơi.
+9179|=|Anh ấy dùng dây buộc con chó ở trước cửa.|他把小船拴在岸边的树上。|Anh ấy buộc chiếc thuyền nhỏ vào cái cây bên bờ.
+9180|=|Tối mùa đông, cả nhà quây quần nhúng lẩu, vừa ấm áp vừa náo nhiệt.|把杯子涮一涮再用。|Tráng cốc qua một chút rồi hãy dùng.
+9181|这对双胞胎长得一模一样。|Cặp sinh đôi này giống nhau như đúc.|你能分出这对双胞胎谁是谁吗？|Bạn có phân biệt được ai là ai trong cặp sinh đôi này không?
+9182|=|Lãnh đạo hai nước đã tiến hành hội đàm song phương.|两国的双边贸易不断增长。|Thương mại song phương giữa hai nước không ngừng tăng trưởng.
+9183|这条路是双向车道。|Con đường này là đường hai chiều.|=|Chúng ta cần giao tiếp hai chiều, như vậy vấn đề dễ giải quyết hơn.
+9184|=|Lần hợp tác này đã đạt được kết quả đôi bên cùng có lợi.|我们希望找到一个双赢的办法。|Chúng tôi hy vọng tìm ra một cách đôi bên cùng có lợi.
+9185|=|Chúng ta phải kiểm tra hai lần để tránh sai sót.|=|Từ này có hai nghĩa.
+9186|深秋的早晨，地上结了一层霜。|Buổi sáng cuối thu, mặt đất phủ một lớp sương giá.|=|Sáng nay trên bãi cỏ có sương giá.
+9187|他爽快地答应了我的请求。|Anh ấy vui vẻ nhận lời đề nghị của tôi ngay.|=|Anh ấy nói chuyện rất thẳng thắn và trực tiếp.
+9188|我以为今天会是晴天，谁知道下起了大雨。|Tôi tưởng hôm nay trời nắng, ai ngờ lại đổ mưa to.|谁知道他明天会不会来呢？|Ai mà biết ngày mai anh ấy có đến hay không?
+9189|吃完饭，他把碗放进了水槽。|Ăn xong, anh ấy để bát vào bồn rửa.|水槽堵住了，水流不下去。|Bồn rửa bị tắc, nước không chảy xuống được.
+9190|=|Người ta trồng lúa ở những vùng mưa nhiều.|水稻生长需要大量的水。|Cây lúa sinh trưởng cần rất nhiều nước.
+9191|冬天太冷，水管冻裂了。|Mùa đông lạnh quá, ống nước bị đóng băng nứt vỡ.|=|Ống nước ở nhà bị rò rỉ, cần sửa.
+9192|我出门总带着一个水壶。|Tôi ra ngoài lúc nào cũng mang theo một bình nước.|=|Tôi dùng ấm để đun nước.
+9193|=|Tôi mua điện thoại hàng xách tay, rẻ nhưng không được bảo hành.|这家店卖的化妆品都是水货。|Mỹ phẩm cửa hàng này bán toàn là hàng xách tay không chính ngạch.
+9194|=|Cô ấy tặng tôi một sợi dây chuyền pha lê.|这个水晶杯非常漂亮。|Chiếc cốc pha lê này rất đẹp.
+9195|=|Chính phủ rất coi trọng công tác thủy lợi.|这座水利工程解决了农田灌溉问题。|Công trình thủy lợi này đã giải quyết vấn đề tưới tiêu cho đồng ruộng.
+9196|=|Những chùm nho này tươi mọng, đặc biệt ngọt.|小女孩有一双水灵灵的大眼睛。|Cô bé có đôi mắt to long lanh.
+H9196|tươi mọng, mơn mởn; (mắt) long lanh
+9197|洗完手请关好水龙头。|Rửa tay xong vui lòng khóa vòi nước.|这个水龙头坏了，一直在滴水。|Vòi nước này hỏng rồi, cứ nhỏ giọt mãi.
+9198|=|Nhân viên công ty tìm cách che giấu, nhưng chẳng bao lâu sự thật đã sáng tỏ.|=|Sau khi điều tra, sự việc sẽ sớm sáng tỏ.
+9199|几片树叶漂在水面上。|Mấy chiếc lá trôi trên mặt nước.|湖水很清，水面上倒映着蓝天白云。|Nước hồ rất trong, trên mặt nước in bóng trời xanh mây trắng.
+9200|=|Anh trai tôi là thủy thủ trên tàu.|水手们在甲板上忙着工作。|Các thủy thủ đang bận rộn làm việc trên boong tàu.

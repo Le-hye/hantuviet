@@ -1,0 +1,237 @@
+6601|=|Xác suất hôm nay trời mưa rất cao.|=|Xác suất xảy ra chuyện này rất nhỏ.
+6602|=|Học kỳ này tôi học môn "Tâm lý học đại cương".|这本《语言学概论》很适合初学者。|Cuốn "Ngôn ngữ học đại cương" này rất hợp với người mới học.
+H6602|khái luận; đại cương; nhập môn
+6603|我不甘心就这样输了。|Tôi không cam lòng thua như thế này.|他甘心为家人付出一切。|Anh ấy cam lòng hy sinh tất cả vì gia đình.
+H6603|cam lòng; bằng lòng; chấp nhận
+6604|=|Uống rượu lâu dài sẽ làm tổn hại gan.|肝脏是人体重要的器官。|Gan là cơ quan quan trọng của cơ thể người.
+6605|我叫错了他的名字，场面很尴尬。|Tôi gọi nhầm tên anh ấy, tình huống rất ngượng ngùng.|孩子在公共场合大哭，她觉得很尴尬。|Đứa trẻ khóc to ở nơi công cộng, cô ấy thấy rất lúng túng.
+6606|=|Cảnh sát lập tức tới ngay hiện trường.|他明天要赶赴上海参加比赛。|Ngày mai anh ấy phải vội đến Thượng Hải dự thi.
+6607|为了不错过火车，他匆匆赶往车站。|Để không lỡ tàu, anh ấy vội vàng chạy đến nhà ga.|=|Nhiều quan binh suốt đêm vội tới vùng thiên tai.
+6608|=|Hóa ra bạn đã biết chuyện này từ lâu.|=|Hóa ra tối qua tuyết rơi à?
+6609|他对这件事深感遗憾。|Anh ấy vô cùng lấy làm tiếc về việc này.|他是个很有责任感的人。|Anh ấy là người rất có tinh thần trách nhiệm.
+H6609|cảm thấy; cảm động; cảm giác, ý thức (hậu tố)
+6610|=|Đọc xong cuốn sách này, tôi có rất nhiều cảm xúc.|回到故乡，他感触很深。|Trở về quê hương, anh ấy xúc động sâu sắc.
+6611|我们要对父母心怀感恩。|Chúng ta phải luôn biết ơn cha mẹ.|学会感恩，生活会更快乐。|Học cách biết ơn, cuộc sống sẽ vui hơn.
+6612|我非常感激您的帮助。|Tôi vô cùng biết ơn sự giúp đỡ của ngài.|他感激地看了我一眼。|Anh ấy nhìn tôi đầy biết ơn.
+6613|=|Anh ấy nhìn những tấm ảnh cũ, không khỏi bồi hồi.|说起过去的事，老人感慨万千。|Nói đến chuyện ngày xưa, ông cụ bồi hồi cảm khái.
+H6613|cảm khái; bồi hồi xúc động; than thở
+6614|伤口感染了，要去医院看看。|Vết thương bị nhiễm trùng, phải đến bệnh viện khám.|=|Đợt cúm lần này đã lây nhiễm cho rất nhiều người.
+6615|她的笑容很有感染力。|Nụ cười của cô ấy rất có sức lan tỏa.|=|Bài diễn thuyết của anh ấy rất có sức truyền cảm.
+H6615|sức truyền cảm; sức lan tỏa
+6616|看到这么美的风景，她忍不住感叹起来。|Thấy phong cảnh đẹp như vậy, cô ấy không kìm được mà trầm trồ.|老人感叹时间过得太快。|Ông cụ than thở thời gian trôi quá nhanh.
+6617|=|Anh ấy là người rất cảm tính.|这个问题我们不能只靠感性认识。|Vấn đề này chúng ta không thể chỉ dựa vào nhận thức cảm tính.
+H6617|cảm tính; nhạy cảm, giàu cảm xúc
+6618|=|Cô ấy là một cán bộ khu phố, phụ trách phục vụ cư dân.|他是班里的学生干部。|Cậu ấy là cán bộ lớp.
+6619|两国最终化干戈为玉帛。|Hai nước cuối cùng đã biến chiến tranh thành hòa bình.|=|Chúng tôi mong tránh xa chiến tranh, sống cuộc sống hòa bình.
+6620|长期干旱让河水变少了。|Hạn hán kéo dài khiến nước sông ít đi.|=|Vùng này rất khô hạn, nước rất ít.
+6621|=|Anh ấy làm cán sự ở hội sinh viên.|她是工会的宣传干事。|Cô ấy là cán sự tuyên truyền của công đoàn.
+H6621|cán sự; người phụ trách công việc cụ thể
+6622|北方冬天空气很干燥。|Mùa đông ở miền Bắc không khí rất khô.|我的皮肤很干燥，要擦点面霜。|Da tôi rất khô, cần thoa chút kem dưỡng.
+6623|=|Anh ấy rất cương nghị, gặp khó khăn cũng không lùi bước.|他的脸上露出刚毅的神情。|Trên mặt anh ấy lộ vẻ cương nghị.
+6624|=|Ngày nào anh ấy cũng tập với tạ đòn.|他能举起一百公斤的杠铃。|Anh ấy có thể nâng tạ đòn một trăm cân.
+6625|=|Chính phủ mới công bố cương lĩnh cải cách.|这份文件是我们工作的纲领。|Văn kiện này là cương lĩnh cho công việc của chúng tôi.
+6626|=|Vui lòng xem qua đề cương của báo cáo trước.|老师给我们发了课程纲要。|Thầy phát cho chúng tôi đề cương môn học.
+6627|我们家的鱼缸里养着十几条金鱼。|Bể cá nhà tôi nuôi hơn chục con cá vàng.|院子里有一口大水缸。|Trong sân có một cái chum nước lớn.
+6628|这座桥是用钢建成的。|Cây cầu này được xây bằng thép.|=|Cái giá này bằng thép, rất chắc chắn.
+6629|这艘货船明天早上离港。|Con tàu hàng này sáng mai rời cảng.|上海港是世界上最大的港口之一。|Cảng Thượng Hải là một trong những cảng lớn nhất thế giới.
+6630|队员们士气高昂。|Tinh thần các đội viên rất hăng hái.|这种药的价格十分高昂。|Giá loại thuốc này vô cùng đắt đỏ.
+6631|=|Anh ta rất kiêu ngạo, không muốn nghe ý kiến người khác.|她高傲地抬起了头。|Cô ấy kiêu hãnh ngẩng đầu lên.
+6632|这位医生医术高超。|Vị bác sĩ này y thuật cao siêu.|=|Tay nghề nấu ăn của cô ấy rất giỏi.
+6633|地面高低不平，走路要小心。|Mặt đất lồi lõm, đi đường phải cẩn thận.|=|Độ cao của chiếc bàn này có điều chỉnh được không?
+6634|=|Công ty rầm rộ công bố sản phẩm mới ra mắt.|他做人很低调，从不高调炫耀。|Anh ấy sống rất khiêm tốn, chưa bao giờ phô trương khoe khoang.
+H6634|phô trương, rầm rộ; lời lẽ cao siêu, khoa trương
+6635|=|Chúng tôi phải đóng học phí cao.|他因为违规被处以高额罚款。|Anh ấy bị phạt một khoản tiền lớn vì vi phạm quy định.
+H6635|số tiền lớn; mức cao
+6636|爸爸周末喜欢打高尔夫球。|Cuối tuần bố thích chơi gôn.|他是一名职业高尔夫球手。|Anh ấy là một tay gôn chuyên nghiệp.
+6637|交通高峰期应该增加公交车。|Giờ cao điểm giao thông nên tăng thêm xe buýt.|=|Kỳ nghỉ hè là thời kỳ cao điểm du lịch.
+6638|他有一颗高贵的心。|Anh ấy có một tâm hồn cao quý.|=|Cô ấy ăn mặc giản dị nhưng trông rất cao quý.
+6639|=|Máy bay bay ở độ cao ba nghìn mét.|在高空作业一定要系安全带。|Làm việc trên cao nhất định phải thắt dây an toàn.
+6640|奶奶已是九十岁高龄，身体还很好。|Bà nội đã chín mươi tuổi, sức khỏe vẫn rất tốt.|高龄老人出行需要有人陪同。|Người cao tuổi đi lại cần có người đi cùng.
+6641|=|Cách này rất cao minh.|你还是另请高明吧。|Bạn hãy mời người giỏi hơn đi.
+6642|高山上的空气很新鲜。|Không khí trên núi cao rất trong lành.|=|Chúng tôi định cuối tuần đi leo ngọn núi cao đó.
+6643|我们需要一种更高效的工作方法。|Chúng ta cần một phương pháp làm việc hiệu quả hơn.|=|Cách này rất hiệu quả, chúng tôi một ngày đã hoàn thành công việc.
+6644|=|Khu này có nhiều công ty công nghệ cao.|=|Công ty được công nhận là doanh nghiệp công nghệ cao.
+6645|=|Anh ấy bị cao huyết áp, ngày nào cũng phải uống thuốc.|=|Bác sĩ nói tôi bị cao huyết áp, phải ăn ít muối.
+6646|这里有高压电，请勿靠近。|Ở đây có điện cao thế, vui lòng không lại gần.|用高压锅煮饭比较快。|Nấu cơm bằng nồi áp suất khá nhanh.
+H6646|áp suất cao; điện cao thế; hà khắc
+6647|她穿着一件高雅的长裙。|Cô ấy mặc một chiếc váy dài thanh lịch.|听音乐会是一种高雅的爱好。|Nghe hòa nhạc là một thú vui tao nhã.
+6648|=|Gần đây giá cả tăng vọt, nhiều người giảm chi tiêu.|大家的热情十分高涨。|Nhiệt tình của mọi người vô cùng dâng cao.
+6649|=|Chắc chắn hắn giở trò sau lưng, chúng ta phải cẩn thận.|电脑又出问题了，不知道哪里在搞鬼。|Máy tính lại trục trặc, không biết chỗ nào đang giở chứng.
+6650|他说话很搞笑，大家都喜欢他。|Anh ấy nói chuyện rất hài hước, mọi người đều thích anh ấy.|=|Video này buồn cười quá, tôi xem ba lần rồi.
+6651|邻居太吵，他去物业告了一状。|Hàng xóm ồn quá, anh ấy đến ban quản lý tòa nhà khiếu nại.|他把公司告上了法庭。|Anh ấy kiện công ty ra tòa.
+H6651|báo, nói; tố cáo; kiện
+6652|=|Tôi xin phép về trước, hôm khác nói chuyện tiếp.|时间不早了，我们该告辞了。|Không còn sớm nữa, chúng tôi nên cáo từ rồi.
+6653|=|Thầy nghiêm khắc răn chúng tôi không được đến muộn.|父亲常常告诫我做人要诚实。|Bố thường răn dạy tôi làm người phải trung thực.
+6654|=|Trước cửa hàng có dán thông báo, hôm nay tạm ngừng kinh doanh.|把告示贴在布告板上。|Dán thông báo lên bảng tin.
+6655|有任何变化，请及时告知。|Có bất kỳ thay đổi nào, vui lòng kịp thời thông báo.|=|Chúng ta nên báo chuyện đó cho họ biết.
+6656|=|Cậu ấy lại mách thầy giáo rồi.|妹妹跑去向妈妈告状。|Em gái chạy đi mách mẹ.
+6657|=|Con đường này băng qua một vùng sa mạc Gobi.|戈壁上几乎看不到树。|Trên sa mạc Gobi hầu như không thấy cây.
+H6657|sa mạc Gobi; vùng hoang mạc sỏi đá
+6658|我的胳膊有点疼。|Cánh tay tôi hơi đau.|他们胳膊挽着胳膊走在路上。|Họ khoác tay nhau đi trên đường.
+6659|公园里有很多鸽子。|Trong công viên có rất nhiều chim bồ câu.|孩子们在广场上喂鸽子。|Bọn trẻ cho bồ câu ăn ở quảng trường.
+6660|爸爸在院子里割草。|Bố đang cắt cỏ trong sân.|小心别让刀割到手。|Cẩn thận đừng để dao cứa vào tay.
+6661|这件事先搁一搁，以后再说。|Việc này tạm gác lại, sau hẵng nói.|=|Đặt sách lên bàn là được rồi.
+6662|=|Một con cá voi bị thương mắc cạn ở bãi biển.|因为资金不足，这个计划搁浅了。|Vì thiếu vốn, kế hoạch này bị đình trệ.
+6663|=|Do vấn đề tài chính, dự án này bị gác lại.|这个问题先搁置一下，明天再讨论。|Vấn đề này tạm gác lại, mai hãy thảo luận.
+6664|我第一次去剧院看歌剧。|Lần đầu tiên tôi đến nhà hát xem opera.|她从小就喜欢唱歌剧。|Cô ấy từ nhỏ đã thích hát opera.
+6665|=|Chúng tôi ca ngợi những người âm thầm cống hiến cho cộng đồng.|这首歌歌颂了伟大的母爱。|Bài hát này ca ngợi tình mẹ vĩ đại.
+6666|晚会上有很多精彩的歌舞表演。|Trong buổi dạ hội có nhiều tiết mục ca múa đặc sắc.|=|Họ biểu diễn ca múa trên sân khấu.
+6667|学校下个月举行歌咏比赛。|Tháng sau trường tổ chức cuộc thi hát.|她参加了学校的歌咏队。|Cô ấy tham gia đội hát của trường.
+H6667|ca hát; ngâm vịnh
+6668|工业革命改变了世界。|Cách mạng công nghiệp đã thay đổi thế giới.|智能手机给生活带来了一场革命。|Điện thoại thông minh đã mang lại một cuộc cách mạng cho cuộc sống.
+H6668|cách mạng; mang tính cách mạng
+6669|这件衬衫是格子的。|Chiếc áo sơ mi này là kẻ ô.|请在每个格里写一个字。|Hãy viết mỗi ô một chữ.
+H6669|ô vuông, ô kẻ; cách thức; quy cách
+6670|=|Suy nghĩ của anh ấy không hợp với văn hóa công ty.|他和周围的人显得格格不入。|Anh ấy tỏ ra lạc lõng với những người xung quanh.
+6671|=|Bố cục căn nhà này rất hợp lý, ở rất thoải mái.|世界经济格局正在发生变化。|Cục diện kinh tế thế giới đang thay đổi.
+6672|这份文件的格式不对。|Định dạng của tài liệu này không đúng.|=|Vui lòng điền bảng theo đúng định dạng yêu cầu.
+6673|=|Giữa chúng tôi đã có khoảng cách, cần trao đổi nhiều hơn.|语言不通造成了很多隔阂。|Bất đồng ngôn ngữ gây ra nhiều ngăn cách.
+6674|化学品要和食物隔离存放。|Hóa chất phải để cách ly với thực phẩm.|病人被隔离治疗了。|Người bệnh được cách ly điều trị.
+6675|这只是个案，不代表所有人。|Đây chỉ là trường hợp cá biệt, không đại diện cho tất cả mọi người.|研究人员分析了几个典型个案。|Các nhà nghiên cứu đã phân tích vài trường hợp điển hình.
+6676|=|Cậu ấy dáng người không cao nhưng rất rắn chắc.|这些苹果个头儿很大。|Những quả táo này rất to.
+6677|=|Sau khi tốt nghiệp, chúng tôi mỗi người một ngả.|老同学们各奔前程，很少见面了。|Bạn học cũ mỗi người một con đường, ít khi gặp nhau.
+6678|=|Trong cửa hàng có đủ loại quần áo.|公园里开着各式各样的花。|Trong công viên nở đủ loại hoa.
+6679|=|Học tốt tiếng Trung cần xây nền tảng vững chắc.|这座房子的根基很牢固。|Nền móng của ngôi nhà này rất vững chắc.
+6680|=|Quan niệm này ăn sâu bám rễ trong lòng một số người, rất khó thay đổi.|这种坏习惯已经根深蒂固了。|Thói quen xấu này đã ăn sâu bám rễ rồi.
+6681|我们要找到问题的根源。|Chúng ta phải tìm ra căn nguyên của vấn đề.|贫穷是很多社会问题的根源。|Nghèo đói là gốc rễ của nhiều vấn đề xã hội.
+6682|=|Bệnh này rất khó chữa dứt điểm.|政府决心根治河水污染。|Chính phủ quyết tâm xử lý triệt để ô nhiễm sông.
+6683|别走那么快！我跟不上了。|Đừng đi nhanh thế! Tôi không theo kịp nữa.|老师讲得太快，我有点跟不上。|Thầy giảng nhanh quá, tôi hơi theo không kịp.
+6684|请大家跟上，不要掉队。|Mọi người theo kịp nhé, đừng tụt lại.|老人很难跟上新技术的发展。|Người già rất khó theo kịp sự phát triển của công nghệ mới.
+6685|警察一直在跟踪这个嫌疑人。|Cảnh sát luôn bám theo nghi phạm này.|=|Anh ấy cảm thấy có người đang theo dõi mình.
+6686|=|Đất canh tác của làng này ngày càng ít.|农民正在田里耕地。|Nông dân đang cày ruộng ngoài đồng.
+6687|=|Anh ấy sống rất ngay thẳng, bạn bè đều tin anh ấy.|她性格耿直，有什么说什么。|Cô ấy tính cách thẳng thắn, có gì nói nấy.
+6688|会议时间有所更改，请注意。|Thời gian họp có thay đổi, xin lưu ý.|密码要定期更改。|Mật khẩu cần được thay đổi định kỳ.
+6689|更衣室在游泳池的左边。|Phòng thay đồ ở bên trái bể bơi.|=|Các cầu thủ ngồi trong phòng thay đồ nghe huấn luyện viên nói.
+6690|工地上很危险，一定要戴安全帽。|Công trường rất nguy hiểm, nhất định phải đội mũ bảo hộ.|=|Nhiều lao động nông thôn làm việc ở các công trường thành phố.
+6691|=|Công đoàn và doanh nghiệp nhất trí thông qua một hợp đồng mới.|他是公司工会的主席。|Anh ấy là chủ tịch công đoàn công ty.
+6692|=|Tôi học ngành kỹ thuật ở đại học.|学工科要学很多数学。|Học ngành kỹ thuật phải học nhiều toán.
+6693|=|Giới công thương ủng hộ kế hoạch này.|=|Ông ấy rất nổi tiếng trong giới công thương.
+6694|=|Mỗi công đoạn đều phải kiểm tra nghiêm ngặt.|做这道菜的工序很复杂。|Quy trình làm món này rất phức tạp.
+6695|=|Chữ anh ấy viết rất ngay ngắn.|请把答案写得工整一些。|Hãy viết đáp án ngay ngắn một chút.
+H6695|ngay ngắn; chỉnh tề; cẩn thận
+6696|最近工作量很大，大家都在加班。|Gần đây khối lượng công việc rất lớn, mọi người đều tăng ca.|我们会按照工作量付给你报酬。|Chúng tôi sẽ trả thù lao cho bạn theo khối lượng công việc.
+6697|他拉开弓，射出了一支箭。|Anh ấy giương cung, bắn ra một mũi tên.|猫弓着背，很生气的样子。|Con mèo cong lưng, trông rất tức giận.
+6698|他到公安局报了案。|Anh ấy đến cục công an trình báo.|=|Anh ấy đến cục công an làm chứng minh thư.
+6699|坐公车到机场只要十五分钟。|Đi xe buýt đến sân bay chỉ mất mười lăm phút.|公车不能私用。|Xe công không được dùng vào việc riêng.
+6700|他办事很公道，大家都尊敬他。|Ông ấy làm việc rất công bằng, mọi người đều kính trọng.|=|Giá cả của cửa hàng này rất phải chăng.
+H6700|công lý, lẽ phải (gōngdào); công bằng, phải chăng (gōngdao)
+6701|=|Lần khám sức khỏe này dùng kinh phí nhà nước, bạn không cần tự trả.|他公费出国留学了。|Anh ấy được đi du học nước ngoài bằng kinh phí nhà nước.
+H6701|kinh phí nhà nước; công quỹ
+6702|=|Đây là nơi công cộng, xin đừng nói to.|在公共场所请不要吸烟。|Ở nơi công cộng vui lòng không hút thuốc.
+6703|他们公司的公关团队很专业。|Đội quan hệ công chúng của công ty họ rất chuyên nghiệp.|=|Anh ấy làm việc ở phòng quan hệ công chúng.
+6704|=|Chúng tôi đã gửi công văn cho phía bên kia để hỏi tình hình.|这份公函需要领导签字。|Công văn này cần lãnh đạo ký.
+6705|=|Tôi dùng quỹ tích lũy nhà ở để vay mua nhà.|公司每月为员工缴纳公积金。|Công ty hằng tháng đóng quỹ tích lũy cho nhân viên.
+H6705|quỹ tích lũy (nhà ở); quỹ dự trữ
+6706|=|Bức thư ngỏ này đã gây ra nhiều thảo luận trên mạng.|他给市长写了一封公开信。|Anh ấy viết một bức thư ngỏ gửi thị trưởng.
+6707|=|Số tiền này là công quỹ, không được tùy tiện sử dụng.|=|Hắn đã tham ô công quỹ.
+6708|他在一所公立学校教书。|Anh ấy dạy học ở một trường công lập.|公立医院的收费比较便宜。|Bệnh viện công thu phí khá rẻ.
+6709|清明节，很多人去公墓扫墓。|Tết Thanh minh, nhiều người đến nghĩa trang tảo mộ.|=|Họ an táng ông nội trong nghĩa trang công cộng.
+6710|政府官员应该是人民的公仆。|Quan chức chính phủ nên là công bộc của nhân dân.|=|Ông ấy là một công bộc thực sự.
+H6710|công bộc; người phục vụ nhân dân
+6711|=|Diện tích công viên này là một trăm hecta.|这个农场有五百公顷土地。|Nông trại này có năm trăm hecta đất.
+6712|他公然违反学校的规定。|Hắn công khai vi phạm quy định của trường.|=|Cậu ta công nhiên chơi điện thoại trong lớp.
+6713|=|Trường sẽ niêm yết công khai danh sách trúng tuyển trong một tuần.|评选结果将在网上公示。|Kết quả bình chọn sẽ được công bố trên mạng.
+6714|他这次出差是为了公事。|Chuyến công tác lần này của anh ấy là vì việc công.|公事公办，不能讲人情。|Việc công làm theo phép công, không thể nể nang tình cảm.
+6715|他这次去北京是执行公务。|Lần này anh ấy đi Bắc Kinh là để thi hành công vụ.|他每天公务繁忙。|Mỗi ngày ông ấy bận rộn công vụ.
+6716|他经常参加公益活动。|Anh ấy thường xuyên tham gia hoạt động công ích.|这是一则公益广告。|Đây là một quảng cáo công ích.
+6717|=|Dự án này mang tính công ích, chủ yếu phục vụ mọi người.|图书馆是公益性的机构。|Thư viện là cơ quan mang tính công ích.
+H6717|tính công ích; mang tính phúc lợi công cộng
+6718|=|Cái sạc này dùng chung, mọi người thay phiên dùng.|宿舍的厨房是公用的。|Bếp của ký túc xá là dùng chung.
+6719|我租了一套小公寓。|Tôi thuê một căn hộ nhỏ.|=|Căn hộ tôi ở cách nhà ga chưa đến năm phút đi bộ.
+H6719|căn hộ; chung cư
+6720|这项公约保护儿童的权利。|Công ước này bảo vệ quyền trẻ em.|=|Nhiều quốc gia đã ký công ước quốc tế này.
+6721|=|Hồ sơ du học phải đến phòng công chứng làm công chứng.|这份合同需要公证。|Hợp đồng này cần công chứng.
+6722|=|Anh ấy qua kỳ thi để vào làm việc nhà nước.|他辞去了公职，自己开公司。|Ông ấy từ bỏ chức vụ nhà nước, tự mở công ty.
+6723|他为公司立了大功。|Anh ấy lập công lớn cho công ty.|他每天早上都在公园练功。|Mỗi sáng ông ấy đều luyện công ở công viên.
+H6723|công, công lao; công sức; võ công
+6724|=|Trận này thắng được, thủ môn là người có công lớn nhất.|他是公司的大功臣。|Anh ấy là đại công thần của công ty.
+6725|=|Nền tảng tiếng Trung của anh ấy rất tốt.|她的绘画功底很扎实。|Nền tảng hội họa của cô ấy rất vững.
+6726|=|Dự án lần này thành công, Tiểu Vương có công lớn nhất.|这不是我一个人的功劳。|Đây không phải công lao của riêng mình tôi.
+6727|=|Bút lực viết văn của anh ấy rất mạnh.|这位老师傅的功力很深。|Công phu của bác thợ cả này rất thâm hậu.
+6728|这辆跑车的发动机功率很大。|Công suất động cơ của chiếc xe thể thao này rất lớn.|=|Bóng đèn công suất càng lớn thì càng tốn điện.
+H6728|công suất
+6729|=|Loại thuốc này rất hiệu quả với cảm cúm.|绿茶有提神的功效。|Trà xanh có công dụng làm tỉnh táo.
+6730|我们队的球员善攻不善守。|Cầu thủ đội ta giỏi tấn công mà không giỏi phòng thủ.|他大学时专攻计算机。|Hồi đại học anh ấy chuyên sâu về máy tính.
+H6730|tấn công; công kích; chuyên nghiên cứu
+6731|=|Cô ấy đang học thạc sĩ luật ở Đại học Bắc Kinh.|他去美国攻读博士学位。|Anh ấy sang Mỹ học tiến sĩ.
+6732|=|Vấn đề này rất khó, nhóm đang tăng ca để giải quyết.|科学家们正在联合攻关。|Các nhà khoa học đang hợp sức giải quyết vấn đề then chốt.
+6733|公园里有椅子供游人休息。|Trong công viên có ghế cho du khách nghỉ chân.|=|Những cuốn sách này là để học sinh đọc.
+6734|=|Mẫu điện thoại mới này rất được ưa chuộng, trên thị trường cung không đủ cầu.|节日期间，火车票供不应求。|Dịp lễ tết, vé tàu cung không đủ cầu.
+6735|=|Ngài có biết ngôi miếu này thờ vị thần nào không?|=|Trong nhà thờ cúng bài vị tổ tiên.
+6736|=|Khu chúng tôi bắt đầu có sưởi từ tháng mười một.|南方的房子一般没有供暖。|Nhà ở miền Nam thường không có sưởi.
+6737|=|Trong kinh tế thị trường, giá cả do cung cầu quyết định.|最近蔬菜供求平衡，价格稳定。|Gần đây cung cầu rau cân bằng, giá ổn định.
+6738|这座宫殿有六百多年的历史。|Cung điện này có hơn sáu trăm năm lịch sử.|皇帝以前住在这座宫殿里。|Ngày xưa hoàng đế sống trong cung điện này.
+6739|=|Hoàng đế xử lý chính sự trong cung đình.|这部电视剧讲的是宫廷故事。|Bộ phim truyền hình này kể chuyện cung đình.
+6740|=|Anh ta lúc nào cũng thích nịnh sếp.|你别恭维我了，我做得还不够好。|Bạn đừng tâng bốc tôi nữa, tôi làm vẫn chưa đủ tốt.
+H6740|nịnh, tâng bốc; khen
+6741|听说你考上大学了，恭喜你！|Nghe nói bạn đỗ đại học rồi, chúc mừng bạn!|恭喜发财！|Chúc phát tài!
+6742|猫把背拱了起来。|Con mèo cong lưng lên.|小猪用鼻子拱土。|Chú lợn con dùng mũi ủi đất.
+H6742|cong lên, khom; ủi, dũi (bằng mõm); vòm
+6743|=|Câu chuyện của anh ấy khiến mọi người đồng cảm.|这首歌唱出了年轻人的心声，引起了强烈共鸣。|Bài hát này nói lên tiếng lòng người trẻ, gây được sự đồng cảm mạnh mẽ.
+6744|=|Chúng tôi đã đạt được đồng thuận về vấn đề này.|保护环境已经成为全社会的共识。|Bảo vệ môi trường đã trở thành nhận thức chung của toàn xã hội.
+6745|=|Chúng tôi hy vọng xây dựng một cộng đồng học tập, cùng tiến bộ.|欧洲经济共同体成立于一九五八年。|Cộng đồng Kinh tế châu Âu thành lập năm 1958.
+6746|=|Hai ngành này có nhiều điểm chung.|我们要找出这些问题的共性。|Chúng ta phải tìm ra điểm chung của những vấn đề này.
+6747|新毛衣被钉子勾破了。|Chiếc áo len mới bị đinh móc rách.|=|Vui lòng đánh dấu vào ô vuông.
+H6747|móc; đánh dấu (✓); gợi lên; cấu kết
+6748|=|Anh ấy phác họa một ngôi nhà nhỏ trên giấy.|他向我们勾画了公司未来的蓝图。|Anh ấy phác họa cho chúng tôi bức tranh tương lai của công ty.
+6749|他和几个人勾结起来骗了很多人。|Hắn cấu kết với vài người, lừa rất nhiều người.|这些商人勾结在一起抬高价格。|Những thương nhân này câu kết với nhau đẩy giá lên.
+6750|=|Cạnh cửa có cái móc, có thể treo túi.|他用鱼钩钓了一条大鱼。|Anh ấy dùng lưỡi câu câu được một con cá lớn.
+6751|=|Treo áo khoác của bạn lên móc.|墙上的钩子掉了。|Cái móc trên tường rơi rồi.
+6752|=|Chúng ta hãy nghĩ trước phần mở đầu của bài viết này.|这部小说的构思很巧妙。|Cách xây dựng cốt truyện của cuốn tiểu thuyết này rất khéo léo.
+6753|=|Ý tưởng của dự án này rất hay.|他提出了一个大胆的构想。|Anh ấy đưa ra một ý tưởng táo bạo.
+6754|现在越来越多的人喜欢网购。|Ngày càng nhiều người thích mua sắm trên mạng.|本店购满一百元可以打九折。|Cửa hàng chúng tôi mua đủ một trăm tệ được giảm 10%.
+6755|=|Hôm nay nóng kinh khủng.|这么多作业，今天做完够呛。|Nhiều bài tập thế này, hôm nay làm xong e là khó.
+6756|=|Chúng ta hãy ước tính chi phí cho chuyến đi lần này.|据估算，这个工程需要三年。|Theo ước tính, công trình này cần ba năm.
+H6756|ước tính; ước lượng
+6757|天气变冷的时候，我会觉得很孤单。|Khi trời trở lạnh, tôi thấy rất cô đơn.|有朋友陪着，我一点也不孤单。|Có bạn bè bên cạnh, tôi chẳng cô đơn chút nào.
+6758|他在班里被孤立了。|Cậu ấy bị cô lập trong lớp.|这不是一个孤立的事件。|Đây không phải là một sự việc riêng lẻ.
+6759|=|Anh ấy ngồi một mình lẻ loi trong góc.|山上孤零零地立着一棵树。|Trên núi một cái cây đứng trơ trọi.
+6760|=|Tôi hiểu biết nông cạn, không hiểu lắm về vấn đề này.|多读书，才不会孤陋寡闻。|Đọc nhiều sách thì mới không bị hiểu biết hạn hẹp.
+6761|=|Hắn giúp người chỉ để mua danh chuộc tiếng.|他做慈善不是为了沽名钓誉。|Ông ấy làm từ thiện không phải để mua danh chuộc tiếng.
+6762|=|Tôi nhất định phải học tập chăm chỉ, quyết không phụ kỳ vọng của bố mẹ.|=|Bạn làm như vậy là phụ lòng tin của bạn bè.
+6763|爷爷喜欢收藏古董。|Ông nội thích sưu tầm đồ cổ.|=|Anh ấy tình cờ phát hiện đồng xu cũ này trong cửa hàng đồ cổ.
+6764|植物园里有许多稀奇古怪的植物。|Trong vườn thực vật có nhiều loài cây kỳ lạ.|他脾气有点古怪。|Tính tình anh ấy hơi kỳ quặc.
+6765|北京有很多名胜古迹。|Bắc Kinh có nhiều danh lam thắng cảnh và di tích lịch sử.|我们要保护好这些文物古迹。|Chúng ta phải bảo vệ tốt những di tích văn vật này.
+6766|=|Xưa nay trong và ngoài nước đều có những câu chuyện về tình yêu.|他读过很多古今中外的名著。|Anh ấy đã đọc nhiều danh tác xưa nay trong và ngoài nước.
+6767|=|Phong cách của quán trà này cổ kính mộc mạc.|这座老房子看起来很古朴。|Ngôi nhà cũ này trông rất cổ kính mộc mạc.
+H6767|cổ kính mộc mạc; giản dị
+6768|古人说：“三人行，必有我师。”|Người xưa nói: "Ba người cùng đi, ắt có người là thầy ta."|=|Người xưa thích kể chuyện về lòng dũng cảm.
+H6768|người xưa; người cổ đại
+6769|=|Anh ấy đã mua cổ phần của công ty này.|他在公司里占百分之二十的股份。|Anh ấy nắm hai mươi phần trăm cổ phần trong công ty.
+6770|=|Nhiều nhà đầu tư đang theo dõi thị trường chứng khoán hôm nay.|股市下跌，很多股民亏了钱。|Thị trường chứng khoán giảm, nhiều nhà đầu tư bị lỗ.
+6771|最近股市涨得很厉害。|Gần đây thị trường chứng khoán tăng mạnh.|炒股有风险，进入股市要谨慎。|Chơi cổ phiếu có rủi ro, tham gia thị trường chứng khoán phải thận trọng.
+6772|=|Anh ấy là nòng cốt của đội chúng tôi.|这些年轻人已经成为公司的业务骨干。|Những người trẻ này đã trở thành lực lượng nòng cốt về nghiệp vụ của công ty.
+H6772|nòng cốt; xương sống; trụ cột
+6773|=|Anh ấy rất có khí phách, sẽ không vì tiền mà nói dối.|做人要有骨气。|Làm người phải có khí phách.
+6774|=|Hôm qua anh ấy bị ngã, gãy xương tay.|医生说他的腿骨折了，要休息三个月。|Bác sĩ nói chân anh ấy bị gãy, phải nghỉ ba tháng.
+6775|=|Cậu ấy khuyến khích các bạn trong trường tham gia hoạt động bảo vệ môi trường.|有人在背后鼓动他们闹事。|Có người đứng sau kích động họ gây rối.
+6776|这个好消息鼓舞了大家。|Tin tốt này đã cổ vũ mọi người.|他的话让我很受鼓舞。|Lời anh ấy khiến tôi rất phấn chấn.
+H6776|cổ vũ; khích lệ; phấn khởi
+6777|这个办法固然好，但是成本太高。|Cách này đúng là tốt, nhưng chi phí quá cao.|钱固然重要，但健康更重要。|Tiền tất nhiên quan trọng, nhưng sức khỏe còn quan trọng hơn.
+H6777|tất nhiên; đúng là (thừa nhận rồi chuyển ý)
+6778|他很固执，谁的话都不听。|Anh ấy rất cố chấp, không nghe lời ai cả.|她有一点固执，但心地很好。|Cô ấy hơi bướng, nhưng tấm lòng rất tốt.
+6779|=|Đường đóng băng, vì vậy trường cho nghỉ học.|本店装修，故暂停营业。|Cửa hàng đang sửa chữa, vì thế tạm ngừng kinh doanh.
+H6779|vì thế, cho nên; nguyên nhân; cũ; cố ý
+6780|=|Tôi bận quá, không màng đến chuyện ăn cơm.|他顾不得危险，跳进河里救人。|Anh ấy bất chấp nguy hiểm, nhảy xuống sông cứu người.
+H6780|không màng đến; không lo được; bất chấp
+6781|他太忙了，连饭都顾不上吃。|Anh ấy bận quá, đến cơm cũng không kịp ăn.|妈妈工作很忙，顾不上照顾自己。|Mẹ làm việc rất bận, không lo được cho bản thân.
+H6781|không lo được; không kịp để ý đến
+6782|他做事从不顾及别人的感受。|Anh ta làm việc chẳng bao giờ để ý đến cảm nhận của người khác.|我太忙了，没有时间顾及这些小事。|Tôi quá bận, không có thời gian lo đến những chuyện nhỏ này.
+6783|=|Tôi không có băn khoăn gì về quyết định này.|有什么顾虑，你可以直接说出来。|Có băn khoăn gì, bạn có thể nói thẳng ra.
+6784|=|Khi gặp bất đồng, chúng ta phải đặt đại cục lên trên, đừng chỉ tính đến được mất cá nhân.|他为了顾全大局，放弃了自己的意见。|Để giữ đại cục, anh ấy đã từ bỏ ý kiến của mình.
+6785|我们雇了一辆车去机场。|Chúng tôi thuê một chiếc xe đi sân bay.|公司雇了几个临时工。|Công ty thuê mấy người làm thời vụ.
+6786|这家工厂雇佣了五百名工人。|Nhà máy này thuê năm trăm công nhân.|=|Chúng tôi đang tuyển dụng nhân viên mới.
+6787|=|Anh ấy là nhân viên của công ty này.|公司为每位雇员买了保险。|Công ty mua bảo hiểm cho mỗi nhân viên.
+6788|雇主应该按时给员工发工资。|Chủ thuê nên trả lương đúng hạn cho nhân viên.|他和雇主签了一年的合同。|Anh ấy ký hợp đồng một năm với chủ thuê.
+6789|=|Bao lì xì nhanh chóng bị mọi người chia nhau hết.|几家大公司瓜分了这个市场。|Vài công ty lớn đã chia nhau thị trường này.
+6790|过年的时候，家里总要准备瓜子和糖。|Dịp Tết, trong nhà luôn chuẩn bị hạt dưa và kẹo.|他一边看电视一边嗑瓜子。|Anh ấy vừa xem TV vừa cắn hạt dưa.
+6791|无论刮风还是下雨，比赛都会照常进行。|Dù gió hay mưa, trận đấu vẫn diễn ra như thường.|=|Hôm nay trời nổi gió, nhớ đóng cửa sổ.
+6792|她年轻时就成了寡妇，一个人把孩子养大。|Bà ấy góa chồng từ khi còn trẻ, một mình nuôi con khôn lớn.|村里的人都很照顾这位寡妇。|Người trong làng đều rất quan tâm đến bà góa này.
+6793|=|Tiền thưởng sẽ gắn liền với thành tích của nhân viên.|=|Tôi treo mũ lên móc treo.
+6794|看病要先挂号。|Đi khám bệnh phải lấy số đăng ký trước.|这封信我寄的是挂号。|Bức thư này tôi gửi bảo đảm.
+6795|出门在外，家人很挂念你。|Ở xa nhà, người nhà rất nhớ bạn.|我在这里一切都好，请不要挂念。|Ở đây mọi thứ đều tốt, xin đừng lo lắng.
+6796|=|Thẻ ngân hàng của tôi mất rồi, tôi lập tức đến ngân hàng báo mất.|=|Bạn mau đi báo mất đi!
+6797|这个孩子特别乖。|Đứa trẻ này rất ngoan.|宝宝乖，别哭了。|Bé ngoan, đừng khóc nữa.
+6798|=|Đứa trẻ này rất ngoan ngoãn lanh lợi, gặp khách sẽ chủ động chào hỏi.|她从小就很乖巧懂事。|Cô bé từ nhỏ đã rất ngoan ngoãn hiểu chuyện.
+6799|前面路口向右拐弯就到了。|Đến ngã tư phía trước rẽ phải là tới.|车子拐弯时要减速。|Khi xe rẽ phải giảm tốc độ.
+6800|爷爷走路要拄拐杖。|Ông nội đi lại phải chống gậy.|他腿受伤了，只能拄着拐杖走路。|Anh ấy bị thương chân, chỉ có thể chống nạng mà đi.

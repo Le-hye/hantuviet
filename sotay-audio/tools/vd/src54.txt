@@ -1,0 +1,250 @@
+10601|这片沼泽很危险，千万别走进去。|Vùng đầm lầy này rất nguy hiểm, tuyệt đối đừng đi vào.|=|Trong đầm lầy này có rất nhiều chim.
+10602|=|Ngày mai công ty triệu tập toàn bộ nhân viên họp.|班长召集同学们讨论春游的事。|Lớp trưởng triệu tập các bạn thảo luận chuyện đi chơi xuân.
+10603|=|Trận đấu vừa bắt đầu chúng tôi đã ghi bàn, đúng là điềm tốt.|出门就下雨，真不是个好兆头。|Vừa ra cửa đã mưa, đúng là điềm chẳng lành.
+10604|=|Cảnh sát bảo tôi dời xe đi, thế là tôi làm theo.|=|Sếp bảo anh ấy sắp xếp tài liệu, anh ấy đã làm theo.
+H10604|làm theo (yêu cầu, chỉ thị)
+10605|春节期间，这家超市照常营业。|Trong dịp Tết, siêu thị này vẫn mở cửa như bình thường.|=|Hôm nay trời mưa, chúng tôi vẫn đi làm lúc tám giờ như thường lệ.
+10606|吃完晚饭，爷爷照例出去散步。|Ăn tối xong, ông nội theo thói quen ra ngoài đi dạo.|=|Chúng tôi họp lúc bảy giờ như thường lệ.
+10607|=|Nhờ bạn trông giúp tôi bọn trẻ một chút.|他在医院照料生病的母亲。|Anh ấy chăm sóc người mẹ bị ốm trong bệnh viện.
+10608|=|Con đường này buổi tối không có đèn chiếu sáng, đi lại không an toàn.|舞台照明效果非常好。|Hiệu ứng ánh sáng sân khấu rất tốt.
+10609|为了防尘，她用布把电脑罩上了。|Để chống bụi, cô ấy dùng vải trùm máy tính lại.|外面风大，你在衣服外面再罩一件外套。|Ngoài trời gió lớn, bạn khoác thêm một chiếc áo bên ngoài nữa.
+H10609|che, trùm, chụp; khoác (áo ngoài); cái chụp, cái lồng
+10610|=|Anh ấy lái xe gây tai nạn, bị phạt tiền.|肇事司机已经被警察找到了。|Tài xế gây tai nạn đã được cảnh sát tìm thấy.
+10611|=|Trời quá nóng, cô ấy che ô để che nắng, kẻo bị đen da.|乌云遮住了月亮。|Mây đen che khuất mặt trăng.
+10612|大雪遮盖了整个村庄。|Tuyết lớn phủ kín cả ngôi làng.|=|Hãy che kín vết thương lại.
+10613|这辆自行车可以折叠，很方便。|Chiếc xe đạp này có thể gấp lại, rất tiện.|=|Cô ấy gấp khăn tắm gọn gàng rồi mới cất vào tủ.
+10614|=|Cuốn sách này ở nước ngoài bán hai mươi euro, quy đổi ra nhân dân tệ khoảng một trăm năm mươi tệ.|一公斤折合两斤。|Một kilogam tương đương hai cân (cân Trung Quốc).
+10615|=|Rạp chiếu phim thứ Hai và thứ Tư hằng tuần đều có giảm giá.|=|Công ty đưa ra chương trình chiết khấu để tri ân khách hàng.
+10616|牙疼折磨了他一整夜。|Cơn đau răng hành hạ anh ấy suốt cả đêm.|等待结果的过程真是一种折磨。|Quá trình chờ đợi kết quả thật là một sự giày vò.
+10617|=|Ánh sáng đi qua mặt nước sẽ xảy ra hiện tượng khúc xạ.|这部小说折射出当时的社会现实。|Cuốn tiểu thuyết này phản ánh hiện thực xã hội thời đó.
+10618|=|Đừng nghịch điện thoại nữa, mau ngủ đi.|他折腾了一晚上也没睡着。|Anh ấy trằn trọc cả đêm mà vẫn không ngủ được.
+H10618|trằn trọc; làm đi làm lại, bày vẽ, quậy; giày vò, hành hạ
+10619|=|Bây giờ tôi đang làm việc, tối liên lạc lại nhé.|这会儿雨停了，我们走吧。|Lúc này mưa tạnh rồi, chúng ta đi thôi.
+H10619|(khẩu ngữ) bây giờ, lúc này
+10620|=|Như vậy thì chúng ta không cần phải xếp hàng nữa.|我们早点出发，这样一来就不会堵车了。|Chúng ta xuất phát sớm, như vậy sẽ không bị kẹt xe.
+10621|=|Công ty dồn sức nâng cao chất lượng dịch vụ.|学校着力培养学生的创新能力。|Nhà trường tập trung bồi dưỡng năng lực sáng tạo cho học sinh.
+10622|=|Công việc cuối cùng cũng có chỗ rồi.|这笔钱还没有着落。|Khoản tiền này vẫn chưa biết lấy từ đâu.
+H10622|nơi nương tựa, chỗ dựa; nguồn (đáng tin cậy); kết quả, manh mối
+10623|=|Gần đây tôi rất mê chạy bộ.|=|Thử thách của việc dịch thuật khiến tôi say mê.
+10624|=|Câu hỏi này quả thật không dễ.|听到这个消息，我着实吃了一惊。|Nghe tin này, tôi thật sự giật mình.
+10625|我们下个月着手准备毕业论文。|Tháng sau chúng tôi bắt tay vào chuẩn bị luận văn tốt nghiệp.|政府已经着手解决交通问题。|Chính phủ đã bắt tay vào giải quyết vấn đề giao thông.
+10626|父母总是为孩子着想。|Cha mẹ luôn nghĩ cho con cái.|=|Vì an toàn công cộng, vui lòng không để đồ đạc ở lối thoát hiểm.
+10627|做事要着眼长远，不能只看眼前。|Làm việc phải nhìn xa, không thể chỉ nhìn trước mắt.|从大处着眼，从小处着手。|Nhìn từ đại cục, bắt tay từ việc nhỏ.
+10628|=|Kế hoạch này nhằm giải quyết các vấn đề của học sinh.|=|Chúng ta phải hướng tới sự phát triển lâu dài.
+H10628|nhắm vào; tập trung vào; xuất phát từ
+10629|老师着重讲了这篇课文的语法。|Thầy giáo tập trung giảng ngữ pháp của bài khóa này.|这次会议着重讨论了安全问题。|Cuộc họp lần này chú trọng thảo luận vấn đề an toàn.
+10630|=|Họ đối đầu gay gắt trong cuộc họp, không ai nhường ai.|两个人的观点针锋相对。|Quan điểm của hai người đối lập gay gắt.
+10631|=|Bác sĩ đề nghị dùng châm cứu để giảm đau lưng.|针灸是中医的一种传统疗法。|Châm cứu là một phương pháp trị liệu truyền thống của Đông y.
+10632|=|Đơn vị cử người đi trinh sát tình hình phía trước.|无人机可以从空中侦察地形。|Máy bay không người lái có thể trinh sát địa hình từ trên không.
+H10632|trinh sát, do thám
+10633|=|Tôi cất giữ những bức ảnh cũ của ông nội trong ngăn kéo.|=|Anh ấy thích sưu tầm cất giữ tiền cổ.
+H10633|cất giữ trân trọng; sưu tầm (đồ quý); vật quý được cất giữ
+10634|=|Chúng ta phải trân trọng văn hóa truyền thống.|我非常珍视我们之间的友谊。|Tôi vô cùng trân trọng tình bạn giữa chúng ta.
+10635|毕业时，同学们互相道一声“珍重”。|Khi tốt nghiệp, các bạn học chào nhau một câu “bảo trọng”.|一路上请多珍重。|Trên đường đi xin hãy bảo trọng.
+H10635|trân trọng, quý trọng; (lời chào) bảo trọng
+10636|=|Rất khó nhận ra chiếc túi này là thật hay giả.|网上的消息真假难辨。|Tin tức trên mạng thật giả khó phân biệt.
+10637|=|Chúng tôi dùng bao bì hút chân không để bảo quản thực phẩm.|声音不能在真空中传播。|Âm thanh không thể truyền trong chân không.
+10638|这封信写得充满真情。|Bức thư này được viết đầy chân tình.|=|Hoạn nạn mới thấy chân tình.
+H10638|tình cảm chân thật; tình hình thực tế
+10639|真是的，钥匙又找不到了。|Thật là, lại không tìm thấy chìa khóa rồi.|=|Bạn lại đến muộn rồi, thật là!
+10640|我真心希望你能幸福。|Tôi thật lòng mong bạn được hạnh phúc.|他是真心想帮你。|Anh ấy thật lòng muốn giúp bạn.
+10641|=|Thái độ của anh ấy rất chân thành.|他们之间有着真挚的友谊。|Giữa họ có một tình bạn chân thành.
+10642|=|Chúng ta đến phòng khám gần đây khám bệnh đi.|我们楼下新开了一家牙科诊所。|Dưới nhà chúng tôi mới mở một phòng khám nha khoa.
+10643|这个枕头太高了，睡得不舒服。|Cái gối này cao quá, ngủ không thoải mái.|她把手机放在枕头旁边。|Cô ấy để điện thoại bên cạnh gối.
+10644|=|Đội hình của đội bóng này rất mạnh, có nhiều cầu thủ trẻ.|这部电影的演员阵容很强大。|Dàn diễn viên của bộ phim này rất hùng hậu.
+H10644|đội hình; dàn (diễn viên, cầu thủ); thế trận
+10645|=|Về vấn đề này, chúng ta ở cùng một phe.|他离开了原来的公司，加入了对手的阵营。|Anh ấy rời công ty cũ, gia nhập phe đối thủ.
+10646|=|Tin vui này khiến mọi người phấn chấn hẳn lên.|这场胜利令人振奋。|Chiến thắng này thật khiến người ta phấn khởi.
+10647|=|Chính phủ đang nỗ lực chấn hưng kinh tế.|发展旅游业可以振兴乡村。|Phát triển du lịch có thể chấn hưng nông thôn.
+10648|别难过了，振作起来！|Đừng buồn nữa, phấn chấn lên nào!|=|Sau khi mất việc, anh ấy đã nhanh chóng lấy lại tinh thần.
+10649|遇到危险时要保持镇定。|Khi gặp nguy hiểm phải giữ bình tĩnh.|面对记者的提问，她显得很镇定。|Trước câu hỏi của phóng viên, cô ấy tỏ ra rất điềm tĩnh.
+10650|=|Nhạc to quá, tường cũng rung lên.|雷声把窗户震得直响。|Tiếng sấm làm cửa sổ rung lên bần bật.
+10651|手机在桌子上震动了一下。|Điện thoại rung lên một cái trên bàn.|=|Khi máy bay bắt đầu rung lắc, hành khách đều căng thẳng.
+10652|=|Đối với tôi đây là một cú sốc rất lớn.|=|Bộ phim này thật sự đã làm tôi rung động mạnh.
+10653|他们经常为了小事争吵。|Họ thường cãi nhau vì những chuyện nhỏ.|邻居家传来激烈的争吵声。|Từ nhà hàng xóm vọng sang tiếng cãi vã dữ dội.
+10654|两家公司因为合同问题产生了争端。|Hai công ty nảy sinh tranh chấp vì vấn đề hợp đồng.|=|Hai nước xảy ra tranh chấp vì vấn đề biên giới.
+10655|=|Để hoàn thành nhiệm vụ đúng hạn, mọi người đang tranh thủ từng phút từng giây làm việc.|医生们争分夺秒地抢救病人。|Các bác sĩ chạy đua với thời gian để cấp cứu bệnh nhân.
+H10655|tranh thủ từng phút từng giây (thành ngữ); chạy đua với thời gian
+10656|=|Cậu ấy đã mang lại vinh quang cho trường trong cuộc thi.|运动员们为国家争光。|Các vận động viên giành vinh quang cho đất nước.
+H10656|giành vẻ vang, mang lại vinh quang (cho tập thể)
+10657|孩子很争气，考上了重点大学。|Đứa trẻ rất biết phấn đấu, đã thi đỗ trường đại học trọng điểm.|我这腿真不争气，走几步就疼。|Cái chân này của tôi thật chẳng ra gì, đi vài bước đã đau.
+H10657|biết phấn đấu, không chịu thua kém; làm rạng mặt
+10658|=|Trung tâm thương mại vừa mở cửa, khách hàng đã chen nhau ùa vào.|老师一提问，同学们争先恐后地举手。|Thầy giáo vừa đặt câu hỏi, học sinh đã tranh nhau giơ tay.
+10659|他们为谁付钱发生了争执。|Họ tranh cãi xem ai là người trả tiền.|=|Họ cãi nhau vì một chuyện nhỏ.
+10660|杂志正在征稿，欢迎大家投稿。|Tạp chí đang nhận bài, hoan nghênh mọi người gửi bài.|国家依法向企业征税。|Nhà nước thu thuế doanh nghiệp theo luật.
+H10660|đi xa, chinh phạt; trưng tập, tuyển; thu (thuế); trưng cầu
+10661|=|Chúng tôi đang thu thập ảnh hoạt động, mời mọi người gửi bài.|学校正在征集新校歌的歌词。|Nhà trường đang thu thập lời cho bài hát mới của trường.
+10662|=|Chính phủ bắt đầu thu thuế mới.|这块土地已经被政府征收了。|Mảnh đất này đã bị nhà nước trưng thu.
+10663|小鸟在网里拼命挣扎。|Chú chim nhỏ giãy giụa trong lưới.|=|Tôi chật vật chen ra khỏi tàu điện ngầm.
+H10663|vật lộn; giãy giụa; cố gắng chật vật
+10664|他睁大眼睛看着我。|Anh ấy mở to mắt nhìn tôi.|早上我困得睁不开眼。|Buổi sáng tôi buồn ngủ đến mức không mở nổi mắt.
+10665|妈妈在厨房里蒸馒头。|Mẹ đang hấp bánh bao trong bếp.|这条鱼蒸着吃最好吃。|Con cá này hấp ăn là ngon nhất.
+H10665|hấp; bốc hơi
+10666|=|Lính cứu hỏa đã giải cứu thành công đứa trẻ bị mắc kẹt.|我们要拯救濒危动物。|Chúng ta phải cứu các loài động vật đang có nguy cơ tuyệt chủng.
+10667|这个应用整合了多种功能。|Ứng dụng này tích hợp nhiều chức năng.|=|Công ty đang hợp nhất nguồn lực của các bộ phận.
+H10667|tích hợp; hợp nhất, sắp xếp lại
+10668|她的房间总是很整洁。|Phòng của cô ấy lúc nào cũng gọn gàng.|=|Anh ấy ăn mặc chỉnh tề, gây ấn tượng rất tốt.
+10669|=|Số không cũng là số nguyên.|价格是九十九元，凑个整数一百元吧。|Giá là chín mươi chín tệ, làm tròn thành một trăm tệ đi.
+10670|=|Anh ấy luôn né tránh vấn đề này, không muốn trả lời trực diện.|请在纸的正面写上名字。|Hãy viết tên lên mặt trước của tờ giấy.
+H10670|mặt trước, mặt phải; trực diện; tích cực
+10671|=|Chúng ta cần thêm nhiều năng lượng tích cực.|他的故事充满了正能量。|Câu chuyện của anh ấy tràn đầy năng lượng tích cực.
+10672|=|Chúng ta phải nhìn thẳng vào vấn đề, không được trốn tránh.|他终于正视了自己的缺点。|Cuối cùng anh ấy cũng nhìn thẳng vào khuyết điểm của mình.
+10673|他是一个正直的人，从不说谎。|Anh ấy là người chính trực, không bao giờ nói dối.|=|Tôi rất quý anh ấy, không phải vì anh ấy tốt bụng mà vì anh ấy rất chính trực.
+10674|这是正宗的北京烤鸭。|Đây là vịt quay Bắc Kinh chính gốc.|=|Món Nhật ở quán này rất chính gốc.
+H10674|chính gốc, chính tông; dòng chính thống
+10675|法庭上，证人说出了真相。|Tại tòa, nhân chứng đã nói ra sự thật.|他是这起交通事故的证人。|Anh ấy là nhân chứng của vụ tai nạn giao thông này.
+10676|=|Đây là một quyết định nghiêm túc và quan trọng.|他郑重地向大家道歉。|Anh ấy trịnh trọng xin lỗi mọi người.
+10677|=|Mấu chốt của vấn đề nằm ở chỗ giao tiếp chưa đủ.|找到症结，问题才能解决。|Tìm ra mấu chốt thì vấn đề mới giải quyết được.
+H10677|mấu chốt, nút thắt (của vấn đề); (Đông y) khối cứng trong bụng
+10678|父母之爱是最伟大的。|Tình yêu của cha mẹ là vĩ đại nhất.|他的故事让大家为之感动。|Câu chuyện của anh ấy khiến mọi người đều xúc động.
+H10678|(văn viết) của (như 的); nó, điều đó (đại từ làm tân ngữ); đi, đến
+10679|我之所以迟到，是因为路上堵车。|Sở dĩ tôi đến muộn là vì trên đường bị kẹt xe.|他之所以成功，是因为他很努力。|Sở dĩ anh ấy thành công là vì anh ấy rất nỗ lực.
+H10679|sở dĩ (thường đi với 是因为)
+10680|我可以用支票付款吗？|Tôi có thể thanh toán bằng séc không?|他开了一张五千元的支票。|Anh ấy viết một tấm séc năm nghìn tệ.
+10681|=|Anh ấy là trụ cột của gia đình này.|旅游业是这个城市的支柱产业。|Du lịch là ngành kinh tế trụ cột của thành phố này.
+10682|这个橙子汁很多，很甜。|Quả cam này nhiều nước, rất ngọt.|我早上喝了一杯西瓜汁。|Buổi sáng tôi uống một cốc nước ép dưa hấu.
+H10682|nước, dịch; nước ép
+10683|=|Hãy rắc chút vừng lên bánh màn thầu.|别为了芝麻大的小事生气。|Đừng nổi giận vì chuyện nhỏ như hạt vừng.
+10684|我喜欢吃加芝士的面包。|Tôi thích ăn bánh mì có phô mai.|这个披萨上有很多芝士。|Chiếc pizza này có rất nhiều phô mai.
+10685|=|Anh ấy là tri kỷ của tôi, chúng tôi chuyện gì cũng có thể tâm sự.|海内存知己，天涯若比邻。|Trong bốn biển có tri kỷ, chân trời xa cũng như láng giềng.
+H10685|tri kỷ, bạn tri âm; hiểu mình
+10686|他摔倒后失去了知觉。|Sau khi ngã, anh ấy đã bất tỉnh.|双手冻得没有知觉了。|Hai tay lạnh cóng đến mất cảm giác.
+10687|=|Tòa báo này có độ nổi tiếng khá cao ở địa phương.|=|Ca sĩ này rất nổi tiếng.
+H10687|độ nổi tiếng, mức độ được biết đến
+10688|他的父母都是知识分子。|Bố mẹ anh ấy đều là trí thức.|知识分子应该为社会做贡献。|Người trí thức nên đóng góp cho xã hội.
+10689|知足的人常常很快乐。|Người biết đủ thường rất vui vẻ.|=|Anh ấy rất biết đủ, không đòi hỏi nhiều ở cuộc sống hiện tại.
+10690|=|Bác sĩ kiểm tra xem tay chân anh ấy có bị thương không.|他用肢体语言表达自己的意思。|Anh ấy dùng ngôn ngữ cơ thể để diễn đạt ý mình.
+10691|=|Món này có hàm lượng chất béo rất cao.|多运动可以减少身体里的脂肪。|Vận động nhiều có thể giảm mỡ trong cơ thể.
+10692|=|Cảnh sát thực thi pháp luật trên đường phố, bảo vệ an toàn cho người đi bộ.|执法必须公正严明。|Thực thi pháp luật phải công bằng, nghiêm minh.
+10693|我劝他别去，可他执意要去。|Tôi khuyên anh ấy đừng đi, nhưng anh ấy khăng khăng đòi đi.|她执意不收我们的钱。|Cô ấy nhất quyết không nhận tiền của chúng tôi.
+10694|他上个月刚拿到驾驶执照。|Tháng trước anh ấy vừa lấy được bằng lái xe.|开餐馆需要营业执照。|Mở nhà hàng cần có giấy phép kinh doanh.
+10695|=|Anh ấy làm việc rất kiên trì, không dễ bỏ cuộc.|他对音乐的执着让人感动。|Sự theo đuổi bền bỉ của anh ấy với âm nhạc khiến người ta cảm động.
+H10695|kiên trì, bền bỉ theo đuổi; cố chấp, chấp nhất
+10696|他一下飞机就直奔医院。|Anh ấy vừa xuống máy bay đã đi thẳng đến bệnh viện.|=|Tan làm tôi đi thẳng đến siêu thị.
+10697|=|Từ đây đi tàu điện ngầm có thể đến thẳng trung tâm thành phố.|这趟航班直达上海，不用转机。|Chuyến bay này bay thẳng đến Thượng Hải, không cần quá cảnh.
+10698|=|Biểu đồ này rất trực quan, nhìn là hiểu.|用图片教学更直观。|Dạy học bằng hình ảnh trực quan hơn.
+H10698|trực quan
+10699|=|Đường kính của hình tròn này là mười xăng-ti-mét.|这棵大树的直径有一米多。|Đường kính của cái cây lớn này hơn một mét.
+10700|我的直觉告诉我，他在说谎。|Trực giác mách bảo tôi rằng anh ta đang nói dối.|=|Tôi có linh cảm hôm nay anh ấy sẽ không đến.
+10701|不要直视太阳，对眼睛不好。|Đừng nhìn thẳng vào mặt trời, không tốt cho mắt.|=|Anh ấy không dám nhìn thẳng vào mắt cô ấy.
+10702|他每天学习直至深夜。|Ngày nào anh ấy cũng học đến tận đêm khuya.|雨一直下，直至第二天早上才停。|Mưa rơi mãi, đến tận sáng hôm sau mới tạnh.
+10703|这块手表很值钱。|Chiếc đồng hồ này rất đáng giá.|这些旧书不值钱。|Mấy cuốn sách cũ này không đáng tiền.
+10704|他利用职权为自己谋利。|Anh ta lợi dụng chức quyền để mưu lợi cho bản thân.|=|Hành vi của anh ta đã cấu thành tội lạm dụng chức quyền.
+10705|=|Người tiếp xúc lâu dài với hóa chất dễ mắc bệnh nghề nghiệp.|颈椎病是很多上班族的职业病。|Bệnh đốt sống cổ là bệnh nghề nghiệp của nhiều dân văn phòng.
+10706|他是一家银行的职员。|Anh ấy là nhân viên của một ngân hàng.|=|Hoàn thành nhiệm vụ trong thời gian quy định là phẩm chất cơ bản của một nhân viên.
+10707|=|Vui lòng dừng lại ở cửa, đừng đi vào trong.|他的成绩一直止步不前。|Thành tích của cậu ấy mãi giậm chân tại chỗ.
+10708|=|Loại thuốc này có thể giảm ho, rất nhanh sẽ hết ho.|=|Các bạn có thuốc ho không?
+10709|=|Bác sĩ lập tức cầm máu cho bệnh nhân.|用干净的布按住伤口可以止血。|Dùng vải sạch ấn chặt vết thương có thể cầm máu.
+10710|这次活动旨在提高大家的环保意识。|Hoạt động lần này nhằm nâng cao ý thức bảo vệ môi trường của mọi người.|=|Kế hoạch này nhằm giúp đỡ nhiều người hơn.
+10711|=|Thầy giáo kiên nhẫn chỉ bảo tôi cách làm.|谢谢您的指点，我明白了。|Cảm ơn sự chỉ dẫn của ngài, tôi hiểu rồi.
+10712|=|Đây là lần đầu tôi làm việc này, mong được chỉ giáo nhiều.|这篇文章写得不好，请您多多指教。|Bài viết này viết chưa tốt, mong ngài chỉ giáo thêm.
+10713|教练在场边大声向队员发出指令。|Huấn luyện viên đứng bên sân lớn tiếng ra lệnh cho các cầu thủ.|=|Đội cứu hỏa nhận được lệnh, chưa tới năm phút đã có mặt tại hiện trường.
+10714|这本旅游指南很实用。|Cuốn cẩm nang du lịch này rất thiết thực.|=|Theo cẩm nang, đây là nhà hàng tốt nhất quanh đây.
+10715|=|Kim la bàn chỉ về phía bắc.|=|Anh ấy dùng la bàn để xem phương hướng.
+10716|=|Đừng đứng bên cạnh khoa tay múa chân chỉ trỏ, ảnh hưởng công việc của mọi người.|=|Đừng để cô ta chỉ tay năm ngón với bạn.
+10717|别指望他会帮你。|Đừng trông mong anh ta sẽ giúp bạn.|全家人都指望着他挣钱。|Cả nhà đều trông cậy vào anh ấy kiếm tiền.
+10718|=|Mọi người đều chĩa mũi nhọn vào giám đốc.|时针指向了十二点。|Kim giờ chỉ vào số mười hai.
+10719|路标指引我们找到了酒店。|Biển chỉ đường dẫn chúng tôi tìm được khách sạn.|=|Nhân viên hướng dẫn chúng tôi đi vào từ cổng đông.
+10720|事已至此，后悔也没用了。|Sự đã đến nước này, hối hận cũng vô ích.|=|Đến đây, chúng ta đã giải quyết xong vấn đề.
+10721|对一家公司来说，人才至关重要。|Đối với một công ty, nhân tài vô cùng quan trọng.|=|An toàn cực kỳ quan trọng đối với trẻ em.
+10722|=|Cậu ấy rất có chí khí, gặp khó khăn cũng không bỏ cuộc.|年轻人要有志气。|Người trẻ phải có chí khí.
+H10722|chí khí; ý chí
+10723|这些药是用中草药制成的。|Những loại thuốc này được bào chế từ thảo dược.|我们公司实行八小时工作制。|Công ty chúng tôi áp dụng chế độ làm việc tám tiếng.
+H10723|chế tạo, làm ra; chế độ, hệ thống; hạn chế
+10724|=|Nước đó bị quốc tế trừng phạt vì vi phạm hiệp ước.|违法者必将受到法律的制裁。|Kẻ vi phạm pháp luật nhất định sẽ bị pháp luật trừng trị.
+10725|学生们都穿着整齐的制服。|Học sinh đều mặc đồng phục chỉnh tề.|警察很快就制服了小偷。|Cảnh sát nhanh chóng khống chế được tên trộm.
+H10725|đồng phục; chế ngự, khống chế
+10726|=|Siêu thị có nhiều sản phẩm từ đậu, ví dụ như đậu phụ và đậu khô.|=|Các sản phẩm từ sữa của siêu thị này rất tươi.
+10727|有人在公园里乱扔垃圾，他马上上前制止。|Có người vứt rác bừa bãi trong công viên, anh ấy lập tức tiến lên ngăn lại.|=|Thầy giáo kịp thời ngăn cuộc cãi vã của họ.
+10728|=|Ông ấy nghiên cứu học thuật ở trường đại học này nhiều năm, chuyên về lịch sử Trung Quốc.|这位老教授治学非常严谨。|Vị giáo sư già này làm học thuật vô cùng nghiêm cẩn.
+10729|这种病早发现就能治愈。|Bệnh này phát hiện sớm thì có thể chữa khỏi.|=|Bác sĩ nói bệnh của anh ấy đã khỏi hẳn.
+10730|这件衣服的质地很好。|Chất liệu của bộ quần áo này rất tốt.|=|Chất vải này rất mềm mại.
+H10730|chất liệu, chất; kết cấu
+10731|这里的村民热情又质朴。|Người dân làng ở đây nhiệt tình lại chất phác.|=|Chiếc bàn gỗ này trông rất mộc mạc.
+10732|=|Anh ấy chất vấn giám đốc ngay tại chỗ tại sao nợ lương.|面对记者的质问，他沉默了。|Trước sự chất vấn của phóng viên, anh ấy im lặng.
+10733|很多人质疑这项研究的结果。|Nhiều người nghi ngờ kết quả của nghiên cứu này.|=|Một số người nghi ngờ sự trung thực của anh ấy.
+10734|大家排队上车，秩序很好。|Mọi người xếp hàng lên xe, trật tự rất tốt.|=|Đừng làm ồn, đừng làm rối trật tự lớp học.
+10735|校长向全体老师致以节日的问候。|Hiệu trưởng gửi lời chúc mừng ngày lễ tới toàn thể giáo viên.|她给老朋友致信，表示感谢。|Cô ấy gửi thư cho người bạn cũ để bày tỏ lòng biết ơn.
+H10735|gửi, trao (lời chào, lời cảm ơn); dẫn đến, gây ra; hứng thú; tinh tế
+10736|=|Hiệu trưởng phát biểu tại lễ khai giảng.|下面请新郎的父亲致辞。|Sau đây xin mời bố chú rể phát biểu.
+H10736|phát biểu (tại buổi lễ), đọc diễn văn
+10737|很多农民靠种茶致富。|Nhiều nông dân làm giàu nhờ trồng chè.|要想致富，先修路。|Muốn làm giàu, trước hết phải làm đường.
+10738|我们向辛勤工作的医生致敬。|Chúng tôi bày tỏ lòng kính trọng tới các bác sĩ làm việc vất vả.|观众起立向老艺术家致敬。|Khán giả đứng dậy bày tỏ lòng kính trọng với nghệ sĩ lão thành.
+10739|这家公司致力于开发环保产品。|Công ty này dốc sức phát triển sản phẩm thân thiện với môi trường.|=|Từ khi tốt nghiệp đại học, anh ấy luôn dốc sức nghiên cứu năng lượng nguyên tử.
+H10739|dốc sức vào; cống hiến cho
+10740|这种病毒是致命的。|Loại virus này có thể gây chết người.|粗心是他致命的缺点。|Cẩu thả là khuyết điểm chí mạng của anh ấy.
+10741|大雨致使航班延误。|Mưa lớn khiến chuyến bay bị hoãn.|=|Sự cẩu thả của cô ấy khiến công việc bị sai sót.
+10742|=|Trong phòng nhiều khói quá, tôi sắp ngạt thở rồi.|这里的气氛让人感到窒息。|Bầu không khí ở đây khiến người ta thấy ngột ngạt.
+10743|=|Chỉ số IQ của anh ấy rất cao.|智商高不一定就能成功。|Chỉ số IQ cao chưa chắc đã thành công.
+10744|=|Tiến độ dự án của chúng ta bị chậm, cần đẩy nhanh.|这里的交通建设明显滞后。|Việc xây dựng giao thông ở đây rõ ràng bị tụt hậu.
+H10744|chậm trễ; tụt hậu
+10745|=|Tuyết lớn khiến nhiều hành khách bị kẹt lại ở sân bay.|因为签证问题，他在国外滞留了半个月。|Vì vấn đề thị thực, anh ấy bị kẹt ở nước ngoài nửa tháng.
+10746|对别人的困难，我们不能置之不理。|Trước khó khăn của người khác, chúng ta không thể làm ngơ.|请将物品置于桌上。|Xin đặt đồ vật lên bàn.
+H10746|đặt, để; sắm, mua sắm; lắp đặt
+10747|=|Trong tranh Trung Quốc thường có hạc tiên, mang ý nghĩa trường thọ.|她从小就开始学中国画。|Cô ấy bắt đầu học vẽ tranh Trung Quốc từ nhỏ.
+H10747|tranh Trung Quốc, quốc họa
+10748|在这件事上，我保持中立。|Trong việc này, tôi giữ thái độ trung lập.|这个国家一直奉行中立政策。|Đất nước này luôn theo đuổi chính sách trung lập.
+10749|比赛中途下起了大雨。|Giữa trận đấu trời đổ mưa to.|做事不能中途放弃。|Làm việc không được bỏ cuộc giữa chừng.
+10750|=|Đây là một doanh nghiệp cỡ vừa.|我想买一辆中型汽车。|Tôi muốn mua một chiếc ô tô cỡ trung.
+10751|=|Loại dầu gội này có tính trung tính, khá dịu nhẹ với da.|她喜欢穿中性风格的衣服。|Cô ấy thích mặc quần áo phong cách trung tính.
+10752|我们打算七月中旬去旅游。|Chúng tôi định đi du lịch vào trung tuần tháng Bảy.|=|Chúng tôi đi Bắc Kinh vào giữa tháng Năm.
+H10752|trung tuần, khoảng giữa tháng
+10753|=|Chúng tôi đề cao đạo trung dung, không đi đến cực đoan.|=|Việc gì cũng theo đạo trung dung.
+10754|因为资金不足，这个项目中止了。|Vì thiếu vốn, dự án này đã bị đình chỉ.|=|Trận đấu tạm dừng vì trời mưa.
+10755|狗是对主人非常忠诚的动物。|Chó là loài vật rất trung thành với chủ.|他对公司一直很忠诚。|Anh ấy luôn rất trung thành với công ty.
+10756|我是这个节目的忠实观众。|Tôi là khán giả trung thành của chương trình này.|这部电影忠实地反映了历史。|Bộ phim này phản ánh trung thực lịch sử.
+H10756|trung thành; trung thực, đúng với thực tế
+10757|我们要忠于自己的理想。|Chúng ta phải trung thành với lý tưởng của mình.|翻译要忠于原文。|Dịch thuật phải trung thành với nguyên tác.
+10758|=|Ông ấy luôn trung thành với sự nghiệp.|他们的爱情忠贞不渝。|Tình yêu của họ son sắt không đổi.
+H10758|trung trinh, son sắt, trung thành không đổi
+10759|这场比赛终结了他们的连胜纪录。|Trận đấu này đã chấm dứt chuỗi trận thắng liên tiếp của họ.|=|Cuộc tranh luận này nên kết thúc rồi.
+10760|谎言终究会被揭穿。|Lời nói dối rốt cuộc sẽ bị vạch trần.|=|Anh ấy cố gắng rất lâu nhưng rốt cuộc vẫn không thành công.
+10761|这次旅行让我终生难忘。|Chuyến du lịch này khiến tôi nhớ suốt đời.|=|Mục tiêu cả đời của tôi là trở thành nhà văn.
+10762|衷心感谢大家的帮助！|Chân thành cảm ơn sự giúp đỡ của mọi người!|衷心祝愿你们幸福！|Chân thành chúc các bạn hạnh phúc!
+10763|医生说他的肿瘤是良性的。|Bác sĩ nói khối u của anh ấy là lành tính.|定期体检可以早发现肿瘤。|Khám sức khỏe định kỳ có thể phát hiện sớm khối u.
+10764|不能因为种族而歧视别人。|Không được phân biệt đối xử với người khác vì chủng tộc.|这个国家有很多不同种族的人。|Đất nước này có nhiều người thuộc các chủng tộc khác nhau.
+10765|=|Hai bên đồng ý giải quyết tranh chấp thông qua trọng tài.|他们把合同纠纷提交仲裁。|Họ đưa tranh chấp hợp đồng ra trọng tài phân xử.
+10766|他在众人面前唱了一首歌。|Anh ấy hát một bài trước mặt mọi người.|众人拾柴火焰高。|Nhiều người góp củi thì lửa cháy to.
+10767|众所周知，吸烟有害健康。|Ai cũng biết hút thuốc có hại cho sức khỏe.|=|Ai cũng biết không khí là hỗn hợp của nhiều loại khí.
+10768|=|Trước khó khăn, chúng ta đồng lòng như một, cùng nhau vượt qua cửa ải.|全村人众志成城，战胜了洪水。|Cả làng đồng lòng chung sức, chiến thắng trận lũ.
+H10768|đồng lòng thì sức mạnh như thành lũy (thành ngữ); muôn người như một
+10769|=|Đài truyền hình tối nay phát lại bộ phim này.|比赛的精彩镜头被重播了好几次。|Những pha hay của trận đấu được phát lại mấy lần.
+H10769|phát lại (chương trình); gieo lại
+10770|=|Cơn bão lần này đã gây thiệt hại nặng nề cho các thành phố ven biển.|这场危机重创了旅游业。|Cuộc khủng hoảng này đã giáng đòn nặng nề vào ngành du lịch.
+10771|=|Bóng của hai người họ chồng lên nhau.|=|Hai đường này trùng lên nhau.
+10772|伤好以后，他重返赛场。|Sau khi lành vết thương, anh ấy trở lại sân đấu.|=|Sau khi tốt nghiệp, anh ấy trở về quê hương làm việc.
+10773|=|Thời gian của hai người không trùng nhau nên rất khó gặp mặt.|这两个三角形可以完全重合。|Hai tam giác này có thể trùng khít hoàn toàn.
+10774|=|Chúng tôi đã mời được một vị khách mời tầm cỡ.|他是重量级拳击冠军。|Anh ấy là nhà vô địch quyền anh hạng nặng.
+H10774|hạng nặng (quyền anh...); tầm cỡ, có sức nặng
+10775|=|Công ty đã giao trọng trách cho anh ấy.|年轻一代肩负着建设国家的重任。|Thế hệ trẻ gánh vác trọng trách xây dựng đất nước.
+10776|他在车祸中受了重伤。|Anh ấy bị thương nặng trong vụ tai nạn xe.|=|Tôi phát hiện một chú chim bị thương nặng ở cánh.
+10777|=|Tôi muốn nhắc lại thời gian và địa điểm cuộc họp.|公司重申了这项规定。|Công ty đã nhắc lại quy định này.
+10778|=|Mưa tạnh, trời xanh lại hiện ra.|这条老街重现了往日的热闹。|Con phố cổ này tái hiện sự náo nhiệt ngày xưa.
+10779|=|Năm nay trọng tâm công việc của chúng tôi là phục vụ cộng đồng.|走钢丝时要保持身体的重心。|Khi đi trên dây phải giữ trọng tâm cơ thể.
+10780|=|Con đường này không cho phép xe tải hạng nặng lưu thông.|工地上有很多重型机械。|Trên công trường có nhiều máy móc hạng nặng.
+10781|=|Đối với chúng tôi, an toàn là ưu tiên hàng đầu.|提高教学质量是学校工作的重中之重。|Nâng cao chất lượng giảng dạy là ưu tiên hàng đầu trong công tác của nhà trường.
+10782|学校周边有很多小吃店。|Xung quanh trường có nhiều quán ăn vặt.|周末我们去城市周边玩。|Cuối tuần chúng tôi đi chơi vùng ven thành phố.
+H10782|xung quanh, vùng lân cận; ngoại vi
+10783|=|Dịch vụ của nhà hàng này vô cùng chu đáo, khiến người ta cảm thấy rất thoải mái.|=|Bạn không thể mong tôi suy nghĩ chu đáo mọi việc được!
+10784|这次活动安排得很周密。|Hoạt động lần này được sắp xếp rất chu đáo kỹ lưỡng.|=|Kế hoạch của anh ấy rất tỉ mỉ, không có sơ hở.
+10785|=|Anh ấy đối phó với kẻ lừa đảo rất lâu, cuối cùng cũng đợi được cảnh sát đến.|她很会在客人之间周旋。|Cô ấy rất giỏi giao thiệp giữa các vị khách.
+H10785|giao thiệp, tiếp đãi; đối phó, xoay xở
+10786|=|Bạn làm việc không kể ngày đêm như vậy sẽ hại đến sức khỏe.|=|Một ngày đêm là hai mươi bốn giờ.
+10787|=|Chiếc sơ mi này giặt xong nhăn nhúm quá, bạn phải dùng bàn là ủi lại rồi mới mặc.|听到这个消息，他皱了皱眉头。|Nghe tin này, anh ấy hơi nhíu mày.
+10788|=|Thời tiết đột ngột trở lạnh.|会场里骤然安静下来。|Hội trường đột nhiên im lặng hẳn.
+10789|=|Cô ấy mặc một chiếc áo khoác màu đỏ son.|故宫的墙是朱红色的。|Tường của Cố Cung có màu đỏ son.
+10790|=|Trong sân trồng hai cây hoa quế, cứ đến mùa thu cả sân đều thơm ngát hương hoa.|他在花园里种了几株玫瑰。|Anh ấy trồng mấy cây hoa hồng trong vườn.
+H10790|lượng từ cho cây (cây, gốc); gốc cây
+10791|新工作给他带来了诸多挑战。|Công việc mới mang đến cho anh ấy nhiều thử thách.|由于诸多原因，会议推迟了。|Vì nhiều lý do, cuộc họp đã bị hoãn lại.
+10792|=|Chúng ta cần chuẩn bị ghế, bàn, đồ uống và những thứ tương tự.|迟到、早退，诸如此类的问题都要改正。|Đi muộn, về sớm, những vấn đề như vậy đều phải sửa.
+10793|=|Trong sân có đặt một cây sào tre.|奶奶用竹竿晾衣服。|Bà dùng sào tre phơi quần áo.
+10794|这里的森林面积逐年减少。|Diện tích rừng ở đây giảm dần qua từng năm.|=|Dân số thành thị tăng lên hằng năm.
+10795|捡到的钱包应该物归原主。|Ví nhặt được nên trả lại cho chủ.|这家店以卖面条为主。|Cửa hàng này chủ yếu bán mì.
+H10795|chủ, người chủ; chính, chủ yếu
+10796|=|Ông ấy là tổng biên tập của tạp chí này.|这本词典由王教授主编。|Cuốn từ điển này do giáo sư Vương làm chủ biên.
+H10796|tổng biên tập; chủ biên
+10797|很多家庭主妇喜欢在网上买菜。|Nhiều bà nội trợ thích mua thực phẩm trên mạng.|=|Cô ấy là người nội trợ, hằng ngày chăm con và nấu cơm.
+H10797|người nội trợ, bà chủ nhà
+10798|=|Lực lượng chính của hoạt động này là sinh viên.|他是球队的主力队员。|Anh ấy là cầu thủ chủ lực của đội bóng.
+10799|每个国家都有自己的主权。|Mỗi quốc gia đều có chủ quyền của mình.|尊重各国主权是国际关系的基本原则。|Tôn trọng chủ quyền các nước là nguyên tắc cơ bản của quan hệ quốc tế.
+10800|=|Nhân vật chính của cuốn tiểu thuyết này là một giáo viên bình thường.|故事的主人公是一个勇敢的小女孩。|Nhân vật chính của câu chuyện là một cô bé dũng cảm.

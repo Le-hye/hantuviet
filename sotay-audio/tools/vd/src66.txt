@@ -1,0 +1,211 @@
+13001|=|Loại dầu gội này có tính trung tính, khá dịu nhẹ với da.|=|Bạn có dầu gội không?
+13002|有事请打我的座机或者手机。|Có việc xin gọi vào điện thoại bàn hoặc di động của tôi.|现在很多家庭已经不装座机了。|Bây giờ nhiều gia đình đã không lắp điện thoại cố định nữa.
+13003|这是我们家的全家福。|Đây là ảnh cả gia đình chúng tôi.|过年的时候，我们一家人去照相馆拍了一张全家福。|Dịp Tết, cả nhà chúng tôi đến tiệm ảnh chụp một tấm ảnh gia đình.
+13004|这件毛衣是纯羊毛的。|Chiếc áo len này làm bằng len lông cừu nguyên chất.|羊毛衫要用冷水手洗。|Áo len lông cừu phải giặt tay bằng nước lạnh.
+13005|下班以后，我们常常一起喝咖啡聊天。|Sau giờ làm, chúng tôi thường cùng nhau uống cà phê trò chuyện.|上班时间不要在网上聊天。|Trong giờ làm việc đừng tán gẫu trên mạng.
+13006|=|Trong mắt người nghiện công việc, nghỉ phép chính là lãng phí thời gian.|=|Anh ấy là một người nghiện công việc.
+13007|=|Đây là kế hoạch công việc tôi vừa viết xong, mời ông xem qua, xem còn chỗ nào cần sửa không.|合同我已经准备好了，请您过目。|Hợp đồng tôi đã chuẩn bị xong, mời ông xem qua.
+13008|这家公司的产品在南美很受欢迎。|Sản phẩm của công ty này rất được ưa chuộng ở Nam Mỹ.|他去南美旅行了一个月。|Anh ấy đi du lịch Nam Mỹ một tháng.
+13009|=|Máy tính của công ty mỗi năm đều phải tính khấu hao, thường dùng năm năm là phải thay mới.|汽车的折旧速度很快。|Ô tô khấu hao rất nhanh.
+13010|=|Cô ấy ăn chay nên không ăn gà tây mà ăn đậu phụ.|感恩节的晚餐一般有火鸡。|Bữa tối Lễ Tạ Ơn thường có gà tây.
+13011|这件西装只能干洗，不能水洗。|Bộ vest này chỉ có thể giặt khô, không được giặt nước.|楼下的洗衣店可以干洗衣服。|Tiệm giặt ủi dưới lầu có thể giặt khô quần áo.
+H13012|áo jacket; áo khoác ngắn (từ mượn)
+13012|天冷了，出门穿件夹克吧。|Trời lạnh rồi, ra ngoài mặc thêm áo khoác nhé.|这件夹克是皮的，挺贵的。|Chiếc áo khoác này bằng da, khá đắt.
+13013|参加晚宴的女士都穿着晚礼服。|Các quý bà dự tiệc tối đều mặc trang phục dạ hội.|她租了一件晚礼服参加公司年会。|Cô ấy thuê một bộ váy dạ hội để dự tiệc tất niên của công ty.
+13014|面试的时候最好穿西服。|Khi đi phỏng vấn tốt nhất nên mặc vest.|这套西服是在店里定做的。|Bộ vest này được đặt may ở tiệm.
+13015|这家工厂主要生产皮革制品。|Nhà máy này chủ yếu sản xuất các sản phẩm bằng da.|=|Chiếc sofa này bằng da, dễ lau chùi.
+13016|他穿上西装显得很帅气。|Anh ấy mặc vest vào trông rất bảnh bao.|这个发型真帅气！|Kiểu tóc này thật phong độ!
+13017|我的自行车车胎被钉子扎破了。|Lốp xe đạp của tôi bị đinh đâm thủng rồi.|出发前检查一下车胎的气够不够。|Trước khi xuất phát hãy kiểm tra xem lốp xe có đủ hơi không.
+13018|=|Lần này công tác tiếp đón có chỗ nào chưa chu đáo, mong ông thông cảm bỏ qua, lần sau chúng tôi nhất định sẽ cải thiện.|是我考虑不周，给大家添麻烦了。|Là tôi suy nghĩ chưa chu đáo, gây phiền phức cho mọi người rồi.
+13019|=|Đây là chút tấm lòng của tôi, xin hãy nhận cho.|=|Xin hãy nhận món quà nhỏ này.
+13020|=|Anh ta vô cớ nổi nóng với tôi một trận, đến giờ tôi vẫn không hiểu vì sao.|公司不能无缘无故地辞退员工。|Công ty không thể vô cớ sa thải nhân viên.
+13021|=|Trước đây văn phòng không thể thiếu máy fax, bây giờ mọi người đều dùng email để gửi tài liệu.|办公室的传真机坏了。|Máy fax của văn phòng bị hỏng rồi.
+H13022|sổ ghi chép; sổ tay; (máy tính) phần mềm Notepad
+13022|=|Mỗi ngày tôi đều ghi những việc cần làm vào sổ tay, làm xong việc nào thì gạch việc đó.|开会时他总是带着记事本。|Khi họp anh ấy luôn mang theo sổ ghi chép.
+13023|复印机没纸了，请帮我加一点。|Máy photocopy hết giấy rồi, nhờ anh thêm giúp tôi một ít.|办公室新买了一台复印机。|Văn phòng mới mua một chiếc máy photocopy.
+H13024|bánh hamburger; Hamburg (thành phố của Đức)
+13024|汉堡是德国重要的港口城市。|Hamburg là thành phố cảng quan trọng của Đức.|=|Tôi ăn hết một chiếc hamburger, rồi gọi thêm một chiếc nữa.
+13025|=|Hân hạnh, hân hạnh, đã nghe danh ông từ lâu, hôm nay cuối cùng cũng có dịp gặp mặt.|幸会！这是我的名片。|Hân hạnh được gặp ông! Đây là danh thiếp của tôi.
+13026|北京有很多名胜古迹。|Bắc Kinh có rất nhiều danh lam thắng cảnh và di tích lịch sử.|这次出差，我顺便参观了几处名胜古迹。|Chuyến công tác lần này, tôi tiện thể tham quan vài danh lam thắng cảnh.
+H13027|Oxford (thành phố ở Anh); Đại học Oxford
+13027|=|Bạn tốt nghiệp Đại học Oxford khi nào?|牛津是一座有名的大学城。|Oxford là một thành phố đại học nổi tiếng.
+13028|=|Mặc dù học ở Cambridge áp lực rất lớn, nhiều sinh viên vẫn có thời gian ra ngoài vui chơi.|他在剑桥大学读经济学。|Anh ấy học kinh tế ở Đại học Cambridge.
+13029|=|Cô ấy học tiến sĩ ở Đại học Princeton, hướng nghiên cứu là lịch sử cổ đại Trung Quốc.|普林斯顿大学在美国东部。|Đại học Princeton nằm ở miền đông nước Mỹ.
+13030|我们给客户订了一个套间。|Chúng tôi đã đặt cho khách hàng một phòng suite.|这个套间有一个卧室和一个客厅。|Phòng suite này có một phòng ngủ và một phòng khách.
+13031|=|Chúng tôi đặt một phòng tiêu chuẩn ở khách sạn, có hai giường đơn, ở rất thoải mái.|标准间每晚四百元，含早餐。|Phòng tiêu chuẩn bốn trăm tệ mỗi đêm, bao gồm bữa sáng.
+13032|=|Tôi muốn một phòng đơn có phòng tắm, ở hai đêm.|单人间已经订满了，只剩双人间。|Phòng đơn đã kín chỗ rồi, chỉ còn phòng đôi.
+13033|=|Tôi muốn phòng đôi rẻ hơn một chút.|=|Phòng đơn hay phòng đôi ạ?
+13034|=|Nhà hàng này có dịch vụ giao đồ ăn, ở nhà gọi một cuộc điện thoại là có cơm nóng hổi.|酒店提供二十四小时送餐服务。|Khách sạn có dịch vụ mang đồ ăn tới phòng hai mươi bốn giờ.
+13035|他打字很快，一分钟能打一百个字。|Anh ấy đánh máy rất nhanh, một phút gõ được một trăm chữ.|我习惯用拼音打字。|Tôi quen gõ chữ bằng pinyin.
+13036|阿根廷的牛肉很有名。|Thịt bò Argentina rất nổi tiếng.|=|Chúng tôi đã nhập khẩu thịt từ Argentina.
+13037|=|Bắc Kinh và London chênh lệch múi giờ tám tiếng.|=|Tôi cần một tuần để điều chỉnh lệch múi giờ.
+13038|下午六点半在酒店大堂见。|Sáu rưỡi chiều gặp nhau ở sảnh khách sạn nhé.|=|Có một người bạn đang đợi tôi ở sảnh.
+13039|=|Xin lỗi, nhà tôi có chút việc gấp, hôm nay tôi phải tan làm sớm.|你找我有什么急事吗？|Anh tìm tôi có việc gì gấp không?
+13040|=|Để đón người bạn học cũ vừa từ nước ngoài về, mấy người bạn thân chúng tôi đặt một bàn tiệc ở nhà hàng.|今晚公司为新来的总经理接风。|Tối nay công ty mở tiệc chào đón tổng giám đốc mới đến.
+13041|我不吃香菜，麻烦别放。|Tôi không ăn rau mùi, phiền anh đừng cho vào.|这道汤里放了一点香菜。|Món canh này có cho một ít rau mùi.
+13042|这道鱼是我们店的招牌菜。|Món cá này là món đặc trưng của quán chúng tôi.|服务员，你们的招牌菜是什么？|Phục vụ ơi, món đặc trưng của quán là gì?
+13043|他点了一杯威士忌。|Anh ấy gọi một ly whisky.|=|Rượu whisky Bourbon được làm từ ngô.
+13044|=|Đậu phụ ăn kèm rượu sake rất hợp.|日本料理店里一般都有清酒。|Nhà hàng Nhật thường đều có rượu sake.
+13045|=|Thứ Hai hằng tuần tiệm nhỏ này đều phải ra chợ đầu mối nhập hàng, nên sáng hôm đó không mở cửa.|我们一般从厂家直接进货。|Chúng tôi thường nhập hàng trực tiếp từ nhà sản xuất.
+13046|=|Anh ấy sống ngay ở chỗ góc phố.|=|Xin rẽ trái ở góc đó.
+13047|去机场要在下一站换乘二号线。|Đi sân bay phải đổi sang tuyến số hai ở ga kế tiếp.|换乘的时候请注意安全。|Khi chuyển tuyến xin chú ý an toàn.
+13048|=|Xin vui lòng ngồi yên tại chỗ cho đến khi chúng ta tới ga cuối.|这趟公交车的终点站是火车站。|Điểm cuối của tuyến xe buýt này là ga tàu hỏa.
+13049|=|Lâu rồi tôi không dùng thẻ ngân hàng này, hôm nay đến ngân hàng đóng tài khoản này rồi.|办理销户需要本人到场。|Làm thủ tục đóng tài khoản cần chính chủ có mặt.
+13050|=|Con tem kỷ niệm này mệnh giá chỉ tám hào, nhưng bây giờ đã trị giá mấy trăm tệ.|这张购物卡的面值是一千元。|Thẻ mua sắm này có mệnh giá một nghìn tệ.
+13051|=|Nhà chúng tôi vừa lắp mạng băng thông rộng, tốc độ lên mạng nhanh hơn trước nhiều.|公司的宽带又断了。|Mạng băng thông rộng của công ty lại bị mất rồi.
+13052|这次出差我们坐经济舱。|Chuyến công tác này chúng ta ngồi hạng phổ thông.|经济舱的座位比较窄。|Ghế hạng phổ thông khá hẹp.
+13053|=|Chuyến công tác này công ty đặt cho anh ấy khoang hạng nhất, ghế vừa rộng vừa thoải mái, lại có đồ ăn ngon miễn phí.|头等舱的乘客可以先登机。|Hành khách khoang hạng nhất có thể lên máy bay trước.
+13054|市内交通很方便，坐地铁就可以。|Giao thông nội thành rất thuận tiện, đi tàu điện ngầm là được.|房间里的电话只能打市内电话。|Điện thoại trong phòng chỉ gọi được nội hạt.
+13055|=|Anh muốn ghế cứng hay giường nằm?|坐了一夜硬座，他累坏了。|Ngồi ghế cứng suốt một đêm, anh ấy mệt rã rời.
+13056|=|Anh ấy là nhân viên kinh doanh của một công ty bảo hiểm, mỗi ngày phải đi gặp rất nhiều khách hàng, vô cùng vất vả.|公司又招了两名业务员。|Công ty lại tuyển thêm hai nhân viên kinh doanh.
+13057|史密斯先生是我们公司的老客户。|Ông Smith là khách hàng lâu năm của công ty chúng tôi.|史密斯先生下周来北京谈合作。|Tuần sau ông Smith đến Bắc Kinh bàn chuyện hợp tác.
+13058|=|Chúng tôi đã tham quan nhiều cung điện ở Cố Cung.|故宫是北京最有名的景点之一。|Cố Cung là một trong những thắng cảnh nổi tiếng nhất Bắc Kinh.
+13059|=|Hai công ty vì tranh giành thị trường đã lao vào một cuộc chiến giá, kết quả cả hai cùng thiệt, đều không kiếm được tiền.|双方再这样争下去，只会两败俱伤。|Hai bên cứ tranh giành như vậy thì chỉ khiến cả hai cùng thiệt.
+13060|=|Chiếc TV này có thời hạn bảo hành hai năm.|手机还在保修期内，可以免费维修。|Điện thoại vẫn còn trong thời hạn bảo hành, có thể sửa miễn phí.
+13061|=|Xin đính kèm hóa đơn trong email.|=|Xin gửi kèm theo đây báo cáo tháng này của tôi.
+13062|=|Chúng tôi hy vọng có thể sớm nhận được bảng báo giá.|请把最新的报价单发给我。|Xin hãy gửi cho tôi bảng báo giá mới nhất.
+13063|这个价格已经很低了，不能再还价了。|Giá này đã rất thấp rồi, không thể trả giá thêm nữa.|他开价五百，我还价三百。|Anh ta ra giá năm trăm, tôi trả giá ba trăm.
+13064|我们保证按时交货。|Chúng tôi bảo đảm giao hàng đúng hạn.|交货时间推迟了一个星期。|Thời gian giao hàng bị lùi lại một tuần.
+13065|=|Gặp vấn đề quan trọng phải kịp thời xin chỉ thị của lãnh đạo.|这件事我得先请示一下经理。|Việc này tôi phải xin ý kiến giám đốc trước đã.
+13066|=|Cùng với việc mua sắm trực tuyến ngày càng phổ biến, khối lượng vận chuyển của các công ty chuyển phát nhanh mỗi năm đều tăng mạnh.|春节前后，铁路的运输量特别大。|Dịp trước và sau Tết, khối lượng vận chuyển đường sắt đặc biệt lớn.
+13067|=|Sếp phá lệ cho mọi người nghỉ một ngày.|=|Tôi không thể phá lệ.
+13068|=|Thuê căn nhà này cần đóng trước hai tháng tiền nhà làm tiền đặt cọc, khi trả nhà sẽ hoàn lại cho bạn.|参加投标需要先交一笔保证金。|Tham gia đấu thầu cần nộp trước một khoản tiền bảo đảm.
+13069|=|Bài tập của em vẫn chưa làm xong, thưa thầy, thầy có thể châm chước cho em ngày mai nộp được không?|价格方面能不能再通融一下？|Về giá cả có thể linh động thêm một chút được không?
+13070|他去俄罗斯以前换了一些卢布。|Trước khi đi Nga anh ấy đã đổi một ít rúp.|最近卢布的汇率变化很大。|Gần đây tỷ giá đồng rúp biến động rất lớn.
+13071|=|Anh ấy đã mua bảo hiểm cho chiếc xe mới, như vậy có xảy ra tai nạn cũng không phải lo lắng quá.|这批货物已经投保了运输险。|Lô hàng này đã được mua bảo hiểm vận chuyển.
+13072|=|Để tránh hư hỏng khi vận chuyển, những chiếc ly thủy tinh này đều được bọc kín bằng xốp.|泡沫塑料很轻，但是不容易降解。|Xốp rất nhẹ nhưng khó phân hủy.
+13073|=|Máy ảnh của tôi là loại chống nước.|这款背包是防水的，下雨也不怕。|Mẫu ba lô này chống nước, trời mưa cũng không sợ.
+13074|=|Trong thời gian sếp đi công tác, mọi việc của công ty đều do phó tổng giám đốc toàn quyền phụ trách.|这件事就由你全权处理吧。|Việc này giao cho anh toàn quyền xử lý nhé.
+13075|=|Chiếc áo này bằng cotton nguyên chất, mặc rất thoải mái.|婴儿的衣服最好选纯棉的。|Quần áo trẻ sơ sinh tốt nhất nên chọn loại cotton nguyên chất.
+13076|我们在上海有一家分公司。|Chúng tôi có một chi nhánh ở Thượng Hải.|他被派到广州分公司当经理。|Anh ấy được cử đến chi nhánh Quảng Châu làm giám đốc.
+13077|=|Cuối thư, anh ấy viết: "Kính chúc ông sức khỏe dồi dào, công việc thuận lợi!"|敬祝贵公司生意兴隆！|Kính chúc quý công ty làm ăn phát đạt!
+13078|=|Sản phẩm của nhà máy này chủ yếu được bán tới người tiêu dùng thông qua các nhà bán lẻ khắp cả nước.|很多零售商开始在网上卖东西。|Nhiều nhà bán lẻ bắt đầu bán hàng trên mạng.
+13079|=|Năm nay doanh số của công ty vượt mốc một trăm triệu tệ, tăng ba mươi phần trăm so với năm ngoái.|这个月的销售额比上个月高。|Doanh số tháng này cao hơn tháng trước.
+13080|=|Anh ấy dùng khoản tiền tiết kiệm nhiều năm góp vốn vào công ty do bạn mở, cuối năm nào cũng được chia một ít lợi nhuận.|欢迎大家入股我们的新公司。|Hoan nghênh mọi người góp vốn vào công ty mới của chúng tôi.
+13081|=|Bạn phải dán ảnh của mình lên đơn đăng ký.|他向公司递交了辞职申请书。|Anh ấy đã nộp đơn xin nghỉ việc cho công ty.
+13082|=|Sau khi ngân hàng trung ương tuyên bố tăng lãi suất, nhiều người vay tiền mua nhà mỗi tháng phải trả thêm không ít tiền.|银行最近又加息了。|Gần đây ngân hàng lại tăng lãi suất.
+13083|这家店去年的营业额增长很快。|Doanh thu năm ngoái của cửa hàng này tăng rất nhanh.|节假日商场的营业额会大幅增加。|Dịp lễ tết doanh thu của trung tâm thương mại tăng mạnh.
+13084|=|Hồi mới vào nghề anh ấy chẳng biết gì, sau năm năm nỗ lực, bây giờ đã là nhân viên nòng cốt của công ty.|你是怎么入行做设计的？|Bạn đã vào nghề thiết kế như thế nào?
+13085|=|Việc này tôi thật sự lực bất tòng tâm, vì tôi cũng không quen ai ở công ty đó, anh tìm người khác xem sao.|不是我不帮你，实在是爱莫能助。|Không phải tôi không giúp anh, thật sự là muốn giúp mà không giúp được.
+13086|=|Sau khi qua phỏng vấn, phòng nhân sự sẽ gọi điện cho bạn, báo khi nào đến công ty đi làm.|请假要先跟人事部说一声。|Xin nghỉ phải báo với phòng nhân sự trước.
+13087|=|Vì thành tích công việc đặc biệt nổi bật, công ty quyết định đặc cách đề bạt anh ấy làm trưởng phòng.|他被破格录取为研究生。|Anh ấy được đặc cách tuyển làm nghiên cứu sinh.
+13088|=|Trình độ học sinh lớp này không đồng đều, có em đã học mấy năm, có em mới bắt đầu học.|供应商的产品质量参差不齐。|Chất lượng sản phẩm của các nhà cung cấp không đồng đều.
+13089|=|Hộp mực và giấy của máy in đều thuộc vật tư tiêu hao văn phòng, mỗi tháng đều tốn khá nhiều tiền mua.|打印耗材又用完了，需要再买一些。|Vật tư in ấn lại hết rồi, cần mua thêm.
+13090|他工作很努力，今年升职了。|Anh ấy làm việc rất chăm chỉ, năm nay được thăng chức rồi.|=|Thấy đồng nghiệp được thăng chức, anh ấy liền đỏ mắt ghen tị.
+13091|=|Nike là thương hiệu thể thao nổi tiếng thế giới, nhiều người trẻ thích đi giày thể thao của hãng này.|他买了一双耐克的运动鞋。|Anh ấy mua một đôi giày thể thao Nike.
+13092|=|Thành tích của cậu ấy luôn đứng hàng đầu lớp, thầy cô và bạn bè đều rất khâm phục.|我们公司的技术一直走在行业的前列。|Công nghệ của công ty chúng tôi luôn đi đầu trong ngành.
+13093|经济全球化给企业带来了新的机会。|Toàn cầu hóa kinh tế mang lại cơ hội mới cho doanh nghiệp.|=|Chúng ta đang sống trong một thế giới toàn cầu hóa.
+13094|这套房子卖出了天价。|Căn nhà này bán được giá trên trời.|一瓶水卖五十块，简直是天价！|Một chai nước bán năm mươi tệ, đúng là giá cắt cổ!
+13095|这家餐厅下个月在上海开第二家分店。|Tháng sau nhà hàng này mở chi nhánh thứ hai ở Thượng Hải.|=|Chuỗi cửa hàng này có chi nhánh trên khắp cả nước.
+13096|=|Mấy người bạn chúng tôi cùng thuê một căn hộ, tiền nhà và tiền điện nước mọi người chia đều.|这笔费用由三个部门分摊。|Khoản chi phí này do ba phòng ban cùng chia nhau gánh.
+13097|=|Anh ấy là một chàng trai trẻ dám nghĩ dám làm, gặp việc người khác không dám làm, anh ấy luôn là người đầu tiên đứng ra.|创业的人要有敢作敢为的精神。|Người khởi nghiệp phải có tinh thần dám nghĩ dám làm.
+13098|=|Khi vay ngân hàng, anh ấy dùng căn nhà của mình làm tài sản thế chấp.|银行要求提供抵押物才能贷款。|Ngân hàng yêu cầu cung cấp tài sản thế chấp mới cho vay.
+13099|=|Chúng tôi hợp tác với nhà máy này mười năm rồi, họ luôn cung cấp hàng đúng hạn, chất lượng cũng rất ổn định.|由于原料短缺，工厂暂时无法供货。|Do thiếu nguyên liệu, nhà máy tạm thời không thể cung cấp hàng.
+13100|=|Để bảo đảm chất lượng dịch vụ, công ty đặc biệt cử nhân viên giám sát đến các cửa hàng kiểm tra công việc.|他是这家连锁店的区域督导。|Anh ấy là giám sát khu vực của chuỗi cửa hàng này.
+13101|=|Vốn lưu động của công ty không được dồi dào lắm, nên tạm thời chưa thể đầu tư thêm dự án mới.|做生意一定要留足流动资金。|Làm ăn nhất định phải để dành đủ vốn lưu động.
+13102|报告里罗列了很多数据，但是缺少分析。|Báo cáo liệt kê rất nhiều số liệu nhưng thiếu phân tích.|他把所有问题一一罗列出来。|Anh ấy liệt kê ra từng vấn đề một.
+13103|=|Ô tô, tủ lạnh và máy giặt đều thuộc hàng tiêu dùng lâu bền, thường có thể dùng nhiều năm.|耐用品的销量受经济影响很大。|Lượng bán hàng tiêu dùng lâu bền chịu ảnh hưởng lớn của nền kinh tế.
+13104|=|Anh ấy làm ở một công ty săn đầu người, chuyên tìm nhân tài cấp cao cho các doanh nghiệp lớn.|有个猎头给他打电话，问他想不想换工作。|Có một người săn đầu người gọi điện cho anh ấy, hỏi anh ấy có muốn đổi việc không.
+13105|他在公司的人力资源部工作。|Anh ấy làm việc ở phòng nhân sự của công ty.|人力资源是企业最宝贵的财富。|Nguồn nhân lực là tài sản quý giá nhất của doanh nghiệp.
+13106|=|Nhà máy mới này dự kiến đầu năm sau chính thức đi vào sản xuất, khi đó có thể tạo ra hơn năm trăm việc làm.|新生产线已经正式投产了。|Dây chuyền sản xuất mới đã chính thức đi vào hoạt động.
+13107|=|Để bảo vệ an toàn tiền của khách hàng, ngân hàng đặt hạn mức cho số tiền chuyển khoản mỗi ngày.|每人每天的取款限额是两万元。|Hạn mức rút tiền mỗi người mỗi ngày là hai vạn tệ.
+13108|=|Quán ăn nhỏ này ngay năm đầu khai trương đã bắt đầu có lãi, ông chủ rất vui, định mở thêm một chi nhánh.|公司今年终于开始赢利了。|Năm nay công ty cuối cùng cũng bắt đầu có lãi.
+13109|他正考虑换一份薪酬更高的工作。|Anh ấy đang tính đổi sang một công việc có thù lao cao hơn.|=|Mức lương của anh ấy rất cao.
+H13110|ngân hàng trung ương (viết tắt của 中央银行)
+13110|=|Ngân hàng trung ương tuyên bố hạ lãi suất cho vay, đây là tin tốt với những người trẻ muốn mua nhà.|央行今天公布了最新的利率。|Hôm nay ngân hàng trung ương công bố lãi suất mới nhất.
+13111|=|Anh ấy tranh thủ cuối tuần làm thêm, kiếm chút tiền sinh hoạt.|这家公司靠出口赚取了大量外汇。|Công ty này kiếm được nhiều ngoại tệ nhờ xuất khẩu.
+13112|=|Siêu thị này tung ra nhiều mặt hàng mang thương hiệu riêng, giá rẻ hơn các thương hiệu khác, chất lượng cũng khá tốt.|我们计划明年推出自有品牌。|Chúng tôi dự định năm sau ra mắt thương hiệu riêng.
+13113|=|Haier là thương hiệu đồ điện gia dụng nổi tiếng của Trung Quốc, tủ lạnh và máy giặt của hãng có bán ở nhiều nước.|我家的冰箱是海尔的。|Tủ lạnh nhà tôi là của Haier.
+13114|=|Quý khách có thể đến lấy hàng, chúng tôi cũng có thể giao hàng tới chỗ quý khách.|请凭提货单到仓库提货。|Xin cầm phiếu xuất kho đến kho để nhận hàng.
+13115|谢谢你的忠告，我会认真考虑的。|Cảm ơn lời khuyên của bạn, tôi sẽ suy nghĩ nghiêm túc.|=|Nếu không có lời khuyên của bạn, có lẽ tôi đã thất bại rồi.
+13116|这个价格已经包含了增值税。|Giá này đã bao gồm thuế giá trị gia tăng.|企业销售商品需要缴纳增值税。|Doanh nghiệp bán hàng phải nộp thuế giá trị gia tăng.
+13117|=|Bây giờ mọi ngành nghề đều đang ứng dụng công nghệ Internet để nâng cao hiệu suất làm việc.|各行各业的人都来参加了这次展会。|Người thuộc mọi ngành nghề đều đến tham gia hội chợ lần này.
+H13118|Baidu (công cụ tìm kiếm Internet của Trung Quốc)
+13118|不懂的问题，我常常上百度查一查。|Những câu hỏi không biết, tôi thường lên Baidu tra thử.|百度是中国有名的搜索引擎。|Baidu là công cụ tìm kiếm nổi tiếng của Trung Quốc.
+13119|=|Trái cây trong quá trình vận chuyển khó tránh khỏi hao hụt, nên khi nhập hàng phải chuẩn bị nhiều hơn một chút.|运输过程中的损耗由谁负责？|Hao hụt trong quá trình vận chuyển do ai chịu trách nhiệm?
+13120|=|Cùng với sự phát triển của mua sắm trực tuyến, ngành kho bãi và logistics cũng ngày càng quan trọng.|这家公司提供仓储和配送服务。|Công ty này cung cấp dịch vụ lưu kho và giao hàng.
+13121|=|Bản hợp đồng này cần đóng dấu của công ty mới có hiệu lực, anh mang sang phòng hành chính đóng dấu nhé.|公章由办公室主任负责保管。|Con dấu công ty do chánh văn phòng phụ trách bảo quản.
+13122|=|Tài liệu này tôi đã lưu một bản sao, bản gốc để trên bàn làm việc của anh rồi.|请把合同的副本寄给我们。|Xin gửi bản sao hợp đồng cho chúng tôi.
+13123|=|Quảng cáo này có phần nói quá, sản phẩm hoàn toàn không tốt như lời quảng cáo.|他说的话有些言过其实，你别全信。|Lời anh ta nói có phần phóng đại, bạn đừng tin hết.
+13124|我们收到了客户的投诉信函。|Chúng tôi đã nhận được thư khiếu nại của khách hàng.|公司的商务信函一般用电子邮件发送。|Thư từ thương mại của công ty thường được gửi qua email.
+13125|=|Để kỷ niệm mười năm khai trương, cửa hàng này quyết định giảm giá cho khách, tất cả hàng hóa đều giảm hai mươi phần trăm.|厂家让利给消费者，价格降了不少。|Nhà sản xuất nhượng lợi cho người tiêu dùng, giá giảm khá nhiều.
+13126|=|Lương của công việc này không cố định, sẽ lên xuống theo doanh số mỗi tháng.|最近的汇率浮动很大。|Gần đây tỷ giá dao động rất lớn.
+13127|=|Anh ấy cần tiền gấp, đành phải rút trước hạn sản phẩm đầu tư đã mua ở ngân hàng.|这款基金随时可以赎回。|Quỹ này có thể rút vốn bất cứ lúc nào.
+13128|违反合同的一方要支付罚金。|Bên vi phạm hợp đồng phải nộp tiền phạt.|=|Một số tài xế bị phạt tiền vì chạy quá tốc độ.
+13129|农村地区的网络覆盖率越来越高。|Tỷ lệ phủ sóng mạng ở khu vực nông thôn ngày càng cao.|这个品牌在全国的市场覆盖率很高。|Độ phủ thị trường toàn quốc của thương hiệu này rất cao.
+13130|很多投资者喜欢买绩优股，因为风险比较小。|Nhiều nhà đầu tư thích mua cổ phiếu blue chip vì rủi ro khá nhỏ.|这家公司的股票是公认的绩优股。|Cổ phiếu của công ty này là cổ phiếu blue chip được công nhận.
+13131|=|Taxi tính tiền theo số km, sau mười một giờ đêm giá còn đắt hơn một chút.|这批货物按重量计价。|Lô hàng này tính giá theo trọng lượng.
+13132|春节的时候，全家老小欢聚一堂。|Dịp Tết, cả nhà già trẻ quây quần vui vẻ bên nhau.|公司的新老员工欢聚一堂，共庆新年。|Nhân viên mới và cũ của công ty quây quần bên nhau, cùng mừng năm mới.
+13133|=|Từ bảy đến mười giờ tối là khung giờ vàng của truyền hình, phí quảng cáo lúc này cũng đắt nhất.|这则广告在黄金时段播出。|Mẩu quảng cáo này được phát vào khung giờ vàng.
+13134|=|Lợi nhuận ròng năm nay của công ty này đạt năm mươi triệu tệ, tăng gấp đôi so với năm ngoái.|扣除各种费用后，净利润只有五万元。|Sau khi trừ các khoản chi phí, lợi nhuận ròng chỉ có năm vạn tệ.
+13135|=|Sau mấy vòng đàm phán, bên mua cuối cùng đã đồng ý mức giá chúng tôi đưa ra.|买方要求我们提前交货。|Bên mua yêu cầu chúng tôi giao hàng sớm hơn.
+13136|=|Theo hợp đồng, bên bán phải giao hàng đến nơi trong thời gian quy định.|如果质量有问题，卖方负责退换。|Nếu chất lượng có vấn đề, bên bán chịu trách nhiệm đổi trả.
+13137|=|Chi phí buổi họp mặt lần này mọi người chia đều, mỗi người nộp hai trăm tệ là được.|打车的费用我们三个人均摊吧。|Tiền taxi ba người chúng ta chia đều nhé.
+H13138|tăng thu giảm chi (thành ngữ, nghĩa đen: khơi nguồn, tiết chế dòng chảy)
+13138|=|Để vượt qua khó khăn kinh tế lần này, công ty một mặt tăng thu giảm chi, một mặt tích cực mở rộng thị trường mới.|家庭理财也要开源节流。|Quản lý tài chính gia đình cũng phải tăng thu giảm chi.
+13139|=|Ông nội tuy đã già yếu nhưng sáng nào cũng kiên trì ra công viên đi dạo, tập thái cực quyền.|看着老迈的父母，他决定回家乡工作。|Nhìn cha mẹ đã già yếu, anh ấy quyết định về quê làm việc.
+13140|=|Anh ấy đã làm trong ngành này hơn hai mươi năm, là người lão luyện, gặp vấn đề gì cũng giải quyết rất nhanh.|谈判方面他可是个老手。|Về mặt đàm phán anh ấy là tay lão luyện đấy.
+13141|=|Gần đây thị trường nhà đất không khởi sắc, nhiều nhà mới không bán được, giá nhà cũng bắt đầu giảm.|政府出台了新政策来稳定楼市。|Chính phủ ban hành chính sách mới để ổn định thị trường nhà đất.
+13142|=|Trên thị trường chứng khoán phần lớn là nhà đầu tư nhỏ lẻ, họ vốn không nhiều, cũng thiếu kiến thức đầu tư chuyên nghiệp.|散户投资一定要谨慎。|Nhà đầu tư nhỏ lẻ khi đầu tư nhất định phải thận trọng.
+13143|=|Khi mua nhà, ngoài tiền nhà còn phải trả một khoản thuế phí không nhỏ.|这笔税费由买卖双方各付一半。|Khoản thuế phí này do bên mua và bên bán mỗi bên trả một nửa.
+13144|=|Để tiết kiệm chi phí, công ty đã thuê ngoài một công ty chuyên nghiệp thiết kế và bảo trì trang web.|很多公司把客服工作外包出去。|Nhiều công ty thuê ngoài công việc chăm sóc khách hàng.
+13145|=|Trong vòng một tuần, chúng tôi có thể giao hàng.|这家超市提供免费送货上门服务。|Siêu thị này có dịch vụ giao hàng tận nhà miễn phí.
+H13146|bị chôn vốn, mắc kẹt (cổ phiếu mua giá cao); trói buộc, ràng buộc
+13146|他去年高价买的股票到现在还被套牢。|Cổ phiếu anh ấy mua giá cao năm ngoái đến giờ vẫn bị kẹt.|炒股要控制风险，避免被套牢。|Chơi cổ phiếu phải kiểm soát rủi ro, tránh bị chôn vốn.
+13147|=|Thuốc lá và rượu đều thuộc mặt hàng bị đánh thuế tiêu thụ, nên trong giá của chúng có một phần lớn là thuế.|很多国家对奢侈品征收消费税。|Nhiều nước đánh thuế tiêu thụ đối với hàng xa xỉ.
+13148|=|Công ty này mời một diễn viên trẻ được yêu thích làm gương mặt đại diện cho thương hiệu.|她是这个化妆品品牌的形象代言人。|Cô ấy là gương mặt đại diện của thương hiệu mỹ phẩm này.
+13149|=|Sở giao dịch chứng khoán New York là một trong những sở giao dịch chứng khoán lớn nhất thế giới.|=|Công ty này đã niêm yết tại Sở giao dịch chứng khoán Paris.
+13150|=|Các đại biểu tham dự hội nghị quốc tế lần này đến từ hơn ba mươi quốc gia và vùng lãnh thổ.|与会人员请在九点前入场。|Mời những người tham dự hội nghị vào hội trường trước chín giờ.
+H13151|nhà cái; người cầm cái (cờ bạc); cá mập thao túng giá (chứng khoán)
+13151|=|Giá của một số cổ phiếu bị cá mập thao túng, nhà đầu tư bình thường rất dễ mắc bẫy, nhất định phải cẩn thận.|打牌的时候，这一轮他是庄家。|Khi đánh bài, ván này anh ấy làm nhà cái.
+13152|=|Sau cuộc cạnh tranh gay gắt, công ty chúng tôi cuối cùng đã trúng thầu dự án xây dựng lớn này.|中标结果下周公布。|Kết quả trúng thầu sẽ được công bố vào tuần sau.
+13153|这款新手机受到了年轻人的追捧。|Mẫu điện thoại mới này được giới trẻ săn đón.|这个品牌在国外市场很受追捧。|Thương hiệu này rất được ưa chuộng ở thị trường nước ngoài.
+13154|=|"吗", "呢", "吧", "啊" đều là những trợ từ ngữ khí thường dùng trong tiếng Hán.|语气助词一般放在句子的末尾。|Trợ từ ngữ khí thường đặt ở cuối câu.
+13155|=|Nếu tôi biết địa chỉ của anh ấy sớm hơn thì tôi đã viết thư cho anh ấy từ lâu rồi.|=|Lâu lắm rồi chúng ta không liên lạc, rất vui được viết thư cho bạn.
+13156|超市晚上十点关门。|Siêu thị đóng cửa lúc mười giờ tối.|这家店因为生意不好关门了。|Cửa hàng này đóng cửa vì làm ăn không tốt.
+13157|周一上午有部门例会。|Sáng thứ Hai có cuộc họp định kỳ của phòng.|我们周一再讨论这个问题吧。|Thứ Hai chúng ta thảo luận tiếp vấn đề này nhé.
+13158|=|Thứ Tư bạn có thể chở tôi đến văn phòng không?|=|Từ thứ Tư tuần trước, cô ấy liên tục vắng mặt.
+13159|服务员，请给我一杯冰水。|Phục vụ ơi, cho tôi một ly nước đá.|=|Tôi muốn một chai nước lạnh.
+13160|=|Trong món canh này có cà rốt, hành tây, mùi tây, cần tây và khoai tây.|=|Tôi trồng cà chua và hành tây trong vườn.
+13161|夏天出门最好戴上太阳镜。|Mùa hè ra ngoài tốt nhất nên đeo kính râm.|这副太阳镜是在机场买的。|Cặp kính râm này mua ở sân bay.
+13162|先生，您贵姓？|Thưa ông, ông họ gì ạ?|=|Xin lỗi, cho hỏi quý danh của ông là gì?
+13163|下周我要去北京参加一个研讨会。|Tuần sau tôi phải đi Bắc Kinh dự một cuộc hội thảo.|=|Người từ hơn mười bốn quốc gia đã tham dự hội thảo.
+13164|=|Trong cụm từ "美丽的花", "美丽的" là định ngữ.|定语一般放在名词前面。|Định ngữ thường đặt trước danh từ.
+13165|=|Câu phủ định trong tiếng Hán thường dùng "不" hoặc "没" để biểu thị.|“我不是老师”是一个否定句。|"我不是老师" là một câu phủ định.
+13166|我家附近有一家家乐福超市。|Gần nhà tôi có một siêu thị Carrefour.|周末我们去家乐福买东西吧。|Cuối tuần chúng ta đi Carrefour mua đồ nhé.
+13167|=|Chuyến bay của họ khởi hành từ nhà ga số ba, chúng ta nên ra khỏi nhà sớm một chút.|国际航班在二号航站楼。|Các chuyến bay quốc tế ở nhà ga số hai.
+13168|=|Trường mới xây hai tòa nhà ký túc xá, mỗi phòng ở bốn sinh viên, còn có nhà vệ sinh riêng.|我们的宿舍楼离教学楼很近。|Tòa ký túc xá của chúng tôi rất gần tòa nhà giảng đường.
+H13169|cổng phía tây; họ Tây Môn
+13169|=|Tám giờ sáng mai chúng ta gặp nhau ở cổng tây của trường, rồi cùng đi xe đến tham quan bảo tàng.|公司西门正在修路，请走东门。|Cổng tây của công ty đang sửa đường, xin đi cổng đông.
+13170|=|Đây chính là quán cà phê nơi tôi và vợ gặp nhau lần đầu.|=|Tối qua chúng tôi trò chuyện vui vẻ ở quán cà phê mấy tiếng đồng hồ.
+13171|公司楼下有一家肯德基。|Dưới tòa nhà công ty có một cửa hàng KFC.|孩子们都喜欢吃肯德基。|Bọn trẻ đều thích ăn KFC.
+13172|他吃素已经十年了。|Anh ấy ăn chay đã mười năm rồi.|=|Dạo này tôi ăn chay, không ăn thịt.
+13173|今天我埋单，大家随便点。|Hôm nay tôi trả tiền, mọi người cứ gọi thoải mái.|这次的损失总得有人埋单。|Tổn thất lần này kiểu gì cũng phải có người gánh chịu.
+13174|=|Anh ấy nói tiếng Anh rất lưu loát, hơn nữa phát âm cũng rất chuẩn.|=|Trong tiếng Anh, nhiều chữ cái trong từ không được phát âm.
+13175|=|Món thịt kho tàu mẹ vừa nấu xong thơm phức, tôi vừa ngửi thấy mùi đã thấy đói.|面包店里飘出香喷喷的味道。|Từ tiệm bánh mì tỏa ra mùi thơm phức.
+13176|=|Chúng tôi gặp nhau ở quán cà phê gần trường.|=|Tôi uống cà phê trong quán cà phê.
+13177|=|Cô ấy sinh cuối tháng ba, thuộc cung Bạch Dương, tính cách rất cởi mở, làm việc cũng rất tích cực.|我是白羊座的，你呢？|Tôi thuộc cung Bạch Dương, còn bạn?
+13178|=|Nghe nói người cung Sư Tử khá tự tin, thích trở thành tâm điểm chú ý của mọi người.|他是八月出生的狮子座。|Anh ấy sinh tháng tám, thuộc cung Sư Tử.
+13179|=|Bạn trai tôi thuộc cung Ma Kết, làm việc đặc biệt nghiêm túc, kế hoạch cũng rất chu đáo.|摩羯座的人一般都很务实。|Người cung Ma Kết thường rất thực tế.
+13180|=|Tôi nợ anh ấy một ân tình, hôm khác nhất định phải trả.|=|Tôi xin phép về trước, hôm khác nói chuyện tiếp nhé.
+13181|今年十一我们打算去云南旅游。|Dịp Quốc khánh năm nay chúng tôi định đi du lịch Vân Nam.|十一放七天假，很多人都出去旅游。|Quốc khánh được nghỉ bảy ngày, nhiều người đi du lịch.
+13182|美国人习惯用华氏度表示温度。|Người Mỹ quen dùng độ F để biểu thị nhiệt độ.|今天最高气温是八十华氏度。|Nhiệt độ cao nhất hôm nay là tám mươi độ F.
+13183|我们的产品也出口到西班牙。|Sản phẩm của chúng tôi cũng xuất khẩu sang Tây Ban Nha.|=|Lần đầu tôi đi du lịch Tây Ban Nha, mọi thứ đều thú vị như vậy.
+13184|电台每天早上七点播报新闻。|Đài phát thanh phát tin tức lúc bảy giờ sáng mỗi ngày.|地铁里正在播报下一站的站名。|Trên tàu điện ngầm đang thông báo tên ga kế tiếp.
+13185|=|Mặc quần áo cũ ra ngoài khiến tôi cảm thấy mất hết thể diện.|=|Anh ấy ngừng quét nhà, tựa vào cây chổi nghỉ ngơi.
+13186|=|Khi chơi golf, người phục vụ sân sẽ giúp người chơi mang gậy.|他周末在高尔夫球场当球童。|Cuối tuần cậu ấy làm người phục vụ ở sân golf.
+13187|=|Gậy tiêu chuẩn của lỗ này là bốn gậy, anh ấy chỉ dùng ba gậy đã đánh bóng vào lỗ.|这一洞他打出了标准杆。|Ở lỗ này anh ấy đánh đúng số gậy tiêu chuẩn.
+13188|=|Anh ấy đánh bóng rất thẳng, một cú đã rơi vào giữa đường bóng, mọi người đều vỗ tay khen.|这家保龄球馆有二十条球道。|Sân bowling này có hai mươi đường ném.
+13189|=|Nếu khách hàng chưa nhận được hàng trước thứ Sáu thì sẽ khiến khách hàng vô cùng bất mãn.|=|Sự kiện dự định tổ chức vào chiều thứ Sáu, đến lúc đó xin đến đúng giờ.
+H13190|trên mặt nước; dưới nước (thể thao, hoạt động)
+13190|夏天我们去海边玩水上运动。|Mùa hè chúng tôi ra biển chơi các môn thể thao dưới nước.|=|Thả đồng xu một yên nổi trên mặt nước, đưa nam châm từ từ lại gần, đồng xu sẽ dịch về phía nam châm.
+13191|周末我和朋友去体育馆攀岩。|Cuối tuần tôi và bạn đến nhà thi đấu leo vách đá.|攀岩是一项很有挑战性的运动。|Leo núi đá là một môn thể thao đầy thử thách.
+13192|参加面试要注意着装。|Đi phỏng vấn phải chú ý trang phục.|公司对员工的着装有要求。|Công ty có yêu cầu về trang phục của nhân viên.
+13193|=|Tôi mua một bộ đồ thể thao mới, định sáng nào cũng ra công viên chạy bộ.|学生们都穿着统一的运动服。|Học sinh đều mặc đồng phục thể thao.
+13194|=|Cậu bé đó mang giày thể thao vào rồi chạy ra ngoài.|=|Giày thể thao của bạn bẩn quá, cởi ra trước khi vào.
+13195|=|Cuối tuần nhiều người Bắc Kinh thích lái xe đến Hoài Nhu leo núi, ở đó không khí trong lành, phong cảnh cũng rất đẹp.|公司在怀柔举办了年会。|Công ty tổ chức tiệc tất niên ở Hoài Nhu.
+13196|=|Bố mẹ ngày nào cũng đi tập thể dục buổi sáng.|公园里有很多晨练的老人。|Trong công viên có nhiều người già tập thể dục buổi sáng.
+13197|=|Mùa thu, lá đỏ ở Hương Sơn, Bắc Kinh đặc biệt đẹp, thu hút rất nhiều du khách.|十月是看红叶最好的时候。|Tháng mười là thời điểm ngắm lá đỏ đẹp nhất.
+13198|我比较喜欢吃鸡肉。|Tôi khá thích ăn thịt gà.|这道菜是用鸡肉做的。|Món này được làm từ thịt gà.
+13199|=|Bóng của anh ấy vô tình rơi vào hố cát, phải tốn rất nhiều sức mới đánh ra được.|孩子们在沙坑里玩沙子。|Bọn trẻ chơi cát trong hố cát.
+13200|这个地区以山地为主。|Khu vực này chủ yếu là vùng núi.|他骑着山地车上下班。|Anh ấy đạp xe địa hình đi làm.

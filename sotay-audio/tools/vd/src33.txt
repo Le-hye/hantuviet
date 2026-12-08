@@ -1,0 +1,227 @@
+6401|别因为一点小事就烦躁。|Đừng vì chút chuyện nhỏ mà bực bội.|=|Trời nóng quá, tôi thấy hơi bứt rứt.
+6402|这条街是城里最繁华的地方。|Con phố này là nơi sầm uất nhất thành phố.|=|Thành phố này rất phồn hoa.
+6403|早上交通繁忙，我们早点出发吧。|Buổi sáng giao thông đông đúc, chúng ta xuất phát sớm một chút nhé.|他工作繁忙，很少有时间陪家人。|Anh ấy công việc bận rộn, ít khi có thời gian ở bên gia đình.
+6404|很多古书是用繁体字印的。|Nhiều sách cổ được in bằng chữ phồn thể.|=|Chữ giản thể và chữ phồn thể khác nhau thế nào?
+6405|=|Công việc tháng này rất nặng nề.|学生们的作业太繁重了。|Bài tập của học sinh quá nặng.
+6406|他的话很有道理，我没法反驳。|Lời anh ấy rất có lý, tôi không thể phản bác.|她当场反驳了对方的观点。|Cô ấy phản bác ngay tại chỗ quan điểm của đối phương.
+6407|=|Bức ảnh này độ tương phản quá lớn, không thấy rõ chi tiết.|他在台上和台下的反差很大。|Anh ấy trên sân khấu và ngoài đời khác nhau rất nhiều.
+6408|=|Hôm nay anh ấy rất khác thường, không nói một lời nào.|=|Thời tiết mấy năm nay rất bất thường.
+6409|=|Giá dầu bắt đầu tăng trở lại sau một tuần giảm.|减肥太快，体重很容易反弹。|Giảm cân quá nhanh thì cân nặng rất dễ tăng trở lại.
+6410|=|Tôi tưởng anh ấy sẽ giận, ngược lại anh ấy lại cười.|吃了药，病反倒更重了。|Uống thuốc rồi, bệnh ngược lại còn nặng hơn.
+H6410|ngược lại; trái lại
+6411|他说话总是很大声，让人很反感。|Anh ấy nói chuyện lúc nào cũng rất to, khiến người ta khó chịu.|=|Tôi rất không thích cách làm này.
+6412|如果不保护自然，自然也会反过来伤害人类。|Nếu không bảo vệ thiên nhiên, thiên nhiên cũng sẽ quay lại gây hại cho con người.|这个句子反过来说也对。|Câu này nói ngược lại cũng đúng.
+6413|球队在下半场开始反击。|Đội bóng bắt đầu phản công trong hiệp hai.|=|Họ bị tấn công xong liền nhanh chóng đánh trả.
+6414|公司欢迎顾客对产品提出反馈。|Công ty hoan nghênh khách hàng góp ý phản hồi về sản phẩm.|=|Hãy kịp thời phản hồi ý kiến của bạn cho thầy giáo.
+6415|我们也要看到问题的反面。|Chúng ta cũng phải nhìn thấy mặt trái của vấn đề.|=|Hãy lật tờ giấy sang mặt sau để viết tên.
+6416|=|Anh ấy làm sai, nên tự kiểm điểm cho kỹ.|每天睡前，我都会反省一下自己。|Mỗi tối trước khi ngủ, tôi đều tự nhìn lại bản thân một chút.
+6417|=|Lần thất bại này khiến chúng tôi nhìn lại cách làm của mình.|我们应该反思这次事故的原因。|Chúng ta nên suy nghĩ lại về nguyên nhân của sự cố lần này.
+6418|=|Cảnh sát trả lại chiếc ví tìm được cho người đánh mất.|商店答应七天内返还押金。|Cửa hàng hứa trả lại tiền đặt cọc trong vòng bảy ngày.
+6419|=|Dạo này anh ấy lo lắng vì chuyện tìm việc.|别犯愁了，办法总会有的。|Đừng lo nữa, rồi sẽ có cách thôi.
+6420|暴雨过后，河水泛滥，淹没了农田。|Sau trận mưa lớn, nước sông tràn bờ, nhấn chìm ruộng đồng.|网上假消息泛滥，大家要小心。|Tin giả tràn lan trên mạng, mọi người cần cẩn thận.
+H6420|tràn bờ; ngập lụt; tràn lan
+6421|他找到了新饭碗，心里很踏实。|Anh ấy tìm được "bát cơm" mới, trong lòng rất yên tâm.|很多人都想找个铁饭碗。|Nhiều người đều muốn tìm một công việc ổn định suốt đời ("bát cơm sắt").
+6422|=|Vấn đề này không thuộc phạm vi công việc của tôi.|这属于哲学的范畴。|Điều này thuộc phạm trù triết học.
+6423|车站里有一台自动贩卖机。|Trong nhà ga có một máy bán hàng tự động.|=|Cửa hàng này chủ yếu bán đồ ăn vặt nhập khẩu.
+6424|=|Anh ấy cân nhắc mọi mặt rồi mới quyết định.|搬家要考虑方方面面的问题。|Chuyển nhà phải tính đến mọi khía cạnh.
+6425|=|Khi lái xe phải nắm vô lăng bằng hai tay.|=|Vô lăng của xe Nhật nằm bên phải.
+6426|我听不懂他说的方言。|Tôi không hiểu tiếng địa phương anh ấy nói.|中国的方言很多，差别也很大。|Trung Quốc có rất nhiều phương ngữ, khác biệt cũng rất lớn.
+6427|这辆自行车装了防盗锁。|Chiếc xe đạp này có lắp khóa chống trộm.|这个小区的防盗措施做得很好。|Biện pháp chống trộm của khu dân cư này làm rất tốt.
+6428|=|Nhà tôi đã thay cửa chống trộm mới, an toàn hơn.|出门时记得把防盗门锁好。|Khi ra ngoài nhớ khóa kỹ cửa chống trộm.
+6429|=|Ra ngoài nhớ làm tốt việc phòng hộ cá nhân.|工人们都穿着防护服。|Các công nhân đều mặc đồ bảo hộ.
+6430|=|Máy tính công ty có cài tường lửa, có thể chặn truy cập các trang web không an toàn.|别随便关掉电脑的防火墙。|Đừng tùy tiện tắt tường lửa của máy tính.
+6431|他这样做属于正当防卫。|Việc anh ấy làm như vậy là phòng vệ chính đáng.|这只狗有很强的防卫意识。|Con chó này có ý thức phòng vệ rất cao.
+6432|=|Năm nay nhiệm vụ phòng chống lũ rất nặng nề.|雨季到了，各地开始做防汛准备。|Mùa mưa đến, các nơi bắt đầu chuẩn bị phòng chống lũ.
+H6432|phòng chống lũ lụt
+6433|医院的防疫工作做得很好。|Công tác phòng dịch của bệnh viện làm rất tốt.|疫苗是最有效的防疫手段之一。|Vắc-xin là một trong những biện pháp phòng dịch hiệu quả nhất.
+6434|=|Công ty cần tăng cường phòng thủ mạng.|=|Tấn công là cách phòng thủ tốt nhất.
+6435|你在这儿说话会妨碍别人学习。|Bạn nói chuyện ở đây sẽ làm cản trở người khác học.|车停在这里会妨碍交通。|Đỗ xe ở đây sẽ cản trở giao thông.
+6436|吸烟会妨害健康。|Hút thuốc sẽ gây hại cho sức khỏe.|噪音妨害了附近居民的休息。|Tiếng ồn làm ảnh hưởng đến việc nghỉ ngơi của cư dân xung quanh.
+6437|他在一家房地产公司工作。|Anh ấy làm việc ở một công ty bất động sản.|最近房地产市场不太景气。|Gần đây thị trường bất động sản không mấy khởi sắc.
+6438|这幅画是仿的，真品在博物馆里。|Bức tranh này là tranh phỏng theo, bản thật ở trong bảo tàng.|孩子仿着字帖练字。|Đứa trẻ tập viết theo vở mẫu.
+6439|=|Công ty đó đã làm nhái sản phẩm này.|这些古董都是仿制的。|Những món đồ cổ này đều là đồ mô phỏng.
+6440|=|Chúng tôi đã xem cuộc phỏng vấn anh ấy trên TV.|这个访谈节目很受欢迎。|Chương trình phỏng vấn này rất được yêu thích.
+6441|这座城市以纺织业闻名。|Thành phố này nổi tiếng với ngành dệt may.|=|Trung Quốc là nước xuất khẩu hàng dệt may lớn nhất thế giới.
+6442|=|Lần này tha cho cậu ấy đi, cậu ấy vẫn còn là trẻ con.|这是个好机会，千万别放过。|Đây là cơ hội tốt, nhất định đừng bỏ lỡ.
+6443|=|Anh ấy mở vòi xả nước.|比赛中故意放水是不对的。|Cố tình nhường đối thủ trong thi đấu là không đúng.
+6444|=|Anh ta ăn nói rất hỗn hào, khiến người ta khó chịu.|在长辈面前不能这么放肆。|Trước mặt người lớn không được hỗn hào như vậy.
+6445|这部电影放映的时候，他一直在睡觉。|Lúc bộ phim được chiếu, anh ấy ngủ suốt.|=|Rạp chiếu phim tối nay chiếu một bộ phim mới.
+6446|这些石头被整齐地放置在花园里。|Những viên đá này được đặt ngay ngắn trong vườn.|请勿在走廊里放置杂物。|Vui lòng không để đồ đạc linh tinh ở hành lang.
+6447|=|Cha mẹ không thể cứ một mực nuông chiều con cái.|偶尔放纵一下自己也没关系。|Thỉnh thoảng buông thả bản thân một chút cũng không sao.
+6448|=|Mấy năm nay, thành phố đang thay đổi nhanh chóng.|科技在飞速发展。|Khoa học công nghệ đang phát triển nhanh chóng.
+6449|这架飞机将飞往上海。|Chiếc máy bay này sẽ bay đến Thượng Hải.|他明天从北京飞往广州。|Ngày mai anh ấy bay từ Bắc Kinh đến Quảng Châu.
+H6449|bay đến; bay tới
+6450|鸟儿在天空中自由地飞翔。|Chim chóc tự do bay lượn trên bầu trời.|海鸥在海面上飞翔。|Hải âu bay lượn trên mặt biển.
+6451|=|Mấy năm gần đây, kỹ thuật của chúng tôi đã có bước nhảy vọt.|他的汉语水平有了很大的飞跃。|Trình độ tiếng Trung của anh ấy đã có bước tiến vượt bậc.
+6452|这件事非得你亲自去不可。|Việc này nhất định phải chính bạn đi mới được.|=|Bác sĩ nói anh ấy buộc phải nhập viện điều trị.
+H6452|nhất định phải; buộc phải (thường đi với 不可, 不行)
+6453|在这里停车是非法的。|Đỗ xe ở đây là bất hợp pháp.|他因为非法经营被罚款了。|Anh ấy bị phạt tiền vì kinh doanh trái phép.
+6454|他有非凡的音乐天赋。|Anh ấy có năng khiếu âm nhạc phi thường.|这次比赛的意义非凡。|Cuộc thi lần này có ý nghĩa đặc biệt.
+6455|氧是一种非金属元素。|Ôxy là một nguyên tố phi kim.|塑料是常见的非金属材料。|Nhựa là vật liệu phi kim loại thường gặp.
+6456|=|Gần đây trên mạng lan truyền tin đồn tình ái giữa anh ấy và một nữ minh tinh.|他从来不回应关于自己的绯闻。|Anh ấy chưa bao giờ phản hồi những tin đồn tình ái về mình.
+H6456|tin đồn tình ái; scandal tình cảm (của người nổi tiếng)
+6457|=|Chúng ta cho thêm chút phân bón vào chậu hoa, hoa sẽ mọc tốt hơn.|这种肥料对蔬菜很有效。|Loại phân bón này rất hiệu quả với rau.
+6458|肥胖会引起很多健康问题。|Béo phì gây ra nhiều vấn đề sức khỏe.|=|Anh ấy không thích vận động nên hơi béo.
+6459|=|Đất ở đây rất màu mỡ, thích hợp trồng rau.|=|Đất nông trại của anh ấy vô cùng màu mỡ.
+6460|这块肥皂很香。|Bánh xà phòng này rất thơm.|饭前要用肥皂洗手。|Trước khi ăn phải rửa tay bằng xà phòng.
+6461|=|Đừng tùy tiện phỉ báng người khác.|他在网上诽谤别人，被告上了法庭。|Anh ta phỉ báng người khác trên mạng nên bị kiện ra tòa.
+6462|这台旧机器已经废了。|Cái máy cũ này đã thành đồ bỏ đi rồi.|=|Chính phủ quyết định bãi bỏ quy định cũ này.
+H6462|bãi bỏ; bỏ đi; hỏng, vô dụng
+6463|中国早已废除了科举制度。|Trung Quốc từ lâu đã bãi bỏ chế độ khoa cử.|=|Chính phủ quyết định bãi bỏ quy định lỗi thời này.
+6464|别说废话了，快点干活。|Đừng nói nhảm nữa, mau làm việc đi.|他的发言里废话太多。|Bài phát biểu của anh ấy có quá nhiều lời thừa.
+6465|=|Tôi mang phế liệu trong nhà đến điểm thu gom tái chế.|这批产品里有不少废品。|Trong lô sản phẩm này có không ít phế phẩm.
+6466|=|Để chuẩn bị thi, anh ấy ôn tập quên ăn quên ngủ.|她工作起来常常废寝忘食。|Cô ấy hễ làm việc là thường quên ăn quên ngủ.
+6467|我们应该回收塑料废物。|Chúng ta nên tái chế rác thải nhựa.|工厂不能把废物直接排进河里。|Nhà máy không được xả chất thải thẳng xuống sông.
+6468|人们在废墟上重建了家园。|Người ta xây dựng lại nhà cửa trên đống đổ nát.|=|Sau động đất, nhiều nhà cửa đã biến thành đống đổ nát.
+6469|这件事在网上闹得沸沸扬扬。|Chuyện này ồn ào khắp trên mạng.|关于他辞职的消息传得沸沸扬扬。|Tin anh ấy từ chức được đồn đại xôn xao.
+6470|水沸腾了，可以泡茶了。|Nước sôi rồi, có thể pha trà được rồi.|进球的那一刻，全场都沸腾了。|Khoảnh khắc ghi bàn, cả sân vận động sôi sục.
+6471|这个箱子太重，搬起来很费劲。|Cái thùng này quá nặng, khiêng lên rất tốn sức.|我毫不费劲就找到了他的公司。|Tôi chẳng tốn chút sức nào đã tìm được công ty anh ấy.
+6472|我分辨不出这两个字的读音。|Tôi không phân biệt được cách đọc của hai chữ này.|小孩子还不能分辨是非。|Trẻ nhỏ chưa thể phân biệt đúng sai.
+6473|他说话很有分寸。|Anh ấy nói năng rất có chừng mực.|开玩笑也要有分寸。|Đùa giỡn cũng phải có chừng mực.
+6474|大家一起分担工作就不会太累。|Mọi người cùng chia sẻ công việc thì sẽ không quá mệt.|=|Tình trạng vợ chồng cùng chia sẻ việc nhà ngày càng phổ biến.
+6475|这块地被分割成了三部分。|Mảnh đất này bị chia cắt thành ba phần.|权利和义务是不可分割的。|Quyền lợi và nghĩa vụ là không thể tách rời.
+6476|=|Năm nay tiền chia lợi nhuận của công ty rất cao.|年底公司会给员工分红。|Cuối năm công ty sẽ chia lợi nhuận cho nhân viên.
+6477|=|Vấn đề này khiến ý kiến của mọi người bắt đầu phân hóa.|社会贫富分化越来越严重。|Sự phân hóa giàu nghèo trong xã hội ngày càng nghiêm trọng.
+H6477|phân hóa; tách ra
+6478|=|Món ăn này khẩu phần rất đầy đặn.|他的话很有分量。|Lời anh ấy nói rất có trọng lượng.
+H6478|trọng lượng; khối lượng; khẩu phần; (bóng) sức nặng
+6479|=|Loại tuyến này tiết ra hormone.|胃会分泌胃酸，帮助消化。|Dạ dày tiết ra axit, giúp tiêu hóa.
+6480|他是非分明，从不偏心。|Anh ấy phân minh phải trái, không bao giờ thiên vị.|=|Thành phố này nằm trong vùng ôn đới, bốn mùa rõ rệt.
+6481|我们在这个问题上有一些分歧。|Chúng tôi có một số bất đồng về vấn đề này.|双方经过讨论，消除了分歧。|Hai bên qua thảo luận đã xóa bỏ bất đồng.
+6482|节日的夜晚，城市分外美丽。|Đêm lễ hội, thành phố đẹp lạ thường.|老朋友见面，分外亲切。|Bạn cũ gặp nhau, thấy thân thiết lạ thường.
+6483|=|Bọn chúng gây án xong ngay trong ngày đã bắt đầu chia chác tang vật.|这伙人因为分赃不均吵了起来。|Đám người này cãi nhau vì chia chác không đều.
+6484|这家银行在全国有很多分支机构。|Ngân hàng này có nhiều chi nhánh trên toàn quốc.|=|Con sông này có rất nhiều nhánh.
+6485|有什么事，您尽管吩咐。|Có việc gì, ngài cứ việc dặn bảo.|=|Mẹ dặn tôi về nhà sớm.
+6486|春天的花园里一片芬芳。|Khu vườn mùa xuân ngát hương.|空气中弥漫着芬芳的花香。|Trong không khí lan tỏa hương hoa thơm ngát.
+H6486|thơm ngát; hương thơm
+6487|这家咖啡馆的氛围很安静。|Bầu không khí của quán cà phê này rất yên tĩnh.|=|Chúng ta phải tạo ra một bầu không khí học tập thoải mái.
+6488|清明节我们去给爷爷上坟。|Tết Thanh minh chúng tôi đi tảo mộ ông nội.|山坡上有一座老坟。|Trên sườn đồi có một ngôi mộ cũ.
+6489|这是一座古代的坟墓。|Đây là một ngôi mộ cổ.|他每年都去父亲的坟墓前献花。|Năm nào anh ấy cũng đến đặt hoa trước mộ cha.
+6490|秋天农民不能随便焚烧秸秆。|Mùa thu nông dân không được tùy tiện đốt rơm rạ.|=|Trong khu dân cư cấm đốt rác.
+6491|把米磨成粉。|Xay gạo thành bột.|她今天穿了一件粉色的裙子。|Hôm nay cô ấy mặc một chiếc váy màu hồng.
+H6491|bột; phấn; bún, miến; màu hồng
+6492|这位歌手有很多粉丝。|Ca sĩ này có rất nhiều người hâm mộ.|我最喜欢吃粉丝汤。|Tôi thích nhất món canh miến.
+H6492|miến (làm từ bột đậu xanh); người hâm mộ, fan
+6493|他不小心把杯子摔得粉碎。|Anh ấy không cẩn thận làm cái cốc rơi vỡ tan tành.|这台机器可以粉碎废纸。|Chiếc máy này có thể nghiền vụn giấy loại.
+6494|=|Thị phần của công ty chúng tôi đang tăng.|每个人分到的份额都一样。|Phần mỗi người được chia đều như nhau.
+6495|=|Anh ấy dùng hết sức đẩy cửa ra.|运动员奋力冲向终点。|Vận động viên dốc sức lao về đích.
+6496|消防员奋勇冲进火场救人。|Lính cứu hỏa dũng cảm xông vào đám cháy cứu người.|=|Anh ấy dũng cảm cứu đứa trẻ rơi xuống nước.
+6497|=|Hãy dọn sạch phân của thú cưng.|农民用牛粪做肥料。|Nông dân dùng phân bò làm phân bón.
+6498|医生让他去做粪便检查。|Bác sĩ bảo anh ấy đi xét nghiệm phân.|请及时清理狗的粪便。|Vui lòng kịp thời dọn phân chó.
+6499|=|Hoạt động ngoại khóa của trường rất phong phú đa dạng.|大学生活丰富多彩。|Đời sống đại học phong phú muôn màu.
+6500|=|Công việc này lương hậu hĩnh, nhiều người muốn làm.|这个地方有丰厚的文化底蕴。|Nơi này có nền tảng văn hóa sâu dày.
+6501|小鸟的羽毛渐渐丰满了。|Lông của chú chim non dần dần đầy đặn.|这个人物形象写得很丰满。|Hình tượng nhân vật này được khắc họa rất đầy đặn.
+6502|春节的年夜饭特别丰盛。|Bữa cơm tất niên ngày Tết đặc biệt thịnh soạn.|=|Mẹ đã chuẩn bị một bữa tối thịnh soạn.
+6503|秋天到了，果园里果实丰硕。|Mùa thu đến, trong vườn cây trái sai trĩu.|经过努力，他们取得了丰硕的成果。|Qua nỗ lực, họ đã đạt được thành quả to lớn.
+6504|一句玩笑话引起了一场风波。|Một câu nói đùa đã gây ra một trận sóng gió.|这场风波很快就平息了。|Cơn sóng gió này nhanh chóng lắng xuống.
+6505|=|Phong thái của anh ấy khiến mọi người ấn tượng sâu sắc.|她在舞台上展现了自己的风采。|Cô ấy thể hiện phong thái của mình trên sân khấu.
+H6505|phong thái; phong độ; dáng vẻ
+6506|=|Họ suốt chặng đường dãi gió dầm sương, cuối cùng đã đến nơi.|为了拍照片，他常常风餐露宿。|Để chụp ảnh, anh ấy thường xuyên dãi gió dầm sương.
+6507|=|Vị giáo sư già ấy nói năng điềm đạm, rất có phong thái.|他身上有一种大师风范。|Ở ông ấy toát lên phong thái của bậc thầy.
+6508|他们的友谊经历了几十年的风风雨雨。|Tình bạn của họ đã trải qua mấy chục năm mưa gió.|夫妻俩风风雨雨走过了五十年。|Hai vợ chồng đã cùng nhau trải qua năm mươi năm mưa gió.
+6509|=|Hôm nay trời đẹp gió nhẹ, chúng ta đi dạo công viên nhé.|那是一个风和日丽的春天早晨。|Đó là một buổi sáng mùa xuân nắng đẹp gió hiu hiu.
+6510|船在风浪中摇晃得很厉害。|Con thuyền chao đảo dữ dội trong sóng gió.|他经历过很多风浪，什么都不怕。|Ông ấy đã trải qua nhiều sóng gió, không sợ gì cả.
+6511|=|Hôm nay gió rất mạnh, ra ngoài phải cẩn thận.|这里利用风力发电。|Ở đây tận dụng sức gió để phát điện.
+6512|他是一位风流才子，诗写得很好。|Ông ấy là một tài tử phong lưu, làm thơ rất hay.|古代很多风流文人喜欢饮酒作诗。|Thời xưa nhiều văn nhân phong lưu thích uống rượu làm thơ.
+H6512|phong lưu, tài hoa; (nghĩa xấu) trăng hoa, lăng nhăng
+6513|=|Diện mạo của thành phố này rất độc đáo.|这个村子保留着传统的风貌。|Ngôi làng này giữ được diện mạo truyền thống.
+H6513|diện mạo; phong cảnh; phong thái
+6514|现在社会上有一股攀比的风气。|Hiện nay trong xã hội có thói đua đòi so bì.|=|Phong trào học tập ở trường chúng tôi rất tốt.
+6515|这座小城很有地方风情。|Thị trấn nhỏ này rất đậm phong vị địa phương.|这条街充满了异国风情。|Con phố này tràn đầy phong vị nước ngoài.
+H6515|phong tục, phong vị (địa phương); phong thái; tình ý
+6516|=|Anh ấy nói chuyện rất dí dỏm, mọi người đều cười.|我们的老师是个风趣的人。|Thầy giáo chúng tôi là một người hài hước.
+6517|=|Ở đây mùa xuân gió cát rất lớn, ra ngoài phải đeo khẩu trang.|人们种树来防止风沙。|Người ta trồng cây để ngăn gió cát.
+6518|=|Thanh toán bằng điện thoại đã trở thành một trào lưu.|尊老爱幼是社会的良好风尚。|Kính già yêu trẻ là nếp sống tốt đẹp của xã hội.
+H6518|nếp sống; trào lưu; phong khí
+6519|=|Anh ấy mời thầy đến xem phong thủy.|老人说这块地风水好。|Người già nói mảnh đất này phong thủy tốt.
+6520|=|Chúng ta đi nếm thử đồ ăn vặt hương vị Tứ Xuyên.|这道菜很有家乡风味。|Món ăn này rất có hương vị quê nhà.
+6521|他每天坚持跑步，风雨无阻。|Ngày nào anh ấy cũng kiên trì chạy bộ, mưa gió không ngại.|经历风雨，才能见到彩虹。|Trải qua mưa gió mới thấy được cầu vồng.
+6522|国际风云变幻莫测。|Tình hình quốc tế biến đổi khôn lường.|他是当年体育界的风云人物。|Anh ấy là nhân vật nổi đình nổi đám của giới thể thao năm đó.
+H6522|gió mây; tình thế biến động; (nhân vật) nổi đình nổi đám
+6523|=|Trên quảng trường có nhiều người đi dạo và thả diều.|我和爸爸一起做了一只风筝。|Tôi cùng bố làm một con diều.
+6524|=|Tòa nhà này đã cất nóc.|这项补贴每月三千元封顶。|Khoản trợ cấp này tối đa ba nghìn tệ mỗi tháng.
+6525|中国的封建社会延续了两千多年。|Xã hội phong kiến Trung Quốc kéo dài hơn hai nghìn năm.|=|Suy nghĩ của bố mẹ anh ấy hơi phong kiến.
+6526|这本杂志的封面很漂亮。|Bìa cuốn tạp chí này rất đẹp.|=|Đừng đánh giá một cuốn sách qua bìa của nó.
+6527|警察封锁了事故现场。|Cảnh sát phong tỏa hiện trường tai nạn.|大雪封锁了进山的道路。|Tuyết lớn chặn kín con đường vào núi.
+6528|他工作起来像个疯子。|Anh ấy hễ làm việc là như người điên.|=|Đừng gọi người ta là kẻ điên, như thế là bất lịch sự.
+6529|=|Đúng lúc chúng tôi tưởng sẽ thất bại thì tình thế xoay chuyển, vấn đề được giải quyết.|山路峰回路转，风景越来越美。|Đường núi quanh co uốn lượn, phong cảnh ngày càng đẹp.
+6530|我每天早上喝一杯蜂蜜水。|Mỗi sáng tôi uống một cốc nước mật ong.|这种蜂蜜特别甜。|Loại mật ong này đặc biệt ngọt.
+6531|每逢春节，我们全家都会团聚。|Mỗi dịp Tết, cả nhà chúng tôi đều đoàn tụ.|他逢人就说自己的孩子考上了大学。|Anh ấy gặp ai cũng kể con mình đỗ đại học.
+6532|=|Anh ta luôn dùng lời lẽ châm chọc đồng nghiệp, khiến mọi người rất khó chịu.|这部小说讽刺了社会上的一些怪现象。|Cuốn tiểu thuyết này châm biếm một số hiện tượng kỳ quặc trong xã hội.
+6533|传说凤凰是百鸟之王。|Truyền thuyết kể rằng phượng hoàng là vua của trăm loài chim.|这座古塔上刻着一只凤凰。|Trên ngọn tháp cổ này có khắc một con phượng hoàng.
+6534|妈妈帮我缝扣子。|Mẹ giúp tôi khâu cúc áo.|墙上有一条缝。|Trên tường có một vết nứt.
+H6534|khâu, may (féng); khe hở, kẽ nứt (fèng)
+6535|=|Bác sĩ đã khâu vết thương lại.|伤口缝合后要注意别碰水。|Sau khi khâu vết thương phải chú ý đừng để dính nước.
+6536|他们为什么否决了你的建议？|Tại sao họ bác bỏ đề xuất của bạn?|这个方案被董事会否决了。|Phương án này đã bị hội đồng quản trị bác bỏ.
+6537|=|Chúng tôi dùng máy ấp để ấp trứng gà.|这个园区孵化了很多创业公司。|Khu này đã ươm tạo rất nhiều công ty khởi nghiệp.
+6538|她每天睡前都要敷一张面膜。|Mỗi tối trước khi ngủ cô ấy đều đắp một miếng mặt nạ.|医生在伤口上敷了一些药。|Bác sĩ đắp một ít thuốc lên vết thương.
+6539|=|Chính phủ dùng chính sách để hỗ trợ các công ty nhỏ.|夫妻之间要互相扶持。|Vợ chồng phải nâng đỡ lẫn nhau.
+6540|这些是中国古代的服饰。|Đây là trang phục cổ đại của Trung Quốc.|每个民族都有自己的传统服饰。|Mỗi dân tộc đều có trang phục truyền thống riêng.
+6541|服务器出了问题，网站打不开了。|Máy chủ gặp sự cố, trang web không mở được.|=|Tôi nên thiết lập một tường lửa trên máy chủ này.
+6542|这种药每天服用三次。|Thuốc này uống ba lần mỗi ngày.|孕妇不能随便服用药物。|Phụ nữ mang thai không được tùy tiện dùng thuốc.
+6543|=|Quân đội đã bắt được mười binh sĩ địch trong trận chiến.|他的歌声俘获了很多人的心。|Giọng hát của anh ấy đã chinh phục trái tim nhiều người.
+H6543|bắt giữ (tù binh, chiến lợi phẩm); chinh phục (lòng người)
+6544|=|Anh ấy trở thành tù binh trong chiến tranh.|战争结束后，双方交换了俘虏。|Sau khi chiến tranh kết thúc, hai bên đã trao đổi tù binh.
+6545|=|Áo phao có thể tăng lực nổi cho bạn.|海水的浮力比淡水大。|Lực nổi của nước biển lớn hơn nước ngọt.
+6546|看到这张照片，我眼前浮现出小时候的样子。|Nhìn bức ảnh này, trước mắt tôi hiện lên hình ảnh hồi nhỏ.|一个好主意浮现在他的脑海中。|Một ý hay hiện lên trong đầu anh ấy.
+6547|=|Anh ấy làm việc rất nôn nóng, lúc nào cũng muốn thấy ngay kết quả.|学习不能浮躁，要一步一步来。|Học tập không được nôn nóng, phải từng bước một.
+H6547|nôn nóng; hấp tấp; thiếu kiên nhẫn
+6548|=|Anh ấy rất có phúc, có một công việc ổn định.|有这么孝顺的孩子，真是您的福气。|Có đứa con hiếu thảo thế này, thật là phúc của bác.
+6549|=|Loại vật liệu này có thể chặn bức xạ hiệu quả.|长时间看手机会受到辐射吗？|Nhìn điện thoại lâu có bị nhiễm bức xạ không?
+6550|妈妈轻轻地抚摸着我的头发。|Mẹ nhẹ nhàng vuốt tóc tôi.|小猫喜欢让人抚摸它的背。|Mèo con thích được người ta vuốt lưng.
+6551|=|Chính phủ kịp thời trợ cấp cho các công nhân bị thương.|政府给牺牲士兵的家属发放了抚恤金。|Chính phủ đã cấp tiền tử tuất cho gia đình các chiến sĩ hy sinh.
+H6551|trợ cấp, tuất (cho người bị thương hoặc gia đình người đã mất)
+6552|他父母去世早，是奶奶把他抚养长大的。|Bố mẹ anh ấy mất sớm, chính bà nội đã nuôi anh ấy khôn lớn.|=|Cô ấy phải đi làm để nuôi năm đứa con.
+6553|离婚后，他每月按时支付孩子的抚养费。|Sau khi ly hôn, mỗi tháng anh ấy đều trả đúng hạn tiền cấp dưỡng cho con.|法院判他每月给三千元抚养费。|Tòa án xử anh ta mỗi tháng đưa ba nghìn tệ tiền cấp dưỡng.
+6554|=|Anh ấy dùng rìu bổ khúc gỗ ra.|爷爷的斧子放在仓库里。|Cái rìu của ông nội để trong nhà kho.
+6555|=|Anh ấy cúi đầu không nói gì.|在证据面前，他只好俯首认罪。|Trước bằng chứng, hắn đành cúi đầu nhận tội.
+H6555|cúi đầu; (bóng) khuất phục
+6556|=|Sau giờ học thầy giáo kèm chúng tôi làm bài tập trong lớp.|她每周给邻居的孩子辅导数学。|Mỗi tuần cô ấy dạy kèm toán cho con nhà hàng xóm.
+H6556|phụ đạo; dạy kèm; hướng dẫn
+6557|政府坚决打击腐败。|Chính phủ kiên quyết trấn áp tham nhũng.|天气热，食物容易腐败。|Trời nóng, thức ăn dễ bị ôi thiu.
+6558|他贪图享受，生活越来越腐化。|Hắn ham hưởng thụ, lối sống ngày càng sa đọa.|金钱很容易让人腐化。|Đồng tiền rất dễ khiến con người sa đọa.
+6559|这些苹果已经腐烂了。|Những quả táo này đã thối rữa.|=|Hoa quả thường chẳng bao lâu sẽ thối.
+6560|海水会慢慢腐蚀船体。|Nước biển sẽ dần ăn mòn thân tàu.|=|Mưa axit sẽ ăn mòn kim loại.
+6561|那些腐朽的旧观念应该被抛弃。|Những quan niệm cũ mục nát đó nên bị vứt bỏ.|=|Tấm ván gỗ ở góc tường đã mục nát.
+6562|这个软件需要付费才能使用。|Phần mềm này phải trả phí mới dùng được.|这些电影要付费观看。|Những bộ phim này phải trả phí để xem.
+6563|您可以用手机付款。|Ngài có thể thanh toán bằng điện thoại.|合同的第四条规定了付款方式。|Điều 4 của hợp đồng quy định phương thức thanh toán.
+6564|这件事对公司产生了负面影响。|Việc này đã gây ảnh hưởng tiêu cực cho công ty.|=|Tâm lý so bì khiến người ta nảy sinh cảm xúc tiêu cực.
+6565|=|Anh ấy có trách nhiệm chăm sóc con cái.|=|Tôi chịu trách nhiệm về việc này.
+6566|信里附了一张照片。|Trong thư có kèm theo một tấm ảnh.|请在申请表后附上简历。|Vui lòng đính kèm sơ yếu lý lịch sau đơn đăng ký.
+H6566|kèm theo; đính kèm; gần; phụ thuộc
+6567|买这台手机附带一副耳机。|Mua chiếc điện thoại này được kèm theo một bộ tai nghe.|我附带说一句，明天不上课。|Tôi nói thêm một câu, ngày mai không có tiết học.
+H6567|kèm theo; nhân tiện; phụ
+6568|=|Người khác nói gì, anh ấy phụ họa theo nấy.|大家都附和他的意见。|Mọi người đều hùa theo ý kiến của anh ấy.
+6569|这个套餐没有附加条件。|Gói dịch vụ này không có điều kiện kèm theo.|=|Dịch vụ này cần trả thêm phụ phí.
+6570|这所学校是大学的附属中学。|Ngôi trường này là trường trung học trực thuộc đại học.|=|Trường đại học này có một bệnh viện trực thuộc.
+6571|=|Bác sĩ bảo anh ấy hai tuần sau quay lại tái khám.|请把数据再复查一遍。|Vui lòng kiểm tra lại số liệu một lần nữa.
+6572|=|Bác sĩ nói bệnh cũ của tôi tái phát rồi.|这种病很容易复发，要注意休息。|Bệnh này rất dễ tái phát, phải chú ý nghỉ ngơi.
+6573|这是一种新型复合材料。|Đây là một loại vật liệu composite kiểu mới.|=|Họ chia tay ba tháng rồi lại quay lại với nhau.
+H6573|phức hợp, hỗn hợp; (người yêu) quay lại với nhau
+6574|春天来了，大地复活了。|Mùa xuân đến, đất trời hồi sinh.|=|Chậu hoa sắp héo này tưới nước xong lại sống lại.
+6575|汉服文化近年来开始复兴。|Văn hóa Hán phục mấy năm gần đây bắt đầu phục hưng.|文艺复兴始于意大利。|Thời kỳ Phục hưng bắt đầu từ Italy.
+6576|他的伤已经复原了。|Vết thương của anh ấy đã lành hẳn.|专家把这件破碎的瓷器复原了。|Các chuyên gia đã phục hồi món đồ sứ bị vỡ này.
+6577|=|Ngày mai anh ấy sẽ đi Bắc Kinh họp.|她明年打算赴美留学。|Năm sau cô ấy định sang Mỹ du học.
+6578|这种药可能会引起头晕等副作用。|Thuốc này có thể gây ra các tác dụng phụ như chóng mặt.|这个药没有明显的副作用。|Thuốc này không có tác dụng phụ rõ rệt.
+6579|=|Sữa giàu canxi.|胡萝卜富含维生素。|Cà rốt giàu vitamin.
+6580|=|Thành phố này có không ít người giàu.|他从一个穷学生变成了富豪。|Anh ấy từ một sinh viên nghèo đã trở thành đại gia.
+6581|=|Phát triển kinh tế khiến đất nước giàu mạnh hơn.|=|Đất nước chúng ta ngày càng giàu mạnh.
+6582|=|Nếu lúc đó mua bức tranh ấy, giờ tôi đã là một phú ông rồi.|他靠自己的努力成了百万富翁。|Anh ấy dựa vào nỗ lực của bản thân trở thành triệu phú.
+6583|这里的农民越来越富裕了。|Nông dân ở đây ngày càng khá giả.|他出生在一个富裕的家庭。|Anh ấy sinh ra trong một gia đình giàu có.
+6584|人们过上了富足的生活。|Mọi người đã sống cuộc sống sung túc.|=|Gia đình này sống sung túc, con cái không phải lo cái ăn cái mặc.
+6585|=|Pháp luật trao cho chúng ta quyền lựa chọn.|时代赋予我们新的使命。|Thời đại giao cho chúng ta sứ mệnh mới.
+6586|他感到腹部有点疼。|Anh ấy cảm thấy bụng hơi đau.|=|Bác sĩ đã kiểm tra bụng của tôi.
+6587|=|Hôm qua tôi ăn phải đồ không hợp, bị tiêu chảy cả ngày.|喝了不干净的水容易腹泻。|Uống nước không sạch dễ bị tiêu chảy.
+6588|大雪覆盖了整个村子。|Tuyết lớn phủ kín cả ngôi làng.|这家公司的网络已经覆盖全国。|Mạng lưới của công ty này đã phủ khắp cả nước.
+6589|=|Trang web này gần đây đã đổi giao diện, trông tiện hơn.|这本教材今年改版了。|Cuốn giáo trình này năm nay đã ra phiên bản sửa đổi.
+6590|=|Bộ phim này được chuyển thể từ tiểu thuyết.|这首歌是由一首民歌改编的。|Bài hát này được cải biên từ một bài dân ca.
+6591|=|Chúng ta chỉ cần thay đổi kế hoạch một chút.|这篇文章我做了一些改动。|Bài viết này tôi đã sửa đổi một chút.
+6592|=|Từ khi cải cách mở cửa, kinh tế Trung Quốc phát triển rất nhanh.|改革开放改变了很多人的生活。|Cải cách mở cửa đã thay đổi cuộc sống của nhiều người.
+6593|科学家改良了这种水稻的品种。|Các nhà khoa học đã cải tạo giống lúa này.|这种机器经过改良，效率更高了。|Loại máy này sau khi được cải tiến, hiệu suất cao hơn.
+6594|=|Công ty này năm ngoái đã đổi tên.|她结婚后没有改名。|Cô ấy kết hôn rồi nhưng không đổi tên.
+6595|=|Hôm khác chúng ta nói chuyện tiếp nhé.|今天太晚了，我们改日再去吧。|Hôm nay muộn quá, hôm khác chúng ta hãy đi.
+6596|因为下雨，比赛改为明天举行。|Vì trời mưa, trận đấu đổi sang tổ chức vào ngày mai.|=|Vui lòng đổi giờ họp thành ba giờ chiều.
+6597|=|Anh ấy quyết định cải tà quy chính, chăm chỉ làm việc.|希望他能早日改邪归正。|Hy vọng anh ta sớm cải tà quy chính.
+6598|钙对骨骼的生长很重要。|Canxi rất quan trọng cho sự phát triển của xương.|老人应该多补钙。|Người già nên bổ sung nhiều canxi.
+6599|=|Nắp lọ mứt này bị kẹt, không mở được.|=|Hãy đậy kỹ nắp, đừng để bụi lọt vào.
+6600|=|Bản báo cáo này giới thiệu tình hình chung của công ty.|导游先给我们介绍了这座城市的概况。|Hướng dẫn viên trước tiên giới thiệu với chúng tôi khái quát về thành phố này.
