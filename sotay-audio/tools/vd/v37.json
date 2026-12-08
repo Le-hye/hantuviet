@@ -12,10 +12,10 @@
 "机智",
 "他很机智，遇到问题总能想出办法。",
 "Tā hěn jīzhì, yùdào wèntí zǒng néng xiǎngchū bànfǎ.",
-"靠他的机智，我们化险为夷。",
-"Kào tā de jīzhì, wǒmen huàxiǎn-wéiyí.",
+"他机智地回答了记者的问题。",
+"Tā jīzhì de huídá le jìzhě de wèntí.",
 "Anh ấy rất nhanh trí, gặp vấn đề luôn nghĩ ra cách.",
-"Nhờ sự nhanh trí của anh ấy, chúng tôi đã chuyển nguy thành an."
+"Anh ấy khéo léo trả lời câu hỏi của phóng viên."
 ],
 "7203": [
 "肌肤",
@@ -163,12 +163,12 @@
 ],
 "7219": [
 "激起",
-"现代的北京给了我深刻的印象，也激起了我的好奇心。",
-"Xiàndài de Běijīng gěi le wǒ shēnkè de yìnxiàng, yě jīqǐ le wǒ de hàoqíxīn.",
-"他的话激起了大家的讨论。",
-"Tā de huà jīqǐ le dàjiā de tǎolùn.",
-"Bắc Kinh hiện đại để lại cho tôi ấn tượng sâu sắc, cũng khơi dậy sự tò mò của tôi.",
-"Lời nói của anh ấy đã khơi lên cuộc thảo luận của mọi người."
+"他的话激起了大家的热情。",
+"Tā de huà jīqǐ le dàjiā de rèqíng.",
+"这件事激起了网友的强烈不满。",
+"Zhè jiàn shì jīqǐ le wǎngyǒu de qiángliè bùmǎn.",
+"Lời anh ấy đã khơi dậy nhiệt tình của mọi người.",
+"Việc này đã gây nên sự bất bình mạnh mẽ của cư dân mạng."
 ],
 "7220": [
 "激素",
@@ -1265,8 +1265,8 @@
 "Xuéxiào duì jiātíng kùnnán de xuésheng jiǎnmiǎn xuéfèi.",
 "政府对小企业减免了部分税收。",
 "Zhèngfǔ duì xiǎo qǐyè jiǎnmiǎn le bùfèn shuìshōu.",
-"Nhà trường giảm miễn học phí cho học sinh có hoàn cảnh khó khăn.",
-"Chính phủ đã giảm miễn một phần thuế cho doanh nghiệp nhỏ."
+"Nhà trường miễn giảm học phí cho học sinh có hoàn cảnh khó khăn.",
+"Chính phủ đã miễn giảm một phần thuế cho doanh nghiệp nhỏ."
 ],
 "7342": [
 "减弱",
@@ -1525,7 +1525,7 @@
 "车子经过的时候把泥水溅到了我的身上。",
 "Chēzi jīngguò de shíhou bǎ níshuǐ jiàndào le wǒ de shēn shang.",
 "孩子们在水边玩，溅了一身水。",
-"Háizi men zài shuǐbiān wán, jiàn le yì shēn shuǐ.",
+"Háizimen zài shuǐbiān wán, jiàn le yì shēn shuǐ.",
 "Khi xe chạy qua, nước bùn bắn tung tóe lên người tôi.",
 "Bọn trẻ chơi bên bờ nước, bị nước bắn ướt cả người."
 ],
@@ -1597,7 +1597,7 @@
 "老师用简单的话讲解这个问题。",
 "Lǎoshī yòng jiǎndān de huà jiǎngjiě zhège wèntí.",
 "老师在课堂上讲解新的知识点。",
-"Lǎoshī zài kètáng shang jiǎngjiě xīn de zhīshi diǎn.",
+"Lǎoshī zài kètáng shang jiǎngjiě xīn de zhīshidiǎn.",
 "Thầy giáo dùng lời lẽ đơn giản để giảng giải vấn đề này.",
 "Thầy giáo giảng giải kiến thức mới trên lớp."
 ],
@@ -1658,7 +1658,7 @@
 "7385": [
 "降临",
 "夜幕降临时，孩子们回家了。",
-"Yèmù jiànglín shí, háizi men huíjiā le.",
+"Yèmù jiànglín shí, háizimen huíjiā le.",
 "一场大雪降临了这座城市。",
 "Yì cháng dàxuě jiànglín le zhè zuò chéngshì.",
 "Khi màn đêm buông xuống, bọn trẻ về nhà.",

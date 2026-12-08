@@ -11,9 +11,9 @@
 "7402": [
 "娇气",
 "他从小被宠着，有点儿娇气。",
-"Tā cóngxiǎo bèichǒng zhe, yǒudiǎnr jiāoqì.",
+"Tā cóngxiǎo bèi chǒngzhe, yǒudiǎnr jiāoqì.",
 "这种花很娇气，不好养。",
-"Zhè zhǒng huā hěn jiāoqì, bùhǎo yǎng.",
+"Zhè zhǒng huā hěn jiāoqì, bù hǎo yǎng.",
 "Cậu ấy từ nhỏ đã được cưng chiều nên hơi yếu ớt, khó tính.",
 "Loài hoa này rất mỏng manh, khó trồng."
 ],
@@ -22,32 +22,32 @@
 "我每天早上给花浇水。",
 "Wǒ měitiān zǎoshang gěi huā jiāoshuǐ.",
 "突然下起大雨，把我浇透了。",
-"Tūrán xià qǐ dàyǔ, bǎ wǒ jiāo tòu le.",
+"Tūrán xiàqǐ dàyǔ, bǎ wǒ jiāotòu le.",
 "Sáng nào tôi cũng tưới nước cho hoa.",
 "Trời đột nhiên đổ mưa to, làm tôi ướt sũng."
 ],
 "7404": [
 "胶囊",
 "这种药是胶囊，要用水吞服。",
-"Zhè zhǒng yào shì jiāonáng, yào yòngshuǐ tūnfú.",
+"Zhè zhǒng yào shì jiāonáng, yào yòng shuǐ tūnfú.",
 "医生让他每天饭后吃两粒胶囊。",
-"Yīshēng ràng tā měitiān fànhòu chī liǎnglì jiāonáng.",
+"Yīshēng ràng tā měitiān fàn hòu chī liǎng lì jiāonáng.",
 "Thuốc này là viên nang, phải uống với nước.",
 "Bác sĩ bảo anh ấy mỗi ngày uống hai viên nang sau bữa ăn."
 ],
 "7405": [
 "胶片",
-"现在很少有人用胶片相机拍照了。",
-"Xiànzài hěnshǎo yǒurén yòng jiāopiàn xiàngjī pāizhào le.",
+"爷爷保存着很多老胶片。",
+"Yéye bǎocúnzhe hěn duō lǎo jiāopiàn.",
 "请给我一卷彩色胶片。",
-"Qǐng gěi wǒ yíjuàn cǎisè jiāopiàn.",
-"Bây giờ rất ít người dùng máy ảnh phim để chụp ảnh nữa.",
+"Qǐng gěi wǒ yì juǎn cǎisè jiāopiàn.",
+"Ông nội còn giữ rất nhiều cuộn phim cũ.",
 "Cho tôi một cuộn phim màu."
 ],
 "7406": [
 "焦",
 "饭煮焦了，有一股糊味。",
-"Fàn zhǔ jiāo le, yǒu yìgǔ húwèi.",
+"Fàn zhǔjiāo le, yǒu yì gǔ húwèi.",
 "面包烤焦了。",
 "Miànbāo kǎojiāo le.",
 "Cơm bị cháy rồi, có mùi khét.",
@@ -56,7 +56,7 @@
 "7407": [
 "焦急",
 "他焦急地等着考试结果。",
-"Tā jiāojí de děng zhe kǎoshì jiéguǒ.",
+"Tā jiāojí de děngzhe kǎoshì jiéguǒ.",
 "孩子还没回家，妈妈很焦急。",
 "Háizi hái méi huíjiā, māma hěn jiāojí.",
 "Anh ấy sốt ruột chờ kết quả thi.",
@@ -64,11 +64,11 @@
 ],
 "7408": [
 "焦距",
-"这个镜头的焦距是五十毫米。",
-"Zhège jìngtóu de jiāojù shì wǔshí háomǐ.",
+"这台相机可以自动调节焦距。",
+"Zhè tái xiàngjī kěyǐ zìdòng tiáojié jiāojù.",
 "拍照前要先调好焦距。",
-"Pāizhào qián yào xiāndiào hǎo jiāojù.",
-"Tiêu cự của ống kính này là năm mươi milimét.",
+"Pāizhào qián yào xiān tiáohǎo jiāojù.",
+"Chiếc máy ảnh này có thể tự động điều chỉnh tiêu cự.",
 "Trước khi chụp ảnh phải chỉnh tiêu cự trước."
 ],
 "7409": [
@@ -94,43 +94,43 @@
 "海浪拍打着礁石。",
 "Hǎilàng pāidǎzhe jiāoshí.",
 "船不小心撞上了礁石。",
-"Chuán bù xiǎoxīn zhuàng shàng le jiāoshí.",
+"Chuán bù xiǎoxīn zhuàngshang le jiāoshí.",
 "Sóng biển vỗ vào đá ngầm.",
 "Con thuyền không may đâm phải đá ngầm."
 ],
 "7412": [
 "角落",
 "为了找到钥匙，我把房间的每个角落都找了一遍。",
-"Wèile zhǎodào yàoshi, wǒ bǎ fángjiān de měige jiǎoluò dōu zhǎo le yí biàn.",
+"Wèile zhǎodào yàoshi, wǒ bǎ fángjiān de měi ge jiǎoluò dōu zhǎo le yí biàn.",
 "教室的角落里放着一盆花。",
-"Jiàoshì de jiǎoluòlǐ fàngzhe yì pénhuā.",
+"Jiàoshì de jiǎoluò li fàngzhe yì pén huā.",
 "Để tìm chìa khóa, tôi đã lục tìm khắp mọi góc trong phòng.",
 "Ở góc lớp học có đặt một chậu hoa."
 ],
 "7413": [
 "角逐",
 "他们在比赛中角逐第一名。",
-"Tāmen zài bǐsài zhōng juézhú dì-yīmíng.",
+"Tāmen zài bǐsài zhōng juézhú dì-yī míng.",
 "共有二十支球队参加冠军角逐。",
-"Gòngyǒu èrshízhī qiúduì cānjiā guànjūn juézhú.",
+"Gòngyǒu èrshí zhī qiúduì cānjiā guànjūn juézhú.",
 "Họ tranh giành vị trí thứ nhất trong cuộc thi.",
 "Tổng cộng có hai mươi đội bóng tham gia tranh chức vô địch."
 ],
 "7414": [
 "狡猾",
 "人们说，狐狸比其他动物要狡猾。",
-"Rénmen shuō, húlí bǐ qítā dòngwù yào jiǎohuá.",
+"Rénmen shuō, húli bǐ qítā dòngwù yào jiǎohuá.",
 "他很狡猾，总是想占便宜。",
-"Tā hěnjiǎohuá, zǒngshì xiǎng zhànpiányí.",
+"Tā hěn jiǎohuá, zǒngshì xiǎng zhàn piányi.",
 "Người ta nói cáo xảo quyệt hơn các loài vật khác.",
 "Anh ta rất xảo quyệt, lúc nào cũng muốn chiếm lợi."
 ],
 "7415": [
 "绞",
 "妈妈用机器把肉绞成肉馅。",
-"Māma yòng jīqì bǎ ròu jiǎo chéng ròuxiàn.",
+"Māma yòng jīqì bǎ ròu jiǎochéng ròuxiàn.",
 "她把湿毛巾绞干了。",
-"Tā bǎ shī máojīn jiǎo gàn le.",
+"Tā bǎ shī máojīn jiǎogān le.",
 "Mẹ dùng máy xay thịt thành nhân.",
 "Cô ấy vắt khô chiếc khăn ướt."
 ],
@@ -139,7 +139,7 @@
 "医生建议我矫正牙齿。",
 "Yīshēng jiànyì wǒ jiǎozhèng yáchǐ.",
 "他戴眼镜矫正视力。",
-"Tā dàiyǎnjìng jiǎozhèngshìlì.",
+"Tā dài yǎnjìng jiǎozhèng shìlì.",
 "Bác sĩ khuyên tôi niềng chỉnh răng.",
 "Anh ấy đeo kính để điều chỉnh thị lực."
 ],
@@ -157,7 +157,7 @@
 "把鸡蛋和面粉搅拌均匀。",
 "Bǎ jīdàn hé miànfěn jiǎobàn jūnyún.",
 "他一边搅拌，一边往锅里加水。",
-"Tā yìbiān jiǎobàn, yìbiān wǎng guō lǐ jiāshuǐ.",
+"Tā yìbiān jiǎobàn, yìbiān wǎng guō li jiā shuǐ.",
 "Trộn đều trứng và bột mì.",
 "Anh ấy vừa khuấy vừa thêm nước vào nồi."
 ],
@@ -166,7 +166,7 @@
 "他按时缴了这个月的电费。",
 "Tā ànshí jiǎo le zhège yuè de diànfèi.",
 "学生们必须在月底前缴清学费。",
-"Xuésheng men bìxū zài yuèdǐ qián jiǎoqīng xuéfèi.",
+"Xuéshengmen bìxū zài yuèdǐ qián jiǎoqīng xuéfèi.",
 "Anh ấy đã nộp tiền điện tháng này đúng hạn.",
 "Học sinh phải nộp đủ học phí trước cuối tháng."
 ],
@@ -175,7 +175,7 @@
 "你可以在网上缴费，不用去柜台。",
 "Nǐ kěyǐ zài wǎngshang jiǎofèi, bú yòng qù guìtái.",
 "请先到一楼缴费，再去看医生。",
-"Qǐng xiān dào yīlóu jiǎofèi, zài qù kàn yīshēng.",
+"Qǐng xiān dào yī lóu jiǎofèi, zài qù kàn yīshēng.",
 "Bạn có thể nộp phí trên mạng, không cần ra quầy.",
 "Xin xuống tầng một nộp phí trước rồi mới đi khám bác sĩ."
 ],
@@ -184,14 +184,14 @@
 "请按时缴纳学费。",
 "Qǐng ànshí jiǎonà xuéfèi.",
 "每个公民都应该依法缴纳税款。",
-"Měige gōngmín dōu yīnggāi yīfǎ jiǎonà shuìkuǎn.",
+"Měi ge gōngmín dōu yīnggāi yīfǎ jiǎonà shuìkuǎn.",
 "Xin nộp học phí đúng hạn.",
 "Mọi công dân đều phải nộp thuế theo luật."
 ],
 "7422": [
 "叫板",
 "他在发布会上公开向对手叫板。",
-"Tā zài fābùhuì shàng gōngkāi xiàng duìshǒu jiàobǎn.",
+"Tā zài fābùhuì shang gōngkāi xiàng duìshǒu jiàobǎn.",
 "这支新球队敢向冠军队叫板。",
 "Zhè zhī xīn qiúduì gǎn xiàng guànjūnduì jiàobǎn.",
 "Trong buổi họp báo, anh ta công khai thách thức đối thủ.",
@@ -200,9 +200,9 @@
 "7423": [
 "叫好",
 "演出太精彩了，观众不停地叫好。",
-"Yǎnchū tàijīngcǎi le, guānzhòng bùtíng de jiàohǎo.",
+"Yǎnchū tài jīngcǎi le, guānzhòng bùtíng de jiàohǎo.",
 "这个新政策让市民们拍手叫好。",
-"Zhège xīn zhèngcè ràng shìmín men pāishǒujiàohǎo.",
+"Zhège xīn zhèngcè ràng shìmínmen pāishǒu jiàohǎo.",
 "Buổi biểu diễn quá đặc sắc, khán giả không ngừng reo hò khen hay.",
 "Chính sách mới này khiến người dân vỗ tay tán thưởng."
 ],
@@ -220,23 +220,23 @@
 "别总跟他较劲了，放轻松一点。",
 "Bié zǒng gēn tā jiàojìn le, fàng qīngsōng yìdiǎn.",
 "两家公司一直在暗中较劲。",
-"Liǎngjiā gōngsī yìzhí zài ànzhōng jiàojìn.",
+"Liǎng jiā gōngsī yìzhí zài ànzhōng jiàojìn.",
 "Đừng lúc nào cũng đối đầu với anh ấy nữa, thoải mái một chút đi.",
 "Hai công ty vẫn luôn ngấm ngầm ganh đua với nhau."
 ],
 "7426": [
 "较量",
 "我们周末在球场上较量一下吧。",
-"Wǒmen zhōumò zài qiúchǎngshàng jiàoliàng yíxià ba.",
+"Wǒmen zhōumò zài qiúchǎng shang jiàoliàng yíxià ba.",
 "这是一场实力的较量。",
-"Zhè shì yìcháng shílì de jiàoliàng.",
+"Zhè shì yì chǎng shílì de jiàoliàng.",
 "Cuối tuần chúng ta đọ sức một trận trên sân bóng nhé.",
 "Đây là một cuộc so tài về thực lực."
 ],
 "7427": [
 "教科书",
 "开学第一天，老师发了新教科书。",
-"Kāixué dì-yītiān, lǎoshī fā le xīn jiàokēshū.",
+"Kāixué dì-yī tiān, lǎoshī fā le xīn jiàokēshū.",
 "这本教科书写得很简单易懂。",
 "Zhè běn jiàokēshū xiě de hěn jiǎndān yìdǒng.",
 "Ngày đầu khai giảng, thầy giáo phát sách giáo khoa mới.",
@@ -245,7 +245,7 @@
 "7428": [
 "教条",
 "我们不应该把老师的话当成教条。",
-"Wǒmen bù yīnggāi bǎ lǎoshī dehuà dàngchéng jiàotiáo.",
+"Wǒmen bù yīnggāi bǎ lǎoshī de huà dàngchéng jiàotiáo.",
 "学习理论不能太教条。",
 "Xuéxí lǐlùn bù néng tài jiàotiáo.",
 "Chúng ta không nên coi lời thầy giáo là giáo điều.",
@@ -263,7 +263,7 @@
 "7430": [
 "阶层",
 "这项政策照顾到了社会各个阶层。",
-"Zhèxiàng zhèngcè zhàogù dào le shèhuì gège jiēcéng.",
+"Zhè xiàng zhèngcè zhàogù dào le shèhuì gège jiēcéng.",
 "不同阶层的人有不同的想法。",
 "Bùtóng jiēcéng de rén yǒu bùtóng de xiǎngfǎ.",
 "Chính sách này đã quan tâm đến mọi tầng lớp xã hội.",
@@ -274,34 +274,34 @@
 "古代社会阶级分明。",
 "Gǔdài shèhuì jiējí fēnmíng.",
 "工人阶级是社会的重要力量。",
-"Gōngrénjiējí shì shèhuì de zhòngyào lìliàng.",
+"Gōngrén jiējí shì shèhuì de zhòngyào lìliàng.",
 "Xã hội thời xưa phân chia giai cấp rõ ràng.",
 "Giai cấp công nhân là lực lượng quan trọng của xã hội."
 ],
 "7432": [
 "阶梯",
-"这段阶梯很陡，慢点走。",
-"Zhèduàn jiētī hěn dǒu, màndiǎn zǒu.",
+"我们沿着石头阶梯爬上了山顶。",
+"Wǒmen yánzhe shítou jiētī páshàng le shāndǐng.",
 "知识是通往成功的阶梯。",
 "Zhīshí shì tōngwǎng chénggōng de jiētī.",
-"Đoạn bậc thang này rất dốc, đi chậm thôi.",
+"Chúng tôi leo theo bậc đá lên đỉnh núi.",
 "Tri thức là nấc thang dẫn tới thành công."
 ],
 "7433": [
 "皆",
 "这个故事人人皆知。",
-"Zhège gùshi rénrénjiēzhī.",
+"Zhège gùshi rénrén jiē zhī.",
 "四海之内皆兄弟。",
-"Sìhǎizhīnèijiēxiōngdì.",
+"Sìhǎi zhī nèi jiē xiōngdì.",
 "Câu chuyện này ai ai cũng biết.",
 "Bốn biển đều là anh em."
 ],
 "7434": [
 "接班",
 "我八点来接班，你先回去休息吧。",
-"Wǒ bādiǎn lái jiēbān, nǐ xiānhuíqù xiūxi ba.",
+"Wǒ bā diǎn lái jiēbān, nǐ xiān huíqu xiūxi ba.",
 "老张退休后，由小王接班。",
-"Lǎozhāng tuìxiū hòu, yóu xiǎo wáng jiēbān.",
+"Lǎo Zhāng tuìxiū hòu, yóu Xiǎo Wáng jiēbān.",
 "Tám giờ tôi đến nhận ca, bạn về nghỉ trước đi.",
 "Sau khi ông Trương nghỉ hưu, Tiểu Vương sẽ tiếp quản."
 ],
@@ -310,23 +310,23 @@
 "他被认为是老板的接班人。",
 "Tā bèi rènwéi shì lǎobǎn de jiēbānrén.",
 "我们要培养好下一代接班人。",
-"Wǒmen yào péiyǎng hǎo xiàyídài jiēbānrén.",
+"Wǒmen yào péiyǎng hǎo xià yí dài jiēbānrén.",
 "Anh ấy được coi là người kế nhiệm của ông chủ.",
 "Chúng ta phải bồi dưỡng tốt thế hệ kế cận."
 ],
 "7436": [
 "接二连三",
 "最近问题接二连三地出现。",
-"Zuìjìn wèntí jiē'èrliánsān de chūxiàn.",
+"Zuìjìn wèntí jiē'èr-liánsān de chūxiàn.",
 "好消息接二连三地传来。",
-"Hǎoxiāoxi jiē'èrliánsān de chuánlái.",
+"Hǎo xiāoxi jiē'èr-liánsān de chuánlái.",
 "Gần đây vấn đề liên tiếp xuất hiện.",
 "Tin vui liên tiếp truyền đến."
 ],
 "7437": [
 "接轨",
 "我们公司正在与国际标准接轨。",
-"Wǒmen gōngsī zhèngzài yǔ guójìbiāozhǔn jiēguǐ.",
+"Wǒmen gōngsī zhèngzài yǔ guójì biāozhǔn jiēguǐ.",
 "中国经济已经和世界接轨。",
 "Zhōngguó jīngjì yǐjīng hé shìjiè jiēguǐ.",
 "Công ty chúng tôi đang hội nhập với tiêu chuẩn quốc tế.",
@@ -335,7 +335,7 @@
 "7438": [
 "接济",
 "他没钱，我先接济他一下。",
-"Tā méiqián, wǒ xiān jiējì tā yíxià.",
+"Tā méi qián, wǒ xiān jiējì tā yíxià.",
 "他常常接济生活困难的邻居。",
 "Tā chángcháng jiējì shēnghuó kùnnán de línjū.",
 "Anh ấy không có tiền, tôi giúp đỡ anh ấy trước một chút.",
@@ -353,9 +353,9 @@
 "7440": [
 "接力",
 "运动会上我们班赢得了接力赛冠军。",
-"Yùndònghuì shàng wǒmen bān yíngdé le jiēlìsài guànjūn.",
+"Yùndònghuì shang wǒmen bān yíngdé le jiēlìsài guànjūn.",
 "他负责接力比赛的最后一棒。",
-"Tā fùzé jiēlìbǐsài de zuìhòu yí bàng.",
+"Tā fùzé jiēlì bǐsài de zuìhòu yí bàng.",
 "Tại hội thao, lớp chúng tôi giành chức vô địch chạy tiếp sức.",
 "Anh ấy phụ trách chặng cuối của cuộc thi tiếp sức."
 ],
@@ -389,7 +389,7 @@
 "7444": [
 "接替",
 "他下周将接替王经理的工作。",
-"Tā xià zhōu jiāng jiētì wángjīnglǐ de gōngzuò.",
+"Tā xià zhōu jiāng jiētì Wáng jīnglǐ de gōngzuò.",
 "他走后，谁来接替他的位置？",
 "Tā zǒu hòu, shuí lái jiētì tā de wèizhì?",
 "Tuần sau anh ấy sẽ thay giám đốc Vương đảm nhận công việc.",
@@ -400,23 +400,23 @@
 "他正在接听客户的电话。",
 "Tā zhèngzài jiētīng kèhù de diànhuà.",
 "开会时不方便接听电话。",
-"Kāihuì shí bù fāngbiàn jiētīngdiànhuà.",
+"Kāihuì shí bù fāngbiàn jiētīng diànhuà.",
 "Anh ấy đang nghe điện thoại của khách hàng.",
 "Khi họp không tiện nghe điện thoại."
 ],
 "7446": [
 "接通",
+"请稍等，正在为您接通。",
+"Qǐng shāo děng, zhèngzài wèi nín jiētōng.",
 "电话终于接通了。",
 "Diànhuà zhōngyú jiētōng le.",
-"对不起，您拨打的用户暂时无法接通。",
-"Duìbuqǐ, nín bōdǎ de yònghù zànshí wúfǎ jiētōng.",
-"Cuối cùng điện thoại cũng gọi được.",
-"Xin lỗi, thuê bao quý khách vừa gọi tạm thời không liên lạc được."
+"Xin chờ một chút, đang kết nối cho quý khách.",
+"Cuối cùng điện thoại cũng kết nối được."
 ],
 "7447": [
 "揭发",
 "他勇敢地揭发了公司的违法行为。",
-"Tā yǒnggǎn de jiēfā le gōngsī de wéifǎxíngwéi.",
+"Tā yǒnggǎn de jiēfā le gōngsī de wéifǎ xíngwéi.",
 "同学们揭发了考试作弊的行为。",
 "Tóngxuémen jiēfā le kǎoshì zuòbì de xíngwéi.",
 "Anh ấy dũng cảm tố giác hành vi vi phạm pháp luật của công ty.",
@@ -425,7 +425,7 @@
 "7448": [
 "揭露",
 "记者揭露了这家工厂污染环境的事实。",
-"Jìzhě jiēlù le zhè jiā gōngchǎng wūrǎnhuánjìng de shìshí.",
+"Jìzhě jiēlù le zhè jiā gōngchǎng wūrǎn huánjìng de shìshí.",
 "这部小说揭露了社会的黑暗面。",
 "Zhè bù xiǎoshuō jiēlù le shèhuì de hēi'ànmiàn.",
 "Phóng viên đã vạch trần việc nhà máy này gây ô nhiễm môi trường.",
@@ -434,7 +434,7 @@
 "7449": [
 "揭示",
 "这项研究揭示了问题的原因。",
-"Zhèxiàng yánjiū jiēshì le wèntí de yuányīn.",
+"Zhè xiàng yánjiū jiēshì le wèntí de yuányīn.",
 "这部电影揭示了人性的复杂。",
 "Zhè bù diànyǐng jiēshì le rénxìng de fùzá.",
 "Nghiên cứu này đã chỉ ra nguyên nhân của vấn đề.",
@@ -443,7 +443,7 @@
 "7450": [
 "揭晓",
 "比赛结果明天揭晓。",
-"Bǐsàijiéguǒ míngtiān jiēxiǎo.",
+"Bǐsài jiéguǒ míngtiān jiēxiǎo.",
 "答案终于揭晓了。",
 "Dá'àn zhōngyú jiēxiǎo le.",
 "Kết quả cuộc thi sẽ được công bố vào ngày mai.",
@@ -454,34 +454,34 @@
 "她生活很节俭，从不浪费。",
 "Tā shēnghuó hěn jiéjiǎn, cóngbú làngfèi.",
 "节俭是一种美德。",
-"Jiéjiǎn shì yìzhǒng měidé.",
+"Jiéjiǎn shì yì zhǒng měidé.",
 "Cô ấy sống rất tiết kiệm, không bao giờ lãng phí.",
 "Tiết kiệm là một đức tính tốt."
 ],
 "7452": [
 "节气",
 "中国有二十四个节气。",
-"Zhōngguó yǒu èrshísìge jiéqì.",
+"Zhōngguó yǒu èrshísì ge jiéqì.",
 "今天的节气是立春。",
-"Jīntiān de jiéqì shì lì chūn.",
+"Jīntiān de jiéqì shì Lìchūn.",
 "Trung Quốc có hai mươi bốn tiết khí.",
 "Tiết khí hôm nay là Lập xuân."
 ],
 "7453": [
 "节水",
-"大家要节水，别让水一直流。",
-"Dàjiā yào jiéshuǐ, bié ràng shuǐ yìzhí liú.",
+"我们家安装了节水龙头。",
+"Wǒmen jiā ānzhuāng le jiéshuǐ lóngtóu.",
 "这种马桶很节水。",
 "Zhè zhǒng mǎtǒng hěn jiéshuǐ.",
-"Mọi người phải tiết kiệm nước, đừng để nước chảy mãi.",
+"Nhà chúng tôi lắp vòi nước tiết kiệm.",
 "Loại bồn cầu này rất tiết kiệm nước."
 ],
 "7454": [
 "节衣缩食",
 "为了省钱，他一直节衣缩食。",
-"Wèile shěngqián, tā yìzhí jiéyīsuōshí.",
+"Wèile shěngqián, tā yìzhí jiéyī-suōshí.",
 "父母节衣缩食供他上大学。",
-"Fùmǔ jiéyīsuōshí gōng tā shàng dàxué.",
+"Fùmǔ jiéyī-suōshí gōng tā shàng dàxué.",
 "Để tiết kiệm tiền, anh ấy luôn sống tằn tiện.",
 "Bố mẹ thắt lưng buộc bụng nuôi anh ấy học đại học."
 ],
@@ -490,32 +490,32 @@
 "他在路上被人劫了钱包。",
 "Tā zài lùshang bèi rén jié le qiánbāo.",
 "他们终于逃过了这一劫。",
-"Tāmen zhōngyú táoguo le zhè yì jié.",
+"Tāmen zhōngyú táoguò le zhè yì jié.",
 "Anh ấy bị người ta cướp ví trên đường.",
 "Cuối cùng họ đã thoát được kiếp nạn này."
 ],
 "7456": [
 "劫持",
 "警方成功解救了被劫持的人质。",
-"Jǐngfāng chénggōng jiějiù le bèijiéchí de rénzhì.",
+"Jǐngfāng chénggōng jiějiù le bèi jiéchí de rénzhì.",
 "新闻报道了一起飞机被劫持的事件。",
-"Xīnwénbàodào le yìqǐ fēijī bèijiéchí de shìjiàn.",
+"Xīnwén bàodào le yì qǐ fēijī bèi jiéchí de shìjiàn.",
 "Cảnh sát đã giải cứu thành công con tin bị bắt giữ.",
 "Bản tin đưa tin về một vụ máy bay bị cướp."
 ],
 "7457": [
 "洁净",
 "山里的空气非常洁净。",
-"Shānlǐ de kōngqì fēicháng jiéjìng.",
+"Shān li de kōngqì fēicháng jiéjìng.",
 "这个厨房很洁净，桌子上没有灰尘。",
-"Zhège chúfáng hěn jiéjìng, zhuōzi shàng méiyǒu huīchén.",
+"Zhège chúfáng hěn jiéjìng, zhuōzi shang méiyǒu huīchén.",
 "Không khí trong núi vô cùng trong lành.",
 "Gian bếp này rất sạch sẽ, trên bàn không có một hạt bụi."
 ],
 "7458": [
 "结冰",
 "在结冰的街道上我们很难保持平衡。",
-"Zài jiébīng de jiēdào shàng wǒmen hěn nán bǎochípínghéng.",
+"Zài jiébīng de jiēdào shang wǒmen hěn nán bǎochí pínghéng.",
 "冬天这条河会结冰。",
 "Dōngtiān zhè tiáo hé huì jiébīng.",
 "Trên con đường đóng băng, chúng tôi rất khó giữ thăng bằng.",
@@ -551,43 +551,43 @@
 "7462": [
 "结尾",
 "这本小说的结尾很耐人寻味。",
-"Zhè běn xiǎoshuō de jiéwěi hěn nàirénxúnwèi.",
+"Zhè běn xiǎoshuō de jiéwěi hěn nàirén-xúnwèi.",
 "文章结尾处应该再添几笔。",
-"Wénzhāng jiéwěichù yīnggāi zài tiān jǐbǐ.",
+"Wénzhāng jiéwěi chù yīnggāi zài tiān jǐ bǐ.",
 "Đoạn kết của cuốn tiểu thuyết này rất đáng suy ngẫm.",
 "Phần kết của bài văn nên viết thêm vài câu."
 ],
 "7463": [
 "截",
 "他把木头截成了两段。",
-"Tā bǎ mùtou jié chéng le liǎngduàn.",
+"Tā bǎ mùtou jiéchéng le liǎng duàn.",
 "警察在路口截住了那辆车。",
-"Jǐngchá zài lùkǒu jiézhù le nàliàngchē.",
+"Jǐngchá zài lùkǒu jiézhù le nà liàng chē.",
 "Anh ấy cưa khúc gỗ thành hai đoạn.",
 "Cảnh sát đã chặn chiếc xe đó ở ngã tư."
 ],
 "7464": [
 "截然不同",
 "我们的看法截然不同。",
-"Wǒmen de kànfǎ jiéránbùtóng.",
+"Wǒmen de kànfǎ jiérán-bùtóng.",
 "姐妹俩的性格截然不同。",
-"Jiěmèiliǎ de xìnggé jiéránbùtóng.",
+"Jiěmèiliǎ de xìnggé jiérán-bùtóng.",
 "Quan điểm của chúng tôi hoàn toàn khác nhau.",
 "Tính cách của hai chị em hoàn toàn khác nhau."
 ],
 "7465": [
 "竭尽全力",
 "为了考上好大学，他竭尽全力地学习。",
-"Wèile kǎoshàng hǎo dàxué, tā jiéjìnquánlì de xuéxí.",
+"Wèile kǎoshàng hǎo dàxué, tā jiéjìn-quánlì de xuéxí.",
 "医生们竭尽全力抢救病人。",
-"Yīshēng men jiéjìnquánlì qiǎngjiù bìngrén.",
+"Yīshēngmen jiéjìn-quánlì qiǎngjiù bìngrén.",
 "Để thi đỗ đại học tốt, cậu ấy dốc hết sức học tập.",
 "Các bác sĩ dốc hết sức cấp cứu bệnh nhân."
 ],
 "7466": [
 "竭力",
 "我们竭力帮助他解决问题。",
-"Wǒmen jiélì bāngzhù tā jiějuéwèntí.",
+"Wǒmen jiélì bāngzhù tā jiějué wèntí.",
 "他竭力控制自己的情绪。",
 "Tā jiélì kòngzhì zìjǐ de qíngxù.",
 "Chúng tôi ra sức giúp anh ấy giải quyết vấn đề.",
@@ -607,7 +607,7 @@
 "专家为我们解读这项新政策。",
 "Zhuānjiā wèi wǒmen jiědú zhè xiàng xīn zhèngcè.",
 "每个人对这首诗的解读都不一样。",
-"Měige rén duì zhè shǒu shī de jiědú dōu bù yíyàng.",
+"Měi ge rén duì zhè shǒu shī de jiědú dōu bù yíyàng.",
 "Chuyên gia phân tích chính sách mới này cho chúng tôi.",
 "Mỗi người hiểu bài thơ này theo một cách khác nhau."
 ],
@@ -616,23 +616,23 @@
 "如果你经常那么迟到，我要解雇你了。",
 "Rúguǒ nǐ jīngcháng nàme chídào, wǒ yào jiěgù nǐ le.",
 "我毫无预警地被解雇了。",
-"Wǒ háowú yùjǐng dìbèi jiěgù le.",
+"Wǒ háowú yùjǐng de bèi jiěgù le.",
 "Nếu anh cứ đi muộn như thế, tôi sẽ sa thải anh.",
 "Tôi bị sa thải mà không hề được báo trước."
 ],
 "7470": [
 "解救",
 "消防员解救了困在电梯里的人。",
-"Xiāofángyuán jiějiù le kùn zài diàntī lǐ de rén.",
+"Xiāofángyuán jiějiù le kùn zài diàntī li de rén.",
 "警察及时解救了被困的孩子。",
-"Jǐngchá jíshí jiějiù le bèikùn de háizi.",
+"Jǐngchá jíshí jiějiù le bèi kùn de háizi.",
 "Lính cứu hỏa đã giải cứu những người bị kẹt trong thang máy.",
 "Cảnh sát đã kịp thời giải cứu đứa trẻ bị mắc kẹt."
 ],
 "7471": [
 "解剖",
 "在生物课上，老师解剖了一条鱼。",
-"Zài shēngwùkè shàng, lǎoshī jiěpōu le yì tiáo yú.",
+"Zài shēngwù kè shang, lǎoshī jiěpōu le yì tiáo yú.",
 "医学生要学习人体解剖。",
 "Yīxuéshēng yào xuéxí réntǐ jiěpōu.",
 "Trong giờ sinh học, thầy giáo đã mổ một con cá.",
@@ -652,23 +652,23 @@
 "那个组织已经解体了。",
 "Nàge zǔzhī yǐjīng jiětǐ le.",
 "苏联于一九九一年解体。",
-"Sūlián yú yījiǔjiǔyìnián jiětǐ.",
+"Sūlián yú yī jiǔ jiǔ yī nián jiětǐ.",
 "Tổ chức đó đã tan rã rồi.",
 "Liên Xô tan rã vào năm một nghìn chín trăm chín mươi mốt."
 ],
 "7474": [
 "解脱",
 "他终于从压力中解脱出来了。",
-"Tā zhōngyú cóng yālì zhōng jiětuō chūlái le.",
+"Tā zhōngyú cóng yālì zhōng jiětuō chulai le.",
 "考完试，我终于解脱了。",
-"Kǎowánshì, wǒ zhōngyú jiětuō le.",
+"Kǎowán shì, wǒ zhōngyú jiětuō le.",
 "Cuối cùng anh ấy đã thoát khỏi áp lực.",
 "Thi xong, cuối cùng tôi cũng được giải thoát."
 ],
 "7475": [
 "解围",
 "他见我说不下去，就出来解围。",
-"Tā jiàn wǒ shuōbúxiàqù, jiù chūlái jiěwéi.",
+"Tā jiàn wǒ shuō bu xiàqù, jiù chūlai jiěwéi.",
 "多亏你帮我解围，不然我太尴尬了。",
 "Duōkuī nǐ bāng wǒ jiěwéi, bùrán wǒ tài gāngà le.",
 "Thấy tôi nói không tiếp được, anh ấy liền ra giải vây.",
@@ -677,9 +677,9 @@
 "7476": [
 "解析",
 "这本书对每道题都有详细的解析。",
-"Zhè běnshū duì měi dào tí dōu yǒu xiángxì de jiěxī.",
+"Zhè běn shū duì měi dào tí dōu yǒu xiángxì de jiěxī.",
 "老师在课堂上详细解析这道题。",
-"Lǎoshī zài kètáng shàng xiángxì jiěxī zhè dào tí.",
+"Lǎoshī zài kètáng shang xiángxì jiěxī zhè dào tí.",
 "Cuốn sách này có lời giải chi tiết cho từng bài.",
 "Trên lớp, thầy giáo phân tích kỹ bài tập này."
 ],
@@ -695,9 +695,9 @@
 "7478": [
 "介意",
 "你介意我开窗吗？",
-"Nǐ jièyì wǒ kāichuāng ma?",
+"Nǐ jièyì wǒ kāi chuāng ma?",
 "他说话很直，你别介意。",
-"Tā shuōhuà hěnzhí, nǐ biéjièyì.",
+"Tā shuōhuà hěn zhí, nǐ bié jièyì.",
 "Bạn có phiền nếu tôi mở cửa sổ không?",
 "Anh ấy nói chuyện rất thẳng, bạn đừng để bụng."
 ],
@@ -706,14 +706,14 @@
 "我们的办公室介于图书馆和食堂之间。",
 "Wǒmen de bàngōngshì jièyú túshūguǎn hé shítáng zhījiān.",
 "今天的气温介于十度到二十度之间。",
-"Jīntiān de qìwēn jièyú shídù dào èrshídù zhījiān.",
+"Jīntiān de qìwēn jièyú shí dù dào èrshí dù zhījiān.",
 "Văn phòng của chúng tôi nằm giữa thư viện và nhà ăn.",
 "Nhiệt độ hôm nay trong khoảng từ mười đến hai mươi độ."
 ],
 "7480": [
 "戒备",
 "听到门外的声音，他立刻戒备起来。",
-"Tīngdào ménwài de shēngyīn, tā lìkè jièbèi qǐlái.",
+"Tīngdào ménwài de shēngyīn, tā lìkè jièbèi qilai.",
 "机场加强了戒备。",
 "Jīchǎng jiāqiáng le jièbèi.",
 "Nghe thấy tiếng động ngoài cửa, anh ấy lập tức cảnh giác.",
@@ -731,9 +731,9 @@
 "7482": [
 "戒指",
 "他送给女朋友一枚戒指。",
-"Tā sònggěi nǚpéngyǒu yìméi jièzhǐ.",
+"Tā sònggěi nǚpéngyou yì méi jièzhǐ.",
 "她手上戴着一枚金戒指。",
-"Tā shǒushàng dài zhe yìméi jīnjièzhǐ.",
+"Tā shǒu shang dàizhe yì méi jīn jièzhǐ.",
 "Anh ấy tặng bạn gái một chiếc nhẫn.",
 "Trên tay cô ấy đeo một chiếc nhẫn vàng."
 ],
@@ -742,7 +742,7 @@
 "活动定于周五下午举行，届时请准时到。",
 "Huódòng dìngyú zhōuwǔ xiàwǔ jǔxíng, jièshí qǐng zhǔnshí dào.",
 "新馆下个月开放，届时欢迎大家参观。",
-"Xīnguǎn xiàge yuè kāifàng, jièshí huānyíng dàjiā cānguān.",
+"Xīnguǎn xià ge yuè kāifàng, jièshí huānyíng dàjiā cānguān.",
 "Hoạt động được ấn định vào chiều thứ sáu, đến lúc đó xin đến đúng giờ.",
 "Tòa nhà mới sẽ mở cửa vào tháng sau, khi đó hoan nghênh mọi người đến tham quan."
 ],
@@ -778,17 +778,17 @@
 "别找借口，迟到就是迟到。",
 "Bié zhǎo jièkǒu, chídào jiùshì chídào.",
 "他以生病为借口，没来上班。",
-"Tā yǐ shēngbìng wèi jièkǒu, méi lái shàngbān.",
+"Tā yǐ shēngbìng wéi jièkǒu, méi lái shàngbān.",
 "Đừng viện cớ, đến muộn là đến muộn.",
 "Anh ta lấy cớ bị ốm để không đi làm."
 ],
 "7488": [
 "借条",
-"他给我写了一张借条，约定一个月还钱。",
-"Tā gěi wǒ xiě le yì zhāng jiètiáo, yuēdìng yí ge yuè hái qián.",
+"他把借条还给了我，说钱已经还清了。",
+"Tā bǎ jiètiáo huángěi le wǒ, shuō qián yǐjīng huánqīng le.",
 "借钱的时候最好写一张借条。",
-"Jièqián de shíhou zuìhǎo xiě yì zhāng jiètiáo.",
-"Anh ấy viết cho tôi một tờ giấy vay nợ, hẹn một tháng sau trả tiền.",
+"Jiè qián de shíhou zuìhǎo xiě yì zhāng jiètiáo.",
+"Anh ấy trả lại tôi tờ giấy vay nợ, nói rằng tiền đã trả hết.",
 "Khi vay tiền tốt nhất nên viết một tờ giấy vay nợ."
 ],
 "7489": [
@@ -796,7 +796,7 @@
 "我可以借用一下你的手机吗？",
 "Wǒ kěyǐ jièyòng yíxià nǐ de shǒujī ma?",
 "这个词是从英语借用过来的。",
-"Zhège cí shìcóng Yīngyǔ jièyòng guolái de.",
+"Zhège cí shì cóng Yīngyǔ jièyòng guolai de.",
 "Tôi có thể mượn điện thoại của bạn dùng một chút được không?",
 "Từ này được vay mượn từ tiếng Anh."
 ],
@@ -805,7 +805,7 @@
 "我们借助地图找到了学校。",
 "Wǒmen jièzhù dìtú zhǎodào le xuéxiào.",
 "他借助词典读完了这本书。",
-"Tā jièzhù cídiǎn dúwán le zhè běnshū.",
+"Tā jièzhù cídiǎn dúwán le zhè běn shū.",
 "Chúng tôi nhờ bản đồ mà tìm được trường học.",
 "Anh ấy nhờ có từ điển mà đọc xong cuốn sách này."
 ],
@@ -839,19 +839,19 @@
 "7494": [
 "津津有味",
 "那场演讲很长，但我却听得津津有味。",
-"Nàchǎng yǎnjiǎng hěncháng, dàn wǒ què tīng de jīnjīnyǒuwèi.",
+"Nà chǎng yǎnjiǎng hěn cháng, dàn wǒ què tīng de jīnjīn-yǒuwèi.",
 "他吃得津津有味。",
-"Tā chī de jīnjīnyǒuwèi.",
+"Tā chī de jīnjīn-yǒuwèi.",
 "Bài diễn thuyết đó rất dài nhưng tôi nghe say sưa.",
 "Anh ấy ăn rất ngon lành."
 ],
 "7495": [
 "津贴",
-"公司每月发放交通津贴。",
-"Gōngsī měiyuè fāfàng jiāotōng jīntiē.",
+"在外地工作的员工可以领取生活津贴。",
+"Zài wàidì gōngzuò de yuángōng kěyǐ lǐngqǔ shēnghuó jīntiē.",
 "公司给员工发高温津贴。",
 "Gōngsī gěi yuángōng fā gāowēn jīntiē.",
-"Công ty phát trợ cấp đi lại hằng tháng.",
+"Nhân viên làm việc ở nơi khác được nhận trợ cấp sinh hoạt.",
 "Công ty phát trợ cấp nắng nóng cho nhân viên."
 ],
 "7496": [
@@ -859,34 +859,34 @@
 "他运动时把腿筋拉伤了。",
 "Tā yùndòng shí bǎ tuǐ jīn lāshāng le.",
 "这块牛肉筋太多，嚼不动。",
-"Zhèkuài niúròu jīn tài duō, jué budòng.",
+"Zhè kuài niúròu jīn tài duō, jiáo bu dòng.",
 "Anh ấy bị căng gân chân khi tập thể thao.",
 "Miếng thịt bò này nhiều gân quá, nhai không nổi."
 ],
 "7497": [
 "仅次于",
 "他的成绩在班里仅次于小明。",
-"Tā de chéngjì zài bānlǐ jǐncìyú Xiǎo Míng.",
+"Tā de chéngjì zài bān li jǐncìyú Xiǎo Míng.",
 "长江是中国第一长河，黄河仅次于长江。",
-"Cháng Jiāng shì Zhōngguó dì-yī chánghé, huánghé jǐncìyú chángjiāng.",
+"Chángjiāng shì Zhōngguó dì-yī chánghé, Huánghé jǐncìyú Chángjiāng.",
 "Thành tích của cậu ấy trong lớp chỉ đứng sau Tiểu Minh.",
 "Trường Giang là sông dài nhất Trung Quốc, Hoàng Hà chỉ đứng sau Trường Giang."
 ],
 "7498": [
 "尽情",
 "假期里，孩子们尽情地玩耍。",
-"Jiàqī lǐ, háizi men jìnqíng de wánshuǎ.",
+"Jiàqī li, háizimen jìnqíng de wánshuǎ.",
 "我们尽情在湖里游泳。",
-"Wǒmen jìnqíng zài húlǐ yóuyǒng.",
+"Wǒmen jìnqíng zài hú li yóuyǒng.",
 "Trong kỳ nghỉ, bọn trẻ vui chơi thỏa thích.",
 "Chúng tôi bơi thỏa thích trong hồ."
 ],
 "7499": [
 "尽头",
 "这条路的尽头有一家小商店。",
-"Zhè tiáo lù de jìntóu yǒu yì jiā xiǎoshāngdiàn.",
+"Zhè tiáo lù de jìntóu yǒu yì jiā xiǎo shāngdiàn.",
 "我家就在走廊的尽头。",
-"Wǒjiā jiù zài zǒuláng de jìntóu.",
+"Wǒ jiā jiù zài zǒuláng de jìntóu.",
 "Ở cuối con đường này có một cửa hàng nhỏ.",
 "Nhà tôi ở ngay cuối hành lang."
 ],
@@ -901,11 +901,11 @@
 ],
 "7501": [
 "紧凑",
-"这部电影的观感很不错，节奏紧凑，演员表演自然。",
-"Zhè bù diànyǐng de guāngǎn hěn bú cuò, jiézòu jǐncòu, yǎnyuán biǎoyǎn zìrán.",
+"这个房间虽然小，但是布局很紧凑。",
+"Zhège fángjiān suīrán xiǎo, dànshì bùjú hěn jǐncòu.",
 "这次旅行的日程安排得很紧凑。",
-"Zhè cì lǚxíng de rìchéng'ānpái de hěn jǐncòu.",
-"Bộ phim này xem rất thích, tiết tấu chặt chẽ, diễn viên diễn tự nhiên.",
+"Zhè cì lǚxíng de rìchéng ānpái de hěn jǐncòu.",
+"Căn phòng này tuy nhỏ nhưng bố trí rất gọn.",
 "Lịch trình chuyến đi lần này được sắp xếp rất dày."
 ],
 "7502": [
@@ -920,20 +920,20 @@
 "7503": [
 "紧迫",
 "时间很紧迫，我们得马上行动。",
-"Shíjiān hěn jǐnpò, wǒmen de mǎshàng xíngdòng.",
+"Shíjiān hěn jǐnpò, wǒmen děi mǎshàng xíngdòng.",
 "任务很紧迫，大家抓紧时间。",
-"Rènwù hěn jǐnpò, dàjiā zhuājǐnshíjiān.",
+"Rènwù hěn jǐnpò, dàjiā zhuājǐn shíjiān.",
 "Thời gian rất gấp, chúng ta phải hành động ngay.",
 "Nhiệm vụ rất cấp bách, mọi người tranh thủ thời gian."
 ],
 "7504": [
 "紧缺",
 "这个地区水资源紧缺。",
-"Zhège dìqū shuǐzīyuán jǐnquē.",
-"我们向灾区捐赠了紧缺物资。",
-"Wǒmen xiàng zāiqū juānzèng le jǐnquē wùzī.",
+"Zhège dìqū shuǐ zīyuán jǐnquē.",
+"这个城市的停车位很紧缺。",
+"Zhège chéngshì de tíngchēwèi hěn jǐnquē.",
 "Khu vực này khan hiếm tài nguyên nước.",
-"Chúng tôi đã quyên góp những vật phẩm đang thiếu hụt cho vùng thiên tai."
+"Chỗ đỗ xe ở thành phố này rất khan hiếm."
 ],
 "7505": [
 "紧缩",
@@ -956,9 +956,9 @@
 "7507": [
 "锦旗",
 "我们给医院送了一面锦旗表示感谢。",
-"Wǒmen gěi yīyuàn sòng le yímiàn jǐnqí biǎoshìgǎnxiè.",
+"Wǒmen gěi yīyuàn sòng le yí miàn jǐnqí biǎoshì gǎnxiè.",
 "墙上挂满了病人送的锦旗。",
-"Qiángshàng guàmǎn le bìngrén sòng de jǐnqí.",
+"Qiáng shang guàmǎn le bìngrén sòng de jǐnqí.",
 "Chúng tôi tặng bệnh viện một lá cờ thêu để bày tỏ lòng biết ơn.",
 "Trên tường treo đầy cờ thêu do bệnh nhân tặng."
 ],
@@ -967,23 +967,23 @@
 "他最近学习很有劲头。",
 "Tā zuìjìn xuéxí hěn yǒu jìntóu.",
 "他干活的劲头真大。",
-"Tā gànhuó de jìntóu zhēndà.",
+"Tā gànhuó de jìntóu zhēn dà.",
 "Gần đây cậu ấy học hành rất hăng hái.",
 "Anh ấy làm việc thật hăng say."
 ],
 "7509": [
 "近年来",
 "近年来，越来越多的人开始网上购物。",
-"Jìnniánlái, yuè lái yuè duō de rén kāishǐ wǎngshang gòuwù.",
+"Jìnnián lái, yuè lái yuè duō de rén kāishǐ wǎngshang gòuwù.",
 "近年来，城市变化很大。",
-"Jìnniánlái, chéngshì biànhuàhěndà.",
+"Jìnnián lái, chéngshì biànhuà hěn dà.",
 "Những năm gần đây, ngày càng nhiều người bắt đầu mua sắm trên mạng.",
 "Những năm gần đây, thành phố thay đổi rất nhiều."
 ],
 "7510": [
 "进场",
 "比赛八点开始，观众七点半可以进场。",
-"Bǐsài bādiǎn kāishǐ, guānzhòng qīdiǎn bàn kěyǐ jìnchǎng.",
+"Bǐsài bā diǎn kāishǐ, guānzhòng qī diǎn bàn kěyǐ jìnchǎng.",
 "没有入场券不能进场。",
 "Méiyǒu rùchǎngquàn bù néng jìnchǎng.",
 "Trận đấu bắt đầu lúc tám giờ, khán giả có thể vào sân lúc bảy giờ rưỡi.",
@@ -1012,7 +1012,7 @@
 "这家公司主要做进出口业务。",
 "Zhè jiā gōngsī zhǔyào zuò jìnchūkǒu yèwù.",
 "今年的进出口总额增长了百分之十。",
-"Jīnnián de jìnchūkǒu zǒng'é zēngzhǎng le bǎifēnzhīshí.",
+"Jīnnián de jìnchūkǒu zǒng'é zēngzhǎng le bǎi fēn zhī shí.",
 "Công ty này chủ yếu kinh doanh xuất nhập khẩu.",
 "Tổng kim ngạch xuất nhập khẩu năm nay tăng mười phần trăm."
 ],
@@ -1028,7 +1028,7 @@
 "7515": [
 "进而",
 "我们先了解问题，进而提出解决办法。",
-"Wǒmen xiān liaojiě wèntí, jìn'ér tíchū jiějuébànfǎ.",
+"Wǒmen xiān liǎojiě wèntí, jìn'ér tíchū jiějué bànfǎ.",
 "他先学会了汉语，进而对中国文化产生了兴趣。",
 "Tā xiān xuéhuì le Hànyǔ, jìn'ér duì Zhōngguó wénhuà chǎnshēng le xìngqù.",
 "Chúng ta tìm hiểu vấn đề trước, rồi từ đó đưa ra cách giải quyết.",
@@ -1037,7 +1037,7 @@
 "7516": [
 "进修",
 "他去北京进修一年。",
-"Tā qù Běijīng jìnxiū yìnián.",
+"Tā qù Běijīng jìnxiū yì nián.",
 "公司送她去国外进修。",
 "Gōngsī sòng tā qù guówài jìnxiū.",
 "Anh ấy đến Bắc Kinh học nâng cao một năm.",
@@ -1048,34 +1048,34 @@
 "他工作努力，很快就得到了晋升。",
 "Tā gōngzuò nǔlì, hěn kuài jiù dédào le jìnshēng.",
 "她晋升为部门经理。",
-"Tā jìnshēngwèi bùménjīnglǐ.",
+"Tā jìnshēng wéi bùmén jīnglǐ.",
 "Anh ấy làm việc chăm chỉ nên nhanh chóng được thăng chức.",
 "Cô ấy được thăng chức làm trưởng phòng."
 ],
 "7518": [
 "浸泡",
 "把豆子先浸泡一夜，再煮。",
-"Bǎ dòuzi xiān jìnpào yíyè, zài zhǔ.",
+"Bǎ dòuzi xiān jìnpào yí yè, zài zhǔ.",
 "把衣服在水里浸泡半小时再洗。",
-"Bǎ yīfu zài shuǐ li jìnpào bànxiǎoshí zài xǐ.",
+"Bǎ yīfu zài shuǐ li jìnpào bàn xiǎoshí zài xǐ.",
 "Ngâm đậu một đêm trước rồi mới nấu.",
 "Ngâm quần áo trong nước nửa tiếng rồi mới giặt."
 ],
 "7519": [
 "禁不住",
 "他听到那个笑话禁不住笑了出来。",
-"Tā tīngdào nàge xiàohuà jīnbúzhù xiào le chūlái.",
+"Tā tīngdào nàge xiàohuà jīnbuzhù xiào le chulai.",
 "看到这一幕，她禁不住流下了眼泪。",
-"Kàndào zhè yímù, tā jīnbúzhù liúxià le yǎnlèi.",
+"Kàndào zhè yímù, tā jīnbuzhù liúxià le yǎnlèi.",
 "Nghe câu chuyện cười đó, anh ấy không nhịn được bật cười.",
 "Nhìn thấy cảnh này, cô ấy không kìm được nước mắt."
 ],
 "7520": [
 "禁忌",
 "每个民族都有自己的禁忌。",
-"Měige mínzú dōu yǒu zìjǐ de jìnjì.",
+"Měi ge mínzú dōu yǒu zìjǐ de jìnjì.",
 "在我们家，谈钱是个禁忌。",
-"Zài wǒmen jiā, tánqián shì ge jìnjì.",
+"Zài wǒmen jiā, tán qián shì ge jìnjì.",
 "Mỗi dân tộc đều có những điều kiêng kỵ riêng.",
 "Ở nhà tôi, nói chuyện tiền bạc là điều cấm kỵ."
 ],
@@ -1091,7 +1091,7 @@
 "7522": [
 "经",
 "经他介绍，我认识了王老师。",
-"Jīng tā jièshào, wǒ rènshi le wánglǎoshī.",
+"Jīng tā jièshào, wǒ rènshi le Wáng lǎoshī.",
 "这个方案经大家讨论，最后通过了。",
 "Zhège fāng'àn jīng dàjiā tǎolùn, zuìhòu tōngguò le.",
 "Qua lời giới thiệu của anh ấy, tôi quen biết thầy Vương.",
@@ -1100,27 +1100,27 @@
 "7523": [
 "经度",
 "在地图上可以看到这个地方的经度和纬度。",
-"Zài dìtú shàng kěyǐ kàndào zhège dìfang de jīngdù hé wěidù.",
+"Zài dìtú shang kěyǐ kàndào zhège dìfang de jīngdù hé wěidù.",
 "北京的经度大约是一百一十六度。",
-"Běijīng de jīngdù dàyuē shì yībǎiyīshí liùdù.",
+"Běijīng de jīngdù dàyuē shì yìbǎi yīshíliù dù.",
 "Trên bản đồ có thể thấy kinh độ và vĩ độ của nơi này.",
 "Kinh độ của Bắc Kinh khoảng một trăm mười sáu độ."
 ],
 "7524": [
 "经久不息",
 "演出结束后，掌声经久不息。",
-"Yǎnchū jiéshù hòu, zhǎngshēng jīngjiǔbùxī.",
+"Yǎnchū jiéshù hòu, zhǎngshēng jīngjiǔ-bùxī.",
 "他讲完话，台下响起了经久不息的掌声。",
-"Tā jiǎngwán huà, táixià xiǎngqǐ le jīngjiǔbùxī de zhǎngshēng.",
+"Tā jiǎngwán huà, táixià xiǎngqǐ le jīngjiǔ-bùxī de zhǎngshēng.",
 "Sau khi buổi biểu diễn kết thúc, tiếng vỗ tay kéo dài không dứt.",
 "Anh ấy nói xong, bên dưới vang lên tràng pháo tay kéo dài không dứt."
 ],
 "7525": [
 "经贸",
 "两国领导人就经贸问题举行会谈。",
-"Liǎngguó lǐngdǎorén jiù jīngmào wèntí jǔxínghuìtán.",
+"Liǎng guó lǐngdǎorén jiù jīngmào wèntí jǔxíng huìtán.",
 "两国经贸关系很好。",
-"Liǎngguó jīngmàoguānxì hěn hǎo.",
+"Liǎng guó jīngmào guānxì hěn hǎo.",
 "Lãnh đạo hai nước hội đàm về các vấn đề kinh tế thương mại.",
 "Quan hệ kinh tế thương mại giữa hai nước rất tốt."
 ],
@@ -1129,14 +1129,14 @@
 "他父母在南方经商。",
 "Tā fùmǔ zài nánfāng jīngshāng.",
 "他辞职下海经商了。",
-"Tā cízhí xiàhǎijīngshāng le.",
+"Tā cízhí xiàhǎi jīngshāng le.",
 "Bố mẹ anh ấy buôn bán ở miền Nam.",
 "Anh ấy nghỉ việc chuyển sang kinh doanh."
 ],
 "7527": [
 "经受",
 "这座桥经受住了地震的考验。",
-"Zhè zuò qiáo jīngshòu zhù le dìzhèn de kǎoyàn.",
+"Zhè zuò qiáo jīngshòuzhù le dìzhèn de kǎoyàn.",
 "他经受了很多困难，从不放弃。",
 "Tā jīngshòu le hěn duō kùnnán, cóngbú fàngqì.",
 "Cây cầu này đã chịu được thử thách của trận động đất.",
@@ -1144,11 +1144,11 @@
 ],
 "7528": [
 "茎",
-"这朵花的茎很细，很容易折断。",
-"Zhè duǒhuā de jīng hěnxì, hěn róngyì zhéduàn.",
+"植物的茎把水分运到叶子。",
+"Zhíwù de jīng bǎ shuǐfèn yùndào yèzi.",
 "我们吃的土豆其实是植物的茎。",
 "Wǒmen chī de tǔdòu qíshí shì zhíwù de jīng.",
-"Cuống của bông hoa này rất mảnh, rất dễ gãy.",
+"Thân cây vận chuyển nước lên lá.",
 "Khoai tây chúng ta ăn thực ra là thân của cây."
 ],
 "7529": [
@@ -1163,9 +1163,9 @@
 "7530": [
 "惊",
 "听到这个消息，大家都大吃一惊。",
-"Tīngdào zhège xiāoxi, dàjiā dōu dàchīyìjīng.",
+"Tīngdào zhège xiāoxi, dàjiā dōu dà chī yì jīng.",
 "小鸟受了惊，一下子飞走了。",
-"Xiǎoniǎo shòu le jīng, yíxiàzi fēi zǒu le.",
+"Xiǎoniǎo shòu le jīng, yíxiàzi fēizǒu le.",
 "Nghe tin này, mọi người đều giật mình kinh ngạc.",
 "Chú chim nhỏ bị giật mình, lập tức bay đi mất."
 ],
@@ -1174,7 +1174,7 @@
 "听到这个消息，他十分惊诧。",
 "Tīngdào zhège xiāoxi, tā shífēn jīngchà.",
 "他的变化让所有人都感到惊诧。",
-"Tā de biànhuà ràng suǒyǒurén dōu gǎndào jīngchà.",
+"Tā de biànhuà ràng suǒyǒu rén dōu gǎndào jīngchà.",
 "Nghe tin này, anh ấy vô cùng kinh ngạc.",
 "Sự thay đổi của anh ấy khiến tất cả mọi người kinh ngạc."
 ],
@@ -1190,16 +1190,16 @@
 "7533": [
 "惊慌失措",
 "听到火警，他惊慌失措，不知道怎么办。",
-"Tīngdào huǒjǐng, tā jīnghuāngshīcuò, bù zhīdao zěnmebàn.",
+"Tīngdào huǒjǐng, tā jīnghuāng-shīcuò, bù zhīdao zěnme bàn.",
 "面对突发情况，她一点也没有惊慌失措。",
-"Miànduì tūfā qíngkuàng, tā yìdiǎn yě méiyǒu jīnghuāngshīcuò.",
+"Miànduì tūfā qíngkuàng, tā yìdiǎn yě méiyǒu jīnghuāng-shīcuò.",
 "Nghe thấy chuông báo cháy, anh ấy hoảng loạn, không biết phải làm sao.",
 "Đối mặt với tình huống bất ngờ, cô ấy không hề hoảng loạn."
 ],
 "7534": [
 "惊奇",
 "孩子们惊奇地看着魔术师。",
-"Háizi men jīngqí de kànzhe móshùshī.",
+"Háizimen jīngqí de kànzhe móshùshī.",
 "听到这个结果，我很惊奇。",
 "Tīngdào zhège jiéguǒ, wǒ hěn jīngqí.",
 "Bọn trẻ ngạc nhiên nhìn nhà ảo thuật.",
@@ -1207,19 +1207,19 @@
 ],
 "7535": [
 "惊叹",
-"大家都为他的才华惊叹。",
-"Dàjiā dōu wèi tā de cáihuá jīngtàn.",
+"游客们对这里的美景惊叹不已。",
+"Yóukèmen duì zhèli de měijǐng jīngtàn bùyǐ.",
 "长城的雄伟令游客惊叹不已。",
-"Chángchéng de xióngwěi lìng yóukè jīngtànbùyǐ.",
-"Mọi người đều thán phục tài năng của anh ấy.",
+"Chángchéng de xióngwěi lìng yóukè jīngtàn bùyǐ.",
+"Du khách không ngớt trầm trồ trước cảnh đẹp nơi đây.",
 "Sự hùng vĩ của Vạn Lý Trường Thành khiến du khách trầm trồ không ngớt."
 ],
 "7536": [
 "惊天动地",
 "他们做出了一番惊天动地的大事业。",
-"Tāmen zuòchū le yìfān jīngtiāndòngdì de dà shìyè.",
+"Tāmen zuòchū le yì fān jīngtiān-dòngdì de dà shìyè.",
 "突然一声惊天动地的巨响，大家都吓了一跳。",
-"Tūrán yìshēng jīngtiāndòngdì de jùxiǎng, dàjiā dōu xiàleyítiào.",
+"Tūrán yì shēng jīngtiān-dòngdì de jùxiǎng, dàjiā dōu xià le yí tiào.",
 "Họ đã làm nên một sự nghiệp lớn kinh thiên động địa.",
 "Đột nhiên một tiếng nổ long trời lở đất vang lên, mọi người đều giật nảy mình."
 ],
@@ -1228,23 +1228,23 @@
 "这部电影很惊险，也很好看。",
 "Zhè bù diànyǐng hěn jīngxiǎn, yě hěn hǎokàn.",
 "刚才那一幕真是太惊险了！",
-"Gāngcái nà yímù zhēn shìtài jīngxiǎn le!",
+"Gāngcái nà yímù zhēnshi tài jīngxiǎn le!",
 "Bộ phim này rất ly kỳ, cũng rất hay.",
 "Cảnh vừa rồi thật quá nguy hiểm!"
 ],
 "7538": [
 "惊心动魄",
 "这部电影的追车场面让人惊心动魄。",
-"Zhè bù diànyǐng de zhuīchē chǎngmiàn ràng rén jīngxīndòngpò.",
+"Zhè bù diànyǐng de zhuīchē chǎngmiàn ràng rén jīngxīn-dòngpò.",
 "这场比赛打得惊心动魄。",
-"Zhèchǎng bǐsài dǎdé jīngxīndòngpò.",
+"Zhè chǎng bǐsài dǎ de jīngxīn-dòngpò.",
 "Cảnh rượt đuổi xe trong bộ phim này khiến người ta hồi hộp đến nghẹt thở.",
 "Trận đấu này diễn ra vô cùng nghẹt thở."
 ],
 "7539": [
 "惊醒",
 "他轻轻地走出房间，怕惊醒孩子。",
-"Tā qīngqīngdì zǒuchū fángjiān, pà jīngxǐng háizi.",
+"Tā qīngqīng de zǒuchū fángjiān, pà jīngxǐng háizi.",
 "我觉得我好像从恶梦中惊醒。",
 "Wǒ juéde wǒ hǎoxiàng cóng èmèng zhōng jīngxǐng.",
 "Anh ấy nhẹ nhàng ra khỏi phòng vì sợ làm con thức giấc.",
@@ -1255,7 +1255,7 @@
 "听说他辞职了，大家都很惊讶。",
 "Tīngshuō tā cízhí le, dàjiā dōu hěn jīngyà.",
 "她惊讶地发现自己中奖了。",
-"Tā jīngyà de fāxiànzìjǐ zhòngjiǎng le.",
+"Tā jīngyà de fāxiàn zìjǐ zhòngjiǎng le.",
 "Nghe nói anh ấy nghỉ việc, mọi người đều rất ngạc nhiên.",
 "Cô ấy ngạc nhiên phát hiện mình trúng thưởng."
 ],
@@ -1264,7 +1264,7 @@
 "她的眼泪在阳光下显得晶莹。",
 "Tā de yǎnlèi zài yángguāng xià xiǎnde jīngyíng.",
 "叶子上的露珠晶莹剔透。",
-"Yèzi shàng de lùzhū jīngyíngtītòu.",
+"Yèzi shang de lùzhū jīngyíng-tītòu.",
 "Dưới ánh nắng, giọt nước mắt của cô ấy long lanh.",
 "Giọt sương trên lá trong suốt long lanh."
 ],
@@ -1279,17 +1279,17 @@
 ],
 "7543": [
 "精打细算",
-"她做事一向精打细算，从不乱花钱。",
-"Tā zuòshì yíxiàng jīngdǎxìsuàn, cóngbú luànhuāqián.",
+"她很会精打细算，每个月都能存下钱。",
+"Tā hěn huì jīngdǎ-xìsuàn, měi ge yuè dōu néng cúnxià qián.",
 "过日子要精打细算。",
-"Guorìzi yào jīngdǎxìsuàn.",
-"Cô ấy làm việc gì cũng tính toán chi li, không bao giờ tiêu tiền bừa bãi.",
+"Guò rìzi yào jīngdǎ-xìsuàn.",
+"Cô ấy rất biết tính toán chi li, tháng nào cũng để dành được tiền.",
 "Sống thì phải biết tính toán chi li."
 ],
 "7544": [
 "精华",
 "这本书的精华在前两章。",
-"Zhè běnshū de jīnghuá zài qián liǎngzhāng.",
+"Zhè běn shū de jīnghuá zài qián liǎng zhāng.",
 "这次展览展出了博物馆的精华。",
 "Zhè cì zhǎnlǎn zhǎnchū le bówùguǎn de jīnghuá.",
 "Phần tinh túy của cuốn sách này nằm ở hai chương đầu.",
@@ -1298,9 +1298,9 @@
 "7545": [
 "精简",
 "为了提高效率，我们需要精简流程。",
-"Wèile tígāoxiàolǜ, wǒmen xūyào jīngjiǎn liúchéng.",
+"Wèile tígāo xiàolǜ, wǒmen xūyào jīngjiǎn liúchéng.",
 "这篇文章太长了，需要精简一下。",
-"Zhè piānwénzhāng tàizhǎng le, xūyào jīngjiǎn yíxià.",
+"Zhè piān wénzhāng tài cháng le, xūyào jīngjiǎn yíxià.",
 "Để nâng cao hiệu quả, chúng ta cần tinh giản quy trình.",
 "Bài viết này dài quá, cần rút gọn một chút."
 ],
@@ -1318,14 +1318,14 @@
 "这个设计很精妙，既美观又实用。",
 "Zhège shèjì hěn jīngmiào, jì měiguān yòu shíyòng.",
 "这盘棋下得真精妙。",
-"Zhè pán qí xiàdé zhēn jīngmiào.",
+"Zhè pán qí xià de zhēn jīngmiào.",
 "Thiết kế này rất tinh xảo, vừa đẹp vừa thực dụng.",
 "Ván cờ này đánh thật tinh diệu."
 ],
 "7548": [
 "精明",
 "她做生意很精明，总能抓住机会。",
-"Tā zuòshēngyì hěn jīngmíng, zǒngnéng zhuāzhùjīhuì.",
+"Tā zuò shēngyi hěn jīngmíng, zǒng néng zhuāzhù jīhuì.",
 "他是个精明的商人。",
 "Tā shì ge jīngmíng de shāngrén.",
 "Cô ấy làm ăn rất khôn khéo, luôn nắm bắt được cơ hội.",
@@ -1334,9 +1334,9 @@
 "7549": [
 "精疲力竭",
 "忙了一天，我已经精疲力竭了。",
-"Máng le yìtiān, wǒ yǐjīng jīngpílìjié le.",
+"Máng le yì tiān, wǒ yǐjīng jīngpí-lìjié le.",
 "爬到山顶时，大家都精疲力竭了。",
-"Pádào shāndǐng shí, dàjiā dōu jīngpílìjié le.",
+"Pádào shāndǐng shí, dàjiā dōu jīngpí-lìjié le.",
 "Bận rộn cả ngày, tôi đã kiệt sức rồi.",
 "Khi leo lên đến đỉnh núi, mọi người đều kiệt sức."
 ],
@@ -1370,9 +1370,9 @@
 "7553": [
 "精通",
 "他精通三种语言。",
-"Tā jīngtōng sānzhǒng yǔyán.",
+"Tā jīngtōng sān zhǒng yǔyán.",
 "她不但精通汉语，还会说日语。",
-"Tā búdàn jīngtōng Hànyǔ, hái huì shuō rìyǔ.",
+"Tā búdàn jīngtōng Hànyǔ, hái huì shuō Rìyǔ.",
 "Anh ấy thông thạo ba thứ tiếng.",
 "Cô ấy không những thông thạo tiếng Trung mà còn biết nói tiếng Nhật."
 ],
@@ -1387,19 +1387,19 @@
 ],
 "7555": [
 "精心",
-"为了她的重要约会，她精心打扮了一下。",
-"Wèile tā de zhòngyào yuēhuì, tā jīngxīn dǎbàn le yíxià.",
+"这些花是园丁精心种植的。",
+"Zhèxiē huā shì yuándīng jīngxīn zhòngzhí de.",
 "妈妈精心准备了一桌好菜。",
-"Māma jīngxīn zhǔnbèi le yìzhuō hǎo cài.",
-"Vì buổi hẹn quan trọng, cô ấy đã trang điểm thật kỹ càng.",
+"Māma jīngxīn zhǔnbèi le yì zhuō hǎo cài.",
+"Những bông hoa này do người làm vườn chăm chút trồng.",
 "Mẹ đã chuẩn bị chu đáo một bàn thức ăn ngon."
 ],
 "7556": [
 "精益求精",
 "他在工作中不断精益求精。",
-"Tā zàigōngzuòzhōng búduàn jīngyì qiújīng.",
+"Tā zài gōngzuò zhōng búduàn jīngyì-qiújīng.",
 "对待产品质量，我们要精益求精。",
-"Duìdài chǎnpǐnzhìliàng, wǒmen yào jīngyì qiújīng.",
+"Duìdài chǎnpǐn zhìliàng, wǒmen yào jīngyì-qiújīng.",
 "Trong công việc, anh ấy không ngừng cầu toàn, càng làm càng tốt hơn.",
 "Đối với chất lượng sản phẩm, chúng ta phải không ngừng hoàn thiện."
 ],
@@ -1415,7 +1415,7 @@
 "7558": [
 "精致",
 "这个小盒子做得很精致。",
-"Zhège xiǎohézi zuò de hěn jīngzhì.",
+"Zhège xiǎo hézi zuò de hěn jīngzhì.",
 "这家店的蛋糕做得很精致。",
 "Zhè jiā diàn de dàngāo zuò de hěn jīngzhì.",
 "Chiếc hộp nhỏ này được làm rất tinh xảo.",
@@ -1426,41 +1426,41 @@
 "医生检查了她的颈部。",
 "Yīshēng jiǎnchá le tā de jǐngbù.",
 "长时间低头看手机对颈部不好。",
-"Chángshíjiān dītóu kàn shǒujī duì jǐngbù bùhǎo.",
+"Cháng shíjiān dītóu kàn shǒujī duì jǐngbù bù hǎo.",
 "Bác sĩ đã kiểm tra vùng cổ của cô ấy.",
 "Cúi đầu xem điện thoại lâu không tốt cho cổ."
 ],
 "7560": [
 "景观",
 "这里的自然景观非常美丽。",
-"Zhèli de zìránjǐngguān fēicháng měilì.",
+"Zhèli de zìrán jǐngguān fēicháng měilì.",
 "这个公园的景观很漂亮。",
-"Zhège gōngyuán de jǐngguān hěnpiàoliàng.",
+"Zhège gōngyuán de jǐngguān hěn piàoliang.",
 "Cảnh quan thiên nhiên ở đây vô cùng đẹp.",
 "Cảnh quan của công viên này rất đẹp."
 ],
 "7561": [
 "景区",
 "这个景区每年接待上百万游客。",
-"Zhège jǐngqū měinián jiēdàishangbǎiwàn yóukè.",
+"Zhège jǐngqū měinián jiēdài shàng bǎi wàn yóukè.",
 "这个景区周末人很多。",
 "Zhège jǐngqū zhōumò rén hěn duō.",
-"Khu thắng cảnh này mỗi năm đón hơn một triệu du khách.",
+"Khu thắng cảnh này mỗi năm đón hàng triệu du khách.",
 "Cuối tuần khu thắng cảnh này rất đông người."
 ],
 "7562": [
 "警车",
 "小偷一看到警车就跑走了。",
-"Xiǎotōu yí kàndào jǐngchē jiù pǎo zǒu le.",
+"Xiǎotōu yí kàndào jǐngchē jiù pǎozǒu le.",
 "一辆警车停在门口。",
-"Yíliàng jǐngchē tíng zài ménkǒu.",
+"Yí liàng jǐngchē tíng zài ménkǒu.",
 "Tên trộm vừa thấy xe cảnh sát liền bỏ chạy.",
 "Một chiếc xe cảnh sát đỗ trước cửa."
 ],
 "7563": [
 "警官",
 "一位警官帮我找回了钱包。",
-"Yíwèi jǐngguān bāng wǒ zhǎohuí le qiánbāo.",
+"Yí wèi jǐngguān bāng wǒ zhǎohuí le qiánbāo.",
 "警官，我可什么都没做！",
 "Jǐngguān, wǒ kě shénme dōu méi zuò!",
 "Một viên cảnh sát đã giúp tôi tìm lại ví tiền.",
@@ -1469,7 +1469,7 @@
 "7564": [
 "警惕",
 "我们要提高警惕，防止上当受骗。",
-"Wǒmen yào tígāojǐngtì, fángzhǐ shàngdàngshòupiàn.",
+"Wǒmen yào tígāo jǐngtì, fángzhǐ shàngdàng shòupiàn.",
 "他警惕地看着那个陌生人。",
 "Tā jǐngtì de kànzhe nàge mòshēngrén.",
 "Chúng ta phải nâng cao cảnh giác, đề phòng bị lừa.",
@@ -1480,14 +1480,14 @@
 "这次事故给我们敲响了警钟。",
 "Zhè cì shìgù gěi wǒmen qiāoxiǎng le jǐngzhōng.",
 "学校的警钟突然响了起来。",
-"Xuéxiào de jǐngzhōng tūrán xiǎng le qǐlái.",
+"Xuéxiào de jǐngzhōng tūrán xiǎng le qilai.",
 "Sự cố lần này đã gióng lên hồi chuông cảnh báo cho chúng ta.",
 "Chuông báo động của trường đột nhiên vang lên."
 ],
 "7566": [
 "净化",
 "有了这个装置，把海水净化成淡水就不是难事了。",
-"Yǒu le zhège zhuāngzhì, bǎ hǎishuǐ jìnghuà chéng dànshuǐ jiù búshì nánshì le.",
+"Yǒu le zhège zhuāngzhì, bǎ hǎishuǐ jìnghuà chéng dànshuǐ jiù bú shì nánshì le.",
 "植物可以净化空气。",
 "Zhíwù kěyǐ jìnghuà kōngqì.",
 "Có thiết bị này, việc lọc nước biển thành nước ngọt không còn là chuyện khó.",
@@ -1496,18 +1496,18 @@
 "7567": [
 "竞技",
 "体育竞技需要公平公正。",
-"Tǐyùjìngjì xūyào gōngpíng gōngzhèng.",
+"Tǐyù jìngjì xūyào gōngpíng gōngzhèng.",
 "这场竞技比赛吸引了很多观众。",
-"Zhèchǎng jìngjì bǐsài xīyǐn le hěn duō guānzhòng.",
+"Zhè chǎng jìngjì bǐsài xīyǐn le hěn duō guānzhòng.",
 "Thi đấu thể thao cần công bằng, công tâm.",
 "Cuộc thi đấu này thu hút rất nhiều khán giả."
 ],
 "7568": [
 "竞相",
 "春天里，花朵竞相开放。",
-"Chūntiānlǐ, huāduǒ jìngxiāng kāifàng.",
+"Chūntiān li, huāduǒ jìngxiāng kāifàng.",
 "各大商场竞相推出优惠活动。",
-"Gè dà shāngchǎng jìngxiāng tuīchū yōuhuìhuódòng.",
+"Gè dà shāngchǎng jìngxiāng tuīchū yōuhuì huódòng.",
 "Mùa xuân, hoa đua nhau nở.",
 "Các trung tâm thương mại lớn đua nhau tung ra chương trình khuyến mãi."
 ],
@@ -1523,9 +1523,9 @@
 "7570": [
 "竟",
 "没想到他竟忘了我的生日。",
-"Méixiǎngdào tā jìng wàng le wǒ de shēngrì.",
+"Méi xiǎngdào tā jìng wàng le wǒ de shēngrì.",
 "这么简单的题，他竟做错了。",
-"Zhème jiǎndān de tí, tā jìng zuò cuò le.",
+"Zhème jiǎndān de tí, tā jìng zuòcuò le.",
 "Không ngờ anh ấy lại quên sinh nhật tôi.",
 "Bài dễ như vậy mà cậu ấy lại làm sai."
 ],
@@ -1559,16 +1559,16 @@
 "7574": [
 "敬而远之",
 "他脾气大，我只好敬而远之。",
-"Tā píqì dà, wǒ zhǐhǎo jìng'éryuǎnzhī.",
+"Tā píqì dà, wǒ zhǐhǎo jìng'ér-yuǎnzhī.",
 "大家对这种爱说闲话的人都敬而远之。",
-"Dàjiā duì zhèzhǒng ài shuōxiánhuà de rén dōu jìng'éryuǎnzhī.",
+"Dàjiā duì zhè zhǒng ài shuō xiánhuà de rén dōu jìng'ér-yuǎnzhī.",
 "Anh ta nóng tính, tôi đành kính nhi viễn chi.",
 "Mọi người đều tránh xa những người hay nói chuyện thị phi như vậy."
 ],
 "7575": [
 "敬酒",
 "婚礼上，新郎新娘给客人敬酒。",
-"Hūnlǐ shàng, xīnlángxīnniáng gěi kèrén jìngjiǔ.",
+"Hūnlǐ shang, xīnláng xīnniáng gěi kèrén jìngjiǔ.",
 "在中国，晚辈要先给长辈敬酒。",
 "Zài Zhōngguó, wǎnbèi yào xiān gěi zhǎngbèi jìngjiǔ.",
 "Trong lễ cưới, cô dâu chú rể đi mời rượu khách.",
@@ -1577,7 +1577,7 @@
 "7576": [
 "敬礼",
 "学生们向老师敬礼。",
-"Xuésheng men xiàng lǎoshī jìnglǐ.",
+"Xuéshengmen xiàng lǎoshī jìnglǐ.",
 "士兵向国旗敬礼。",
 "Shìbīng xiàng guóqí jìnglǐ.",
 "Các học sinh chào thầy giáo.",
@@ -1588,23 +1588,23 @@
 "我很敬佩她的勇气。",
 "Wǒ hěn jìngpèi tā de yǒngqì.",
 "他的为人让人敬佩。",
-"Tā de wèi rén ràng rén jìngpèi.",
+"Tā de wéirén ràng rén jìngpèi.",
 "Tôi rất khâm phục lòng dũng cảm của cô ấy.",
 "Cách đối nhân xử thế của anh ấy khiến người ta khâm phục."
 ],
 "7578": [
 "敬请",
 "如有问题，敬请联系工作人员。",
-"Rúyǒu wèntí, jìngqǐng liánxì gōngzuòrényuán.",
+"Rú yǒu wèntí, jìngqǐng liánxì gōngzuò rényuán.",
 "敬请期待我们的新产品。",
-"Jìngqǐngqīdài wǒmen de xīn chǎnpǐn.",
+"Jìngqǐng qīdài wǒmen de xīn chǎnpǐn.",
 "Nếu có thắc mắc, kính mời liên hệ nhân viên.",
 "Kính mời quý vị đón chờ sản phẩm mới của chúng tôi."
 ],
 "7579": [
 "敬业",
 "努力工作和敬业精神使你成功。",
-"Nǔlì gōngzuò hé jìngyèjīngshén shǐ nǐ chénggōng.",
+"Nǔlì gōngzuò hé jìngyè jīngshén shǐ nǐ chénggōng.",
 "她很敬业，总是把工作做好。",
 "Tā hěn jìngyè, zǒngshì bǎ gōngzuò zuòhǎo.",
 "Làm việc chăm chỉ và tinh thần tận tâm với nghề giúp bạn thành công.",
@@ -1613,18 +1613,18 @@
 "7580": [
 "敬意",
 "我们向医生们表示崇高的敬意。",
-"Wǒmen xiàng yīshēng men biǎoshì chónggāo de jìngyì.",
+"Wǒmen xiàng yīshēngmen biǎoshì chónggāo de jìngyì.",
 "请向您的父亲表达我的敬意。",
-"Qǐng xiàng nín de fùqīn biǎodá wǒ de jìngyì.",
+"Qǐng xiàng nín de fùqin biǎodá wǒ de jìngyì.",
 "Chúng tôi xin bày tỏ lòng kính trọng sâu sắc tới các bác sĩ.",
 "Xin gửi lời kính trọng của tôi tới cha của anh."
 ],
 "7581": [
 "敬重",
 "我们都很敬重这位老师。",
-"Wǒmen dōu hěn jìngzhòng zhèwèi lǎoshī.",
+"Wǒmen dōu hěn jìngzhòng zhè wèi lǎoshī.",
 "他为人正直，受到大家的敬重。",
-"Tā wéirénzhèngzhí, shòudào dàjiā de jìngzhòng.",
+"Tā wéirén zhèngzhí, shòudào dàjiā de jìngzhòng.",
 "Chúng tôi đều rất kính trọng thầy giáo này.",
 "Ông ấy là người chính trực, được mọi người kính trọng."
 ],
@@ -1640,7 +1640,7 @@
 "7583": [
 "境界",
 "他的武功已经达到了出神入化的境界。",
-"Tā de wǔgōng yǐjīng dádào le chūshénrùhuà de jìngjiè.",
+"Tā de wǔgōng yǐjīng dádào le chūshén-rùhuà de jìngjiè.",
 "他的画已经达到很高的境界。",
 "Tā de huà yǐjīng dádào hěn gāo de jìngjiè.",
 "Võ công của anh ấy đã đạt tới cảnh giới xuất thần nhập hóa.",
@@ -1660,7 +1660,7 @@
 "境外办理护照都需要哪些手续和证明材料？",
 "Jìngwài bànlǐ hùzhào dōu xūyào nǎxiē shǒuxù hé zhèngmíng cáiliào?",
 "他在境外工作了三年才回国。",
-"Tā zài jìngwài gōngzuò le sānnián cái huíguó.",
+"Tā zài jìngwài gōngzuò le sān nián cái huíguó.",
 "Làm hộ chiếu ở nước ngoài cần những thủ tục và giấy tờ gì?",
 "Anh ấy làm việc ở nước ngoài ba năm rồi mới về nước."
 ],
@@ -1676,7 +1676,7 @@
 "7587": [
 "静止",
 "请保持身体静止，别动。",
-"Qǐng bǎochí shēntǐ jìngzhǐ, biédòng.",
+"Qǐng bǎochí shēntǐ jìngzhǐ, bié dòng.",
 "汽车完全静止后再下车。",
 "Qìchē wánquán jìngzhǐ hòu zài xiàchē.",
 "Xin giữ yên cơ thể, đừng cử động.",
@@ -1696,7 +1696,7 @@
 "别再纠缠我了，我已经说得很清楚。",
 "Bié zài jiūchán wǒ le, wǒ yǐjīng shuō de hěn qīngchu.",
 "我们不要在小事上纠缠不清。",
-"Wǒmen búyào zài xiǎoshì shàng jiūchánbuqīng.",
+"Wǒmen búyào zài xiǎoshì shang jiūchán bù qīng.",
 "Đừng đeo bám tôi nữa, tôi đã nói rất rõ rồi.",
 "Chúng ta đừng dây dưa mãi vào chuyện nhỏ."
 ],
@@ -1705,7 +1705,7 @@
 "他一把揪住了那个小偷的衣服，然后大声叫人来帮忙。",
 "Tā yìbǎ jiūzhù le nàge xiǎotōu de yīfu, ránhòu dàshēng jiào rén lái bāngmáng.",
 "她揪着我的耳朵不放。",
-"Tā jiū zhe wǒ de ěrduo búfàng.",
+"Tā jiūzhe wǒ de ěrduo bú fàng.",
 "Anh ấy túm chặt lấy áo tên trộm rồi hô to gọi người đến giúp.",
 "Cô ấy véo tai tôi không buông."
 ],
@@ -1723,14 +1723,14 @@
 "久仰，终于见到您了。",
 "Jiǔyǎng, zhōngyú jiàndào nín le.",
 "王先生，久仰大名！",
-"Wángxiānshēng, jiǔyǎngdàmíng!",
+"Wáng xiānsheng, jiǔyǎng dàmíng!",
 "Ngưỡng mộ đã lâu, cuối cùng cũng được gặp ngài.",
 "Ông Vương, tôi nghe danh ông đã lâu!"
 ],
 "7593": [
 "酒精",
 "这种饮料不含酒精。",
-"Zhè zhǒng yǐnliào bù hánjiǔjīng.",
+"Zhè zhǒng yǐnliào bù hán jiǔjīng.",
 "护士用酒精给伤口消毒。",
 "Hùshi yòng jiǔjīng gěi shāngkǒu xiāodú.",
 "Loại đồ uống này không chứa cồn.",
@@ -1739,7 +1739,7 @@
 "7594": [
 "酒楼",
 "周末我们在那家酒楼吃饭。",
-"Zhōumò wǒmen zài nàjiā jiǔlóu chī fàn.",
+"Zhōumò wǒmen zài nà jiā jiǔlóu chī fàn.",
 "这家酒楼的早茶很有名。",
 "Zhè jiā jiǔlóu de zǎochá hěn yǒumíng.",
 "Cuối tuần chúng tôi ăn cơm ở nhà hàng đó.",
@@ -1757,7 +1757,7 @@
 "7596": [
 "救济",
 "他靠亲戚的救济生活。",
-"Tā kào qīnqī de jiùjì shēnghuó.",
+"Tā kào qīnqi de jiùjì shēnghuó.",
 "政府正在救济困难家庭。",
 "Zhèngfǔ zhèngzài jiùjì kùnnán jiātíng.",
 "Anh ấy sống nhờ sự cứu trợ của họ hàng.",
@@ -1784,18 +1784,18 @@
 "7599": [
 "就地",
 "有问题就地解决。",
-"Yǒu wèntí jiùdìjiějué.",
+"Yǒu wèntí jiùdì jiějué.",
 "这些垃圾不能就地焚烧。",
-"Zhèxiē lājī bù néng jiù de fénshāo.",
+"Zhèxiē lājī bù néng jiùdì fénshāo.",
 "Có vấn đề thì giải quyết ngay tại chỗ.",
 "Những rác thải này không được đốt tại chỗ."
 ],
 "7600": [
 "就读",
 "他目前在一所中学就读。",
-"Tā mùqián zài yìsuǒ zhōngxué jiùdú.",
+"Tā mùqián zài yì suǒ zhōngxué jiùdú.",
 "他在北京大学就读。",
-"Tā zài Běijīngdàxué jiùdú.",
+"Tā zài Běijīng Dàxué jiùdú.",
 "Hiện cậu ấy đang học ở một trường trung học.",
 "Anh ấy học ở Đại học Bắc Kinh."
 ],

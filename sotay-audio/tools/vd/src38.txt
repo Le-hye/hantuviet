@@ -2,10 +2,10 @@
 7402|=|Cậu ấy từ nhỏ đã được cưng chiều nên hơi yếu ớt, khó tính.|这种花很娇气，不好养。|Loài hoa này rất mỏng manh, khó trồng.
 7403|我每天早上给花浇水。|Sáng nào tôi cũng tưới nước cho hoa.|突然下起大雨，把我浇透了。|Trời đột nhiên đổ mưa to, làm tôi ướt sũng.
 7404|这种药是胶囊，要用水吞服。|Thuốc này là viên nang, phải uống với nước.|=|Bác sĩ bảo anh ấy mỗi ngày uống hai viên nang sau bữa ăn.
-7405|=|Bây giờ rất ít người dùng máy ảnh phim để chụp ảnh nữa.|=|Cho tôi một cuộn phim màu.
+7405|爷爷保存着很多老胶片。|Ông nội còn giữ rất nhiều cuộn phim cũ.|=|Cho tôi một cuộn phim màu.
 7406|饭煮焦了，有一股糊味。|Cơm bị cháy rồi, có mùi khét.|面包烤焦了。|Bánh mì nướng bị cháy rồi.
 7407|他焦急地等着考试结果。|Anh ấy sốt ruột chờ kết quả thi.|孩子还没回家，妈妈很焦急。|Con vẫn chưa về nhà, mẹ rất lo lắng.
-7408|=|Tiêu cự của ống kính này là năm mươi milimét.|拍照前要先调好焦距。|Trước khi chụp ảnh phải chỉnh tiêu cự trước.
+7408|这台相机可以自动调节焦距。|Chiếc máy ảnh này có thể tự động điều chỉnh tiêu cự.|拍照前要先调好焦距。|Trước khi chụp ảnh phải chỉnh tiêu cự trước.
 7409|考试前很多学生都会感到焦虑。|Trước kỳ thi, nhiều học sinh cảm thấy lo âu.|他焦虑得睡不着觉。|Anh ấy lo âu đến mức không ngủ được.
 7410|=|Sắp đến kỳ thi, cậu ấy hơi bồn chồn.|等了一个小时，他变得越来越焦躁。|Chờ một tiếng đồng hồ, anh ấy ngày càng nóng ruột.
 7411|=|Sóng biển vỗ vào đá ngầm.|船不小心撞上了礁石。|Con thuyền không may đâm phải đá ngầm.
@@ -31,7 +31,7 @@ H7422|thách thức, khiêu chiến; (kinh kịch) ra hiệu cho dàn nhạc
 7429|他是一个很有教养的人。|Anh ấy là một người rất có giáo dục.|父母对孩子的教养非常重要。|Sự dạy dỗ của cha mẹ đối với con cái vô cùng quan trọng.
 7430|这项政策照顾到了社会各个阶层。|Chính sách này đã quan tâm đến mọi tầng lớp xã hội.|=|Người thuộc các tầng lớp khác nhau có suy nghĩ khác nhau.
 7431|古代社会阶级分明。|Xã hội thời xưa phân chia giai cấp rõ ràng.|工人阶级是社会的重要力量。|Giai cấp công nhân là lực lượng quan trọng của xã hội.
-7432|=|Đoạn bậc thang này rất dốc, đi chậm thôi.|知识是通往成功的阶梯。|Tri thức là nấc thang dẫn tới thành công.
+7432|我们沿着石头阶梯爬上了山顶。|Chúng tôi leo theo bậc đá lên đỉnh núi.|知识是通往成功的阶梯。|Tri thức là nấc thang dẫn tới thành công.
 7433|这个故事人人皆知。|Câu chuyện này ai ai cũng biết.|四海之内皆兄弟。|Bốn biển đều là anh em.
 7434|=|Tám giờ tôi đến nhận ca, bạn về nghỉ trước đi.|老张退休后，由小王接班。|Sau khi ông Trương nghỉ hưu, Tiểu Vương sẽ tiếp quản.
 7435|=|Anh ấy được coi là người kế nhiệm của ông chủ.|我们要培养好下一代接班人。|Chúng ta phải bồi dưỡng tốt thế hệ kế cận.
@@ -45,14 +45,14 @@ H7422|thách thức, khiêu chiến; (kinh kịch) ra hiệu cho dàn nhạc
 7443|公司有班车接送员工上下班。|Công ty có xe đưa đón nhân viên đi làm và tan làm.|=|Bố mẹ ngày nào cũng đưa đón con đi học.
 7444|=|Tuần sau anh ấy sẽ thay giám đốc Vương đảm nhận công việc.|他走后，谁来接替他的位置？|Sau khi anh ấy đi, ai sẽ thay thế vị trí của anh ấy?
 7445|=|Anh ấy đang nghe điện thoại của khách hàng.|开会时不方便接听电话。|Khi họp không tiện nghe điện thoại.
-7446|电话终于接通了。|Cuối cùng điện thoại cũng gọi được.|=|Xin lỗi, thuê bao quý khách vừa gọi tạm thời không liên lạc được.
+7446|请稍等，正在为您接通。|Xin chờ một chút, đang kết nối cho quý khách.|电话终于接通了。|Cuối cùng điện thoại cũng kết nối được.
 7447|他勇敢地揭发了公司的违法行为。|Anh ấy dũng cảm tố giác hành vi vi phạm pháp luật của công ty.|同学们揭发了考试作弊的行为。|Các bạn học đã tố giác hành vi gian lận trong thi cử.
 7448|记者揭露了这家工厂污染环境的事实。|Phóng viên đã vạch trần việc nhà máy này gây ô nhiễm môi trường.|这部小说揭露了社会的黑暗面。|Cuốn tiểu thuyết này phơi bày mặt tối của xã hội.
 7449|=|Nghiên cứu này đã chỉ ra nguyên nhân của vấn đề.|这部电影揭示了人性的复杂。|Bộ phim này cho thấy sự phức tạp của nhân tính.
 7450|比赛结果明天揭晓。|Kết quả cuộc thi sẽ được công bố vào ngày mai.|答案终于揭晓了。|Đáp án cuối cùng đã được công bố.
 7451|她生活很节俭，从不浪费。|Cô ấy sống rất tiết kiệm, không bao giờ lãng phí.|节俭是一种美德。|Tiết kiệm là một đức tính tốt.
 7452|中国有二十四个节气。|Trung Quốc có hai mươi bốn tiết khí.|=|Tiết khí hôm nay là Lập xuân.
-7453|=|Mọi người phải tiết kiệm nước, đừng để nước chảy mãi.|这种马桶很节水。|Loại bồn cầu này rất tiết kiệm nước.
+7453|我们家安装了节水龙头。|Nhà chúng tôi lắp vòi nước tiết kiệm.|这种马桶很节水。|Loại bồn cầu này rất tiết kiệm nước.
 7454|=|Để tiết kiệm tiền, anh ấy luôn sống tằn tiện.|父母节衣缩食供他上大学。|Bố mẹ thắt lưng buộc bụng nuôi anh ấy học đại học.
 7455|他在路上被人劫了钱包。|Anh ấy bị người ta cướp ví trên đường.|他们终于逃过了这一劫。|Cuối cùng họ đã thoát được kiếp nạn này.
 H7455|cướp; cướp đoạt; tai kiếp, kiếp nạn
@@ -88,23 +88,23 @@ H7455|cướp; cướp đoạt; tai kiếp, kiếp nạn
 7485|这条河是两个村子的界线。|Con sông này là ranh giới giữa hai ngôi làng.|我们要分清工作和生活的界线。|Chúng ta phải phân rõ ranh giới giữa công việc và cuộc sống.
 7486|艺术没有国家的界限。|Nghệ thuật không có biên giới quốc gia.|朋友之间也要有界限。|Giữa bạn bè với nhau cũng cần có giới hạn.
 7487|别找借口，迟到就是迟到。|Đừng viện cớ, đến muộn là đến muộn.|他以生病为借口，没来上班。|Anh ta lấy cớ bị ốm để không đi làm.
-7488|=|Anh ấy viết cho tôi một tờ giấy vay nợ, hẹn một tháng sau trả tiền.|借钱的时候最好写一张借条。|Khi vay tiền tốt nhất nên viết một tờ giấy vay nợ.
+7488|他把借条还给了我，说钱已经还清了。|Anh ấy trả lại tôi tờ giấy vay nợ, nói rằng tiền đã trả hết.|借钱的时候最好写一张借条。|Khi vay tiền tốt nhất nên viết một tờ giấy vay nợ.
 7489|=|Tôi có thể mượn điện thoại của bạn dùng một chút được không?|这个词是从英语借用过来的。|Từ này được vay mượn từ tiếng Anh.
 7490|=|Chúng tôi nhờ bản đồ mà tìm được trường học.|他借助词典读完了这本书。|Anh ấy nhờ có từ điển mà đọc xong cuốn sách này.
 7491|这把椅子是用金属做的。|Chiếc ghế này được làm bằng kim loại.|铁和铜都是金属。|Sắt và đồng đều là kim loại.
 7492|埃及的金字塔非常有名。|Kim tự tháp Ai Cập vô cùng nổi tiếng.|这座建筑的形状像一座金字塔。|Tòa nhà này có hình dáng giống một kim tự tháp.
 7493|=|Chiếc nhẫn này được làm bằng vàng.|=|Không phải thứ gì lấp lánh cũng là vàng.
 7494|=|Bài diễn thuyết đó rất dài nhưng tôi nghe say sưa.|=|Anh ấy ăn rất ngon lành.
-7495|=|Công ty phát trợ cấp đi lại hằng tháng.|公司给员工发高温津贴。|Công ty phát trợ cấp nắng nóng cho nhân viên.
+7495|在外地工作的员工可以领取生活津贴。|Nhân viên làm việc ở nơi khác được nhận trợ cấp sinh hoạt.|公司给员工发高温津贴。|Công ty phát trợ cấp nắng nóng cho nhân viên.
 7496|=|Anh ấy bị căng gân chân khi tập thể thao.|这块牛肉筋太多，嚼不动。|Miếng thịt bò này nhiều gân quá, nhai không nổi.
 7497|他的成绩在班里仅次于小明。|Thành tích của cậu ấy trong lớp chỉ đứng sau Tiểu Minh.|长江是中国第一长河，黄河仅次于长江。|Trường Giang là sông dài nhất Trung Quốc, Hoàng Hà chỉ đứng sau Trường Giang.
 7498|假期里，孩子们尽情地玩耍。|Trong kỳ nghỉ, bọn trẻ vui chơi thỏa thích.|=|Chúng tôi bơi thỏa thích trong hồ.
 7499|这条路的尽头有一家小商店。|Ở cuối con đường này có một cửa hàng nhỏ.|我家就在走廊的尽头。|Nhà tôi ở ngay cuối hành lang.
 7500|=|Chúng tôi hy vọng có thể sớm nhận được bảng báo giá.|有什么问题请尽早告诉我。|Có vấn đề gì xin hãy báo cho tôi càng sớm càng tốt.
-7501|=|Bộ phim này xem rất thích, tiết tấu chặt chẽ, diễn viên diễn tự nhiên.|这次旅行的日程安排得很紧凑。|Lịch trình chuyến đi lần này được sắp xếp rất dày.
+7501|这个房间虽然小，但是布局很紧凑。|Căn phòng này tuy nhỏ nhưng bố trí rất gọn.|这次旅行的日程安排得很紧凑。|Lịch trình chuyến đi lần này được sắp xếp rất dày.
 7502|=|Cô ấy bị lạc đường, ngay sau đó trời bắt đầu mưa.|=|Anh ấy dừng lại một chút, ngay sau đó nói tiếp.
 7503|=|Thời gian rất gấp, chúng ta phải hành động ngay.|任务很紧迫，大家抓紧时间。|Nhiệm vụ rất cấp bách, mọi người tranh thủ thời gian.
-7504|这个地区水资源紧缺。|Khu vực này khan hiếm tài nguyên nước.|=|Chúng tôi đã quyên góp những vật phẩm đang thiếu hụt cho vùng thiên tai.
+7504|这个地区水资源紧缺。|Khu vực này khan hiếm tài nguyên nước.|这个城市的停车位很紧缺。|Chỗ đỗ xe ở thành phố này rất khan hiếm.
 7505|=|Năm nay công ty phải thắt chặt chi tiêu, giảm những chuyến đi không cần thiết.|银行紧缩了贷款政策。|Ngân hàng đã thắt chặt chính sách cho vay.
 7506|开车要谨慎，安全第一。|Lái xe phải thận trọng, an toàn là trên hết.|他做决定一向很谨慎。|Anh ấy xưa nay luôn rất thận trọng khi đưa ra quyết định.
 7507|=|Chúng tôi tặng bệnh viện một lá cờ thêu để bày tỏ lòng biết ơn.|墙上挂满了病人送的锦旗。|Trên tường treo đầy cờ thêu do bệnh nhân tặng.
@@ -129,14 +129,14 @@ H7522|qua, thông qua; trải qua; kinh sách
 7525|=|Lãnh đạo hai nước hội đàm về các vấn đề kinh tế thương mại.|=|Quan hệ kinh tế thương mại giữa hai nước rất tốt.
 7526|=|Bố mẹ anh ấy buôn bán ở miền Nam.|他辞职下海经商了。|Anh ấy nghỉ việc chuyển sang kinh doanh.
 7527|这座桥经受住了地震的考验。|Cây cầu này đã chịu được thử thách của trận động đất.|他经受了很多困难，从不放弃。|Anh ấy đã trải qua rất nhiều khó khăn nhưng chưa bao giờ bỏ cuộc.
-7528|=|Cuống của bông hoa này rất mảnh, rất dễ gãy.|我们吃的土豆其实是植物的茎。|Khoai tây chúng ta ăn thực ra là thân của cây.
+7528|植物的茎把水分运到叶子。|Thân cây vận chuyển nước lên lá.|我们吃的土豆其实是植物的茎。|Khoai tây chúng ta ăn thực ra là thân của cây.
 7529|=|Hai bên đường núi toàn bụi gai, cẩn thận kẻo bị cào xước.|成功的路上充满了荆棘。|Con đường dẫn tới thành công đầy chông gai.
 7530|听到这个消息，大家都大吃一惊。|Nghe tin này, mọi người đều giật mình kinh ngạc.|小鸟受了惊，一下子飞走了。|Chú chim nhỏ bị giật mình, lập tức bay đi mất.
 7531|=|Nghe tin này, anh ấy vô cùng kinh ngạc.|他的变化让所有人都感到惊诧。|Sự thay đổi của anh ấy khiến tất cả mọi người kinh ngạc.
 7532|地震时千万不要惊慌。|Khi động đất xảy ra tuyệt đối đừng hoảng hốt.|=|Nghe thấy tiếng động đột ngột, anh ấy hơi hoảng.
 7533|=|Nghe thấy chuông báo cháy, anh ấy hoảng loạn, không biết phải làm sao.|面对突发情况，她一点也没有惊慌失措。|Đối mặt với tình huống bất ngờ, cô ấy không hề hoảng loạn.
 7534|孩子们惊奇地看着魔术师。|Bọn trẻ ngạc nhiên nhìn nhà ảo thuật.|=|Nghe kết quả này, tôi rất ngạc nhiên.
-7535|=|Mọi người đều thán phục tài năng của anh ấy.|长城的雄伟令游客惊叹不已。|Sự hùng vĩ của Vạn Lý Trường Thành khiến du khách trầm trồ không ngớt.
+7535|游客们对这里的美景惊叹不已。|Du khách không ngớt trầm trồ trước cảnh đẹp nơi đây.|长城的雄伟令游客惊叹不已。|Sự hùng vĩ của Vạn Lý Trường Thành khiến du khách trầm trồ không ngớt.
 7536|他们做出了一番惊天动地的大事业。|Họ đã làm nên một sự nghiệp lớn kinh thiên động địa.|突然一声惊天动地的巨响，大家都吓了一跳。|Đột nhiên một tiếng nổ long trời lở đất vang lên, mọi người đều giật nảy mình.
 7537|=|Bộ phim này rất ly kỳ, cũng rất hay.|刚才那一幕真是太惊险了！|Cảnh vừa rồi thật quá nguy hiểm!
 7538|=|Cảnh rượt đuổi xe trong bộ phim này khiến người ta hồi hộp đến nghẹt thở.|这场比赛打得惊心动魄。|Trận đấu này diễn ra vô cùng nghẹt thở.
@@ -144,7 +144,7 @@ H7522|qua, thông qua; trải qua; kinh sách
 7540|听说他辞职了，大家都很惊讶。|Nghe nói anh ấy nghỉ việc, mọi người đều rất ngạc nhiên.|她惊讶地发现自己中奖了。|Cô ấy ngạc nhiên phát hiện mình trúng thưởng.
 7541|=|Dưới ánh nắng, giọt nước mắt của cô ấy long lanh.|叶子上的露珠晶莹剔透。|Giọt sương trên lá trong suốt long lanh.
 7542|=|Anh ấy luôn làm việc tận tụy, chưa bao giờ than phiền.|她在这家医院兢兢业业工作了三十年。|Bà ấy đã tận tụy làm việc ở bệnh viện này ba mươi năm.
-7543|=|Cô ấy làm việc gì cũng tính toán chi li, không bao giờ tiêu tiền bừa bãi.|过日子要精打细算。|Sống thì phải biết tính toán chi li.
+7543|她很会精打细算，每个月都能存下钱。|Cô ấy rất biết tính toán chi li, tháng nào cũng để dành được tiền.|过日子要精打细算。|Sống thì phải biết tính toán chi li.
 7544|=|Phần tinh túy của cuốn sách này nằm ở hai chương đầu.|这次展览展出了博物馆的精华。|Triển lãm lần này trưng bày những hiện vật tinh hoa nhất của bảo tàng.
 7545|=|Để nâng cao hiệu quả, chúng ta cần tinh giản quy trình.|这篇文章太长了，需要精简一下。|Bài viết này dài quá, cần rút gọn một chút.
 7546|=|Bài phát biểu của anh ấy rất súc tích, mọi người nhanh chóng hiểu ngay.|这首诗语言精练，意思深刻。|Bài thơ này ngôn ngữ cô đọng, ý nghĩa sâu sắc.
@@ -157,13 +157,13 @@ H7546|(lời văn) súc tích, cô đọng; (dệt) tinh luyện, tẩy keo tơ
 7552|这句话体现了中国文化的精髓。|Câu nói này thể hiện tinh túy của văn hóa Trung Quốc.|=|Thầy giáo bảo chúng tôi nắm lấy cốt lõi của bài văn.
 7553|他精通三种语言。|Anh ấy thông thạo ba thứ tiếng.|她不但精通汉语，还会说日语。|Cô ấy không những thông thạo tiếng Trung mà còn biết nói tiếng Nhật.
 7554|=|Anh ấy làm việc rất tỉ mỉ, ngay cả vấn đề nhỏ cũng cân nhắc trước.|这件工艺品做工很精细。|Món đồ thủ công mỹ nghệ này làm rất tinh xảo.
-7555|=|Vì buổi hẹn quan trọng, cô ấy đã trang điểm thật kỹ càng.|妈妈精心准备了一桌好菜。|Mẹ đã chuẩn bị chu đáo một bàn thức ăn ngon.
+7555|这些花是园丁精心种植的。|Những bông hoa này do người làm vườn chăm chút trồng.|妈妈精心准备了一桌好菜。|Mẹ đã chuẩn bị chu đáo một bàn thức ăn ngon.
 7556|=|Trong công việc, anh ấy không ngừng cầu toàn, càng làm càng tốt hơn.|对待产品质量，我们要精益求精。|Đối với chất lượng sản phẩm, chúng ta phải không ngừng hoàn thiện.
 7557|这家公司聚集了很多行业精英。|Công ty này quy tụ rất nhiều người tài giỏi trong ngành.|他是我们学校的精英。|Anh ấy là người ưu tú của trường chúng tôi.
 7558|这个小盒子做得很精致。|Chiếc hộp nhỏ này được làm rất tinh xảo.|=|Bánh kem của tiệm này làm rất tinh tế.
 7559|=|Bác sĩ đã kiểm tra vùng cổ của cô ấy.|长时间低头看手机对颈部不好。|Cúi đầu xem điện thoại lâu không tốt cho cổ.
 7560|这里的自然景观非常美丽。|Cảnh quan thiên nhiên ở đây vô cùng đẹp.|=|Cảnh quan của công viên này rất đẹp.
-7561|这个景区每年接待上百万游客。|Khu thắng cảnh này mỗi năm đón hơn một triệu du khách.|=|Cuối tuần khu thắng cảnh này rất đông người.
+7561|这个景区每年接待上百万游客。|Khu thắng cảnh này mỗi năm đón hàng triệu du khách.|=|Cuối tuần khu thắng cảnh này rất đông người.
 7562|=|Tên trộm vừa thấy xe cảnh sát liền bỏ chạy.|=|Một chiếc xe cảnh sát đỗ trước cửa.
 7563|一位警官帮我找回了钱包。|Một viên cảnh sát đã giúp tôi tìm lại ví tiền.|=|Thưa anh cảnh sát, tôi không làm gì cả!
 7564|我们要提高警惕，防止上当受骗。|Chúng ta phải nâng cao cảnh giác, đề phòng bị lừa.|他警惕地看着那个陌生人。|Anh ấy cảnh giác nhìn người lạ đó.

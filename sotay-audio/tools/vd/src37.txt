@@ -1,5 +1,5 @@
 7201|=|Tài liệu này rất cơ mật, xin đừng nói với người khác.|这是公司的机密文件，不能外传。|Đây là tài liệu mật của công ty, không được tiết lộ ra ngoài.
-7202|=|Anh ấy rất nhanh trí, gặp vấn đề luôn nghĩ ra cách.|=|Nhờ sự nhanh trí của anh ấy, chúng tôi đã chuyển nguy thành an.
+7202|=|Anh ấy rất nhanh trí, gặp vấn đề luôn nghĩ ra cách.|他机智地回答了记者的问题。|Anh ấy khéo léo trả lời câu hỏi của phóng viên.
 7203|冬天天气干燥，要注意保护肌肤。|Mùa đông thời tiết hanh khô, cần chú ý bảo vệ làn da.|=|Làn da của cô ấy rất trắng.
 H7203|da; làn da; da thịt
 7204|种种迹象表明，经济正在慢慢好转。|Nhiều dấu hiệu cho thấy kinh tế đang dần khởi sắc.|目前还没有下雨的迹象。|Hiện vẫn chưa có dấu hiệu sắp mưa.
@@ -17,7 +17,7 @@ H7203|da; làn da; da thịt
 7216|=|Làm như vậy chỉ khiến mâu thuẫn thêm gay gắt.|双方沟通不够，矛盾进一步激化了。|Hai bên trao đổi chưa đủ, mâu thuẫn càng trở nên gay gắt.
 7217|请按照说明激活你的账号。|Vui lòng làm theo hướng dẫn để kích hoạt tài khoản của bạn.|=|Chiếc thẻ mới này cần được kích hoạt mới dùng được.
 7218|他的成功激励了很多年轻人。|Thành công của anh ấy đã khích lệ rất nhiều người trẻ.|=|Thầy giáo dùng lời khen để động viên học sinh.
-7219|=|Bắc Kinh hiện đại để lại cho tôi ấn tượng sâu sắc, cũng khơi dậy sự tò mò của tôi.|他的话激起了大家的讨论。|Lời nói của anh ấy đã khơi lên cuộc thảo luận của mọi người.
+7219|他的话激起了大家的热情。|Lời anh ấy đã khơi dậy nhiệt tình của mọi người.|这件事激起了网友的强烈不满。|Việc này đã gây nên sự bất bình mạnh mẽ của cư dân mạng.
 7220|=|Ở tuổi dậy thì, nồng độ hormone trong cơ thể sẽ tăng lên.|医生说这种药里含有激素。|Bác sĩ nói trong loại thuốc này có chứa hormone.
 7221|请带好身份证及相关材料。|Xin mang theo chứng minh thư và các giấy tờ liên quan.|本店出售各种水果及蔬菜。|Cửa hàng chúng tôi bán các loại trái cây và rau củ.
 7222|这本书介绍了孔子及其思想。|Cuốn sách này giới thiệu Khổng Tử và tư tưởng của ông.|=|Công ty và nhân viên của công ty phải tham gia đào tạo.
@@ -143,7 +143,7 @@ H7284|gã, thằng cha (khẩu ngữ); con vật (gọi thân mật); dụng c�
 7338|他因为偷东西被关进了监狱。|Anh ta bị tống vào tù vì ăn trộm.|这座老监狱现在变成了博物馆。|Nhà tù cũ này nay đã trở thành bảo tàng.
 7339|早上我煎了两个鸡蛋。|Buổi sáng tôi chiên hai quả trứng.|妈妈煎的鱼特别香。|Cá mẹ rán thơm đặc biệt.
 7340|=|Chúng ta chọn một chỗ yên tĩnh để nói chuyện.|她从筐里拣了几个大苹果。|Cô ấy nhặt mấy quả táo to trong giỏ ra.
-7341|=|Nhà trường giảm miễn học phí cho học sinh có hoàn cảnh khó khăn.|政府对小企业减免了部分税收。|Chính phủ đã giảm miễn một phần thuế cho doanh nghiệp nhỏ.
+7341|=|Nhà trường miễn giảm học phí cho học sinh có hoàn cảnh khó khăn.|政府对小企业减免了部分税收。|Chính phủ đã miễn giảm một phần thuế cho doanh nghiệp nhỏ.
 7342|=|Mưa dần ngớt rồi, chúng ta đi tiếp thôi.|台风的风力正在减弱。|Sức gió của cơn bão đang yếu dần.
 7343|前面是学校，司机请减速慢行。|Phía trước là trường học, tài xế xin giảm tốc độ.|火车进站前开始减速。|Tàu hỏa bắt đầu giảm tốc trước khi vào ga.
 7344|=|Tôi thích nghe nhạc để giảm căng thẳng.|周末去爬山是很好的减压方式。|Cuối tuần đi leo núi là cách giải tỏa căng thẳng rất tốt.
