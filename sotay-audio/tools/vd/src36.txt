@@ -1,0 +1,206 @@
+7001|嘿，你在这儿干什么呢？|Này, bạn đang làm gì ở đây thế?|嘿，好久不见！|Này, lâu lắm không gặp!
+7002|=|Sau khi anh ấy rời đi hầu như không để lại dấu vết gì.|墙上还有孩子画画的痕迹。|Trên tường vẫn còn vết vẽ của bọn trẻ.
+7003|=|Tôi chỉ mong được về nhà ngay lập tức.|听到这个好消息，他恨不得马上告诉所有人。|Nghe tin vui này, anh ấy chỉ muốn kể ngay cho tất cả mọi người.
+7004|他一边洗澡一边哼着小曲。|Anh ấy vừa tắm vừa ngân nga hát.|=|Mẹ tôi vừa nấu cơm tối trong bếp vừa ngân nga hát.
+7005|=|Quần áo vứt ngổn ngang khắp phòng.|桌子上横七竖八地放着很多书。|Trên bàn sách vở để lung tung lộn xộn.
+7006|=|Chúng ta làm một phép so sánh ngang, xem giá nhà của các thành phố.|公司鼓励各部门之间横向交流。|Công ty khuyến khích các phòng ban giao lưu ngang với nhau.
+7007|=|Máy bay bay ầm qua trên đầu, làm đứa trẻ đang ngủ say tỉnh giấc.|雷声轰轰地响了起来。|Tiếng sấm ầm ầm vang lên.
+7008|=|Tin này nhanh chóng gây chấn động cả nước.|他的新书出版后引起了很大轰动。|Cuốn sách mới của ông ấy ra mắt đã gây chấn động lớn.
+7009|这座城市在战争中曾被轰炸过。|Thành phố này từng bị ném bom trong chiến tranh.|各种广告每天轰炸着我们的眼睛。|Đủ loại quảng cáo ngày ngày dội bom vào mắt chúng ta.
+7010|妈妈哄孩子睡觉。|Mẹ dỗ con ngủ.|他买了花哄女朋友开心。|Anh ấy mua hoa dỗ bạn gái vui.
+7011|=|Anh ấy kể một câu chuyện cười, mọi người cười ồ cả phòng.|他的回答引得全班哄堂大笑。|Câu trả lời của cậu ấy khiến cả lớp cười ồ lên.
+7012|=|Cho quần áo vào máy sấy sấy một lát là khô.|这台洗衣机可以烘干衣服。|Chiếc máy giặt này có thể sấy khô quần áo.
+7013|=|Ánh đèn dịu nhẹ tôn lên bầu không khí ấm áp.|音乐烘托了电影的气氛。|Âm nhạc làm nổi bật bầu không khí của bộ phim.
+7014|春节是弘扬传统文化的好机会。|Tết là dịp tốt để phát huy văn hóa truyền thống.|我们要弘扬助人为乐的精神。|Chúng ta phải phát huy tinh thần lấy giúp người làm niềm vui.
+7015|开车时一定不要闯红灯。|Khi lái xe tuyệt đối đừng vượt đèn đỏ.|=|Tôi đợi đèn đỏ ở ngã tư đó rồi rẽ trái.
+7016|=|Cửa hàng nhỏ này dạo này làm ăn rất phát đạt, buổi tối lúc nào cũng xếp hàng.|祝你们的日子越过越红火！|Chúc cuộc sống của các bạn ngày càng sung túc!
+7017|=|Trời lạnh, má đứa trẻ đỏ hồng.|跑完步，她的脸红扑扑的。|Chạy bộ xong, mặt cô ấy đỏ ửng.
+7018|她的脸色很红润，看起来很健康。|Sắc mặt cô ấy hồng hào, trông rất khỏe mạnh.|=|Cậu bé này có khuôn mặt hồng hào.
+7019|冬天街上有卖烤红薯的。|Mùa đông trên phố có người bán khoai lang nướng.|红薯又甜又好吃。|Khoai lang vừa ngọt vừa ngon.
+7020|看到别人赚钱，他就红眼了。|Thấy người khác kiếm được tiền, anh ta liền đỏ mắt ghen tị.|他坐红眼航班去了北京。|Anh ấy đi chuyến bay đêm đến Bắc Kinh.
+7021|=|Nhìn từ góc độ vĩ mô, kinh tế đang phục hồi.|政府加强了宏观调控。|Chính phủ đã tăng cường điều tiết vĩ mô.
+7022|=|Cây cầu lớn này vô cùng hùng vĩ.|我们为公司制定了宏伟的目标。|Chúng tôi đã đặt ra mục tiêu lớn lao cho công ty.
+7023|=|Giọng anh ấy sang sảng, vang rất xa.|老师说话声音洪亮。|Thầy giáo nói giọng sang sảng.
+7024|我感冒了，喉咙很疼。|Tôi bị cảm, họng rất đau.|鱼刺卡在喉咙里了。|Xương cá bị hóc trong cổ họng.
+7025|狮子吼了一声。|Con sư tử gầm lên một tiếng.|=|Đừng quát con.
+7026|=|Chúng tôi đã chuẩn bị phương án dự phòng.|球队有很多后备力量。|Đội bóng có nhiều lực lượng dự bị.
+7027|=|Để hành lý vào cốp xe.|后备箱里放着一把雨伞。|Trong cốp xe có để một chiếc ô.
+7028|=|Ông ấy không có con cháu.|我们要为后代留下一个美丽的地球。|Chúng ta phải để lại cho thế hệ sau một Trái Đất tươi đẹp.
+7029|=|Gia đình là chỗ dựa lớn nhất của tôi.|国家是我们坚强的后盾。|Tổ quốc là hậu phương vững chắc của chúng ta.
+7030|=|Người già trong nhà sức khỏe không tốt khiến anh ấy có nỗi lo ở nhà.|公司为员工解决了后顾之忧。|Công ty đã giải quyết nỗi lo hậu phương cho nhân viên.
+7031|电影拍完了，现在在做后期制作。|Phim quay xong rồi, bây giờ đang làm hậu kỳ.|=|Dự án này đã đến giai đoạn sau, cần thêm nhân lực.
+7032|=|Công tác hậu cần cho hoạt động lần này chúng tôi đã sắp xếp xong.|他在学校负责后勤工作。|Anh ấy phụ trách công tác hậu cần ở trường.
+7033|这本书给后人留下了宝贵的经验。|Cuốn sách này để lại cho đời sau những kinh nghiệm quý báu.|=|Chúng ta phải bảo vệ môi trường vì thế hệ sau.
+7034|=|Hắn có người chống lưng nên không ai dám quản.|演员们在后台化妆。|Các diễn viên đang trang điểm ở hậu trường.
+7035|他往后退了一步。|Anh ấy lùi lại một bước.|=|Đôi khi, chúng ta nên lùi một bước để suy nghĩ.
+7036|=|Các sắp xếp tiếp theo sẽ thông báo trong nhóm.|关于这件事的后续报道，请继续关注。|Mời tiếp tục theo dõi những bài đưa tin tiếp theo về sự việc này.
+7037|车祸后，他留下了头疼的后遗症。|Sau vụ tai nạn, anh ấy bị di chứng đau đầu.|这种病如果不及时治疗，可能会留下后遗症。|Bệnh này nếu không chữa kịp thời có thể để lại di chứng.
+7038|他们是这个家族的后裔。|Họ là hậu duệ của dòng họ này.|=|Ông ấy là hậu duệ của Khổng Tử.
+7039|我有咖啡和茶，他选了后者。|Tôi có cà phê và trà, anh ấy chọn thứ sau.|前者便宜，后者质量好。|Cái trước rẻ, cái sau chất lượng tốt.
+7040|=|Ông ấy sống rất tử tế, chưa bao giờ lợi dụng người khác.|做人要厚道。|Làm người phải tử tế.
+7041|=|Độ dày của tấm kính này là năm milimét.|这本书的厚度大约三厘米。|Cuốn sách này dày khoảng ba xăng-ti-mét.
+7042|=|Chúng ta phải chọn ra một đại biểu trong số những ứng cử viên này.|=|Lạ là không ai bỏ phiếu cho ứng cử viên đó.
+7043|=|Ông ta hô mưa gọi gió trong công ty, mọi người đều phải nghe theo.|传说中的龙能呼风唤雨。|Rồng trong truyền thuyết có thể hô mưa gọi gió.
+7044|=|Đứa trẻ đứng ở cửa gọi mẹ.|远方的家乡在呼唤着我。|Quê hương phương xa đang gọi tôi.
+7045|=|Cô ấy kêu cứu to, may mà có người nghe thấy.|落水的孩子在大声呼救。|Đứa trẻ rơi xuống nước đang kêu cứu thất thanh.
+7046|要求改善校园伙食的呼声越来越高。|Tiếng nói yêu cầu cải thiện bữa ăn ở trường ngày càng mạnh.|球迷的呼声越来越高。|Tiếng hô của người hâm mộ ngày càng lớn.
+7047|=|Chúng tôi kêu gọi mọi người tiết kiệm nước.|专家呼吁大家少吃糖。|Các chuyên gia kêu gọi mọi người ăn ít đường.
+7048|=|Đồng đội phải kịp thời phối hợp ăn ý thì mới chơi tốt hơn.|文章的开头和结尾互相呼应。|Mở đầu và kết thúc bài văn hô ứng với nhau.
+7049|他说话的声音忽高忽低。|Giọng nói của anh ấy lúc to lúc nhỏ.|他的成绩忽高忽低，很不稳定。|Thành tích của cậu ấy lúc cao lúc thấp, rất không ổn định.
+7050|=|Đừng lừa tôi nữa, tôi không tin.|小心别被骗子忽悠了。|Cẩn thận đừng để bị bọn lừa đảo dụ dỗ.
+7051|=|Đừng làm loạn ở đây, người khác sẽ giận.|别胡闹了，快去写作业。|Đừng nghịch nữa, mau đi làm bài tập.
+7052|=|Đừng nói bậy, anh ấy không phải loại người đó.|=|Họ chỉ nói nhảm thôi.
+7053|晚上睡不着，就会胡思乱想。|Ban đêm không ngủ được là sẽ nghĩ vẩn vơ.|=|Đừng nghĩ ngợi lung tung nữa, anh ấy không giận bạn đâu.
+7054|这个地区有很多湖泊。|Vùng này có rất nhiều hồ.|=|Hồ Baikal ở Nga là hồ sâu nhất thế giới.
+7055|他们俩性格互补，相处得很好。|Tính cách hai người bổ sung cho nhau nên rất hợp nhau.|两家公司优势互补。|Hai công ty bổ sung thế mạnh cho nhau.
+7056|=|Hai trường mỗi năm thăm nhau một lần.|两国领导人进行了互访。|Lãnh đạo hai nước đã có các chuyến thăm lẫn nhau.
+7057|=|Hai bên cần xây dựng lòng tin lẫn nhau mới hợp tác được.|朋友之间最重要的是互信。|Giữa bạn bè, điều quan trọng nhất là tin tưởng lẫn nhau.
+7058|邻居之间应该互助。|Hàng xóm nên giúp đỡ lẫn nhau.|=|Họ giúp đỡ lẫn nhau nên lễ kỷ niệm thành lập trường diễn ra rất thành công.
+7059|她在医院做护理工作。|Cô ấy làm công việc điều dưỡng ở bệnh viện.|她辞职在家护理生病的母亲。|Cô ấy nghỉ việc ở nhà chăm sóc người mẹ bị ốm.
+7060|=|Xào rau phải canh lửa cho khéo, không thì dễ bị cháy.|饭煮糊了。|Cơm bị khê rồi.
+7061|=|Căn phòng bị bọn trẻ bày bừa lung tung.|=|Hôm qua tôi mệt quá, đầu óc hơi lơ mơ.
+7062|=|Ngày Valentine, tôi dùng cánh hoa hồng xếp thành tên người ấy của mình.|=|Bồn tắm đầy nước nóng và cánh hoa.
+7063|=|Trong công viên trồng rất nhiều hoa cỏ.|这个市场专门卖花卉。|Chợ này chuyên bán hoa và cây cảnh.
+7064|=|Hoa văn của chiếc váy này rất đẹp.|这块地毯上有漂亮的花纹。|Tấm thảm này có hoa văn đẹp.
+7065|=|Kem của cửa hàng này có nhiều kiểu lắm.|妈妈做饭总是变着花样。|Mẹ nấu ăn luôn đổi món đa dạng.
+7066|=|Quân đội xảy ra binh biến, chỉ huy lập tức hành động.|历史上发生过多次士兵哗变。|Trong lịch sử đã nhiều lần xảy ra binh biến.
+7067|=|Tin tức truyền ra, mọi người xôn xao.|这个决定引起了舆论哗然。|Quyết định này khiến dư luận xôn xao.
+7068|=|Cô ấy mặc bộ trang phục lụa lộng lẫy.|=|Bộ lễ phục này rất lộng lẫy.
+7069|=|Nhiều Hoa kiều năm nào cũng về nước thăm thân.|他的爷爷是一位老华侨。|Ông nội anh ấy là một Hoa kiều lâu năm.
+7070|=|Anh ấy là người Mỹ gốc Hoa.|很多华裔孩子周末去学中文。|Nhiều trẻ em gốc Hoa cuối tuần đi học tiếng Trung.
+7071|冬天我们常去湖上滑冰。|Mùa đông chúng tôi thường ra hồ trượt băng.|她滑冰滑得很好。|Cô ấy trượt băng rất giỏi.
+7072|他的动作很滑稽。|Động tác của anh ấy rất buồn cười.|=|Anh ấy nói chuyện rất hài hước, mọi người đều cười.
+7073|=|Công viên mới lắp một cầu trượt cho trẻ em, bọn trẻ chơi rất vui.|孩子们排着队玩滑梯。|Bọn trẻ xếp hàng chơi cầu trượt.
+7074|=|Ở đây chúng ta có thể tận hưởng niềm vui trượt tuyết quanh năm.|冬天我们全家去东北滑雪。|Mùa đông cả nhà tôi đi Đông Bắc trượt tuyết.
+7075|=|Nông trại này không dùng phân hóa học, chỉ dùng phân hữu cơ.|过多使用化肥会污染土地。|Dùng quá nhiều phân hóa học sẽ làm ô nhiễm đất.
+7076|在故事里，他是正义的化身。|Trong câu chuyện, ông ấy là hiện thân của chính nghĩa.|在孩子眼中，妈妈是爱的化身。|Trong mắt trẻ con, mẹ là hiện thân của tình yêu thương.
+7077|=|Chiếc áo này làm bằng sợi tổng hợp, dễ giặt.|这件衬衫是化纤面料的。|Chiếc áo sơ mi này bằng vải sợi tổng hợp.
+7078|=|Nhờ sự nhanh trí của anh ấy, chúng tôi đã chuyển nguy thành an.|多亏医生及时抢救，病人化险为夷。|Nhờ bác sĩ cấp cứu kịp thời, bệnh nhân đã qua cơn nguy hiểm.
+7079|=|Bác sĩ gửi mẫu máu đi xét nghiệm.|化验结果明天才能出来。|Ngày mai mới có kết quả xét nghiệm.
+7080|她每天出门前都要化妆。|Ngày nào trước khi ra ngoài cô ấy cũng trang điểm.|演员上台前要化妆。|Diễn viên phải trang điểm trước khi lên sân khấu.
+7081|=|Phát hiện này mang tính thời đại.|互联网是一项划时代的发明。|Internet là một phát minh mang tính thời đại.
+7082|=|Chiếc điện thoại này sau khi giảm giá rất đáng mua.|买年卡比买月卡划算。|Mua thẻ năm lợi hơn mua thẻ tháng.
+7083|=|Tôi mua một tập tranh của bảo tàng.|这本画册里都是中国名画。|Tập tranh này toàn là danh họa Trung Quốc.
+7084|=|Nét vẽ cuối cùng của bức tranh đó thật đúng là vẽ rồng điểm mắt.|这句话在文章中起到了画龙点睛的作用。|Câu này có tác dụng điểm nhãn cho cả bài văn.
+7085|=|Bản báo cáo này đã rất rõ ràng, thêm biểu đồ nữa là vẽ rắn thêm chân.|=|Đừng vẽ rắn thêm chân.
+7086|她的作品在画展上获得了一等奖。|Tác phẩm của cô ấy giành giải nhất tại triển lãm tranh.|=|Cuối tuần chúng tôi đi xem một triển lãm tranh.
+7087|=|Tháng này cước điện thoại của tôi hơi cao.|我去营业厅交话费。|Tôi đến điểm giao dịch nộp cước điện thoại.
+7088|请把话筒递给我。|Làm ơn đưa micro cho tôi.|=|Cô ấy lấy tay che ống nghe điện thoại.
+7089|他的话语让我很感动。|Lời nói của anh ấy khiến tôi rất cảm động.|老师温暖的话语给了我信心。|Những lời ấm áp của thầy giáo đã cho tôi niềm tin.
+7090|=|Mẹ ôm đứa trẻ trong lòng cho nó yên lặng.|=|Tôi vẫn nhớ hơi ấm vòng tay của anh ấy.
+7091|这家餐厅装修得很怀旧。|Nhà hàng này được trang trí theo phong cách hoài cổ.|=|Nghe bài hát cũ này, tôi lại thấy hơi hoài niệm.
+7092|=|Người phụ nữ trẻ này đang bế một đứa bé trong lòng.|=|Đứa trẻ nép vào lòng mẹ nghe mẹ kể chuyện.
+7093|她怀孕三个月了。|Cô ấy mang thai được ba tháng rồi.|怀孕期间要注意营养。|Trong thời gian mang thai phải chú ý dinh dưỡng.
+7094|=|Anh ấy mang theo hy vọng đến Bắc Kinh.|我怀着激动的心情走进了考场。|Tôi bước vào phòng thi với tâm trạng hồi hộp.
+7095|=|Trước cửa nhà tôi có một cây hòe, mùa hè rất mát.|春天槐树开出白色的花。|Mùa xuân cây hòe nở hoa trắng.
+7096|他从来不做坏事。|Anh ấy chưa bao giờ làm điều xấu.|别担心，坏事有时候也能变成好事。|Đừng lo, chuyện xấu đôi khi cũng có thể thành chuyện tốt.
+7097|=|Anh ấy dự định đi du lịch vòng quanh thế giới.|他每天晚上都看环球新闻节目。|Tối nào anh ấy cũng xem chương trình thời sự quốc tế.
+7098|这个小村子被群山环绕。|Ngôi làng nhỏ này được núi non bao quanh.|月球环绕地球运转。|Mặt trăng quay quanh Trái Đất.
+7099|=|Bác sĩ khuyên anh ấy tạm nghỉ một thời gian, đợi sức khỏe hồi phục rồi hãy đi làm lại.|这件事不急，可以缓几天再说。|Việc này không gấp, có thể hoãn vài hôm rồi tính.
+7100|=|Trao đổi nhiều có thể làm dịu mối quan hệ căng thẳng.|吃了药以后，疼痛缓和了一些。|Uống thuốc xong, cơn đau dịu đi một chút.
+7101|=|Đàn bò chầm chậm di chuyển trên đồng cỏ xanh tươi.|太阳缓缓升起。|Mặt trời từ từ mọc lên.
+7102|这辆车在大雪中缓慢前进。|Chiếc xe chầm chậm tiến lên trong tuyết lớn.|=|Phản ứng của anh ấy rất chậm.
+7103|=|Anh ấy sốt cao, buổi tối còn bị ảo giác.|我是不是出现幻觉了？|Có phải tôi bị ảo giác rồi không?
+7104|沙漠里的城市只是一个幻影。|Thành phố giữa sa mạc chỉ là một ảo ảnh.|=|Trong đêm tối, tôi như nhìn thấy một bóng ảo.
+7105|这张老照片唤起了奶奶对过去的回忆。|Tấm ảnh cũ này gợi lại cho bà những ký ức xưa.|=|Bài hát này gợi lại kỷ niệm của tôi.
+7106|我想把人民币换成美元。|Tôi muốn đổi nhân dân tệ sang đô la Mỹ.|你可以把这个词换成别的说法。|Bạn có thể đổi từ này thành cách nói khác.
+7107|=|Chúng tôi dùng quà để đổi lấy sự tha thứ của anh ấy.|他用劳动换取报酬。|Anh ấy dùng sức lao động để đổi lấy thù lao.
+7108|=|Trong giờ học xin đừng tùy tiện đổi chỗ.|遇到矛盾时，要学会换位思考。|Khi có mâu thuẫn, phải học cách đặt mình vào vị trí người khác.
+7109|=|Anh ấy không có thời gian, nói cách khác, việc này phải hoãn lại.|他已经辞职了，换言之，他不再是我们的同事了。|Anh ấy đã nghỉ việc, nói cách khác, anh ấy không còn là đồng nghiệp của chúng ta nữa.
+7110|他患了重感冒。|Anh ấy bị cảm nặng.|=|Người tiếp xúc lâu với hóa chất dễ mắc bệnh nghề nghiệp.
+7111|=|Anh ấy xin nghỉ vì bị ốm.|老年人患病的风险比较高。|Người già có nguy cơ mắc bệnh khá cao.
+7112|她患有严重的过敏症。|Cô ấy bị dị ứng nặng.|爷爷患有心脏病，不能太累。|Ông nội bị bệnh tim, không được quá mệt.
+7113|=|Hôm nay cô ấy tinh thần phấn chấn, làm việc rất hiệu quả.|=|Hôm nay trông cô ấy rạng rỡ hẳn.
+7114|=|Nghe tin vui, mọi người đều reo hò.|球进了，观众欢呼起来。|Bóng vào lưới, khán giả reo hò.
+7115|=|Cuối tuần chúng tôi tụ tập ở nhà anh ấy, cùng ăn uống trò chuyện.|春节时全家人欢聚一堂。|Dịp Tết cả nhà sum họp vui vẻ.
+7116|这首歌节奏很欢快。|Bài hát này có nhịp điệu rất vui tươi.|=|Ban nhạc bắt đầu chơi những bản nhạc vui tươi.
+7117|一家人围坐在一起，欢声笑语不断。|Cả nhà quây quần bên nhau, tiếng cười nói không ngớt.|教室里充满了欢声笑语。|Lớp học tràn ngập tiếng cười nói vui vẻ.
+7118|村里年轻人都走了，很多地都荒着。|Thanh niên trong làng đi hết, nhiều ruộng đất bị bỏ hoang.|这块地已经荒了好几年。|Mảnh đất này đã bỏ hoang mấy năm rồi.
+7119|=|Cách nói này quá hoang đường, không ai tin đâu.|这部电影的情节很荒诞。|Tình tiết của bộ phim này rất hoang đường.
+7120|=|Thị trấn nhỏ này rất hoang vắng, trên phố hầu như không có người.|那里以前很荒凉，现在成了城市。|Nơi đó trước kia rất hoang vu, giờ đã thành thành phố.
+7121|=|Thứ mê tín vô lý này đã không còn nữa.|认为地球是平的，这种观点很荒谬。|Cho rằng Trái Đất phẳng, quan điểm này thật phi lý.
+7122|=|Đừng cuống, cứ từ từ nói.|火灾发生时，大家慌乱地往外跑。|Khi hỏa hoạn xảy ra, mọi người hoảng loạn chạy ra ngoài.
+7123|考试时他很慌张，忘了写名字。|Lúc thi cậu ấy rất luống cuống, quên cả viết tên.|=|Mọi người đều rất hoảng hốt, nhưng anh ấy lại rất bình tĩnh.
+7124|故宫以前是皇帝住的皇宫。|Cố Cung trước đây là hoàng cung nơi hoàng đế ở.|游客们参观了古老的皇宫。|Du khách tham quan hoàng cung cổ kính.
+7125|皇后戴着金色的王冠。|Hoàng hậu đội vương miện vàng.|=|Sau này bà được phong làm hoàng hậu.
+7126|=|Đại thần tâu tình hình lên hoàng thượng.|=|Hoàng thượng vạn tuế.
+7127|这座城堡曾经属于皇室。|Tòa lâu đài này từng thuộc về hoàng gia.|很多人关注英国皇室的新闻。|Nhiều người quan tâm đến tin tức về hoàng gia Anh.
+7128|=|Cô ấy nói cô ấy phải về trước khi trời tối.|=|Lúc chạng vạng, đèn đường bắt đầu sáng.
+7129|=|Nghe anh ấy giải thích, tôi bỗng vỡ lẽ.|看到答案，他才恍然大悟。|Nhìn thấy đáp án, cậu ấy mới vỡ lẽ ra.
+7130|他说谎话被妈妈发现了。|Cậu ấy nói dối bị mẹ phát hiện.|=|Tôi lại ngốc đến mức bị một lời nói dối đơn giản như vậy lừa!
+7131|谎言总有一天会被揭穿。|Lời nói dối rồi sẽ có ngày bị vạch trần.|=|Khi ông chủ phát hiện sự thật, lời nói dối đã gây rắc rối cho anh ta.
+7132|阳光晃得我睁不开眼。|Ánh nắng chói đến mức tôi không mở được mắt.|=|Anh ấy lắc đầu lên xuống.
+7133|=|Gió vừa thổi, đèn liền đung đưa.|小船在水里晃荡。|Chiếc thuyền nhỏ chòng chành trên nước.
+7134|=|Trên đường toàn bụi, hôm qua chắc chắn không mưa.|=|Máy móc phủ một lớp bụi.
+7135|书架上落满了灰尘。|Trên giá sách phủ đầy bụi.|=|Trên bàn có nhiều bụi, chúng ta phải lau sạch.
+7136|失败了不要灰心。|Thất bại đừng nản lòng.|=|Anh ấy rất kiên cường, sẽ không dễ nản lòng như vậy.
+7137|=|Cô ấy vẫy tay cho đến khi đoàn tàu khuất khỏi tầm mắt.|他挥手向我们告别。|Anh ấy vẫy tay chào tạm biệt chúng tôi.
+7138|这家公司曾经有过辉煌的历史。|Công ty này từng có một lịch sử huy hoàng.|他在比赛中取得了辉煌的成绩。|Anh ấy đạt thành tích rực rỡ trong cuộc thi.
+7139|=|Kỳ nghỉ kết thúc, chúng tôi trở lại cuộc sống bình thường.|=|Hồng Kông trở về với Trung Quốc năm 1997.
+7140|=|Công ty nghiêm cấm nhận tiền lại quả.|他因为收回扣被开除了。|Anh ta bị đuổi việc vì nhận tiền hoa hồng.
+7141|=|Công ty tung ra chương trình giảm giá để tri ân khách hàng.|他用自己的成功回馈家乡。|Anh ấy dùng thành công của mình để đền đáp quê hương.
+7142|=|Hôm qua tăng xong, hôm nay giá đã giảm trở lại.|菜价最近有所回落。|Gần đây giá rau đã giảm xuống phần nào.
+7143|最近房价开始回升。|Gần đây giá nhà bắt đầu tăng trở lại.|=|Hôm nay nhiệt độ tăng trở lại.
+7144|=|Anh ấy chợt quay đầu lại, thấy người phía sau.|回首过去，我们感慨万千。|Nhìn lại quá khứ, chúng tôi bồi hồi xúc động.
+7145|=|Bộ phim này khiến người ta nghĩ mãi.|这道菜吃完以后回味无穷。|Món ăn này ăn xong còn dư vị mãi.
+7146|=|Nhớ lại kỳ thi hôm đó, tôi vẫn còn hơi hồi hộp.|回想小时候，我们过得很快乐。|Nhớ lại hồi nhỏ, chúng tôi sống rất vui.
+7147|=|Ông ấy đang viết hồi ký của mình.|这本回忆录记录了他的一生。|Cuốn hồi ký này ghi lại cuộc đời ông ấy.
+7148|=|Anh ấy hối hận về lựa chọn của mình.|他悔恨自己没有好好学习。|Anh ấy ân hận vì mình đã không học hành chăm chỉ.
+7149|大风毁坏了很多房屋。|Gió lớn làm hư hại nhiều nhà cửa.|=|Xin đừng tùy tiện phá hoại công trình công cộng.
+7150|一场大火毁灭了整个村庄。|Một trận cháy lớn đã thiêu hủy cả ngôi làng.|保护环境，不要让地球毁灭在我们手里。|Hãy bảo vệ môi trường, đừng để Trái Đất bị hủy diệt trong tay chúng ta.
+7151|=|Hai con sông hợp lưu ở đây.|我们在学校门口汇合吧。|Chúng ta gặp nhau ở cổng trường nhé.
+7152|这本书汇集了他所有的作品。|Cuốn sách này tập hợp tất cả tác phẩm của ông ấy.|=|Chúng tôi đang thu thập ý kiến của mọi người.
+7153|=|Hoạt động này quy tụ rất nhiều người trẻ.|小溪汇聚成河。|Suối nhỏ hợp lại thành sông.
+7154|会场里坐满了记者。|Trong hội trường ngồi kín phóng viên.|=|Chúng tôi đến hội trường sớm để sắp xếp chỗ ngồi.
+7155|两位老朋友在机场会面。|Hai người bạn cũ gặp nhau ở sân bay.|我们约好明天上午会面。|Chúng tôi hẹn gặp nhau sáng mai.
+7156|=|Lãnh đạo hai nước sẽ hội đàm tại Bắc Kinh.|双方会晤后签署了协议。|Sau cuộc hội đàm, hai bên đã ký thỏa thuận.
+7157|他向我使了个眼色，我马上会意了。|Anh ấy nháy mắt ra hiệu với tôi, tôi hiểu ý ngay.|=|Anh ấy nhanh chóng hiểu ý nên không hỏi nữa.
+7158|=|Bệnh tình phức tạp, bệnh viện đã sắp xếp chuyên gia hội chẩn.|几位医生正在为他会诊。|Mấy vị bác sĩ đang hội chẩn cho anh ấy.
+7159|=|Anh ấy kể câu chuyện đó rất sinh động.|她绘声绘色地讲述了旅行的经历。|Cô ấy kể lại trải nghiệm chuyến đi một cách sống động.
+7160|=|Hắn dùng tiền hối lộ cảnh sát nhưng bị từ chối.|贿赂是违法的行为。|Hối lộ là hành vi phạm pháp.
+7161|他在事故中受伤，昏迷了三天。|Anh ấy bị thương trong vụ tai nạn, hôn mê ba ngày.|=|Bệnh nhân hiện đang trong tình trạng hôn mê sâu.
+7162|=|Cô ấy mặc chiếc váy cưới màu trắng.|她在店里试了好几套婚纱。|Cô ấy thử mấy bộ váy cưới ở cửa hàng.
+7163|他们的婚姻很幸福。|Cuộc hôn nhân của họ rất hạnh phúc.|婚姻需要双方共同经营。|Hôn nhân cần cả hai bên cùng vun đắp.
+7164|我被雨淋得浑身都湿了。|Tôi bị mưa ướt sũng cả người.|跑完步，我浑身是汗。|Chạy bộ xong, tôi mồ hôi đầm đìa khắp người.
+7165|他吓得魂都没了。|Anh ấy sợ đến hồn vía lên mây.|她整天魂不守舍的。|Cả ngày cô ấy cứ thẫn thờ như người mất hồn.
+7166|=|Công nhân dùng bê tông làm đường.|这座大楼是用钢筋混凝土建的。|Tòa nhà này được xây bằng bê tông cốt thép.
+7167|=|Đừng nhầm lẫn châu Mỹ với nước Mỹ, người châu Mỹ với người Mỹ.|=|Đừng nhầm lẫn nước Áo với nước Úc.
+7168|雨后河水变得很混浊。|Sau mưa, nước sông trở nên rất đục.|=|Nước sông này rất đục, không thể uống trực tiếp.
+7169|=|Nghe thầy giải thích xong, trong lòng tôi bỗng sáng tỏ hẳn ra.|这个碗边上豁了一个口子。|Miệng cái bát này bị sứt một chỗ.
+7170|=|Anh ấy liều đổ hết tiền vào cửa hàng nhỏ này.|=|Vì con, anh ấy đã liều hết mình.
+7171|=|Ông ấy là người rộng lượng, chẳng bao giờ so đo với ai.|她性格豁达，很少为小事烦恼。|Cô ấy tính tình phóng khoáng, ít khi phiền lòng vì chuyện nhỏ.
+7172|今天的活儿太多了，我得加班。|Hôm nay việc nhiều quá, tôi phải tăng ca.|爸爸在地里干活儿。|Bố đang làm việc ngoài ruộng.
+7173|你不听劝，摔倒了也是活该。|Bạn không nghe khuyên, bị ngã cũng đáng đời.|=|Anh ta vừa lái xe vừa nghịch điện thoại bị phạt, đáng đời.
+7174|我把钱存成了活期，随时可以取。|Tôi gửi tiền không kỳ hạn, có thể rút bất cứ lúc nào.|活期存款的利息比较低。|Lãi suất tiền gửi không kỳ hạn khá thấp.
+7175|=|Cửa hàng này gần đây làm ăn rất đắt khách.|他脾气很火暴。|Anh ấy tính tình rất nóng nảy.
+7176|=|Quán lẩu này vị ngon thật, lần sau chúng ta lại đến ăn nhé.|=|Khi ăn lẩu, thịt bò thái lát nhúng vài giây là chín.
+7177|烤肉要注意火候，太久就老了。|Nướng thịt phải canh lửa, nướng lâu quá sẽ dai.|他的书法已经练到了火候。|Thư pháp của ông ấy đã luyện đến độ thuần thục.
+7178|=|Khi kim loại cọ xát sẽ tóe ra tia lửa.|=|Ổ cắm đang tóe lửa.
+7179|=|Anh ấy cầm đuốc đi vào hang núi.|运动员手举火炬跑进了体育场。|Vận động viên cầm đuốc chạy vào sân vận động.
+7180|这道菜太辣了，嘴里火辣辣的。|Món này cay quá, miệng nóng rát.|=|Mắt đau rát như lửa đốt.
+7181|两个人聊得火热。|Hai người nói chuyện rôm rả.|=|Buổi trưa mùa hè, mặt trời rất nóng bỏng.
+7182|这是一座活火山。|Đây là một ngọn núi lửa đang hoạt động.|=|Ngọn núi lửa này đã phun trào hai lần trong năm nay.
+7183|=|Xin hãy trả lời email của tôi thật nhanh.|接到电话后，他火速赶到医院。|Nhận điện thoại xong, anh ấy tức tốc chạy đến bệnh viện.
+7184|炉子里的火焰很旺。|Ngọn lửa trong lò cháy rất mạnh.|=|Xin đừng lại gần ngọn lửa, rất nguy hiểm.
+7185|=|Loại thuốc súng này không được mang lên máy bay.|火药是中国古代四大发明之一。|Thuốc súng là một trong bốn phát minh lớn của Trung Quốc cổ đại.
+7186|=|Đồ ăn ở trường chúng tôi rất ngon.|=|Anh ấy lúc nào cũng phàn nàn đồ ăn không ngon.
+7187|每个人或多或少都有缺点。|Ai cũng ít nhiều có khuyết điểm.|这件事对他或多或少有些影响。|Việc này ít nhiều cũng ảnh hưởng đến anh ấy.
+7188|人民币是中国的货币。|Nhân dân tệ là tiền tệ của Trung Quốc.|=|Mỗi quốc gia đều có tiền tệ riêng.
+7189|=|Con đường này cấm xe tải lớn lưu thông.|=|Tải trọng của chiếc xe tải vượt quá ba tấn.
+7190|这些货物明天发出。|Lô hàng này ngày mai sẽ gửi đi.|=|Công ty này chủ yếu kinh doanh hàng nhập khẩu.
+7191|这家公司主要做货运生意。|Công ty này chủ yếu kinh doanh vận tải hàng hóa.|=|Tuyến đường sắt này chủ yếu dùng để chở hàng.
+7192|我们队最终获胜了。|Đội chúng tôi cuối cùng đã giành chiến thắng.|=|Họ rất may mắn khi trận đấu bước vào hiệp phụ, vì cuối cùng họ đã thắng.
+7193|=|Tôi vừa biết tin cuộc họp đổi sang ngày mai.|记者从有关部门获悉了这个消息。|Phóng viên đã nắm được tin này từ cơ quan chức năng.
+7194|=|Hút thuốc là một mối họa đối với sức khỏe.|这些老鼠祸害了不少庄稼。|Lũ chuột này đã phá hoại không ít hoa màu.
+7195|=|Vùng này xuất hiện ca bệnh tả, mọi người phải chú ý uống nước sạch.|霍乱是一种通过水传播的疾病。|Bệnh tả là một bệnh lây lan qua đường nước.
+7196|=|Đừng chế giễu giọng nói của người khác.|他的失败遭到了别人的讥笑。|Thất bại của anh ấy bị người khác chế giễu.
+7197|=|Với người đang đói, thức ăn nào cũng ngon.|世界上还有很多人生活在饥饿之中。|Trên thế giới vẫn còn nhiều người sống trong cảnh đói khát.
+7198|=|Trước khi máy bay cất cánh, xin tắt điện thoại trong khoang máy bay.|机舱里很安静，大家都在休息。|Trong khoang máy bay rất yên tĩnh, mọi người đều đang nghỉ ngơi.
+7199|这条路禁止机动车通行。|Con đường này cấm xe cơ giới lưu thông.|=|Mỗi ngày anh ấy đều dành ra một chút thời gian dự phòng.
+7200|=|Cậu ấy rất lanh lợi, gặp vấn đề lúc nào cũng nghĩ ra cách.|这只小狗非常机灵。|Chú chó nhỏ này rất lanh lợi.
+H7004|hừ; ngân nga, ậm ừ (hát khẽ)
+H7069|Hoa kiều (người Trung Quốc sống ở nước ngoài)
+H7070|người gốc Hoa (mang quốc tịch nước khác)
+H7094|mang, ôm (tâm trạng, hy vọng…)
+H7169|sứt, hở (huō); rộng mở, thông suốt (huò)
+H7175|nóng nảy; sôi động, đắt khách
