@@ -1,0 +1,221 @@
+9201|=|Hãy đo nhiệt độ nước trước rồi mới tắm cho bé.|今天海边的水温有点低，不适合游泳。|Hôm nay nhiệt độ nước ở biển hơi thấp, không thích hợp để bơi.
+9202|这片水域生活着很多种鱼。|Vùng nước này có rất nhiều loài cá sinh sống.|=|Vùng nước này cấm bơi lội.
+9203|这个小镇的水源是山上的泉水。|Nguồn nước của thị trấn nhỏ này là nước suối trên núi.|我们要保护水源，不能往河里扔垃圾。|Chúng ta phải bảo vệ nguồn nước, không được vứt rác xuống sông.
+9204|=|Kinh tế khá lên, tiền lương cũng nước lên thuyền lên.|房价上涨，房租也跟着水涨船高。|Giá nhà tăng, tiền thuê nhà cũng tăng theo.
+9205|他的中文已经达到了很高的水准。|Tiếng Trung của anh ấy đã đạt đến trình độ rất cao.|这家餐厅的服务水准一直很高。|Chất lượng phục vụ của nhà hàng này luôn rất cao.
+9206|=|Năm ngoái nguồn thu thuế của thành phố tăng lên khá nhiều.|政府用税收来修路和建学校。|Chính phủ dùng tiền thuế để làm đường và xây trường học.
+9207|她在一家税务师事务所上班。|Cô ấy làm việc ở một văn phòng tư vấn thuế.|=|Công ty cần xử lý rất nhiều vấn đề về thuế.
+9208|=|Tôi đã mua một chiếc túi ngủ mới.|晚上山上很冷，记得带上睡袋。|Buổi tối trên núi rất lạnh, nhớ mang theo túi ngủ.
+9209|我刚好路过这里，顺便来看看你。|Tôi tình cờ đi ngang qua đây nên tiện thể ghé thăm bạn.|=|Lúc đi siêu thị bạn tiện thể mua giúp tôi một chai sữa nhé.
+9210|=|Năm nay xuất khẩu nhiều hơn nhập khẩu, xuất hiện thặng dư thương mại.|去年我国对外贸易保持了较大的顺差。|Năm ngoái ngoại thương nước ta duy trì mức xuất siêu khá lớn.
+9211|=|Hôm nay đường thông thoáng, chúng tôi đến nơi rất nhanh.|=|Chiếc xe này chạy không còn trơn tru như trước nữa.
+9212|她从小就很顺从父母的意愿。|Từ nhỏ cô ấy đã rất nghe theo ý muốn của bố mẹ.|他不愿意一味顺从别人。|Anh ấy không muốn cứ mãi phục tùng người khác.
+9213|=|Anh ấy được thăng chức là chuyện hợp lẽ tự nhiên.|两人相爱多年，结婚是顺理成章的事。|Hai người yêu nhau nhiều năm, kết hôn là chuyện đương nhiên.
+9214|=|Tôi có thể tiện đường ghé thăm một chút được không?|=|Tan làm tôi tiện đường đi mua thức ăn.
+9215|=|Chúng tôi quyết định để mọi việc thuận theo tự nhiên, không cưỡng cầu nữa.|有些事情急不来，还是顺其自然吧。|Có những việc không thể vội được, cứ để thuận theo tự nhiên thôi.
+9216|=|Anh ấy nhân thế đóng cửa lại.|公司抓住机会，顺势推出了新产品。|Công ty nắm lấy cơ hội, thuận đà tung ra sản phẩm mới.
+9217|出门时请顺手把灯关了。|Khi ra ngoài nhờ tiện tay tắt đèn giúp.|=|Việc này tôi làm rất thuận tay.
+9218|=|Công việc này rất vừa ý.|祝你新的一年万事顺心！|Chúc bạn năm mới vạn sự như ý!
+9219|=|Chúng ta phải thích ứng với những thay đổi của thị trường.|我们要顺应时代的发展，不断学习新知识。|Chúng ta phải thuận theo sự phát triển của thời đại, không ngừng học kiến thức mới.
+9220|=|Cứ đi thẳng theo con đường này là bạn sẽ đến ga tàu điện ngầm.|=|Nước mắt chảy dài trên gò má cô ấy.
+9221|听到这个好消息，他的脸上瞬间露出了笑容。|Nghe tin vui này, trên mặt anh ấy lập tức nở nụ cười.|我用相机拍下了这个美好的瞬间。|Tôi đã dùng máy ảnh chụp lại khoảnh khắc đẹp đẽ này.
+9222|=|Nói trắng ra là để tiết kiệm tiền.|说白了，他就是不想帮忙。|Nói thẳng ra, anh ta chỉ là không muốn giúp.
+9223|=|Hôm nay anh ấy có đến hay không, tôi cũng không nói chắc được.|=|Anh ấy cũng không nói rõ được vấn đề nằm ở đâu.
+9224|=|Nói cho cùng, chúng tôi chỉ muốn giúp bạn.|说到底，健康比什么都重要。|Xét cho cùng, sức khỏe quan trọng hơn bất cứ thứ gì.
+9225|老师笑着说道：“大家辛苦了！”|Thầy giáo mỉm cười nói: “Mọi người vất vả rồi!”|他看了看手表，说道：“我们该出发了。”|Anh ấy nhìn đồng hồ rồi nói: “Chúng ta nên xuất phát rồi.”
+9226|他说干就干，第二天就开始跑步了。|Anh ấy nói là làm ngay, hôm sau đã bắt đầu chạy bộ.|大家都同意了，那我们就说干就干吧！|Mọi người đều đồng ý rồi, vậy chúng ta bắt tay làm luôn nhé!
+9227|他说谎被老师发现了。|Cậu ấy nói dối và bị thầy giáo phát hiện.|如果你经常说谎，别人就不会再相信你了。|Nếu bạn thường xuyên nói dối thì người khác sẽ không tin bạn nữa.
+9228|说老实话，这家饭馆的菜一般。|Nói thật lòng, món ăn của quán này cũng bình thường thôi.|说老实话，我一开始并不想来。|Nói thật, lúc đầu tôi không hề muốn đến.
+9229|这件事说起来话长。|Chuyện này kể ra thì dài lắm.|=|Nói thì dễ, làm mới khó!
+9230|=|Cô ấy đến gặp sếp xin giùm cho đồng nghiệp, mong đừng sa thải anh ấy.|你别替他说情了，他应该接受批评。|Bạn đừng xin giùm cho anh ta nữa, anh ta nên chịu phê bình.
+9231|邻居们喜欢在楼下说闲话。|Hàng xóm thích tụ tập dưới nhà buôn chuyện.|做好自己的事，不要怕别人说闲话。|Cứ làm tốt việc của mình, đừng sợ người khác dị nghị.
+9232|=|Nói thật, tôi không thích bộ phim này lắm.|说真的，你应该早点休息。|Nói thật nhé, bạn nên nghỉ ngơi sớm một chút.
+9233|=|Sau nhiều năm nỗ lực, cuối cùng chúng tôi đã gặt hái được thành quả lớn.|秋天到了，果园里硕果累累。|Mùa thu đến, vườn cây trĩu quả.
+9234|蜘蛛正在吐丝结网。|Con nhện đang nhả tơ giăng lưới.|=|Tôi muốn thái những củ khoai tây này thành sợi.
+9235|这条围巾是用丝绸做的，摸起来很舒服。|Chiếc khăn quàng này làm bằng lụa, sờ vào rất dễ chịu.|中国的丝绸自古以来就很有名。|Lụa Trung Quốc từ xưa đến nay đã rất nổi tiếng.
+9236|他对这件事丝毫不感兴趣。|Anh ấy không hề hứng thú chút nào với việc này.|时间很紧，我们不能有丝毫放松。|Thời gian rất gấp, chúng ta không được lơi lỏng dù chỉ một chút.
+9237|法院是国家的司法机关。|Tòa án là cơ quan tư pháp của nhà nước.|司法公正对社会非常重要。|Sự công bằng trong tư pháp rất quan trọng đối với xã hội.
+9238|=|Ở thành phố lớn, làm thêm giờ buổi tối là chuyện thường thấy.|现在用手机付款已经司空见惯了。|Bây giờ thanh toán bằng điện thoại đã trở thành chuyện bình thường.
+9239|这位老司令退休后住在乡下。|Vị tư lệnh già này sau khi nghỉ hưu sống ở nông thôn.|=|Ông ấy là tư lệnh hải quân.
+9240|=|Anh ấy lén để dành được một ít quỹ đen.|她用自己的私房钱给妈妈买了一件礼物。|Cô ấy dùng tiền riêng của mình mua cho mẹ một món quà.
+9241|=|Trong thành phố xe riêng ngày càng nhiều.|为了减少堵车，政府鼓励大家少开私家车。|Để giảm ùn tắc, chính phủ khuyến khích mọi người hạn chế lái xe riêng.
+9242|他在一所私立医院工作。|Anh ấy làm việc ở một bệnh viện tư.|=|Đây là một trường tư thục, học phí khá cao.
+9243|=|Chúng tôi biết rất ít về việc riêng của anh ấy.|=|Chiều nay tôi phải giải quyết một số việc riêng.
+9244|=|Anh ấy lén cho tôi xem ảnh của cô ấy.|=|Chúng ta có thể nói chuyện riêng về việc này.
+9245|=|Cửa hàng này là của tư nhân.|这几年私营企业发展得很快。|Mấy năm nay doanh nghiệp tư nhân phát triển rất nhanh.
+9246|=|Mảnh đất này thuộc sở hữu tư nhân, không được tùy tiện vào.|这些房子以前都是私有财产。|Những ngôi nhà này trước đây đều là tài sản tư nhân.
+9247|未经允许，不能私自进入实验室。|Chưa được cho phép thì không được tự ý vào phòng thí nghiệm.|他私自拿走了公司的资料。|Anh ta tự tiện lấy đi tài liệu của công ty.
+9248|听了老师的讲解，我的思路清楚多了。|Nghe thầy giảng xong, mạch suy nghĩ của tôi rõ ràng hơn nhiều.|=|Mạch suy nghĩ của anh ấy rất rõ ràng.
+9249|=|Mọi nỗi nhớ và lời chúc đều được gói vào lớp vỏ bánh sủi cảo mỏng manh ấy.|在国外的时候，我常常思念家乡。|Khi ở nước ngoài, tôi thường nhớ quê hương.
+9250|=|Khi gặp quyết định quan trọng, chúng ta phải suy trước tính sau rồi mới lựa chọn.|他思前想后，最后还是决定留下来。|Anh ấy suy đi tính lại, cuối cùng vẫn quyết định ở lại.
+9251|这个问题值得我们认真思索。|Vấn đề này đáng để chúng ta suy ngẫm nghiêm túc.|他坐在窗前，思索着明天的计划。|Anh ấy ngồi bên cửa sổ, suy ngẫm về kế hoạch ngày mai.
+9252|他把写错的那页纸撕了。|Anh ấy xé trang giấy viết sai đi.|妹妹不小心把书撕坏了。|Em gái không cẩn thận làm rách cuốn sách.
+9253|他还没死心，还想再试一次。|Anh ấy vẫn chưa từ bỏ, còn muốn thử thêm lần nữa.|=|Tôi khuyên bạn nên dứt bỏ hy vọng đi, anh ấy sẽ không quay lại đâu.
+9254|=|Anh ấy một lòng một dạ với cô ấy, luôn ủng hộ cô ấy.|这些老顾客一直死心塌地地支持这家小店。|Những khách quen này luôn một lòng ủng hộ cửa hàng nhỏ này.
+9255|北京的胡同里有很多四合院。|Trong các ngõ hẻm ở Bắc Kinh có rất nhiều nhà tứ hợp viện.|他们一家三代住在一个老四合院里。|Ba thế hệ nhà họ sống trong một căn tứ hợp viện cũ.
+9256|昆明四季如春，气候很舒服。|Côn Minh bốn mùa như mùa xuân, khí hậu rất dễ chịu.|这里四季分明，每个季节都很美。|Ở đây bốn mùa rõ rệt, mùa nào cũng đẹp.
+9257|=|Tôi thấy những con vật nhỏ chạy tán loạn khắp nơi.|=|Mọi người từ khắp nơi đến tham gia hoạt động.
+9258|这座寺庙已经有一千多年的历史了。|Ngôi chùa này đã có lịch sử hơn một nghìn năm.|很多游客来这座寺庙参观。|Rất nhiều du khách đến tham quan ngôi chùa này.
+9259|=|Mỗi ngày nông trại phải chuẩn bị rất nhiều thức ăn chăn nuôi.|这种饲料营养丰富，牛羊都爱吃。|Loại thức ăn chăn nuôi này giàu dinh dưỡng, trâu bò dê cừu đều thích ăn.
+9260|=|Nông trại này nuôi rất nhiều lợn và gà.|我爷爷在家里饲养了几只兔子。|Ông tôi nuôi mấy con thỏ ở nhà.
+9261|政府给小企业松绑，减少了很多手续。|Chính phủ nới lỏng quy định cho doanh nghiệp nhỏ, giảm bớt rất nhiều thủ tục.|家长应该给孩子松绑，让他们有更多自由时间。|Phụ huynh nên bớt gò bó con cái, để chúng có nhiều thời gian tự do hơn.
+9262|=|Sợi dây này hơi chùng, cần kéo căng lại.|年纪大了，皮肤会慢慢变得松弛。|Tuổi cao thì da sẽ dần trở nên chảy xệ.
+9263|=|Tòa nhà cao tầng đó đứng sừng sững giữa trung tâm thành phố.|远处耸立着一座座高山。|Phía xa sừng sững những ngọn núi cao.
+9264|=|Chúng tôi ra sân bay tiễn anh ấy.|大家到火车站为老师送别。|Mọi người ra ga tàu tiễn biệt thầy giáo.
+9265|警察正在搜查这栋大楼。|Cảnh sát đang lục soát tòa nhà này.|=|Tôi bị nhân viên hải quan khám xét ở sân bay.
+9266|他喜欢搜集各国的邮票。|Anh ấy thích sưu tầm tem của các nước.|=|Cảnh sát đang thu thập chứng cứ.
+9267|救援队连夜进山搜救失踪的登山者。|Đội cứu hộ suốt đêm vào núi tìm kiếm cứu nạn người leo núi mất tích.|地震发生后，搜救人员立刻赶到了现场。|Sau khi động đất xảy ra, nhân viên cứu hộ lập tức có mặt tại hiện trường.
+9268|他在网上搜寻有关这个城市的资料。|Anh ấy tìm kiếm trên mạng tài liệu về thành phố này.|=|Chúng tôi tìm điện thoại của anh ấy khắp công viên.
+9269|港口里停着几艘大船。|Trong cảng có mấy chiếc tàu lớn đang neo đậu.|一艘小船慢慢地向岸边驶来。|Một chiếc thuyền nhỏ chầm chậm tiến vào bờ.
+9270|=|Anh ấy hôn mê một ngày, cuối cùng đã tỉnh lại.|春天来了，大地开始苏醒。|Mùa xuân đến, đất trời bắt đầu thức giấc.
+9271|=|Bánh quy này rất giòn, ăn rất thơm.|这家店的桃酥又香又酥。|Bánh quy hạch đào của tiệm này vừa thơm vừa giòn xốp.
+9272|这件衣服的颜色太俗了。|Màu của chiếc áo này quê quá.|入乡随俗，到了外地要尊重当地的习惯。|Nhập gia tùy tục, đến nơi khác phải tôn trọng phong tục địa phương.
+9273|这是一句老俗话，大家都知道。|Đây là một câu tục ngữ xưa, ai cũng biết.|有句俗话叫“百闻不如一见”。|Có câu tục ngữ là “trăm nghe không bằng một thấy”.
+9274|俗话说，“一分耕耘，一分收获”。|Tục ngữ có câu: “Có công cày cấy thì có ngày thu hoạch”.|俗话说“熟能生巧”，多练习就会进步。|Người ta thường nói “trăm hay không bằng tay quen”, luyện tập nhiều sẽ tiến bộ.
+9275|=|Tôi nghe hiểu được phần lớn những gì họ nói, nhưng không hiểu những câu tục ngữ họ dùng.|=|Tiếng Trung của bạn giỏi thật, còn trích dẫn được cả tục ngữ.
+9276|我今天想吃素，不吃肉。|Hôm nay tôi muốn ăn chay, không ăn thịt.|她平时穿得很素，很少穿鲜艳的衣服。|Bình thường cô ấy ăn mặc rất giản dị, ít khi mặc đồ sặc sỡ.
+9277|=|Chúng tôi vốn không quen biết, nhưng anh ấy vẫn giúp tôi.|一位素不相识的老人给我指了路。|Một cụ già hoàn toàn xa lạ đã chỉ đường cho tôi.
+9278|=|Thầy giáo bảo chúng tôi tự tìm tư liệu để viết bài văn.|生活是写作最好的素材。|Cuộc sống là chất liệu tốt nhất cho việc viết lách.
+9279|他从小就喜欢画素描。|Từ nhỏ anh ấy đã thích vẽ ký họa.|这幅素描画的是我们学校的大门。|Bức ký họa này vẽ cổng trường chúng tôi.
+9280|她只吃素食，从来不吃肉。|Cô ấy chỉ ăn đồ chay, chưa bao giờ ăn thịt.|这家餐厅有专门的素食菜单。|Nhà hàng này có thực đơn chay riêng.
+9281|读书可以提高一个人的文化素养。|Đọc sách có thể nâng cao trình độ văn hóa của một người.|=|Anh ấy rất có học thức, đối xử với mọi người rất lễ phép.
+9282|=|Cô giáo dạy chúng tôi dùng đất sét nặn một con vật nhỏ.|这部小说塑造了很多鲜明的人物形象。|Cuốn tiểu thuyết này đã xây dựng nhiều hình tượng nhân vật sống động.
+9283|=|Cô ấy thường than thở với bạn bè rằng công việc quá mệt.|他从来不向别人诉苦，什么事都自己扛。|Anh ấy chưa bao giờ kể khổ với người khác, việc gì cũng tự mình gánh vác.
+9284|=|Cô ấy kể với bạn bè những phiền muộn của mình.|老人向我们诉说着年轻时的故事。|Cụ già kể cho chúng tôi nghe những câu chuyện thời trẻ.
+9285|这场诉讼持续了两年才结束。|Vụ kiện này kéo dài hai năm mới kết thúc.|=|Anh ấy quyết định khởi kiện công ty đó.
+9286|=|Tôi không thích ăn tỏi.|炒青菜的时候放一点蒜会更香。|Khi xào rau cho thêm chút tỏi sẽ thơm hơn.
+9287|=|Anh ta lúc nào cũng tính kế người khác, mọi người đều không thích anh ta.|他算计着这个月的钱够不够花。|Anh ấy đang tính xem tiền tháng này có đủ tiêu không.
+9288|=|Mẹ kể hồi mẹ đi học vẫn còn có cuộc thi tính toán bằng bàn tính.|=|Bây giờ đã rất ít người còn dùng bàn tính.
+9289|=|Cửa hàng này vẫn còn dùng bàn tính để tính sổ.|=|Ăn xong chúng ta ra quầy thanh toán.
+9290|虽说他年纪不大，但是做事很稳重。|Tuy anh ấy tuổi còn trẻ nhưng làm việc rất chín chắn.|=|Tuy trời rất lạnh nhưng chúng tôi vẫn đi dạo.
+9291|=|Loại quảng cáo này có thể thấy khắp nơi trên phố.|在这座城市，自行车随处可见。|Ở thành phố này, xe đạp có thể thấy ở khắp nơi.
+9292|=|Anh ấy không thích chạy theo đám đông, luôn có chính kiến riêng.|买东西别总是随大溜，要看自己需不需要。|Mua sắm đừng lúc nào cũng chạy theo số đông, phải xem mình có cần hay không.
+9293|=|Thầy giáo gọi ngẫu nhiên ba bạn trả lời câu hỏi.|电脑会随机选出十名幸运观众。|Máy tính sẽ chọn ngẫu nhiên mười khán giả may mắn.
+9294|=|Nghe điện thoại reo, anh ấy liền nhấc máy.|门铃响了，妈妈随即去开门。|Chuông cửa reo, mẹ liền ra mở cửa.
+9295|我总是随身带着一把雨伞。|Tôi lúc nào cũng mang theo một chiếc ô bên mình.|=|Khi ra ngoài xin mang theo chứng minh thư bên mình.
+9296|=|Bạn có thể học mọi lúc mọi nơi.|有了手机，我们可以随时随地联系家人。|Có điện thoại, chúng ta có thể liên lạc với gia đình mọi lúc mọi nơi.
+9297|放假了，我可以随心所欲地安排时间。|Được nghỉ rồi, tôi có thể sắp xếp thời gian tùy thích.|在公共场所不能随心所欲，要遵守规则。|Ở nơi công cộng không được muốn làm gì thì làm, phải tuân thủ quy tắc.
+9298|=|Chuyến du lịch lần này rất vừa ý.|这件事办得很遂心，大家都很满意。|Việc này làm rất vừa ý, mọi người đều hài lòng.
+9299|火车穿过一条长长的隧道。|Tàu hỏa chạy qua một đường hầm dài.|这条隧道把两座城市连了起来。|Đường hầm này nối liền hai thành phố.
+9300|熬夜对身体有损。|Thức khuya có hại cho sức khỏe.|他说话太损了，大家都不喜欢他。|Anh ta ăn nói quá cay độc, mọi người đều không thích anh ta.
+9301|请爱护公物，不要随意损坏。|Xin hãy giữ gìn của công, đừng tùy tiện làm hư hỏng.|这台电脑的屏幕已经损坏了。|Màn hình của chiếc máy tính này đã bị hỏng.
+9302|=|Anh ta luôn hại người lợi mình, mọi người đều không muốn hợp tác với anh ta.|我们不能做损人利己的事情。|Chúng ta không được làm những việc hại người lợi mình.
+9303|=|Thường xuyên thức khuya sẽ làm tổn hại cơ thể.|他在比赛中膝盖受了损伤。|Anh ấy bị chấn thương đầu gối trong trận đấu.
+9304|小乌龟把头缩进了壳里。|Chú rùa con rụt đầu vào trong mai.|=|Quần áo giặt xong sẽ bị co lại.
+9305|=|Chiếc áo len này giặt xong thì bị co rút.|物价上涨，我们的工资好像缩水了。|Vật giá tăng, tiền lương của chúng tôi dường như bị teo lại.
+9306|=|Con phố này là hình ảnh thu nhỏ của thành phố.|这个小村庄的变化是中国农村发展的缩影。|Sự thay đổi của ngôi làng nhỏ này là hình ảnh thu nhỏ của sự phát triển nông thôn Trung Quốc.
+9307|=|Văn bản đã được gửi đến các phòng ban trực thuộc công ty.|请填写你所属的部门和姓名。|Vui lòng điền bộ phận bạn trực thuộc và họ tên.
+9308|所谓“朋友”，就是在你困难时帮助你的人。|Cái gọi là “bạn bè” chính là người giúp bạn khi bạn gặp khó khăn.|这就是他所谓的好办法吗？|Đây chính là cái gọi là cách hay của anh ta sao?
+9309|他为自己的所作所为感到后悔。|Anh ấy cảm thấy hối hận vì những việc mình đã làm.|孩子的所作所为常常是在模仿父母。|Những việc trẻ con làm thường là bắt chước bố mẹ.
+9310|=|Anh ấy yêu cầu cửa hàng bồi thường vì vấn đề chất lượng sản phẩm.|航班取消后，很多乘客向航空公司索赔。|Sau khi chuyến bay bị hủy, nhiều hành khách đòi hãng hàng không bồi thường.
+9311|他帮助别人从来不索取回报。|Anh ấy giúp người khác chưa bao giờ đòi hỏi báo đáp.|=|Bạn có thể yêu cầu thêm tài liệu trên trang web.
+9312|=|Đã vậy anh ấy không đến thì chúng ta cứ tự đi luôn.|雨越下越大，我们索性在咖啡馆里多坐一会儿。|Mưa ngày càng to, chúng tôi dứt khoát ngồi lại quán cà phê thêm một lúc.
+9313|手机连续输错三次密码就会被锁定。|Điện thoại nhập sai mật khẩu ba lần liên tiếp sẽ bị khóa.|我们已经锁定了目标客户。|Chúng tôi đã xác định được khách hàng mục tiêu.
+9314|我们应该尊重他人的选择。|Chúng ta nên tôn trọng lựa chọn của người khác.|不要随便把自己的想法强加给他人。|Đừng tùy tiện áp đặt suy nghĩ của mình lên người khác.
+9315|=|Tối qua mưa to, mái nhà cũ đã bị sập.|大雪把棚子压塌了。|Tuyết rơi dày đã đè sập cái lán.
+9316|=|Họ đang mở rộng con đường này.|多读书可以拓宽我们的视野。|Đọc nhiều sách có thể mở rộng tầm nhìn của chúng ta.
+9317|=|Công ty đang mở rộng thị trường nước ngoài.|参加社团活动能拓展自己的交际圈。|Tham gia hoạt động câu lạc bộ có thể mở rộng vòng giao tiếp của bản thân.
+9318|我们踏上了回家的路。|Chúng tôi đã lên đường về nhà.|=|Cô ấy bước lên sân khấu và bắt đầu hát.
+9319|=|Lốp xe đạp của tôi bị đâm thủng, đành dắt xe đến tiệm sửa xe để vá lốp.|这只猫一胎生了五只小猫。|Con mèo này một lứa đẻ năm con mèo con.
+9320|=|Bác sĩ nói thai nhi rất khỏe mạnh.|孕妇要注意营养，这对胎儿很重要。|Phụ nữ mang thai cần chú ý dinh dưỡng, điều này rất quan trọng với thai nhi.
+9321|=|Tan làm chúng ta đi chơi bi-a nhé.|他打台球打得很好。|Anh ấy chơi bi-a rất giỏi.
+9322|最近我开始跟着视频学太极。|Gần đây tôi bắt đầu học thái cực theo video.|他学了三年太极，身体越来越好。|Anh ấy học thái cực ba năm, sức khỏe ngày càng tốt hơn.
+9323|=|Anh ấy cho rằng thái cực quyền đã cải thiện cuộc sống của mình.|=|Ở Trung Quốc rất nhiều người già tập thái cực quyền vào buổi sáng.
+9324|人们都希望过上太平的日子。|Mọi người đều mong được sống những ngày thái bình.|这里多年来一直很太平。|Nhiều năm nay nơi này luôn rất yên bình.
+9325|=|Ông ấy được coi là bậc thầy trong giới vật lý.|这位老先生是中国书法界的泰斗。|Cụ ông này là bậc tôn sư của giới thư pháp Trung Quốc.
+9326|=|Đứa trẻ này ham chơi quá, ngày nào tan học về việc đầu tiên cũng là chơi game.|做人不能太贪，要知足。|Làm người không được quá tham, phải biết đủ.
+9327|他贪婪地吸着新鲜空气。|Anh ấy hít lấy hít để không khí trong lành.|贪婪的人永远不会满足。|Người tham lam không bao giờ thấy thỏa mãn.
+9328|=|Cậu bé ham chơi quá, lúc nào cũng không làm bài tập.|这孩子聪明，就是有点贪玩儿。|Đứa trẻ này thông minh, chỉ là hơi ham chơi.
+9329|那个官员因为贪污被判了刑。|Viên quan chức đó bị kết án vì tham ô.|贪污是一种严重的违法行为。|Tham ô là một hành vi vi phạm pháp luật nghiêm trọng.
+9330|他在路边摆了个水果摊。|Anh ấy bày một sạp hoa quả bên đường.|她把地图摊在桌子上。|Cô ấy trải tấm bản đồ ra bàn.
+9331|=|Anh ấy mệt đến mức nằm bẹp trên ghế sofa.|听到这个消息，他一下子瘫坐在地上。|Nghe tin này, anh ấy lập tức ngồi phịch xuống đất.
+9332|大雪导致城市交通瘫痪。|Tuyết lớn khiến giao thông thành phố bị tê liệt.|他因为一次事故下半身瘫痪了。|Vì một tai nạn mà anh ấy bị liệt nửa người dưới.
+9333|=|Năm nào bà cũng làm mấy vò dưa muối, vị rất ngon, hàng xóm đều thích ăn.|这坛酒已经放了十年了。|Vò rượu này đã để mười năm rồi.
+9334|=|Bây giờ chưa thể nói đến chuyện ra nước ngoài, chúng tôi còn chưa dành dụm đủ tiền.|我只是会一点儿，谈不上精通。|Tôi chỉ biết một chút thôi, chưa đến mức thông thạo.
+9335|谈到家乡，他总是很激动。|Nhắc đến quê hương, anh ấy luôn rất xúc động.|=|Khi nói về biến đổi khí hậu toàn cầu, người ta thường dùng từ “hiệu ứng nhà kính”.
+9336|大家都在谈论昨天的比赛。|Mọi người đều đang bàn tán về trận đấu hôm qua.|我们不应该在背后谈论别人。|Chúng ta không nên bàn tán về người khác sau lưng họ.
+9337|每次谈起小时候的事，奶奶都很开心。|Mỗi lần nhắc đến chuyện hồi nhỏ, bà đều rất vui.|他很少向别人谈起自己的家庭。|Anh ấy ít khi kể với người khác về gia đình mình.
+9338|=|Khi ho anh ấy có rất nhiều đờm.|感冒以后，我嗓子里总有痰。|Sau khi bị cảm, cổ họng tôi lúc nào cũng có đờm.
+9339|坦白地说，我不同意你的看法。|Thẳng thắn mà nói, tôi không đồng ý với quan điểm của bạn.|=|Tôi có nên thành thật kể với cô ấy về quá khứ của mình không?
+9340|朋友之间应该坦诚相待。|Bạn bè với nhau nên đối xử chân thành, thẳng thắn.|=|Cô ấy rất thẳng thắn, luôn nói thẳng suy nghĩ của mình.
+9341|=|Trong bảo tàng có một chiếc xe tăng cũ.|这个男孩最喜欢玩坦克模型。|Cậu bé này thích nhất là chơi mô hình xe tăng.
+9342|=|Anh ấy nói chuyện rất thẳng thắn, chúng tôi đều rất quý.|我坦率地告诉他，这个计划行不通。|Tôi thẳng thắn nói với anh ấy rằng kế hoạch này không khả thi.
+9343|=|Anh ấy bình thản đối mặt với lời phê bình.|她坦然地接受了失败。|Cô ấy thản nhiên chấp nhận thất bại.
+9344|她给睡着的孩子盖上了一条毯子。|Cô ấy đắp một tấm chăn lên đứa trẻ đang ngủ.|=|Tối nay hơi lạnh, đắp chăn vào nhé.
+9345|=|Mùa đông đi du lịch phương Bắc, chúng tôi quây quanh bếp than trong sân nhà nông nướng khoai lang ăn.|我们用炭火烤肉吃。|Chúng tôi dùng lửa than để nướng thịt ăn.
+9346|他把头探出窗外看了看。|Anh ấy thò đầu ra ngoài cửa sổ nhìn một chút.|你先去探探他的口气。|Bạn đi dò ý anh ấy trước xem sao.
+9347|=|Radar có thể dò được mục tiêu ở xa.|科学家用卫星探测海洋的温度。|Các nhà khoa học dùng vệ tinh để đo nhiệt độ đại dương.
+9348|每年春节，他都会回国探亲。|Tết Nguyên đán năm nào anh ấy cũng về nước thăm người thân.|=|Tuần sau tôi về quê thăm gia đình.
+9349|=|Anh ấy luôn tìm tòi lời giải cho vấn đề.|科学家们不断探求宇宙的奥秘。|Các nhà khoa học không ngừng tìm tòi những bí ẩn của vũ trụ.
+9350|叔叔有时会来探望我们。|Chú thỉnh thoảng đến thăm chúng tôi.|=|Cuối tuần tôi đến bệnh viện thăm người bạn bị ốm.
+9351|他喜欢去山里探险。|Anh ấy thích vào núi thám hiểm.|这本书讲的是一次南极探险的故事。|Cuốn sách này kể về một chuyến thám hiểm Nam Cực.
+9352|我们要减少碳排放，保护环境。|Chúng ta phải giảm phát thải carbon, bảo vệ môi trường.|钻石和石墨都是由碳组成的。|Kim cương và than chì đều được cấu tạo từ carbon.
+9353|=|Tết Nguyên Tiêu cả nhà chúng tôi cùng ăn bánh trôi.|妈妈煮了一锅芝麻馅的汤圆。|Mẹ nấu một nồi bánh trôi nhân vừng.
+9354|他是我的堂哥。|Anh ấy là anh họ bên nội của tôi.|今天下午我们有两堂课。|Chiều nay chúng tôi có hai tiết học.
+9355|孩子们都喜欢吃糖果。|Trẻ con đều thích ăn kẹo.|过年时，桌子上摆满了糖果和水果。|Dịp Tết, trên bàn bày đầy bánh kẹo và hoa quả.
+9356|=|Ông tôi bị tiểu đường, phải ăn ít đường, chú ý chế độ ăn uống.|糖尿病患者要定期检查血糖。|Người bệnh tiểu đường phải kiểm tra đường huyết định kỳ.
+9357|=|Nếu trời mưa thì chúng tôi sẽ không đi.|倘若有什么问题，请随时联系我。|Nếu có vấn đề gì, xin cứ liên hệ với tôi bất cứ lúc nào.
+9358|=|Mồ hôi chảy ròng ròng trên mặt anh ấy.|她的眼泪不停地往下淌。|Nước mắt cô ấy không ngừng chảy xuống.
+9359|小心，汤很烫！|Cẩn thận, canh rất nóng!|我昨天去理发店烫了头发。|Hôm qua tôi đến tiệm cắt tóc uốn tóc.
+9360|=|Lần đi taxi này để tôi trả tiền.|这顿饭不用你掏钱，我请客。|Bữa này bạn không cần móc tiền, tôi mời.
+9361|一说到足球，他就滔滔不绝。|Hễ nói đến bóng đá là anh ấy nói thao thao bất tuyệt.|他滔滔不绝地讲了一个小时。|Anh ấy nói liền một mạch suốt một tiếng đồng hồ.
+9362|遇到问题不能逃避，要勇敢面对。|Gặp vấn đề không được trốn tránh, phải dũng cảm đối mặt.|他总是找借口逃避家务。|Anh ấy luôn tìm cớ để trốn việc nhà.
+9363|这栋楼的每一层都有逃生通道。|Mỗi tầng của tòa nhà này đều có lối thoát hiểm.|发生火灾时，要走楼梯逃生，不要坐电梯。|Khi xảy ra hỏa hoạn, phải đi cầu thang bộ để thoát thân, đừng đi thang máy.
+9364|=|Sau khi phạm tội, hắn ta luôn lẩn trốn bên ngoài.|为了躲避洪水，村民们纷纷逃亡到山上。|Để tránh lũ lụt, dân làng lần lượt chạy lên núi.
+9365|=|Cửa hàng này bán bát đĩa bằng gốm sứ.|景德镇的陶瓷非常有名。|Gốm sứ Cảnh Đức Trấn vô cùng nổi tiếng.
+9366|旅行能陶冶人的性情。|Du lịch có thể rèn giũa tính tình con người.|=|Âm nhạc có thể bồi dưỡng tâm hồn.
+9367|=|Anh ấy say sưa đắm chìm trong âm nhạc.|=|Cô ấy chìm đắm trong hạnh phúc.
+9368|=|Cô ấy thích nhất là săn quần áo vừa rẻ vừa đẹp trên mạng, tháng nào cũng mua mấy bộ.|做饭前要把米淘干净。|Trước khi nấu cơm phải vo gạo sạch.
+9369|=|Đứa trẻ này rất nghịch, trong giờ học lúc nào cũng nói chuyện.|小猫很淘气，把毛线弄得到处都是。|Con mèo con rất tinh nghịch, làm cuộn len vương vãi khắp nơi.
+9370|我们队在第一轮比赛中就被淘汰了。|Đội chúng tôi bị loại ngay từ vòng đấu đầu tiên.|这种旧手机早就被市场淘汰了。|Loại điện thoại cũ này đã bị thị trường đào thải từ lâu.
+9371|我要去向他讨个说法。|Tôi phải đến đòi anh ta một lời giải thích.|她嘴甜，很讨老人的喜欢。|Cô ấy ngọt miệng, rất được lòng người già.
+9372|你不用刻意讨好别人。|Bạn không cần cố tình lấy lòng người khác.|=|Anh ta luôn nịnh bợ lãnh đạo để được thăng chức.
+9373|她买东西喜欢讨价还价。|Cô ấy mua đồ thích mặc cả.|=|Khi mua đồ ở chợ, chúng ta có thể trả giá.
+9374|她说话很甜，很讨人喜欢。|Cô ấy ăn nói ngọt ngào, rất được mọi người yêu mến.|=|Đứa trẻ này rất đáng yêu.
+9375|每次去外地旅游，我都会买一些当地特产。|Mỗi lần đi du lịch nơi khác, tôi đều mua một ít đặc sản địa phương.|=|Tôi mang cho bạn một ít đặc sản Hải Nam.
+9376|=|Quy định này thường không cho phép, nhưng lần này được coi là trường hợp đặc biệt.|这只是一个特例，不能代表全部。|Đây chỉ là một trường hợp cá biệt, không thể đại diện cho tất cả.
+9377|在法律面前，任何人都没有特权。|Trước pháp luật, không ai có đặc quyền.|会员享有优先购票的特权。|Hội viên được hưởng đặc quyền ưu tiên mua vé.
+9378|=|Khách mời đặc biệt hôm nay là thầy Vương.|他特邀几位专家来参加会议。|Anh ấy mời riêng mấy vị chuyên gia đến dự hội nghị.
+9379|你有什么特长？|Bạn có sở trường gì?|=|Mỗi người đều có sở trường riêng.
+9380|这是厨师特制的蛋糕。|Đây là chiếc bánh ngọt do đầu bếp làm riêng.|=|Cửa hàng này bán tương ớt làm theo công thức riêng, vị rất ngon.
+9381|诚实是他身上最可贵的特质。|Trung thực là phẩm chất quý giá nhất ở anh ấy.|=|Mỗi người đều có những đặc điểm riêng của mình.
+9382|我周末要腾出时间陪孩子。|Cuối tuần tôi phải dành thời gian ở bên con.|请大家往里走，给后面的人腾点地方。|Mọi người vui lòng đi vào trong, nhường chút chỗ cho người phía sau.
+9383|=|Bà thích ngồi nghỉ trên ghế mây.|阳台上放着两把藤椅。|Ngoài ban công đặt hai chiếc ghế mây.
+9384|=|Chúng ta phải loại bỏ những sản phẩm không đạt chuẩn.|统计时要剔除无效的数据。|Khi thống kê phải loại bỏ những dữ liệu không hợp lệ.
+9385|他搬来一把梯子，爬上去换灯泡。|Anh ấy mang một chiếc thang đến, trèo lên thay bóng đèn.|上梯子的时候要小心。|Khi leo thang phải cẩn thận.
+9386|她工作认真，很快就被提拔了。|Cô ấy làm việc chăm chỉ, chẳng bao lâu đã được đề bạt.|=|Lãnh đạo quyết định đề bạt cô ấy làm trưởng phòng.
+9387|=|Trời mưa rồi, đường trơn, đi đường phải đề phòng bị ngã.|网上骗子很多，要提防上当。|Trên mạng có nhiều kẻ lừa đảo, phải đề phòng bị mắc lừa.
+9388|=|Bơ được chiết xuất từ sữa bò.|=|Họ tinh luyện đồng từ quặng.
+9389|=|Ủy ban đã đề cử anh ấy làm ứng cử viên.|这部电影获得了三项大奖提名。|Bộ phim này đã nhận được đề cử ở ba giải thưởng lớn.
+9390|=|Tàu hỏa bắt đầu tăng tốc, chẳng mấy chốc đã đến ga.|这条铁路提速以后，到上海只要三个小时。|Sau khi tuyến đường sắt này được nâng tốc độ, đi Thượng Hải chỉ mất ba tiếng.
+9391|=|Kết quả thi vẫn chưa có, ngày nào tôi cũng thấp thỏm lo âu.|孩子一个人出远门，妈妈一直提心吊胆。|Con đi xa một mình, mẹ lúc nào cũng nơm nớp lo sợ.
+9392|我提议大家周末一起去爬山。|Tôi đề nghị cuối tuần mọi người cùng đi leo núi.|大家都同意了他的提议。|Mọi người đều đồng ý với đề xuất của anh ấy.
+9393|因为下雨，比赛提早结束了。|Vì trời mưa nên trận đấu kết thúc sớm hơn dự kiến.|我们提早出发，免得堵车。|Chúng ta xuất phát sớm hơn để tránh bị tắc đường.
+9394|=|Hôm nay tôi không được khỏe lắm, mong mọi người thông cảm.|父母工作很辛苦，我们要体谅他们。|Bố mẹ làm việc rất vất vả, chúng ta phải thấu hiểu cho họ.
+9395|他有一份体面的工作。|Anh ấy có một công việc đàng hoàng.|=|Anh ấy ăn mặc rất chỉnh tề.
+9396|运动员每天都要进行体能训练。|Vận động viên ngày nào cũng phải luyện tập thể lực.|爬山很考验人的体能。|Leo núi rất thử thách thể lực con người.
+9397|他对妻子非常体贴。|Anh ấy rất chu đáo với vợ.|=|Cô ấy rất chu đáo, luôn quan tâm đến cảm nhận của người khác.
+9398|你发烧了吗？先量一下体温吧。|Bạn bị sốt à? Đo nhiệt độ cơ thể trước đã.|人的正常体温在三十六到三十七摄氏度之间。|Nhiệt độ cơ thể bình thường của con người nằm trong khoảng 36 đến 37 độ C.
+9399|这所大学有完善的教学体系。|Trường đại học này có hệ thống giảng dạy hoàn thiện.|我们要建立更好的医疗服务体系。|Chúng ta cần xây dựng hệ thống dịch vụ y tế tốt hơn.
+9400|=|Những vấn đề này xét cho cùng là vấn đề của cơ chế.|=|Chúng tôi đang cải cách hệ thống giáo dục.
+H9210|thặng dư (thương mại, cán cân thanh toán); xuất siêu
+H9225|nói rằng, nói (dẫn lời trực tiếp); (khẩu ngữ) bàn bạc, thảo luận
+H9229|nói đến, nhắc tới; nói ra thì, kể ra thì
+H9247|tự ý; tự tiện (không xin phép)
+H9256|bốn mùa (xuân, hạ, thu, đông)
+H9264|tiễn đưa; tiễn biệt
+H9269|chiếc (lượng từ cho tàu, thuyền)
+H9271|giòn xốp, giòn tan; bánh xốp giòn; (người) mềm nhũn, rã rời
+H9272|phong tục, tập quán; thông tục, đại chúng; tầm thường, quê mùa
+H9276|trắng; mộc mạc, giản dị (màu sắc); đồ chay, ăn chay; xưa nay, vốn
+H9300|giảm, mất; làm hại, làm hỏng; (khẩu ngữ) cay độc, độc mồm
+H9311|đòi, đòi lấy; xin (tài liệu, thông tin)
+H9312|dứt khoát; cứ thế mà; đành luôn
+H9322|thái cực (khởi nguyên vũ trụ trong triết học cổ Trung Quốc); (khẩu ngữ) thái cực quyền
+H9328|ham chơi
+H9333|vò, hũ, chum; đàn (nơi tế lễ); giới (văn đàn, thể đàn)
+H9353|bánh trôi, chè trôi nước (viên bột nếp, thường ăn vào Tết Nguyên Tiêu)
+H9359|nóng bỏng; làm bỏng; uốn (tóc); là, ủi (quần áo)
+H9368|vo (gạo), đãi; tìm mua, săn (hàng); nạo vét
+H9371|đòi, xin; chuốc lấy, gây ra; được (lòng), làm cho (ai thích); thảo luận
+H9382|phi, nhảy vọt; bay lên; dọn ra, để trống (chỗ, thời gian)
