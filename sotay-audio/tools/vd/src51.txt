@@ -1,0 +1,224 @@
+10001|这个软件的安全漏洞已经修补好了。|Lỗ hổng bảo mật của phần mềm này đã được vá xong.|奶奶戴上老花镜，慢慢修补那件旧毛衣。|Bà đeo kính lão, chậm rãi vá lại chiếc áo len cũ.
+10002|为了顺利推进项目，我们已经修订了几次计划。|Để dự án tiến triển thuận lợi, chúng tôi đã sửa đổi kế hoạch vài lần.|这本词典去年修订过一次。|Cuốn từ điển này đã được hiệu đính một lần vào năm ngoái.
+10003|村民们自己出钱出力修路。|Dân làng tự góp tiền góp sức làm đường.|为了修路，村里向大家集资。|Để sửa đường, làng đã quyên góp tiền của mọi người.
+10004|他的手指修长，很适合弹钢琴。|Ngón tay anh ấy thon dài, rất hợp để chơi piano.|她的身材很修长。|Dáng người cô ấy rất cao ráo, thon thả.
+10005|老师让我们修正答案。|Thầy giáo bảo chúng tôi sửa lại đáp án.|我们根据实验结果修正了原来的结论。|Chúng tôi đã điều chỉnh kết luận ban đầu dựa trên kết quả thí nghiệm.
+10006|我对自己的行为感到羞愧。|Tôi cảm thấy xấu hổ về hành vi của mình.|他羞愧地低下了头。|Anh ấy xấu hổ cúi đầu xuống.
+10007|从山顶上可以欣赏到秀丽的海景。|Từ trên đỉnh núi có thể ngắm cảnh biển tuyệt đẹp.|这座小城风景秀丽。|Thị trấn nhỏ này phong cảnh xinh đẹp.
+10008|这里的风景很秀美。|Phong cảnh ở đây rất thanh tú, đẹp đẽ.|她写得一手秀美的毛笔字。|Cô ấy viết chữ thư pháp bằng bút lông rất đẹp và thanh thoát.
+10009|妈妈在枕套上绣了两朵花。|Mẹ thêu hai bông hoa lên vỏ gối.|这幅十字绣她绣了整整三个月。|Bức tranh thêu chữ thập này cô ấy thêu suốt ba tháng.
+10010|朋友有困难，我们不能袖手旁观。|Bạn bè gặp khó khăn, chúng ta không thể khoanh tay đứng nhìn.|看到有人摔倒，他没有袖手旁观，马上过去扶。|Thấy có người ngã, anh ấy không đứng nhìn mà lập tức chạy tới đỡ.
+10011|门把手上有很多锈。|Trên tay nắm cửa có rất nhiều gỉ sét.|这把旧锁已经锈住了，打不开。|Chiếc khóa cũ này đã gỉ cứng lại, không mở được.
+10012|狗的嗅觉比人类敏锐得多。|Khứu giác của chó nhạy bén hơn con người nhiều.|我的嗅觉不太好。|Khứu giác của tôi không tốt lắm.
+10013|进入实验室前须换上工作服。|Trước khi vào phòng thí nghiệm phải thay đồ bảo hộ.|申请人须年满十八岁。|Người nộp đơn phải đủ mười tám tuổi.
+10014|他刚生完病，身体还很虚，医生让他在家多休息几天。|Anh ấy vừa ốm dậy, cơ thể vẫn còn rất yếu, bác sĩ bảo anh ấy nghỉ ở nhà thêm vài ngày.|这些数字有点虚，不太可信。|Những con số này hơi ảo, không đáng tin lắm.
+H10014|hư, không thực; trống rỗng; yếu (sức khỏe); chột dạ
+10015|这部小说里的人物都是虚构的。|Các nhân vật trong cuốn tiểu thuyết này đều là hư cấu.|记者不能虚构新闻。|Phóng viên không được bịa đặt tin tức.
+10016|他总是活在虚幻的世界里。|Anh ấy luôn sống trong thế giới hư ảo.|梦里的一切都是虚幻的。|Mọi thứ trong giấc mơ đều là hư ảo.
+10017|这家公司因为发布虚假广告被罚款了。|Công ty này bị phạt tiền vì đăng quảng cáo sai sự thật.|网上有不少虚假的评论，要注意分辨。|Trên mạng có không ít bình luận giả, cần chú ý phân biệt.
+10018|学生可以通过虚拟实验室做化学实验。|Học sinh có thể làm thí nghiệm hóa học qua phòng thí nghiệm ảo.|这款游戏有一个虚拟世界，大家可以在里面聊天。|Trò chơi này có một thế giới ảo, mọi người có thể trò chuyện trong đó.
+H10018|ảo (thế giới ảo, kỹ thuật số); mô phỏng; giả định, hư cấu
+10019|他大病一场，身体非常虚弱。|Anh ấy vừa ốm một trận nặng, cơ thể vô cùng suy yếu.|他饿了一天，说话的声音很虚弱。|Anh ấy nhịn đói cả ngày, giọng nói rất yếu ớt.
+10020|我不喜欢他，因为他太虚伪了。|Tôi không thích anh ta vì anh ta quá giả dối.|他当面说好话，背后却批评你，真虚伪。|Anh ta trước mặt thì nói lời hay, sau lưng lại chê bai bạn, thật đạo đức giả.
+10021|办理签证需提供护照和照片。|Làm thị thực cần cung cấp hộ chiếu và ảnh.|完成这项工作需三天时间。|Hoàn thành công việc này cần ba ngày.
+10022|列车徐徐开进了车站。|Đoàn tàu chầm chậm tiến vào ga.|晚风徐徐吹来，非常凉爽。|Gió chiều nhè nhẹ thổi tới, rất mát mẻ.
+10023|爸爸不许我晚上一个人出去。|Bố không cho phép tôi buổi tối ra ngoài một mình.|他许下诺言，一定会回来看我们。|Anh ấy hứa chắc chắn sẽ quay về thăm chúng tôi.
+10024|没有许可证不得进入。|Không có giấy phép thì không được vào.|开餐馆必须先办好营业许可证。|Mở nhà hàng phải làm xong giấy phép kinh doanh trước.
+10025|清晨，旭日从海面上慢慢升起。|Sáng sớm, mặt trời từ từ nhô lên trên mặt biển.|我们在山顶上看到了旭日东升。|Chúng tôi đã ngắm mặt trời mọc ở phía đông trên đỉnh núi.
+10026|请大家按序入场，不要拥挤。|Mời mọi người vào theo thứ tự, đừng chen lấn.|这本书的序是他的老师写的。|Lời tựa của cuốn sách này do thầy của anh ấy viết.
+H10026|thứ tự; trình tự; lời tựa; mở đầu
+10027|一场精彩的晚会拉开了节日的序幕。|Một buổi dạ hội đặc sắc đã mở màn cho ngày lễ.|话剧的序幕只有五分钟，却非常吸引人。|Màn mở đầu của vở kịch chỉ có năm phút nhưng rất cuốn hút.
+H10027|màn mở đầu (kịch); sự mở màn, khởi đầu (của sự kiện)
+10028|他向我们叙述了事情的经过。|Anh ấy kể lại cho chúng tôi diễn biến sự việc.|这篇文章用第一人称叙述。|Bài văn này được kể ở ngôi thứ nhất.
+10029|这杯茶喝完了，我再给你续上。|Uống hết cốc trà này rồi, để tôi rót thêm cho bạn.|合同快到期了，我们打算再续一年。|Hợp đồng sắp hết hạn, chúng tôi định gia hạn thêm một năm.
+10030|酗酒对身体伤害很大。|Nghiện rượu gây hại rất lớn cho sức khỏe.|他以前常常酗酒，现在已经戒了。|Trước đây anh ấy thường uống rượu say sưa, giờ đã cai rồi.
+10031|他有点儿絮叨，总是说个不停。|Anh ấy hơi lắm lời, lúc nào cũng nói không ngừng.|妈妈总是絮叨让我多穿点儿衣服。|Mẹ lúc nào cũng lải nhải bảo tôi mặc thêm áo.
+10032|这家公司宣称新产品完全没有副作用。|Công ty này tuyên bố sản phẩm mới hoàn toàn không có tác dụng phụ.|他宣称自己是第一个发现这个问题的人。|Anh ta tuyên bố mình là người đầu tiên phát hiện vấn đề này.
+10033|校长在大会上宣读了表扬名单。|Hiệu trưởng đã đọc danh sách khen thưởng tại buổi đại hội.|法官当庭宣读了判决书。|Thẩm phán đã tuyên đọc bản án ngay tại tòa.
+H10033|đọc to (văn bản) trước mọi người; tuyên đọc
+10034|主席宣告会议开始。|Chủ tọa tuyên bố cuộc họp bắt đầu.|医生宣告手术非常成功。|Bác sĩ công bố ca phẫu thuật rất thành công.
+10035|医学生毕业时要宣誓，承诺救死扶伤。|Sinh viên y khoa khi tốt nghiệp phải tuyên thệ, cam kết cứu người chữa bệnh.|新兵们在国旗下庄严宣誓。|Các tân binh trang nghiêm tuyên thệ dưới lá quốc kỳ.
+10036|她常常通过跑步宣泄压力。|Cô ấy thường giải tỏa áp lực bằng cách chạy bộ.|哭也是一种宣泄情绪的方式。|Khóc cũng là một cách để trút bỏ cảm xúc.
+H10036|trút ra, giải tỏa (cảm xúc); tháo, thoát (nước)
+10037|会议最后发表了一份共同宣言。|Cuối hội nghị đã công bố một bản tuyên bố chung.|这句话成了他们的爱情宣言。|Câu nói này đã trở thành lời tuyên ngôn tình yêu của họ.
+10038|他在网上宣扬自己的观点。|Anh ấy truyền bá quan điểm của mình trên mạng.|这部电影宣扬了助人为乐的精神。|Bộ phim này tuyên truyền tinh thần vui vẻ giúp đỡ người khác.
+10039|图书馆里请勿大声喧哗。|Trong thư viện xin đừng nói to ồn ào.|门外一阵喧哗，原来是孩子们放学了。|Ngoài cửa ồn ào một hồi, hóa ra là bọn trẻ tan học.
+10040|我喜欢安静，不喜欢喧闹的地方。|Tôi thích yên tĩnh, không thích những nơi ồn ào.|这条街晚上很喧闹。|Con phố này buổi tối rất náo nhiệt ồn ào.
+10041|这个说法有点玄，我不信。|Cách nói này hơi khó tin, tôi không tin.|这次差点儿迟到，真玄！|Lần này suýt nữa thì muộn, hú vía thật!
+H10041|huyền bí, khó hiểu; (khẩu ngữ) khó tin, hú vía; màu đen
+10042|这个价格这么低，里面肯定有玄机。|Giá thấp thế này, bên trong chắc chắn có điều mờ ám.|他的话里藏着玄机，你要好好想想。|Trong lời anh ấy ẩn chứa thâm ý, bạn phải nghĩ cho kỹ.
+H10042|điều bí ẩn bên trong; thâm ý; huyền cơ (Đạo, Phật)
+10043|门口悬挂着一面国旗。|Trước cửa treo một lá quốc kỳ.|请把灯笼悬挂在大门两边。|Hãy treo đèn lồng ở hai bên cổng.
+10044|这部电视剧每集都留下悬念。|Mỗi tập của bộ phim truyền hình này đều để lại tình tiết gây tò mò.|比赛还剩一分钟，结果已经没有悬念了。|Trận đấu còn một phút, kết quả đã không còn gì phải hồi hộp.
+H10044|sự hồi hộp, tình tiết gây tò mò (phim, truyện); điều chưa rõ kết quả
+10045|两队实力悬殊。|Thực lực hai đội chênh lệch rất lớn.|他们俩年龄悬殊，却是好朋友。|Hai người họ tuổi tác chênh lệch nhiều nhưng lại là bạn thân.
+10046|这条山路沿着悬崖峭壁，非常危险。|Con đường núi này chạy dọc vách đá dựng đứng, rất nguy hiểm.|他站在悬崖边上，看着下面的大海。|Anh ấy đứng bên mép vách núi, nhìn xuống biển bên dưới.
+10047|这首歌的旋律非常优美。|Giai điệu bài hát này rất du dương.|这段旋律我听了一遍就记住了。|Đoạn giai điệu này tôi nghe một lần là nhớ.
+10048|不要靠近河里的旋涡，很危险。|Đừng lại gần xoáy nước trên sông, rất nguy hiểm.|他陷入了感情的旋涡，不知道怎么办。|Anh ấy rơi vào vòng xoáy tình cảm, không biết phải làm sao.
+10049|今天有很多选民去投票站投票。|Hôm nay có rất nhiều cử tri đến điểm bỏ phiếu để bầu cử.|候选人在广场上向选民发表演讲。|Ứng cử viên phát biểu trước cử tri tại quảng trường.
+10050|在设置里可以找到这个功能的选项。|Có thể tìm thấy tùy chọn của chức năng này trong phần cài đặt.|这道题有四个选项，只有一个是对的。|Câu hỏi này có bốn phương án, chỉ có một phương án đúng.
+10051|公司选用了这个软件。|Công ty đã chọn dùng phần mềm này.|做这道菜要选用新鲜的鱼。|Làm món này phải chọn cá tươi.
+10052|他总喜欢在朋友面前炫耀自己的新车。|Anh ấy luôn thích khoe chiếc xe mới của mình trước mặt bạn bè.|有本事不用炫耀，大家都看得见。|Có bản lĩnh thì không cần khoe khoang, mọi người đều thấy cả.
+H10052|khoe khoang; phô trương
+10053|帮我削一下土豆。|Gọt giúp tôi mấy củ khoai tây.|他用小刀削苹果，皮一直没断。|Anh ấy dùng dao nhỏ gọt táo, vỏ không hề đứt.
+10054|不断的批评削弱了他的信心。|Những lời chỉ trích liên tục đã làm suy giảm lòng tin của anh ấy.|这项政策削弱了小企业的竞争力。|Chính sách này đã làm suy yếu sức cạnh tranh của doanh nghiệp nhỏ.
+10055|我买了一双黑色的靴子。|Tôi đã mua một đôi bốt màu đen.|他把靴子上的泥巴刮掉了。|Anh ấy cạo sạch bùn trên đôi ủng.
+10056|按这个穴位能减轻头疼。|Ấn vào huyệt này có thể giảm đau đầu.|中医常常通过按摩穴位来治病。|Đông y thường chữa bệnh bằng cách xoa bóp huyệt đạo.
+10057|这份工作要求本科以上学历。|Công việc này yêu cầu trình độ đại học trở lên.|学历高不一定能力强。|Học vấn cao chưa chắc năng lực đã giỏi.
+10058|学校授予我学士学位。|Nhà trường trao cho tôi bằng cử nhân.|她是一名法学学士，现在在律师事务所工作。|Cô ấy là cử nhân luật, hiện làm việc ở văn phòng luật sư.
+10059|这种学说在当时影响很大。|Học thuyết này thời đó có ảnh hưởng rất lớn.|孔子的学说对中国文化影响深远。|Học thuyết của Khổng Tử có ảnh hưởng sâu rộng đến văn hóa Trung Quốc.
+10060|他小时候在村里的学堂读书。|Hồi nhỏ ông ấy học ở trường làng.|过去的学堂里，学生要背很多古文。|Ở trường học thời xưa, học trò phải học thuộc rất nhiều cổ văn.
+10061|他因为家里困难，不得不中断学业。|Vì gia đình khó khăn, anh ấy buộc phải gián đoạn việc học.|他一直自强不息，终于完成了学业。|Anh ấy luôn không ngừng vươn lên, cuối cùng đã hoàn thành việc học.
+10062|他十五岁就跟师傅学艺。|Mười lăm tuổi anh ấy đã theo thầy học nghề.|学艺要有耐心，不能怕吃苦。|Học nghề phải có lòng kiên nhẫn, không được sợ vất vả.
+H10062|học nghề; học nghệ thuật, học tay nghề
+10063|老师关心每一位学子。|Thầy giáo quan tâm đến từng học trò.|每年都有很多学子来北京求学。|Mỗi năm đều có rất nhiều học sinh, sinh viên đến Bắc Kinh học tập.
+10064|远处的雪山在阳光下闪闪发光。|Ngọn núi tuyết phía xa lấp lánh dưới ánh mặt trời.|他们花了五天才登上那座雪山。|Họ mất năm ngày mới leo lên được ngọn núi tuyết đó.
+10065|工资刚被削减，房租又涨，真是雪上加霜。|Lương vừa bị cắt giảm, tiền nhà lại tăng, đúng là họa vô đơn chí.|他刚丢了工作，又生了病，真是雪上加霜。|Anh ấy vừa mất việc lại đổ bệnh, thật là đã khổ lại càng khổ.
+10066|他们身上流着同样的血脉。|Trong người họ chảy cùng một dòng máu.|医生说他的血脉不通，需要检查。|Bác sĩ nói khí huyết của anh ấy không thông, cần kiểm tra.
+H10066|mạch máu; huyết mạch; huyết thống, dòng máu
+10067|医生说他腿上有血栓，需要尽快治疗。|Bác sĩ nói chân anh ấy có cục máu đông, cần điều trị sớm.|长时间坐飞机容易形成血栓。|Ngồi máy bay lâu dễ hình thành huyết khối.
+10068|老王身体检查的结果别的方面都挺正常，就是血压有点高。|Kết quả khám sức khỏe của ông Vương các mặt khác đều khá bình thường, chỉ có huyết áp hơi cao.|你最近量过血压吗？|Gần đây bạn có đo huyết áp không?
+10069|他们之间没有血缘关系。|Giữa họ không có quan hệ huyết thống.|中国人很重视血缘和家族。|Người Trung Quốc rất coi trọng huyết thống và dòng tộc.
+10070|他因为救人得到了一枚勋章。|Anh ấy được tặng một tấm huân chương vì đã cứu người.|他把爷爷的勋章挂在墙上。|Anh ấy treo tấm huân chương của ông nội lên tường.
+10071|我们家过年喜欢熏腊肉。|Nhà tôi dịp Tết thích hun khói thịt muối.|厨房的烟把眼睛熏得直流泪。|Khói trong bếp làm cay mắt chảy nước mắt liên tục.
+H10071|hun khói; xông (khói, mùi)
+10072|她从小受到音乐的熏陶。|Cô ấy từ nhỏ đã được âm nhạc hun đúc.|好的环境能熏陶孩子的性格。|Môi trường tốt có thể hun đúc tính cách của trẻ.
+10073|他们在山里寻了三天，终于找到了那只小狗。|Họ tìm trong núi ba ngày, cuối cùng đã tìm thấy chú chó nhỏ đó.|你别拿我寻开心了。|Bạn đừng lấy tôi ra làm trò đùa nữa.
+10074|今年夏天热得不寻常。|Mùa hè năm nay nóng bất thường.|这种花在南方很寻常。|Loài hoa này ở miền Nam rất bình thường.
+10075|我一直在寻觅合适的房子。|Tôi vẫn luôn tìm kiếm một căn nhà phù hợp.|科学家们一直在寻觅治疗这种病的方法。|Các nhà khoa học vẫn luôn tìm kiếm phương pháp chữa căn bệnh này.
+10076|警察每天在社区巡逻。|Cảnh sát tuần tra trong khu dân cư hằng ngày.|晚上保安会在小区里巡逻两次。|Buổi tối bảo vệ sẽ đi tuần trong khu chung cư hai lần.
+10077|他在马戏团工作了二十多年，专门负责驯狮子和老虎。|Ông ấy làm ở rạp xiếc hơn hai mươi năm, chuyên phụ trách huấn luyện sư tử và hổ.|他花了半年时间驯这匹马。|Anh ấy mất nửa năm để thuần con ngựa này.
+H10077|thuần hóa; dạy (thú); thuần, dễ bảo
+10078|这项工作要循序渐进，不要急。|Công việc này phải làm từng bước theo trình tự, đừng vội.|学习是一个循序渐进的过程。|Học tập là một quá trình tiến bộ dần từng bước.
+10079|他在比赛中的表现不逊色于任何人。|Màn thể hiện của anh ấy trong cuộc thi không thua kém bất kỳ ai.|这家小店的菜一点儿也不比大饭店逊色。|Món ăn của quán nhỏ này không hề thua kém nhà hàng lớn.
+H10079|kém cỏi; thua kém (thường dùng: 毫不逊色 không hề thua kém)
+10080|他因为迟到被老师训了一顿。|Anh ấy bị thầy giáo mắng một trận vì đến muộn.|他把孩子训哭了。|Anh ấy mắng con đến phát khóc.
+10081|这丫头真聪明。|Con bé này thông minh thật.|小丫头，快过来吃饭！|Con bé ơi, mau lại đây ăn cơm!
+H10081|con bé, cô bé (cách gọi thân mật); a hoàn, nữ tì (thời xưa)
+10082|这支球队在场上压倒了对手。|Đội bóng này đã áp đảo đối thủ trên sân.|在工作中，安全压倒一切。|Trong công việc, an toàn là trên hết.
+10083|请把图片压缩后再发给我。|Vui lòng nén ảnh lại rồi hãy gửi cho tôi.|公司决定压缩开支。|Công ty quyết định cắt giảm chi tiêu.
+10084|别压抑自己的感受，说出来吧。|Đừng kìm nén cảm xúc của mình, hãy nói ra đi.|这间屋子又小又暗，让人觉得很压抑。|Căn phòng này vừa nhỏ vừa tối, khiến người ta thấy rất ngột ngạt.
+10085|老板不应该压制员工的意见。|Ông chủ không nên đè nén ý kiến của nhân viên.|主队一开场就压制住了对手。|Đội chủ nhà ngay từ đầu trận đã áp chế được đối thủ.
+10086|他把房子押给了银行。|Anh ấy đã thế chấp căn nhà cho ngân hàng.|租这套房子要押一个月的房租。|Thuê căn hộ này phải đặt cọc một tháng tiền nhà.
+10087|老师一进来，教室里鸦雀无声。|Thầy giáo vừa bước vào, lớp học im phăng phắc.|他一开口，会场里顿时鸦雀无声。|Ông ấy vừa cất lời, hội trường lập tức lặng như tờ.
+10088|每天刷牙才能保护好牙齿。|Đánh răng mỗi ngày mới bảo vệ tốt được răng.|我的牙齿有点儿疼，得去看牙医。|Răng tôi hơi đau, phải đi khám nha sĩ.
+10089|牙膏快用完了，记得再买一支。|Kem đánh răng sắp hết rồi, nhớ mua thêm một tuýp.|这种牙膏有薄荷味。|Loại kem đánh răng này có vị bạc hà.
+10090|春天来了，树枝上长出了很多嫩绿的新芽。|Mùa xuân đến, trên cành cây đâm ra nhiều chồi non xanh mướt.|种子已经长出了小芽。|Hạt giống đã nảy mầm nhỏ.
+10091|他从小又聋又哑，但很爱画画。|Anh ấy từ nhỏ đã vừa điếc vừa câm, nhưng rất thích vẽ tranh.|我喊了一天，嗓子都哑了。|Tôi hét cả ngày, cổ họng khản đặc rồi.
+H10091|câm; khàn (giọng)
+10092|烟从烟囱里冒了出来。|Khói bốc ra từ ống khói.|工厂的烟囱又高又大。|Ống khói của nhà máy vừa cao vừa to.
+10093|节日晚上有烟火表演。|Tối ngày lễ có màn trình diễn pháo hoa.|他住在深山里，好像不食人间烟火。|Ông ấy sống trong núi sâu, như thể không vướng bụi trần.
+10094|大雨把路都淹了。|Mưa lớn làm ngập hết đường rồi.|水太深了，差点儿淹到我的脖子。|Nước sâu quá, suýt ngập đến cổ tôi.
+10095|因为下雨，比赛往后延了一天。|Vì trời mưa, trận đấu lùi lại một ngày.|截止日期能不能再延几天？|Hạn chót có thể kéo dài thêm vài ngày không?
+10096|这个药能延缓病情。|Thuốc này có thể làm chậm tiến triển của bệnh.|多运动可以延缓衰老。|Vận động nhiều có thể làm chậm quá trình lão hóa.
+10097|因为大雾，很多航班都延误了。|Vì sương mù dày, nhiều chuyến bay bị chậm trễ.|病人送来太晚，延误了治疗。|Bệnh nhân được đưa đến quá muộn nên bị lỡ thời điểm điều trị.
+10098|他做事很严谨。|Anh ấy làm việc rất cẩn thận, chặt chẽ.|这篇论文结构严谨，观点清楚。|Bài luận văn này kết cấu chặt chẽ, quan điểm rõ ràng.
+10099|加油站内严禁吸烟。|Nghiêm cấm hút thuốc trong trạm xăng.|很多国家严禁买卖野生动物。|Nhiều quốc gia nghiêm cấm mua bán động vật hoang dã.
+10100|现在的情况很严峻，我们要做好准备。|Tình hình hiện nay rất nghiêm trọng, chúng ta phải chuẩn bị sẵn sàng.|公司正面临严峻的挑战。|Công ty đang đối mặt với thách thức khắc nghiệt.
+10101|我们需要一个严密的计划。|Chúng ta cần một kế hoạch chặt chẽ.|机场的安全检查非常严密。|Việc kiểm tra an ninh ở sân bay rất nghiêm ngặt.
+10102|请注意你的言辞。|Xin hãy chú ý lời lẽ của bạn.|他言辞激烈地批评了这种做法。|Ông ấy dùng lời lẽ gay gắt phê phán cách làm này.
+10103|每个人都要对自己在网上的言论负责。|Mỗi người đều phải chịu trách nhiệm về phát ngôn của mình trên mạng.|他的这番言论引起了很大争议。|Phát ngôn này của anh ta đã gây ra tranh cãi lớn.
+10104|他言行一致，大家都很信任他。|Anh ấy nói và làm như nhau, mọi người đều rất tin tưởng anh ấy.|父母的言行会影响孩子。|Lời nói và việc làm của cha mẹ sẽ ảnh hưởng đến con cái.
+10105|海边的岩石被海浪冲得很光滑。|Những tảng đá ven biển bị sóng xô mài nhẵn bóng.|从远处看，岩石像一张人的脸。|Nhìn từ xa, tảng đá giống như khuôn mặt người.
+10106|长江沿岸有很多美丽的城市。|Dọc bờ sông Trường Giang có rất nhiều thành phố xinh đẹp.|台风可能影响东南沿岸地区。|Bão có thể ảnh hưởng đến khu vực ven biển đông nam.
+10107|我们沿途拍了很多照片。|Dọc đường chúng tôi đã chụp rất nhiều ảnh.|沿途的风景非常美。|Phong cảnh dọc đường rất đẹp.
+10108|地铁沿线的房子更贵。|Nhà dọc tuyến tàu điện ngầm đắt hơn.|高铁沿线的城市发展得很快。|Các thành phố dọc tuyến đường sắt cao tốc phát triển rất nhanh.
+10109|天气炎热，大家都待在家里。|Trời nóng nực, mọi người đều ở trong nhà.|炎热的夏天，食物很容易坏。|Mùa hè nóng bức, thức ăn rất dễ hỏng.
+10110|这种药可以消除炎症。|Loại thuốc này có thể tiêu viêm.|伤口发红发热，可能有炎症了。|Vết thương sưng đỏ và nóng, có thể đã bị viêm rồi.
+10111|专家们正在研讨这个问题的解决办法。|Các chuyên gia đang thảo luận cách giải quyết vấn đề này.|这个方案还需要大家进一步研讨。|Phương án này còn cần mọi người nghiên cứu thảo luận thêm.
+10112|在民间传说里，阎王掌管地府，审判人的善恶。|Trong truyền thuyết dân gian, Diêm Vương cai quản âm phủ, phán xét thiện ác của con người.|他的老板脾气很大，大家都叫他“活阎王”。|Ông chủ của anh ấy rất nóng tính, mọi người đều gọi ông ta là "Diêm Vương sống".
+H10112|Diêm Vương (vua cõi âm); (bóng) kẻ hung dữ, tàn ác
+10113|这个问题又衍生出了很多新问题。|Vấn đề này lại phát sinh thêm nhiều vấn đề mới.|这部小说衍生出了两部电视剧。|Từ cuốn tiểu thuyết này đã ra đời hai bộ phim truyền hình.
+10114|他用笑容掩盖内心的紧张。|Anh ấy dùng nụ cười để che giấu sự căng thẳng trong lòng.|事实是掩盖不了的。|Sự thật là không thể che đậy được.
+10115|他跑在前面，我在后面掩护他。|Anh ấy chạy phía trước, tôi ở phía sau yểm trợ anh ấy.|他利用夜色作掩护，悄悄离开了。|Anh ấy lợi dụng màn đêm làm vỏ bọc, lặng lẽ rời đi.
+10116|他努力掩饰自己的失望。|Anh ấy cố gắng che giấu nỗi thất vọng của mình.|她红着脸，掩饰不住内心的高兴。|Cô ấy đỏ mặt, không giấu nổi niềm vui trong lòng.
+10117|他看到同事升职就眼红了。|Thấy đồng nghiệp được thăng chức, anh ấy liền đỏ mắt ghen tị.|别眼红别人的成功，自己努力才是最重要的。|Đừng ghen tị với thành công của người khác, tự mình cố gắng mới là quan trọng nhất.
+10118|这次出国旅行让我大开眼界。|Chuyến du lịch nước ngoài lần này khiến tôi được mở rộng tầm mắt.|多读书可以开阔眼界。|Đọc nhiều sách có thể mở mang tầm nhìn.
+10119|他给了我一个眼色，让我别说话。|Anh ấy nháy mắt ra hiệu cho tôi đừng nói.|他很会看人眼色，从不说错话。|Anh ấy rất biết nhìn sắc mặt người khác, chưa bao giờ nói sai lời.
+10120|她的眼神里充满了期待。|Ánh mắt cô ấy tràn đầy mong đợi.|只一个眼神，她就明白了我的意思。|Chỉ một ánh mắt, cô ấy đã hiểu ý tôi.
+10121|眼下最重要的是把身体养好。|Trước mắt điều quan trọng nhất là dưỡng cho khỏe người.|眼下正是收苹果的季节。|Hiện giờ đang đúng mùa thu hoạch táo.
+10122|语言会随着时间演变。|Ngôn ngữ sẽ biến đổi theo thời gian.|这个汉字的写法经过了很长时间的演变。|Cách viết của chữ Hán này đã trải qua một thời gian dài biến đổi.
+10123|演播室里的灯光很亮。|Ánh đèn trong phòng thu rất sáng.|主持人提前一个小时来到演播室。|Người dẫn chương trình đến phòng thu sớm một tiếng.
+10124|他演技很好，观众都很喜欢他。|Anh ấy diễn xuất rất tốt, khán giả đều rất yêu thích.|这位年轻演员的演技越来越成熟了。|Diễn xuất của diễn viên trẻ này ngày càng chín chắn.
+10125|学校今天演练消防疏散。|Hôm nay trường diễn tập sơ tán phòng cháy chữa cháy.|比赛前，队员们反复演练了这套动作。|Trước trận đấu, các đội viên đã tập đi tập lại bài động tác này.
+10126|老师演示了实验的步骤。|Thầy giáo đã làm mẫu các bước thí nghiệm.|我用电脑给大家演示一下怎么操作。|Tôi dùng máy tính trình diễn cho mọi người xem cách thao tác.
+10127|演讲者精彩的演说给我们留下了深刻的印象。|Bài diễn thuyết đặc sắc của diễn giả đã để lại ấn tượng sâu sắc cho chúng tôi.|校长在毕业典礼上发表了演说。|Hiệu trưởng đã phát biểu tại lễ tốt nghiệp.
+10128|我们昨天进行了火警演习。|Hôm qua chúng tôi đã diễn tập báo cháy.|地震演习的时候，同学们都很认真。|Khi diễn tập phòng chống động đất, các bạn học sinh đều rất nghiêm túc.
+10129|他从小就喜欢演戏。|Anh ấy thích diễn kịch từ nhỏ.|别再演戏了，我知道你在装。|Đừng diễn nữa, tôi biết bạn đang giả vờ.
+10130|她想进入演艺圈。|Cô ấy muốn bước vào giới showbiz.|他在演艺圈工作了二十多年。|Anh ấy đã làm việc trong giới giải trí hơn hai mươi năm.
+10131|这位演员精彩地演绎了这个角色。|Diễn viên này đã thể hiện vai diễn một cách xuất sắc.|她很好地演绎了这首情歌。|Cô ấy đã thể hiện bản tình ca này rất hay.
+H10131|thể hiện, diễn (vai diễn, bài hát); diễn dịch, suy diễn (logic)
+10132|他整天抱怨，大家都厌烦了。|Anh ta suốt ngày than phiền, mọi người đều chán ngấy rồi.|同样的话说多了，别人会厌烦的。|Cùng một câu nói mãi, người khác sẽ thấy phiền.
+10133|他厌倦了每天重复的工作。|Anh ấy đã chán ngán công việc lặp đi lặp lại hằng ngày.|一天到晚对着电脑，你不觉得厌倦吗？|Suốt ngày nhìn máy tính, bạn không thấy chán sao?
+10134|这块肉太硬了，我嚼了半天还是咽不下去。|Miếng thịt này dai quá, tôi nhai mãi mà vẫn không nuốt nổi.|他把想说的话又咽了回去。|Anh ấy lại nuốt những lời định nói vào trong.
+H10134|nuốt; nghẹn ngào (đọc yè); họng (đọc yān)
+10135|我咽喉疼，想喝点热水。|Tôi đau họng, muốn uống chút nước nóng.|唱歌太多容易伤咽喉。|Hát quá nhiều dễ tổn thương cổ họng.
+10136|她穿的红裙子很艳丽。|Chiếc váy đỏ cô ấy mặc rất rực rỡ.|花园里开满了艳丽的花朵。|Khu vườn nở đầy những bông hoa rực rỡ.
+10137|这批货到了以后要先验一下。|Lô hàng này đến nơi thì phải kiểm tra trước đã.|去医院验个血就知道了。|Đến bệnh viện xét nghiệm máu là biết ngay.
+H10137|kiểm tra; xét nghiệm; nghiệm (hiệu quả)
+10138|我们明天验收工程。|Ngày mai chúng tôi nghiệm thu công trình.|新房子验收合格以后才能入住。|Nhà mới phải nghiệm thu đạt yêu cầu rồi mới được vào ở.
+10139|请先验证你的手机号码。|Vui lòng xác minh số điện thoại của bạn trước.|实验验证了他的猜想。|Thí nghiệm đã chứng thực giả thuyết của anh ấy.
+10140|国庆节晚上，广场上放起了焰火。|Tối Quốc khánh, trên quảng trường bắn pháo hoa.|从我家的窗户就能看到焰火。|Từ cửa sổ nhà tôi có thể nhìn thấy pháo hoa.
+10141|春天来了，燕子回到我们的屋檐下。|Mùa xuân đến, chim én trở về dưới mái hiên nhà chúng tôi.|燕子在电线上排成一排。|Chim én đậu thành một hàng trên dây điện.
+10142|广场上很多人在扭秧歌。|Trên quảng trường có nhiều người đang múa ương ca.|奶奶参加了社区的秧歌队。|Bà tôi tham gia đội múa ương ca của khu phố.
+10143|他扬起手向我们打招呼，脸上带着灿烂的笑容。|Anh ấy giơ tay lên chào chúng tôi, trên mặt nở nụ cười rạng rỡ.|风一吹，地上的沙子扬得到处都是。|Gió vừa thổi, cát dưới đất bay tung khắp nơi.
+10144|他的检测结果是阳性。|Kết quả xét nghiệm của anh ấy là dương tính.|法语的名词分阳性和阴性。|Danh từ tiếng Pháp chia thành giống đực và giống cái.
+10145|路边有一排高高的杨树。|Ven đường có một hàng cây dương cao vút.|春天，杨树上飘下很多白色的杨絮。|Mùa xuân, từ cây dương bay xuống nhiều bông tơ trắng.
+10146|她的脸上洋溢着幸福的笑容。|Trên gương mặt cô ấy rạng ngời nụ cười hạnh phúc.|晚会上洋溢着欢乐的气氛。|Buổi dạ hội tràn ngập không khí vui tươi.
+10147|他一个人工作，养活全家五口人。|Một mình anh ấy đi làm nuôi cả gia đình năm người.|我已经能养活自己了。|Tôi đã có thể tự nuôi sống bản thân rồi.
+10148|他退休后每月都领养老金。|Sau khi nghỉ hưu, hằng tháng ông ấy đều lĩnh lương hưu.|很多年轻人开始关心养老金的问题。|Nhiều người trẻ bắt đầu quan tâm đến vấn đề lương hưu.
+10149|这家养老院的环境很好，服务也很贴心。|Viện dưỡng lão này môi trường rất tốt, dịch vụ cũng rất chu đáo.|志愿者们每周去养老院看望老人。|Các tình nguyện viên hằng tuần đến viện dưỡng lão thăm các cụ.
+10150|他最近开始养生，早睡早起。|Gần đây anh ấy bắt đầu chú ý dưỡng sinh, ngủ sớm dậy sớm.|很多年轻人也开始重视养生了。|Nhiều người trẻ cũng bắt đầu coi trọng việc dưỡng sinh.
+10151|他们在湖里养殖螃蟹。|Họ nuôi cua trong hồ.|他在海边养殖海带，收入不错。|Anh ấy nuôi trồng rong biển ở ven biển, thu nhập khá tốt.
+10152|水是由氢和氧组成的。|Nước được cấu tạo từ hydro và oxy.|高原上空气里的氧比较少。|Trên cao nguyên, oxy trong không khí tương đối ít.
+10153|被蚊子叮了，好痒。|Bị muỗi đốt, ngứa quá.|我的背上有点儿痒，你帮我挠一下。|Lưng tôi hơi ngứa, bạn gãi giúp tôi một chút.
+10154|这项调查的样本有一千人。|Mẫu của cuộc khảo sát này gồm một nghìn người.|研究人员从每个班随机抽取样本。|Các nhà nghiên cứu chọn mẫu ngẫu nhiên từ mỗi lớp.
+10155|这些样品是免费的，您可以拿回去试试。|Những mẫu thử này miễn phí, quý khách có thể mang về dùng thử.|请先寄两个样品给我们。|Vui lòng gửi trước cho chúng tôi hai sản phẩm mẫu.
+10156|孩子夜里怕妖怪，不敢自己睡。|Đứa trẻ ban đêm sợ yêu quái, không dám ngủ một mình.|《西游记》里有很多妖怪。|Trong "Tây Du Ký" có rất nhiều yêu quái.
+10157|他邀我周末去看电影。|Anh ấy rủ tôi cuối tuần đi xem phim.|我们邀了几位老同学一起吃饭。|Chúng tôi đã mời vài người bạn học cũ cùng đi ăn.
+10158|这些漂亮的瓷器都是在传统的窑里烧出来的，每一件都不一样。|Những đồ sứ đẹp này đều được nung trong lò truyền thống, mỗi món một khác.|这座古窑已经有几百年的历史了。|Lò nung cổ này đã có lịch sử mấy trăm năm.
+10159|不要相信网上的谣言。|Đừng tin những tin đồn trên mạng.|谣言很快就传遍了整个学校。|Tin đồn nhanh chóng lan khắp cả trường.
+10160|树在风中摇摆。|Cây đung đưa trong gió.|他在两个选择之间摇摆不定。|Anh ấy dao động không quyết giữa hai lựa chọn.
+10161|他从小就喜欢摇滚音乐。|Anh ấy thích nhạc rock từ nhỏ.|他组了一支摇滚乐队。|Anh ấy đã lập một ban nhạc rock.
+H10161|nhạc rock; rock and roll
+10162|地震时，整栋楼都在摇晃。|Khi động đất, cả tòa nhà đều rung lắc.|船摇晃得很厉害，我有点儿晕。|Thuyền chòng chành dữ quá, tôi hơi chóng mặt.
+10163|摇篮里的婴儿很可爱。|Em bé trong nôi rất đáng yêu.|这所大学被称为科学家的摇篮。|Trường đại học này được gọi là cái nôi của các nhà khoa học.
+10164|这座老楼很旧，看起来摇摇欲坠。|Tòa nhà này rất cũ, trông như sắp sụp đến nơi.|那个书架摇摇欲坠，快修一下吧。|Cái giá sách kia lung lay sắp đổ, mau sửa đi.
+10165|你可以用手机遥控电视。|Bạn có thể dùng điện thoại điều khiển TV từ xa.|这架无人机可以在一公里外遥控。|Chiếc flycam này có thể điều khiển từ xa một cây số.
+10166|现在我们很容易就能乘飞机去遥远的国度。|Bây giờ chúng ta có thể dễ dàng đi máy bay đến những đất nước xa xôi.|小时候，北京对我来说是一个遥远的地方。|Hồi nhỏ, Bắc Kinh đối với tôi là một nơi xa xôi.
+10167|我去药材店买了一些中药材。|Tôi đến tiệm dược liệu mua ít thuốc bắc.|这座山上有很多珍贵的药材。|Trên ngọn núi này có rất nhiều dược liệu quý.
+10168|医生给我开了一个药方。|Bác sĩ kê cho tôi một đơn thuốc.|他按照老中医的药方去抓药。|Anh ấy theo đơn của ông lang Đông y đi bốc thuốc.
+10169|太晚了，要不你今天住我家吧。|Muộn quá rồi, hay là hôm nay bạn ở lại nhà tôi đi.|快走吧，要不就赶不上火车了。|Đi nhanh lên, nếu không sẽ lỡ tàu đấy.
+10170|要不是你提醒我，我早就忘了。|Nếu không nhờ bạn nhắc, tôi đã quên từ lâu rồi.|要不是下雨，我们就去爬山了。|Nếu không phải trời mưa thì chúng tôi đã đi leo núi rồi.
+10171|老师先讲了这篇文章的要点。|Thầy giáo giảng trước những ý chính của bài văn này.|请把会议的要点记下来。|Hãy ghi lại những điểm chính của cuộc họp.
+10172|这句话说到了问题的要害。|Câu nói này đã chạm đúng vào mấu chốt của vấn đề.|他的批评正好击中了对方的要害。|Lời phê bình của anh ấy đánh trúng chỗ yếu hiểm của đối phương.
+10173|你身体要紧，工作明天再做吧。|Sức khỏe của bạn là quan trọng, công việc để mai làm tiếp.|不要紧，只是一点小伤。|Không sao, chỉ là vết thương nhỏ thôi.
+10174|游泳的要领是放松身体。|Bí quyết của bơi lội là thả lỏng cơ thể.|他听了半天，还是不得要领。|Anh ấy nghe mãi mà vẫn không nắm được điểm cốt lõi.
+10175|火车挤得要命，我们都找不到位子坐。|Tàu đông kinh khủng, chúng tôi không tìm được chỗ ngồi.|今天热得要命。|Hôm nay nóng muốn chết.
+10176|她是一个很要强的人，从不轻易认输。|Cô ấy là người rất hiếu thắng, không bao giờ dễ dàng chịu thua.|他从小就要强，什么事都想做到最好。|Anh ấy từ nhỏ đã có chí, việc gì cũng muốn làm tốt nhất.
+10177|我把钥匙忘在家里了。|Tôi để quên chìa khóa ở nhà rồi.|我找了半天也没找到钥匙。|Tôi tìm mãi mà vẫn không thấy chìa khóa.
+10178|湖水在耀眼的阳光下闪闪发亮。|Mặt hồ lấp lánh dưới ánh nắng chói chang.|舞台上的灯光太耀眼了。|Ánh đèn trên sân khấu chói mắt quá.
+10179|她不喜欢吃椰子味的东西。|Cô ấy không thích ăn đồ có vị dừa.|超市里有新鲜的椰子。|Trong siêu thị có dừa tươi.
+10180|这个价格不包含邮费，也就是说你还要另外付钱。|Giá này chưa bao gồm phí bưu điện, nghĩa là bạn còn phải trả thêm tiền.|他下周一出发，也就是说只剩三天准备时间了。|Thứ Hai tuần sau anh ấy xuất phát, tức là chỉ còn ba ngày để chuẩn bị.
+10181|这个星期日我们全家打算去公园野餐。|Chủ nhật này cả nhà tôi định đi dã ngoại ở công viên.|我们在草地上铺了块布，开始野餐。|Chúng tôi trải một tấm vải trên bãi cỏ rồi bắt đầu ăn picnic.
+10182|周末我们去郊外野炊。|Cuối tuần chúng tôi ra ngoại ô nấu ăn ngoài trời.|野炊的时候一定要注意防火。|Khi nấu ăn ngoài trời nhất định phải chú ý phòng cháy.
+10183|这种做法太野蛮了，我们应该用更文明的方式。|Cách làm này quá thô bạo, chúng ta nên dùng cách văn minh hơn.|他开车很野蛮，经常乱超车。|Anh ta lái xe rất hung hăng, thường xuyên vượt ẩu.
+10184|这片森林里有很多野兽。|Trong khu rừng này có nhiều thú hoang.|晚上山里可能有野兽出没，不要单独行动。|Buổi tối trong núi có thể có thú dữ xuất hiện, đừng đi một mình.
+10185|我们周末去野外走走。|Cuối tuần chúng tôi ra vùng ngoại ô dạo chơi.|熊猫在野外的数量正在慢慢增加。|Số lượng gấu trúc ngoài tự nhiên đang dần tăng lên.
+H10185|vùng hoang dã; ngoài trời, ngoài tự nhiên; vùng ngoại ô
+10186|他很有野心，想在三年内当上经理。|Anh ấy rất có tham vọng, muốn trong ba năm lên làm giám đốc.|他的野心太大，最后什么也没得到。|Tham vọng của anh ta quá lớn, cuối cùng chẳng được gì.
+10187|我们周末去郊外野营。|Cuối tuần chúng tôi ra ngoại ô cắm trại.|野营的时候，我们晚上在帐篷里看星星。|Khi đi cắm trại, buổi tối chúng tôi ngắm sao trong lều.
+10188|他以捕鱼为业，每天很早就出海。|Ông ấy làm nghề đánh cá, ngày nào cũng ra khơi từ rất sớm.|业精于勤，荒于嬉。|Nghề tinh nhờ chăm chỉ, hỏng vì ham chơi.
+10189|公司今年的业绩很好，利润增长了。|Năm nay công ty kinh doanh rất tốt, lợi nhuận đã tăng.|他的销售业绩在公司排第一。|Doanh số bán hàng của anh ấy đứng đầu công ty.
+10190|我今天上夜班，明天白天休息。|Hôm nay tôi làm ca đêm, ngày mai ban ngày nghỉ.|她是护士，经常要值夜班。|Cô ấy là y tá, thường xuyên phải trực ca đêm.
+10191|这个夜市的小吃又便宜又好吃。|Đồ ăn vặt ở chợ đêm này vừa rẻ vừa ngon.|晚上我们去夜市逛逛吧。|Tối nay chúng ta đi dạo chợ đêm nhé.
+10192|夏天的夜晚，我们常在院子里乘凉。|Những tối mùa hè, chúng tôi thường ngồi hóng mát trong sân.|城市的夜晚灯火通明。|Đêm ở thành phố đèn đuốc sáng trưng.
+10193|他下班后去夜校学习英语。|Sau giờ làm anh ấy đến trường buổi tối học tiếng Anh.|她在夜校学会了做会计。|Cô ấy đã học được nghề kế toán ở lớp học buổi tối.
+10194|他为了按时完成任务，夜以继日地工作。|Để hoàn thành nhiệm vụ đúng hạn, anh ấy làm việc ngày đêm không nghỉ.|工人们夜以继日地施工，提前完成了大桥。|Công nhân thi công ngày đêm liên tục, hoàn thành cây cầu trước thời hạn.
+10195|他晚上常去夜总会跳舞。|Buổi tối anh ấy thường đến hộp đêm nhảy.|这家夜总会每天晚上都有乐队演出。|Hộp đêm này tối nào cũng có ban nhạc biểu diễn.
+10196|现在大多数电视都是液晶屏幕。|Hiện nay đa số TV đều dùng màn hình tinh thể lỏng.|液晶在电子产品中用途很广。|Tinh thể lỏng được dùng rất rộng rãi trong các sản phẩm điện tử.
+10197|这种液体有毒，千万不能喝。|Chất lỏng này có độc, tuyệt đối không được uống.|坐飞机不能带太多液体。|Đi máy bay không được mang quá nhiều chất lỏng.
+10198|他是这个部门的一把手。|Ông ấy là người đứng đầu bộ phận này.|作为一把手，他要对整个工厂负责。|Là người đứng đầu, ông ấy phải chịu trách nhiệm với toàn bộ nhà máy.
+H10198|người đứng đầu, thủ trưởng số một; tay cừ, người giỏi việc
+10199|我一不小心把手机掉了。|Tôi lỡ tay làm rơi điện thoại.|下雪路滑，一不小心就会摔倒。|Tuyết rơi đường trơn, sơ ý một chút là sẽ ngã.
+10200|计划不是一成不变的，可以根据情况调整。|Kế hoạch không phải bất di bất dịch, có thể điều chỉnh tùy tình hình.|这家店的菜单一成不变，大家都觉得无聊。|Thực đơn của quán này mãi không thay đổi, mọi người đều thấy chán.
