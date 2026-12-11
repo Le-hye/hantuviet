@@ -1,0 +1,207 @@
+10801|在中国，南方人以米饭为主食，北方人以面食为主食。|Ở Trung Quốc, người miền Nam lấy cơm làm lương thực chính, người miền Bắc lấy đồ làm từ bột mì làm lương thực chính.|土豆在很多国家是主食。|Khoai tây là lương thực chính ở nhiều nước.
+10802|这部电视剧的主题歌很好听。|Bài hát chủ đề của bộ phim truyền hình này rất hay.|这首主题歌是专门为电影写的。|Bài hát chủ đề này được viết riêng cho bộ phim.
+10803|这部电影由她主演。|Bộ phim này do cô ấy đóng vai chính.|他主演的新电影下个月上映。|Bộ phim mới do anh ấy đóng chính sẽ công chiếu vào tháng sau.
+10804|打开网站后会先看到主页。|Mở trang web ra sẽ thấy trang chủ trước tiên.|你可以在公司主页上找到联系方式。|Bạn có thể tìm thấy thông tin liên hệ trên trang chủ của công ty.
+10805|他相信“读书无用”主义是错误的。|Anh ấy tin rằng chủ nghĩa "học hành vô ích" là sai lầm.|浪费是要不得的，我们要反对享乐主义。|Lãng phí là không thể chấp nhận, chúng ta phải phản đối chủ nghĩa hưởng lạc.
+10806|每个人都应该是自己命运的主宰。|Mỗi người đều nên là người làm chủ vận mệnh của mình.|他想主宰自己的生活。|Anh ấy muốn tự làm chủ cuộc sống của mình.
+10807|自从脚受伤以后，他就拄着拐杖走路。|Từ khi bị thương ở chân, anh ấy phải chống nạng đi lại.|爷爷拄着拐杖在公园里散步。|Ông nội chống gậy đi dạo trong công viên.
+10808|老师嘱咐我们明天带作业。|Thầy giáo dặn chúng tôi ngày mai mang bài tập.|妈妈嘱咐我路上注意安全。|Mẹ dặn tôi đi đường chú ý an toàn.
+10809|这场比赛吸引了全世界的瞩目。|Trận đấu này đã thu hút sự chú ý của cả thế giới.|这项发明举世瞩目。|Phát minh này được cả thế giới chú ý.
+10810|他在城里还没有找到住处。|Anh ấy vẫn chưa tìm được chỗ ở trong thành phố.|学校为新老师安排了住处。|Nhà trường đã sắp xếp chỗ ở cho các giáo viên mới.
+10811|每位住户都收到了通知。|Mỗi hộ dân đều đã nhận được thông báo.|这栋楼一共住了三十多户住户。|Tòa nhà này có tổng cộng hơn ba mươi hộ cư dân.
+10812|学校为外地学生提供住宿。|Nhà trường cung cấp chỗ ở cho học sinh ở xa.|参加会议的人住宿由公司安排。|Chỗ ở của người tham dự hội nghị do công ty sắp xếp.
+10813|请在这张表格上填上你的姓名和住址。|Vui lòng điền họ tên và địa chỉ của bạn vào tờ đơn này.|我能问一下您的姓名和住址吗？|Tôi có thể hỏi họ tên và địa chỉ của ông được không?
+10814|球迷在现场为球队助威。|Người hâm mộ cổ vũ cho đội bóng tại sân.|同学们都来为他的比赛助威。|Các bạn học đều đến cổ vũ cho trận đấu của cậu ấy.
+10815|护士给病人注了一针。|Y tá tiêm cho bệnh nhân một mũi.|他往杯子里注满了热水。|Anh ấy rót đầy nước nóng vào cốc.
+10816|他们注定会成为好朋友。|Họ định sẵn sẽ trở thành bạn tốt của nhau.|不努力的人注定不会成功。|Người không cố gắng nhất định sẽ không thành công.
+10817|新员工为公司注入了新的活力。|Nhân viên mới đã mang lại sức sống mới cho công ty.|医生把药物注入病人的体内。|Bác sĩ tiêm thuốc vào cơ thể bệnh nhân.
+10818|我们把苹果贮藏在冷库里。|Chúng tôi trữ táo trong kho lạnh.|这些粮食可以贮藏很长时间。|Số lương thực này có thể dự trữ trong thời gian dài.
+10819|这座古城墙是几百年前筑成的。|Bức tường thành cổ này được xây từ mấy trăm năm trước.|小鸟在树上筑了一个窝。|Chú chim nhỏ làm một cái tổ trên cây.
+10820|这家工厂主要铸造汽车零件。|Nhà máy này chủ yếu đúc linh kiện ô tô.|这口大钟是用铜铸造的。|Chiếc chuông lớn này được đúc bằng đồng.
+10821|她把孩子从水里拽了上来。|Cô ấy kéo đứa trẻ từ dưới nước lên.|他拽着我的袖子不放。|Cậu ấy níu chặt tay áo tôi không buông.
+10822|他专程来看你。|Anh ấy đến đây chỉ để thăm bạn.|她专程从上海赶来参加婚礼。|Cô ấy đặc biệt từ Thượng Hải đến dự đám cưới.
+10823|化妆品专柜在二楼。|Quầy mỹ phẩm ở tầng hai.|商场里有很多名牌专柜。|Trong trung tâm thương mại có nhiều quầy hàng hiệu.
+10824|他在报纸上开了一个科技专栏。|Anh ấy mở một chuyên mục khoa học công nghệ trên báo.|我每周都看这个杂志的美食专栏。|Tuần nào tôi cũng đọc chuyên mục ẩm thực của tạp chí này.
+10825|这家店是运动品牌的专卖店。|Cửa hàng này là cửa hàng chuyên bán của một thương hiệu thể thao.|专卖店的东西一般比较贵。|Đồ ở cửa hàng chuyên doanh thường khá đắt.
+10826|这件事由专人负责。|Việc này do người chuyên trách phụ trách.|公司派专人去机场接客户。|Công ty cử người chuyên trách ra sân bay đón khách hàng.
+10827|请你自我介绍一下，你有什么专长？|Mời bạn tự giới thiệu, bạn có sở trường gì?|我的专长是做菜。|Sở trường của tôi là nấu ăn.
+10828|他出版了一本关于教育的专著。|Ông ấy đã xuất bản một cuốn chuyên khảo về giáo dục.|这本专著对研究中国历史很有帮助。|Cuốn chuyên khảo này rất có ích cho việc nghiên cứu lịch sử Trung Quốc.
+10829|专职作家没有固定的收入。|Nhà văn chuyên nghiệp không có thu nhập cố định.|学校请了一位专职心理老师。|Nhà trường mời một giáo viên tâm lý chuyên trách.
+10830|古代很多国家实行君主专制。|Thời cổ đại nhiều nước thực hành chế độ quân chủ chuyên chế.|这位经理作风专制，从不听别人的意见。|Vị giám đốc này tác phong độc đoán, không bao giờ nghe ý kiến người khác.
+10831|他学习的时候非常专注。|Khi học, cậu ấy vô cùng tập trung.|人们失败往往不是能力不足，而是不够专注。|Người ta thất bại thường không phải vì thiếu năng lực mà vì không đủ tập trung.
+10832|请搬几块砖过来。|Hãy chuyển mấy viên gạch lại đây.|这座老房子是用红砖盖的。|Ngôi nhà cũ này được xây bằng gạch đỏ.
+10833|电视台今晚转播这场足球比赛。|Đài truyền hình tối nay phát sóng trực tiếp trận bóng đá này.|这场演唱会将在网上同步转播。|Buổi hòa nhạc này sẽ được phát sóng đồng thời trên mạng.
+10834|请你转达我对老师的感谢。|Xin bạn chuyển lời cảm ơn của tôi tới thầy giáo.|我会把你的意见转达给经理。|Tôi sẽ chuyển ý kiến của bạn tới giám đốc.
+10835|我们在上海转机，然后飞到北京。|Chúng tôi đổi máy bay ở Thượng Hải rồi bay tới Bắc Kinh.|经过治疗，他的病情有了转机。|Sau khi điều trị, bệnh tình của anh ấy đã có chuyển biến tốt.
+10836|我不在的时候，快递请交给邻居转交。|Khi tôi vắng nhà, xin để bưu phẩm cho hàng xóm chuyển giúp.|他让我把这封信转交给你。|Anh ấy nhờ tôi chuyển bức thư này cho bạn.
+10837|这家公司正在转型，发展新的业务。|Công ty này đang chuyển đổi mô hình, phát triển mảng kinh doanh mới.|这座城市正从工业城市向旅游城市转型。|Thành phố này đang chuyển đổi từ thành phố công nghiệp sang thành phố du lịch.
+10838|他因为搬家打算转学。|Vì chuyển nhà nên cậu ấy định chuyển trường.|我们班新来了一个转学生。|Lớp chúng tôi mới có một học sinh chuyển trường đến.
+10839|我把手机放在桌上，一转眼就不见了。|Tôi để điện thoại trên bàn, chớp mắt một cái đã không thấy đâu.|转眼就到年底了。|Thoáng cái đã đến cuối năm.
+10840|周末我们在公园里转悠了一会儿。|Cuối tuần chúng tôi đi lòng vòng trong công viên một lúc.|他在商店里转悠了半天，什么也没买。|Anh ấy lượn lờ trong cửa hàng cả buổi mà chẳng mua gì.
+10841|未经作者同意，不得转载。|Chưa được tác giả đồng ý thì không được đăng lại.|这条新闻被很多网站转载了。|Tin này đã được nhiều trang web đăng lại.
+10842|故事在这里出现了一个转折。|Câu chuyện có một bước ngoặt ở đoạn này.|“但是”表示转折的意思。|Từ "nhưng" biểu thị ý chuyển ngoặt.
+10843|这件事是他人生的一个重要转折点。|Việc này là một bước ngoặt quan trọng trong đời anh ấy.|这场比赛成了他人生的转折点。|Trận đấu này trở thành bước ngoặt của cuộc đời anh ấy.
+10844|他负责撰写项目报告。|Anh ấy phụ trách soạn thảo báo cáo dự án.|这本书是由几位专家共同撰写的。|Cuốn sách này do mấy chuyên gia cùng biên soạn.
+10845|一场大雨过后，庄稼都喝饱了水。|Sau một trận mưa lớn, hoa màu đều được tưới no nước.|农民们正在地里收庄稼。|Nông dân đang thu hoạch hoa màu ngoài đồng.
+10846|升国旗的时候，大家都很庄严。|Khi kéo cờ, mọi người đều rất trang nghiêm.|婚礼在庄严的音乐中开始了。|Lễ cưới bắt đầu trong tiếng nhạc trang trọng.
+10847|这个庄园里种满了葡萄。|Trang viên này trồng đầy nho.|这座庄园已经有两百年的历史了。|Trang viên này đã có lịch sử hai trăm năm.
+10848|搬家这桩事终于办完了。|Chuyện chuyển nhà cuối cùng cũng đã xong.|工人们在河边打了几根木桩。|Công nhân đóng mấy cây cọc gỗ bên bờ sông.
+10849|她为了晚会认真装扮了一下。|Cô ấy chăm chút trang điểm cho buổi dạ hội.|圣诞节前，商店都装扮得很漂亮。|Trước Giáng sinh, các cửa hàng đều được trang trí rất đẹp.
+10850|他每天去健身房锻炼，现在身体比以前壮多了。|Ngày nào anh ấy cũng đến phòng tập, giờ cơ thể khỏe mạnh hơn trước nhiều.|这头牛又高又壮。|Con bò này vừa cao vừa khỏe.
+10851|我们的团队正在不断壮大。|Đội ngũ của chúng tôi đang không ngừng lớn mạnh.|这家小公司已经发展壮大了。|Công ty nhỏ này đã phát triển lớn mạnh.
+10852|他喝了两口酒壮胆才上台讲话。|Anh ấy uống hai ngụm rượu lấy can đảm rồi mới lên sân khấu phát biểu.|走夜路时，他大声唱歌给自己壮胆。|Khi đi đường đêm, anh ấy hát to để tự trấn an.
+10853|我从没见过那么壮丽的日落景色。|Tôi chưa từng thấy cảnh hoàng hôn nào tráng lệ như vậy.|这座山的景色非常壮丽。|Phong cảnh ngọn núi này vô cùng hùng vĩ.
+10854|孩子长得很壮实。|Đứa trẻ lớn lên rất khỏe mạnh.|他个子不高，但很壮实。|Anh ấy không cao nhưng rất vạm vỡ.
+10855|古代读书人都想考中状元。|Người đi học thời xưa ai cũng muốn thi đỗ trạng nguyên.|三百六十行，行行出状元。|Nghề nào cũng có người giỏi nhất.
+10856|半夜，我听见厨房传来撞击的声音。|Nửa đêm, tôi nghe thấy tiếng va đập từ trong bếp.|海浪不停地撞击着岩石。|Sóng biển không ngừng đập vào vách đá.
+10857|学校明天要举行老校长的追悼会。|Ngày mai nhà trường sẽ tổ chức lễ truy điệu thầy hiệu trưởng cũ.|很多人参加了他的追悼会。|Rất nhiều người đã đến dự lễ truy điệu ông ấy.
+10858|他跑出去追赶那辆公交车。|Anh ấy chạy ra đuổi theo chiếc xe buýt đó.|我们要努力追赶世界先进水平。|Chúng ta phải cố gắng đuổi kịp trình độ tiên tiến của thế giới.
+10859|老师带我们追溯这个词的历史。|Thầy giáo dẫn chúng tôi truy tìm lịch sử của từ này.|这个节日可以追溯到两千年前。|Lễ hội này có thể truy nguyên về hai nghìn năm trước.
+10860|许多粉丝追随这位歌手。|Nhiều người hâm mộ đi theo ca sĩ này.|他想追随父亲的脚步，当一名医生。|Anh ấy muốn nối bước cha, trở thành một bác sĩ.
+10861|他在高速上追尾了前车。|Anh ấy đâm vào đuôi xe phía trước trên đường cao tốc.|下雨天路滑，很容易发生追尾事故。|Ngày mưa đường trơn, rất dễ xảy ra tai nạn đâm đuôi xe.
+10862|老师追问他为什么迟到。|Thầy giáo gặng hỏi cậu ấy vì sao đến muộn.|记者一再追问事情的真相。|Phóng viên liên tục truy hỏi sự thật của vụ việc.
+10863|孩子们在操场上互相追逐。|Bọn trẻ đuổi nhau trên sân trường.|年轻人应该追逐自己的梦想。|Người trẻ nên theo đuổi ước mơ của mình.
+10864|我们可以在网上追踪包裹的位置。|Chúng ta có thể theo dõi vị trí bưu kiện trên mạng.|科学家用卫星追踪这些鸟的路线。|Các nhà khoa học dùng vệ tinh theo dõi đường bay của những con chim này.
+10865|熟透的苹果把树枝坠得弯了下来。|Những quả táo chín mọng đè cành cây trĩu xuống.|她耳朵上坠着一对小耳环。|Trên tai cô ấy đeo lủng lẳng một đôi bông tai nhỏ.
+10866|老师准许我们在考试时使用字典。|Thầy giáo cho phép chúng tôi dùng từ điển khi thi.|学校准许学生周末使用图书馆。|Nhà trường cho phép học sinh sử dụng thư viện vào cuối tuần.
+10867|诚实是做人的基本准则。|Trung thực là chuẩn mực cơ bản để làm người.|每个员工都要遵守公司的行为准则。|Mỗi nhân viên đều phải tuân thủ quy tắc ứng xử của công ty.
+10868|他是一位卓越的科学家。|Ông ấy là một nhà khoa học kiệt xuất.|他们在不同的领域取得了卓越的成就。|Họ đã đạt được những thành tựu xuất sắc trong các lĩnh vực khác nhau.
+10869|这篇文章写得很拙劣。|Bài văn này viết rất vụng về.|他的谎言太拙劣了，大家一听就知道。|Lời nói dối của anh ta quá vụng, mọi người nghe là biết ngay.
+10870|孩子们在院子里捉迷藏。|Bọn trẻ chơi trốn tìm trong sân.|咱们玩儿捉迷藏吧。|Chúng mình chơi trốn tìm đi.
+10871|中午的阳光很灼热，我们躲在树荫下。|Nắng trưa rất gay gắt, chúng tôi trốn dưới bóng cây.|他感到喉咙一阵灼热。|Anh ấy cảm thấy cổ họng nóng rát.
+10872|这件事你酌情处理就行。|Việc này bạn cứ tùy tình hình mà xử lý.|对于迟到的学生，老师会酌情扣分。|Với học sinh đi muộn, thầy giáo sẽ tùy trường hợp mà trừ điểm.
+10873|兹证明该生已通过考试。|Nay chứng nhận học sinh này đã thi đạt.|兹定于下周一召开全体会议。|Nay định vào thứ Hai tuần sau tổ chức cuộc họp toàn thể.
+10874|他坐的姿势不太好，容易伤腰。|Tư thế ngồi của anh ấy không tốt lắm, dễ bị đau lưng.|拍照的时候，她摆了一个可爱的姿势。|Khi chụp ảnh, cô ấy tạo một tư thế đáng yêu.
+10875|她以胜利者的姿态走上领奖台。|Cô ấy bước lên bục nhận giải với tư thế của người chiến thắng.|我们要以积极的姿态面对困难。|Chúng ta phải đối mặt với khó khăn bằng thái độ tích cực.
+10876|我们在课堂上讨论了资本主义。|Chúng tôi đã thảo luận về chủ nghĩa tư bản trên lớp.|这本书介绍了资本主义的发展历史。|Cuốn sách này giới thiệu lịch sử phát triển của chủ nghĩa tư bản.
+10877|他在公司里资历最老。|Anh ấy có thâm niên lâu nhất trong công ty.|他的资历符合职位要求。|Trình độ kinh nghiệm của anh ấy đáp ứng yêu cầu của vị trí.
+10878|他是一位资深记者，经验很丰富。|Ông ấy là một phóng viên kỳ cựu, rất giàu kinh nghiệm.|这家公司请来了几位资深工程师。|Công ty này mời được mấy kỹ sư lâu năm.
+10879|这个网站每天更新科技资讯。|Trang web này cập nhật tin tức công nghệ hằng ngày.|现在通过手机就能获取各种资讯。|Bây giờ chỉ cần điện thoại là có thể nắm được đủ loại thông tin.
+10880|春雨滋润着大地。|Mưa xuân tưới mát mặt đất.|这款面霜用起来很滋润。|Loại kem dưỡng này dùng rất mềm mịn.
+10881|这道菜越煮越有滋味。|Món này càng nấu càng đậm đà.|你尝过真正饥饿的滋味吗？|Bạn đã từng nếm trải cảm giác đói thật sự chưa?
+10882|这不是他写的，他的字迹不是这样的。|Đây không phải anh ấy viết, chữ của anh ấy không như vậy.|他的字迹很漂亮。|Chữ viết tay của anh ấy rất đẹp.
+10883|请打开英文字幕。|Hãy bật phụ đề tiếng Anh.|看中文电影时，我习惯看字幕。|Khi xem phim Trung Quốc, tôi quen xem phụ đề.
+10884|请把标题的字体改成宋体。|Hãy đổi phông chữ của tiêu đề thành Tống thể.|这种字体看起来很清楚。|Kiểu chữ này trông rất rõ ràng.
+10885|写文章要注意字眼，不能太随便。|Viết bài phải chú ý câu chữ, không được quá tùy tiện.|他在合同里找到了一个有问题的字眼。|Anh ấy tìm thấy một từ ngữ có vấn đề trong hợp đồng.
+10886|你虽然考试不及格，但也不必自卑。|Tuy bạn thi không đạt nhưng cũng không cần tự ti.|他很自卑，不敢在大家面前讲话。|Cậu ấy rất tự ti, không dám nói trước mọi người.
+10887|他自称是这家店的老板。|Anh ta tự xưng là chủ cửa hàng này.|这个人自称是记者，其实是骗子。|Người này tự nhận là phóng viên, thật ra là kẻ lừa đảo.
+10888|大家自发把教室打扫干净。|Mọi người tự giác dọn sạch lớp học.|地震后，很多市民自发去献血。|Sau trận động đất, nhiều người dân tự phát đi hiến máu.
+10889|他自费出国留学。|Anh ấy tự túc chi phí đi du học.|这次旅行的门票需要自费。|Vé vào cửa của chuyến đi này phải tự trả.
+10890|他太自负，总觉得自己不会错。|Anh ta quá tự phụ, luôn cho rằng mình không bao giờ sai.|出了问题，后果自负。|Nếu xảy ra vấn đề thì tự chịu hậu quả.
+10891|他已经能自理生活了。|Anh ấy đã có thể tự lo liệu cuộc sống.|老人生病以后，生活不能自理。|Ông cụ sau khi ốm thì không thể tự chăm sóc bản thân.
+10892|你这个年纪，应该要自力更生了。|Ở tuổi này, bạn nên tự lực cánh sinh rồi.|我们要自力更生，不靠别人。|Chúng ta phải tự lực cánh sinh, không dựa vào người khác.
+10893|大学毕业后，他决定自立。|Sau khi tốt nghiệp đại học, anh ấy quyết định tự lập.|父母希望孩子早点学会自立。|Cha mẹ mong con sớm học được cách tự lập.
+10894|他从小就自强不息，从不向困难低头。|Từ nhỏ anh ấy đã không ngừng vươn lên, chưa bao giờ cúi đầu trước khó khăn.|自强不息是中华民族的传统美德。|Không ngừng vươn lên là đức tính truyền thống của dân tộc Trung Hoa.
+10895|在中国住久了，他自然而然地爱上了中国菜。|Sống ở Trung Quốc lâu, anh ấy tự nhiên yêu thích món ăn Trung Quốc.|时间长了，大家自然而然就成了朋友。|Lâu dần, mọi người tự nhiên trở thành bạn bè.
+10896|在自然界里有很多动物和植物。|Trong thế giới tự nhiên có rất nhiều động vật và thực vật.|自然界的变化是有规律的。|Sự thay đổi của giới tự nhiên đều có quy luật.
+10897|他在大家面前讲话很自如。|Anh ấy nói trước mọi người rất tự nhiên.|她已经能自如地用筷子吃饭了。|Cô ấy đã có thể dùng đũa ăn cơm một cách thuần thục.
+10898|他自始至终都支持我们。|Từ đầu đến cuối anh ấy đều ủng hộ chúng tôi.|会议上，她自始至终没说一句话。|Trong cuộc họp, từ đầu đến cuối cô ấy không nói câu nào.
+10899|你不能这么自私，也要想想别人。|Bạn không thể ích kỷ như vậy, cũng phải nghĩ cho người khác.|他很自私，从来不愿意帮助别人。|Anh ta rất ích kỷ, chưa bao giờ muốn giúp người khác.
+10900|他太自私自利了，从不考虑别人的感受。|Anh ta quá ích kỷ, không bao giờ nghĩ đến cảm nhận của người khác.|自私自利的人很难交到真朋友。|Người ích kỷ hám lợi rất khó có bạn thật lòng.
+10901|她在夜校上自卫术课程。|Cô ấy học lớp võ tự vệ ở trường buổi tối.|遇到危险时要学会自卫。|Gặp nguy hiểm phải biết tự vệ.
+10902|他说的话前后自相矛盾。|Lời anh ta nói trước sau mâu thuẫn với nhau.|老师让学生别抽烟，自己却抽烟，这不是自相矛盾吗？|Thầy giáo bảo học sinh đừng hút thuốc mà mình lại hút, chẳng phải tự mâu thuẫn sao?
+10903|老师帮助学生建立自信心。|Thầy giáo giúp học sinh xây dựng lòng tự tin.|这次比赛的胜利增强了他的自信心。|Chiến thắng lần này đã tăng thêm sự tự tin cho anh ấy.
+10904|这个问题请大家自行解决。|Vấn đề này mời mọi người tự giải quyết.|机器到时间会自行关闭。|Máy sẽ tự động tắt khi đến giờ.
+10905|他总是自以为是，听不进别人的建议。|Anh ta lúc nào cũng tự cho mình là đúng, không nghe lời khuyên của người khác.|别太自以为是了，你也有可能错。|Đừng quá tự cho mình là đúng, bạn cũng có thể sai.
+10906|我喜欢自由自在的生活。|Tôi thích cuộc sống tự do tự tại.|鸟儿在天空中自由自在地飞翔。|Chim tự do bay lượn trên bầu trời.
+10907|他只会责怪别人，从不自责。|Anh ta chỉ biết trách người khác, chưa bao giờ tự trách mình.|这不是你的错，你不用太自责。|Đây không phải lỗi của bạn, bạn không cần quá tự trách.
+10908|今天的晚餐是自助餐。|Bữa tối hôm nay là tiệc buffet.|这家超市有自助结账的机器。|Siêu thị này có máy tự thanh toán.
+10909|我们应该尊重每个人的自尊。|Chúng ta nên tôn trọng lòng tự trọng của mỗi người.|批评孩子时要注意保护他们的自尊。|Khi phê bình trẻ em phải chú ý giữ gìn lòng tự trọng của chúng.
+10910|孩子的自尊心需要被保护。|Lòng tự trọng của trẻ cần được bảo vệ.|我的话伤了他的自尊心。|Lời nói của tôi đã làm tổn thương lòng tự trọng của anh ấy.
+10911|这所学校主要接收工人子弟。|Ngôi trường này chủ yếu nhận con em công nhân.|这套教材简直是误人子弟。|Bộ giáo trình này đúng là làm hại học trò.
+10912|老人希望子孙们都平平安安。|Ông cụ mong con cháu đều bình an.|我们要为子孙后代保护好环境。|Chúng ta phải bảo vệ môi trường cho con cháu đời sau.
+10913|这里的人很重视家族，每年都祭拜祖宗。|Người ở đây rất coi trọng dòng tộc, năm nào cũng cúng bái tổ tông.|他是这个武术流派的宗师。|Ông ấy là bậc tông sư của môn phái võ thuật này.
+10914|我们学校的宗旨是帮助学生成长。|Tôn chỉ của trường chúng tôi là giúp học sinh trưởng thành.|这家公司的宗旨是“顾客第一”。|Tôn chỉ của công ty này là "khách hàng là trên hết".
+10915|综上所述，我们决定采取这个方案。|Tổng hợp những điều trên, chúng tôi quyết định áp dụng phương án này.|综上所述，这次活动是成功的。|Tóm lại những điều đã nói, hoạt động lần này đã thành công.
+10916|总的来说，这本书很有意思，但有点长。|Nói chung, cuốn sách này rất thú vị nhưng hơi dài.|总的来说，这次旅行很愉快。|Nhìn chung, chuyến đi lần này rất vui vẻ.
+10917|账单总额是三百元。|Tổng số tiền trên hóa đơn là ba trăm tệ.|今年的销售总额比去年增加了一倍。|Tổng doanh số năm nay tăng gấp đôi so với năm ngoái.
+10918|总而言之，我们要按时完成任务。|Tóm lại, chúng ta phải hoàn thành nhiệm vụ đúng hạn.|总而言之，健康是最重要的。|Nói tóm lại, sức khỏe là quan trọng nhất.
+10919|这次旅行总计花了五千元。|Chuyến đi này tổng cộng tiêu hết năm nghìn tệ.|参加活动的人数总计两百人。|Tổng số người tham gia hoạt động là hai trăm người.
+10920|纵观历史，我们可以看到很多变化。|Nhìn lại toàn bộ lịch sử, chúng ta có thể thấy rất nhiều thay đổi.|纵观全局，这个计划是可行的。|Nhìn tổng thể toàn cục, kế hoạch này khả thi.
+10921|这个城市的道路纵横交错，很容易迷路。|Đường sá thành phố này đan xen chằng chịt, rất dễ lạc đường.|田野里河流纵横交错。|Trên cánh đồng, sông ngòi chảy đan xen chằng chịt.
+10922|纵然没有人陪我，我也要去看这部电影。|Dù không có ai đi cùng, tôi cũng sẽ đi xem bộ phim này.|纵然下雨，我们也要出去。|Dù có mưa, chúng ta cũng phải ra ngoài.
+10923|父母不应该纵容孩子的坏习惯。|Cha mẹ không nên dung túng thói xấu của con cái.|你这样做等于纵容他犯错。|Bạn làm như vậy chẳng khác gì dung túng cho anh ta mắc lỗi.
+10924|这个房间的纵深很大。|Chiều sâu của căn phòng này rất lớn.|改革正在向纵深发展。|Cải cách đang phát triển theo chiều sâu.
+10925|端午节我们一家人一起包粽子。|Tết Đoan Ngọ cả nhà chúng tôi cùng gói bánh ú.|每次端午节，妈妈都会包粽子给我吃。|Mỗi dịp Tết Đoan Ngọ, mẹ đều gói bánh ú cho tôi ăn.
+10926|这次检查不能只是走过场。|Lần kiểm tra này không thể chỉ làm cho có lệ.|这次会议只是走过场，问题都没讨论。|Cuộc họp lần này chỉ là hình thức, chẳng thảo luận vấn đề nào.
+10927|办事的时候走后门，是很不好的。|Làm việc mà đi cửa sau là rất không tốt.|他找人走后门才进了这家公司。|Anh ta nhờ người đi cửa sau mới vào được công ty này.
+10928|他慢慢地走近门口。|Anh ấy chậm rãi tiến lại gần cửa.|我走近一看，原来是我的老同学。|Tôi lại gần nhìn kỹ, hóa ra là bạn học cũ của mình.
+10929|请不要在走廊里大声说话。|Xin đừng nói to ngoài hành lang.|走廊每天早上都清扫得干干净净。|Hành lang sáng nào cũng được quét dọn sạch sẽ.
+10930|在走投无路的时候，是朋友帮了我。|Lúc cùng đường, chính bạn bè đã giúp tôi.|我们被逼得走投无路了。|Chúng tôi bị dồn vào đường cùng rồi.
+10931|事先做好调查，可以少走弯路。|Điều tra kỹ trước có thể bớt đi đường vòng.|多听听前辈的建议，就能少走弯路。|Nghe nhiều lời khuyên của người đi trước thì có thể đỡ mất công.
+10932|这种药对我很奏效。|Loại thuốc này rất có hiệu quả với tôi.|这条规则不是任何情况下都奏效的。|Quy tắc này không phải trường hợp nào cũng có hiệu quả.
+10933|他昨天被人揍了一顿。|Hôm qua anh ta bị người ta đánh cho một trận.|你再胡说，小心我揍你！|Còn nói bậy nữa, coi chừng tôi đánh đấy!
+10934|我们公司打算租赁三台打印机。|Công ty chúng tôi định thuê ba chiếc máy in.|这家公司专门做汽车租赁。|Công ty này chuyên làm dịch vụ cho thuê ô tô.
+10935|雨后，泥地上留下了很多足迹。|Sau cơn mưa, trên nền đất bùn để lại nhiều dấu chân.|他的足迹遍布全国各地。|Dấu chân anh ấy in khắp mọi miền đất nước.
+10936|他足智多谋，总能想出好办法。|Anh ấy túc trí đa mưu, luôn nghĩ ra cách hay.|诸葛亮是一个足智多谋的人。|Gia Cát Lượng là một người túc trí đa mưu.
+10937|什么困难也阻挡不了我们前进。|Không khó khăn nào ngăn cản được bước tiến của chúng tôi.|一座大山阻挡了我们的去路。|Một ngọn núi lớn chắn đường đi của chúng tôi.
+10938|他想进去，但被保安阻拦了。|Anh ấy muốn vào nhưng bị bảo vệ ngăn lại.|她决定出国，谁也阻拦不了。|Cô ấy quyết định ra nước ngoài, ai cũng không ngăn được.
+10939|改革遇到很大的阻力。|Cải cách gặp phải lực cản rất lớn.|骑车时，风的阻力很大。|Khi đạp xe, sức cản của gió rất lớn.
+10940|他故意阻挠我们开会。|Anh ta cố tình cản trở chúng tôi họp.|无论谁阻挠，我们都要把这件事做完。|Dù ai cản trở, chúng tôi cũng phải làm xong việc này.
+10941|公司决定组建一个新的团队。|Công ty quyết định thành lập một đội ngũ mới.|他们组建了一支乐队。|Họ đã lập một ban nhạc.
+10942|昨天我自己组装了一台电脑。|Hôm qua tôi tự lắp ráp một chiếc máy tính.|这些家具买回来要自己组装。|Những món đồ nội thất này mua về phải tự lắp ráp.
+10943|这家店的做法是祖传的。|Cách làm của quán này là gia truyền.|这块玉是祖传的。|Miếng ngọc này là của gia truyền.
+10944|我祖籍在山东。|Nguyên quán của tôi ở Sơn Đông.|他虽然在北京出生，但祖籍是广东。|Anh ấy tuy sinh ra ở Bắc Kinh nhưng nguyên quán ở Quảng Đông.
+10945|爷爷常给我们讲祖先的故事。|Ông nội thường kể cho chúng tôi nghe chuyện về tổ tiên.|人类的祖先生活在非洲。|Tổ tiên loài người sống ở châu Phi.
+10946|过年的时候，很多家庭都会祭拜祖宗。|Dịp Tết, nhiều gia đình đều cúng bái tổ tông.|这个规矩是祖宗传下来的。|Quy củ này do tổ tông truyền lại.
+10947|他老想着钻空子，不按规定办事。|Anh ta luôn nghĩ cách lách luật, không làm theo quy định.|合同要写清楚，别让人钻空子。|Hợp đồng phải viết rõ ràng, đừng để người ta lợi dụng sơ hở.
+10948|她的戒指上有一颗大钻石。|Trên nhẫn của cô ấy có một viên kim cương lớn.|钻石是世界上最硬的东西之一。|Kim cương là một trong những thứ cứng nhất trên thế giới.
+10949|他每天都在钻研这个问题，想找到更好的办法。|Ngày nào anh ấy cũng nghiên cứu sâu vấn đề này, muốn tìm ra cách tốt hơn.|她一直在钻研中医。|Cô ấy luôn chuyên tâm nghiên cứu Đông y.
+10950|天气太干，我的嘴唇裂了。|Trời hanh khô quá, môi tôi bị nứt nẻ.|她咬着嘴唇，不说话。|Cô ấy cắn môi, không nói gì.
+10951|那个罪犯被警察抓到了。|Tên tội phạm đó đã bị cảnh sát bắt.|警方正在追捕一名逃跑的罪犯。|Cảnh sát đang truy bắt một tên tội phạm bỏ trốn.
+10952|吸烟是导致肺病的罪魁祸首。|Hút thuốc là thủ phạm chính gây ra bệnh phổi.|这次停电的罪魁祸首是一只老鼠。|Thủ phạm của lần mất điện này là một con chuột.
+10953|尊贵的客人请这边走。|Mời quý khách đi lối này.|他出身尊贵，但待人很亲切。|Anh ấy xuất thân cao quý nhưng đối xử với mọi người rất thân thiện.
+10954|每个人都有自己的尊严。|Mỗi người đều có phẩm giá của riêng mình.|他宁可饿着，也不愿失去尊严。|Anh ấy thà chịu đói chứ không muốn đánh mất phẩm giá.
+10955|我们必须遵循自然规律。|Chúng ta phải tuân theo quy luật tự nhiên.|写论文要遵循一定的格式。|Viết luận văn phải tuân theo định dạng nhất định.
+10956|请大家遵照老师的安排。|Mời mọi người làm theo sự sắp xếp của thầy giáo.|我们会遵照您的要求修改方案。|Chúng tôi sẽ sửa phương án theo đúng yêu cầu của ông.
+10957|我在琢磨怎么解决这个问题。|Tôi đang suy nghĩ cách giải quyết vấn đề này.|他的话让我琢磨了好久。|Lời anh ấy nói khiến tôi ngẫm nghĩ rất lâu.
+10958|他站在门口左顾右盼，像是在等人。|Anh ấy đứng ở cửa nhìn ngang nhìn dọc, như thể đang đợi ai.|过马路时，她左顾右盼，非常小心。|Khi qua đường, cô ấy nhìn trái nhìn phải, rất cẩn thận.
+10959|吃面条时，我喜欢多放点佐料。|Khi ăn mì, tôi thích cho nhiều gia vị.|这道菜的佐料放得刚刚好。|Gia vị của món này nêm vừa vặn.
+10960|学校对考试作弊的学生进行了处理。|Nhà trường đã xử lý những học sinh gian lận trong thi cử.|考试作弊是不诚实的行为。|Gian lận thi cử là hành vi không trung thực.
+10961|他总是跟我作对。|Anh ta lúc nào cũng chống đối tôi.|你为什么老和老师作对？|Sao bạn cứ đối đầu với thầy giáo vậy?
+10962|他工作作风踏实，大家都很信任他。|Tác phong làm việc của anh ấy rất chắc chắn, mọi người đều tin tưởng anh ấy.|我们要反对浪费的作风。|Chúng ta phải phản đối lối làm việc lãng phí.
+10963|昨天，我去叔叔家作客。|Hôm qua tôi đến nhà chú chơi.|周末我们去他家作客。|Cuối tuần chúng tôi đến nhà anh ấy làm khách.
+10964|水稻是南方最重要的作物。|Lúa nước là cây trồng quan trọng nhất ở miền Nam.|天气太干，很多作物都长不好。|Thời tiết quá khô hạn, nhiều loại cây trồng không phát triển được.
+10965|我们学校坐落在山脚下。|Trường chúng tôi nằm dưới chân núi.|这座古寺坐落在湖边。|Ngôi chùa cổ này tọa lạc bên bờ hồ.
+10966|我们下午就这个问题座谈一下。|Chiều nay chúng ta trao đổi về vấn đề này một chút.|学校邀请了几位家长来座谈。|Nhà trường mời mấy vị phụ huynh đến tọa đàm.
+10967|“活到老，学到老”是爷爷的座右铭。|"Sống đến già, học đến già" là châm ngôn của ông nội.|这句话一直是他的座右铭。|Câu nói này luôn là châm ngôn của anh ấy.
+10968|他辞职后开始做生意。|Sau khi nghỉ việc, anh ấy bắt đầu kinh doanh.|做生意最重要的是讲信用。|Làm ăn quan trọng nhất là giữ chữ tín.
+10969|他愿意为你做证。|Anh ấy sẵn lòng làm chứng cho bạn.|她在法庭上为朋友做证。|Cô ấy làm chứng cho bạn mình trước tòa.
+10970|他跑步得了第一。|Cậu ấy chạy bộ được giải nhất.|安全第一。|An toàn là trên hết.
+10971|妈妈做的面条特别好吃。|Mì sợi mẹ nấu đặc biệt ngon.|我晚饭吃了一碗牛肉面条。|Bữa tối tôi ăn một bát mì bò.
+10972|你想跟我们一起踢足球吗？|Bạn có muốn đá bóng cùng chúng tôi không?|他喜欢运动，常常踢足球。|Cậu ấy thích thể thao, thường xuyên đá bóng.
+10973|冬天我喜欢吃羊肉火锅。|Mùa đông tôi thích ăn lẩu thịt cừu.|你吃不吃羊肉？|Bạn có ăn thịt cừu không?
+10974|春天来了，花都开了。|Mùa xuân đến rồi, hoa đều nở cả.|北京的春天常常刮风。|Mùa xuân ở Bắc Kinh thường có gió.
+10975|北方的冬天非常冷。|Mùa đông ở miền Bắc rất lạnh.|冬天出门要多穿点衣服。|Mùa đông ra ngoài phải mặc thêm áo.
+10976|公园里的老人们正在开心地聊天。|Những người già trong công viên đang vui vẻ trò chuyện.|有空来我家聊聊天吧。|Rảnh thì đến nhà tôi chơi, trò chuyện nhé.
+10977|夏天天气很热，我每天都喝很多水。|Mùa hè trời rất nóng, ngày nào tôi cũng uống nhiều nước.|夏天我最喜欢吃西瓜。|Mùa hè tôi thích ăn dưa hấu nhất.
+10978|你能帮我拿这个行李箱吗？|Bạn có thể xách giúp tôi chiếc vali này không?|这个行李箱太重了，我拿不动。|Chiếc vali này nặng quá, tôi xách không nổi.
+10979|这个周末我们去动物园看熊猫。|Cuối tuần này chúng tôi đi vườn thú xem gấu trúc.|小熊猫正在吃竹子。|Chú gấu trúc con đang ăn tre.
+10980|我打算给女儿买一台照相机。|Tôi định mua cho con gái một chiếc máy ảnh.|别忘了带照相机。|Đừng quên mang theo máy ảnh.
+10981|爷爷每天早上都听新闻。|Sáng nào ông nội cũng nghe tin tức.|我每天走路去上班。|Ngày nào tôi cũng đi bộ đi làm.
+10982|这个香瓜又香又甜。|Quả dưa lưới này vừa thơm vừa ngọt.|夏天吃香瓜很解渴。|Mùa hè ăn dưa lưới rất giải khát.
+10983|这件衣服打八折，便宜了百分之二十。|Chiếc áo này giảm giá hai mươi phần trăm.|班里百分之八十的学生都参加了比赛。|Tám mươi phần trăm học sinh trong lớp đã tham gia cuộc thi.
+10984|好像快要下雨了，我们把窗关上吧。|Hình như sắp mưa rồi, chúng ta đóng cửa sổ lại đi.|窗外的风景很美。|Phong cảnh ngoài cửa sổ rất đẹp.
+10985|礼拜天我们去看电影吧。|Chủ nhật chúng ta đi xem phim nhé.|这个礼拜天你有空吗？|Chủ nhật này bạn có rảnh không?
+10986|他点点头，表示同意。|Anh ấy gật đầu, tỏ ý đồng ý.|我向你表示衷心的感谢。|Tôi xin bày tỏ lòng biết ơn chân thành tới bạn.
+10987|请出示您的登机牌和护照。|Xin vui lòng xuất trình thẻ lên máy bay và hộ chiếu.|我的登机牌找不到了。|Tôi không tìm thấy thẻ lên máy bay của mình nữa.
+10988|请把垃圾扔进垃圾桶。|Hãy vứt rác vào thùng rác.|路边每隔一段就有一个垃圾桶。|Ven đường cứ cách một đoạn lại có một thùng rác.
+10989|动物园里的老虎正在睡觉。|Con hổ trong vườn thú đang ngủ.|老虎是一种很危险的动物。|Hổ là một loài động vật rất nguy hiểm.
+10990|她每天练习弹钢琴。|Ngày nào cô ấy cũng tập chơi đàn piano.|我进房间的时候，她正在弹钢琴。|Khi tôi vào phòng, cô ấy đang chơi đàn piano.
+10991|他的电话总是占线。|Điện thoại của anh ấy lúc nào cũng bận máy.|我打了好几次，一直占线。|Tôi gọi mấy lần mà lúc nào cũng bận máy.
+10992|我可以要个纸袋吗？|Cho tôi xin một cái túi giấy được không?|现在很多商店用纸袋代替塑料袋。|Bây giờ nhiều cửa hàng dùng túi giấy thay cho túi ni lông.
+10993|小女孩很喜欢美人鱼的故事。|Cô bé rất thích câu chuyện nàng tiên cá.|她在海边看到了一座美人鱼的雕像。|Cô ấy nhìn thấy một bức tượng nàng tiên cá ở bờ biển.
+10994|找到正确的学习方法，往往可以事半功倍。|Tìm được phương pháp học đúng thường giúp làm ít mà hiệu quả cao.|有了好工具，做事就能事半功倍。|Có dụng cụ tốt thì làm việc sẽ đỡ tốn công mà hiệu quả gấp bội.
+10995|我们下周就要放暑假了。|Tuần sau chúng tôi được nghỉ hè rồi.|放暑假的时候，我想去海边玩。|Khi nghỉ hè, tôi muốn đi biển chơi.
+10996|你可以在这片森林里看到很多动物。|Bạn có thể thấy rất nhiều động vật trong khu rừng này.|我们要保护森林，不要乱砍树。|Chúng ta phải bảo vệ rừng, không chặt cây bừa bãi.
+10997|爷爷奶奶结婚六十年了，一直非常恩爱。|Ông bà kết hôn đã sáu mươi năm, luôn rất yêu thương nhau.|他们是一对恩爱的夫妻。|Họ là một cặp vợ chồng rất mặn nồng.
+10998|我们班的节目入围了学校艺术节的决赛。|Tiết mục của lớp chúng tôi đã lọt vào chung kết hội diễn văn nghệ của trường.|这部电影入围了最佳影片奖。|Bộ phim này đã lọt vào danh sách đề cử phim hay nhất.
+10999|爷爷奶奶结婚五十年了，一直相敬如宾。|Ông bà kết hôn năm mươi năm, luôn tôn trọng nhau như khách.|这对夫妻相敬如宾，从来不吵架。|Cặp vợ chồng này kính trọng nhau như khách, chưa bao giờ cãi nhau.
+11000|我暗暗下定决心，下次一定要考好。|Tôi thầm hạ quyết tâm, lần sau nhất định phải thi tốt.|看到他这么努力，我心里暗暗佩服。|Thấy anh ấy cố gắng như vậy, trong lòng tôi thầm khâm phục.
+H10815|rót, đổ (chất lỏng); tiêm; chú thích; chú ý, tập trung
+H10819|xây, đắp, làm (tổ); đàn trúc (nhạc cụ cổ)
+H10848|cọc; việc, chuyện (lượng từ: 一桩事)
+H10913|tổ tông; tông phái, trường phái; tôn chỉ; (lượng từ) vụ, khoản
+H10925|bánh ú, bánh tro (gạo nếp gói lá, ăn dịp Tết Đoan Ngọ)
+H10969|làm chứng
+H10970|thứ nhất, đầu tiên; số một, quan trọng nhất
