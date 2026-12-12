@@ -1,0 +1,218 @@
+11601|你找我有什么事？|Bạn tìm tôi có việc gì?|出什么事了？你的脸色这么难看。|Có chuyện gì vậy? Sắc mặt bạn khó coi thế.
+11602|我把会议时间改成了下午三点。|Tôi đã đổi giờ họp thành ba giờ chiều.|这个小房间被改成了书房。|Căn phòng nhỏ này đã được sửa thành phòng đọc sách.
+11603|这个话筒收音很清楚。|Chiếc micro này thu âm rất rõ.|这个礼堂的收音效果很好，坐在后排也听得很清楚。|Hiệu quả âm thanh của hội trường này rất tốt, ngồi hàng sau cũng nghe rất rõ.
+11604|我们到了，快下车吧。|Chúng ta đến rồi, mau xuống xe thôi.|到了冬天，这里常常下雪。|Đến mùa đông, ở đây thường có tuyết rơi.
+11605|她从小体弱，经常感冒。|Cô ấy từ nhỏ thể trạng yếu, hay bị cảm.|这篇作文要用书信体来写。|Bài văn này phải viết theo thể thư tín.
+11606|我们在长城上照张相吧。|Chúng ta chụp một tấm ảnh trên Vạn Lý Trường Thành nhé.|俗话说，人不可貌相。|Tục ngữ có câu: không nên trông mặt mà bắt hình dong.
+11607|元旦就在眼前了。|Tết Dương lịch đã ở ngay trước mắt rồi.|成功就在眼前，我们不能放弃。|Thành công đã ở ngay trước mắt, chúng ta không thể bỏ cuộc.
+11608|他把这次旅行写成了一篇游记。|Anh ấy đã viết chuyến đi này thành một bài du ký.|我很喜欢读别人写的游记。|Tôi rất thích đọc du ký người khác viết.
+11609|我不喜欢他做作的说话方式。|Tôi không thích cách nói chuyện giả tạo của anh ấy.|她笑得很自然，一点儿也不做作。|Cô ấy cười rất tự nhiên, không hề làm bộ chút nào.
+11610|家里还有吃的吗？我饿了。|Ở nhà còn gì ăn không? Con đói rồi.|妈妈给我带了很多吃的。|Mẹ mang cho tôi rất nhiều đồ ăn.
+11611|这家商店专卖运动鞋。|Cửa hàng này chuyên bán giày thể thao.|这本书是专为初学者写的。|Cuốn sách này được viết riêng cho người mới học.
+11612|放学后我常常去打篮球。|Sau giờ học tôi thường đi chơi bóng rổ.|放学后你一般做什么？|Sau giờ học bạn thường làm gì?
+11613|你能在我们的婚礼上唱歌就太好了。|Nếu bạn có thể hát trong đám cưới của chúng tôi thì tốt quá.|今天的天气太好了，我们出去玩吧。|Thời tiết hôm nay đẹp quá, chúng ta ra ngoài chơi đi.
+11614|这位老中医医术很高，病人都说他开的方子药到病除。|Vị lương y Đông y này tay nghề rất cao, bệnh nhân đều nói đơn thuốc ông kê uống vào là khỏi bệnh.|这种药很有效，吃了两天就药到病除了。|Loại thuốc này rất hiệu nghiệm, uống hai ngày là khỏi bệnh.
+11615|你真是贵人多忘事，上个星期我们刚见过面。|Bạn đúng là người bận rộn hay quên, tuần trước chúng ta vừa gặp nhau mà.|我是小王啊，您真是贵人多忘事。|Cháu là Tiểu Vương đây, bác đúng là quý nhân hay quên.
+11616|这只是一点小礼物，礼轻情意重，请您收下。|Đây chỉ là chút quà nhỏ, quà nhẹ mà tình nặng, xin anh nhận cho.|朋友送的这张卡片礼轻情意重，我一直留着。|Tấm thiệp bạn tặng tuy nhỏ nhưng chứa nhiều tình cảm, tôi vẫn giữ mãi.
+11617|这台电脑我用了八年，终于用坏了。|Chiếc máy tính này tôi dùng tám năm, cuối cùng cũng dùng hỏng rồi.|这把伞我才用了一个月就用坏了。|Chiếc ô này tôi mới dùng một tháng đã hỏng rồi.
+11618|杭州的西湖非常美。|Tây Hồ ở Hàng Châu rất đẹp.|我下个月要去杭州出差。|Tháng sau tôi phải đi Hàng Châu công tác.
+11619|暑假我们打算去云南旅游。|Kỳ nghỉ hè chúng tôi định đi du lịch Vân Nam.|云南有很多少数民族。|Vân Nam có nhiều dân tộc thiểu số.
+11620|爱迪生发明了许多有用的东西。|Edison đã phát minh ra nhiều thứ hữu ích.|小时候我很喜欢读爱迪生的故事。|Hồi nhỏ tôi rất thích đọc chuyện về Edison.
+11621|这台空调制冷效果很好，房间很快就凉快了。|Chiếc điều hòa này làm lạnh rất tốt, căn phòng mát lên rất nhanh.|冰箱不制冷了，得找人来修。|Tủ lạnh không làm lạnh nữa, phải tìm người đến sửa.
+11622|这家医院的科室很多，第一次来常常找不到地方。|Bệnh viện này có rất nhiều khoa, lần đầu đến thường không tìm được chỗ.|请问看牙要去哪个科室？|Xin hỏi khám răng thì phải đến khoa nào?
+11623|周末我和妈妈一起上街买衣服。|Cuối tuần tôi cùng mẹ ra phố mua quần áo.|外面下大雨，今天别上街了。|Bên ngoài mưa to, hôm nay đừng ra đường nữa.
+11624|电影在十点钟开演。|Bộ phim bắt đầu chiếu lúc mười giờ.|电影快要开演了。|Phim sắp bắt đầu chiếu rồi.
+11625|长江是中国最长的河流。|Trường Giang là con sông dài nhất Trung Quốc.|长江从西向东流入大海。|Trường Giang chảy từ tây sang đông rồi đổ ra biển.
+11626|我的行李已经托运了，只带了一个小包。|Hành lý của tôi đã ký gửi rồi, chỉ mang theo một túi nhỏ.|这个箱子太大了，需要托运。|Chiếc vali này to quá, cần phải ký gửi.
+11627|服务员，我们要结账。|Phục vụ ơi, chúng tôi muốn thanh toán.|吃完饭以后，我去前台结账。|Ăn cơm xong, tôi ra quầy lễ tân thanh toán.
+11628|广州的早茶非常有名。|Trà sáng ở Quảng Châu rất nổi tiếng.|今天晚上去广州的火车票还有吗？|Vé tàu đi Quảng Châu tối nay còn không?
+11629|他每天下班后都去健身房锻炼。|Ngày nào tan làm anh ấy cũng đến phòng gym tập luyện.|这家健身房的教练很专业。|Huấn luyện viên của phòng gym này rất chuyên nghiệp.
+11630|中国和越南都在亚洲。|Trung Quốc và Việt Nam đều ở châu Á.|亚洲是世界上人口最多的洲。|Châu Á là châu lục đông dân nhất thế giới.
+11631|这条路是单行道，不能反向行驶。|Con đường này là đường một chiều, không được đi ngược chiều.|他在地铁上坐了反向的车，离公司越来越远。|Anh ấy đi nhầm chuyến tàu điện ngầm ngược chiều, càng lúc càng xa công ty.
+11632|乘坐扶梯时，请握住扶手。|Khi đi thang cuốn, xin hãy nắm tay vịn.|下楼梯的时候请抓好扶手。|Khi xuống cầu thang xin hãy bám chắc tay vịn.
+11633|你的行李超重了，要另外付钱。|Hành lý của bạn quá cân rồi, phải trả thêm tiền.|他有点超重，医生让他多运动。|Anh ấy hơi thừa cân, bác sĩ bảo anh ấy vận động nhiều hơn.
+11634|冬天去哈尔滨，一定要去看冰灯。|Mùa đông đến Cáp Nhĩ Tân, nhất định phải đi xem đèn băng.|公园里的冰灯五颜六色，非常漂亮。|Đèn băng trong công viên đủ màu sắc, rất đẹp.
+11635|西安碑林里有很多古代的石碑。|Trong Rừng Bia ở Tây An có rất nhiều bia đá cổ.|我们去西安的时候参观了碑林。|Khi đến Tây An chúng tôi đã tham quan Rừng Bia.
+11636|重庆是一座山城，道路弯弯曲曲的。|Trùng Khánh là một thành phố núi, đường sá quanh co uốn lượn.|重庆的火锅非常有名。|Lẩu Trùng Khánh rất nổi tiếng.
+11637|苏州的园林很有名。|Các khu vườn cổ ở Tô Châu rất nổi tiếng.|从上海坐高铁去苏州只要半个小时。|Từ Thượng Hải đi tàu cao tốc đến Tô Châu chỉ mất nửa tiếng.
+11638|过年吃鱼，因为“鱼”和“余”谐音。|Ngày Tết ăn cá vì “鱼” (cá) đồng âm với “余” (dư dả).|很多广告都喜欢用谐音。|Nhiều quảng cáo thích dùng lối chơi chữ đồng âm.
+11639|去西安旅游的人一般都会去看兵马俑。|Người du lịch Tây An thường đều đi xem tượng binh mã.|兵马俑是两千多年前做的。|Tượng binh mã được làm cách đây hơn hai nghìn năm.
+11640|京剧脸谱有很多种颜色。|Mặt nạ vẽ trong Kinh kịch có nhiều màu sắc.|在京剧里，红色的脸谱一般表示忠诚。|Trong Kinh kịch, mặt vẽ màu đỏ thường tượng trưng cho lòng trung thành.
+11641|孔子是中国古代有名的教育家。|Khổng Tử là nhà giáo dục nổi tiếng thời cổ đại Trung Quốc.|《论语》记录了孔子和他学生的话。|“Luận ngữ” ghi lại lời của Khổng Tử và học trò của ông.
+11642|老舍写的《茶馆》到现在还常常演出。|Vở “Quán trà” của Lão Xá đến nay vẫn thường được công diễn.|老舍是北京人，他的作品很有北京味儿。|Lão Xá là người Bắc Kinh, tác phẩm của ông đậm chất Bắc Kinh.
+11643|我小时候背过很多唐诗。|Hồi nhỏ tôi đã học thuộc rất nhiều thơ Đường.|这首唐诗写得很美。|Bài thơ Đường này viết rất hay.
+11644|西双版纳在云南南部，一年四季都很暖和。|Tây Song Bản Nạp nằm ở phía nam Vân Nam, bốn mùa đều ấm áp.|西双版纳有很多热带水果。|Tây Song Bản Nạp có rất nhiều trái cây nhiệt đới.
+11645|我常常在新浪网上看新闻。|Tôi thường đọc tin tức trên trang Sina.|新浪是中国一家有名的网络公司。|Sina là một công ty Internet nổi tiếng của Trung Quốc.
+11646|同学们用彩带和气球布置了教室。|Các bạn học sinh dùng ruy băng màu và bóng bay trang trí lớp học.|小女孩的头发上系着一条红色的彩带。|Trên tóc cô bé buộc một dải ruy băng màu đỏ.
+11647|小时候我最喜欢看画报里的图片。|Hồi nhỏ tôi thích nhất xem tranh ảnh trong tạp chí ảnh.|这本画报每个月出一期。|Tạp chí ảnh này mỗi tháng ra một số.
+11648|我姐姐是一名空姐。|Chị gái tôi là một tiếp viên hàng không.|空姐给每位乘客送了一杯水。|Tiếp viên hàng không mang cho mỗi hành khách một cốc nước.
+11649|飞机马上就要起飞了，请大家系好安全带。|Máy bay sắp cất cánh, xin mọi người thắt dây an toàn.|坐车的时候一定要系好安全带。|Khi ngồi xe nhất định phải thắt dây an toàn.
+11650|演员要先把台词背熟。|Diễn viên phải thuộc lòng lời thoại trước.|这部电影里有很多有名的台词。|Bộ phim này có rất nhiều câu thoại nổi tiếng.
+11651|美英两国的关系一直很密切。|Quan hệ giữa hai nước Mỹ và Anh luôn rất mật thiết.|这本书比较了美英两国的教育。|Cuốn sách này so sánh nền giáo dục của Mỹ và Anh.
+11652|比赛的时候，我们班的拉拉队一直在为运动员加油。|Trong trận đấu, đội cổ vũ của lớp chúng tôi liên tục cổ vũ cho các vận động viên.|她参加了学校的拉拉队。|Cô ấy tham gia đội cổ vũ của trường.
+11653|海伦是我的英国朋友。|Helen là bạn người Anh của tôi.|海伦每个星期天都去看她的奶奶。|Chủ nhật nào Helen cũng đi thăm bà nội.
+11654|桂林山水甲天下。|Non nước Quế Lâm đẹp nhất thiên hạ.|暑假我去桂林旅游了。|Kỳ nghỉ hè tôi đã đi du lịch Quế Lâm.
+11655|那只受伤的小狗叫得很凄惨。|Chú chó con bị thương kêu rất thảm thiết.|这个故事的结局太凄惨了。|Kết cục của câu chuyện này quá bi thảm.
+11656|亲戚朋友都来灵堂送爷爷最后一程。|Họ hàng bạn bè đều đến linh đường tiễn ông nội đoạn đường cuối cùng.|灵堂里很安静，大家都穿着黑色的衣服。|Trong linh đường rất yên tĩnh, mọi người đều mặc đồ đen.
+11657|这种花叫做茉莉花。|Loài hoa này gọi là hoa nhài.|中国人把农历新年叫做春节。|Người Trung Quốc gọi năm mới âm lịch là Tết Xuân.
+11658|新年快到了，我们班准备开一个联欢会。|Năm mới sắp đến, lớp chúng tôi chuẩn bị tổ chức một buổi liên hoan.|在联欢会上，她唱了一首中文歌。|Trong buổi liên hoan, cô ấy hát một bài hát tiếng Trung.
+11659|吃饭的时候，大家请爷爷坐上座，表示对长辈的尊重。|Khi ăn cơm, mọi người mời ông ngồi ghế trên để thể hiện sự tôn trọng bề trên.|主人请客人坐在上座。|Chủ nhà mời khách ngồi ở ghế danh dự.
+11660|世上无难事，只怕有心人。|Trên đời không có việc gì khó, chỉ sợ lòng không bền.|在我心里，妈妈是世上最好的人。|Trong lòng tôi, mẹ là người tốt nhất trên đời.
+11661|这家饭店常常接待外宾。|Khách sạn này thường đón tiếp khách nước ngoài.|学校今天来了几位外宾。|Hôm nay trường có mấy vị khách nước ngoài đến thăm.
+11662|小偷偷走了他的自行车。|Kẻ trộm đã lấy cắp xe đạp của anh ấy.|地铁里小偷不少，注意你的包。|Trên tàu điện ngầm có không ít kẻ trộm, hãy để ý túi của bạn.
+11663|爷爷特别喜欢收藏字画。|Ông nội đặc biệt thích sưu tầm thư họa.|他家的墙上挂着几幅字画。|Trên tường nhà anh ấy treo mấy bức thư họa.
+11664|保罗是从法国来的留学生。|Paul là du học sinh đến từ Pháp.|保罗的中文说得越来越好了。|Tiếng Trung của Paul nói ngày càng giỏi.
+11665|在中国买东西，用手机扫码就能付钱。|Mua đồ ở Trung Quốc, chỉ cần dùng điện thoại quét mã là trả được tiền.|进门前请先扫码登记。|Trước khi vào cửa xin hãy quét mã đăng ký.
+11666|我常常用支付宝付钱，出门几乎不带现金。|Tôi thường trả tiền bằng Alipay, ra ngoài hầu như không mang tiền mặt.|这里可以用支付宝付钱吗？|Ở đây có thể trả tiền bằng Alipay không?
+11667|哈尔滨的冬天非常冷。|Mùa đông ở Cáp Nhĩ Tân rất lạnh.|每年冬天都有很多人去哈尔滨看冰雕。|Mùa đông năm nào cũng có rất nhiều người đến Cáp Nhĩ Tân xem tượng băng.
+11668|现在很多公司都选择线上开会。|Bây giờ nhiều công ty chọn họp trực tuyến.|这学期我们的汉语课改成线上了。|Học kỳ này lớp tiếng Trung của chúng tôi chuyển sang học trực tuyến.
+11669|我们先在网上认识，后来才线下见面。|Chúng tôi quen nhau trên mạng trước, sau đó mới gặp mặt ngoài đời.|这次活动改为线下举行，欢迎大家来参加。|Hoạt động lần này chuyển sang tổ chức trực tiếp, hoan nghênh mọi người đến tham gia.
+11670|我很喜欢吃意大利面。|Tôi rất thích ăn mì Ý.|他是在意大利出生的。|Anh ấy sinh ra ở Ý.
+11671|我们得提前两个小时到机场办理值机。|Chúng ta phải đến sân bay trước hai tiếng để làm thủ tục lên máy bay.|现在可以在手机上值机了。|Bây giờ có thể làm thủ tục lên máy bay trên điện thoại rồi.
+11672|过春节的时候，很多人喜欢穿唐装。|Vào dịp Tết Xuân, nhiều người thích mặc áo Đường.|爷爷穿上唐装，看起来很精神。|Ông nội mặc áo Đường vào, trông rất phấn chấn.
+11673|啊！差点忘了，今天要扔垃圾！|A! Suýt nữa thì quên, hôm nay phải đổ rác!|早上我起晚了，差点迟到。|Sáng nay tôi dậy muộn, suýt nữa thì đến trễ.
+11674|这个消息很重要，请你帮我转发给班里的同学。|Tin này rất quan trọng, bạn giúp tôi chuyển tiếp cho các bạn trong lớp nhé.|他把这篇文章转发到了朋友圈。|Anh ấy đã chia sẻ bài viết này lên trang cá nhân WeChat.
+11675|除夕晚上，很多家庭一边吃年夜饭一边看春晚。|Đêm giao thừa, nhiều gia đình vừa ăn bữa cơm tất niên vừa xem Gala Tết.|今年春晚的节目你觉得怎么样？|Bạn thấy các tiết mục Gala Tết năm nay thế nào?
+11676|我的好朋友是江西人，他说江西菜比湖南菜还要辣。|Bạn thân của tôi là người Giang Tây, anh ấy nói món Giang Tây còn cay hơn món Hồ Nam.|他大学毕业后回江西工作了。|Tốt nghiệp đại học xong anh ấy về Giang Tây làm việc.
+11677|丽江是一座古老的小城，风景很美。|Lệ Giang là một thành phố nhỏ cổ kính, phong cảnh rất đẹp.|每年都有很多游客去丽江旅游。|Năm nào cũng có rất nhiều du khách đến Lệ Giang du lịch.
+11678|邓亚萍是中国有名的乒乓球运动员。|Đặng Á Bình là vận động viên bóng bàn nổi tiếng của Trung Quốc.|邓亚萍个子不高，但得过很多次世界冠军。|Đặng Á Bình dáng người không cao nhưng đã nhiều lần giành chức vô địch thế giới.
+11679|马克是我的美国同学。|Mark là bạn học người Mỹ của tôi.|马克每天早上都去跑步。|Sáng nào Mark cũng đi chạy bộ.
+11680|广州是广东省的省会。|Quảng Châu là thủ phủ của tỉnh Quảng Đông.|我的老家在广东省。|Quê tôi ở tỉnh Quảng Đông.
+11681|我们的飞机晚上八点到北京首都机场。|Máy bay của chúng tôi tám giờ tối đến Sân bay Thủ đô Bắc Kinh.|从首都机场到市中心要多长时间？|Từ Sân bay Thủ đô vào trung tâm thành phố mất bao lâu?
+11682|她一口气喝下了大半杯凉茶。|Cô ấy uống một hơi hết hơn nửa cốc trà thảo mộc.|广东人夏天喜欢喝凉茶。|Người Quảng Đông thích uống trà thảo mộc vào mùa hè.
+11683|这对耳环是妈妈送给我的生日礼物。|Đôi bông tai này là quà sinh nhật mẹ tặng tôi.|她戴上耳环，看起来更漂亮了。|Cô ấy đeo bông tai vào trông xinh hơn hẳn.
+11684|你什么时候从牛津大学毕业的？|Bạn tốt nghiệp Đại học Oxford khi nào?|他在牛津大学学习英国文学。|Anh ấy học văn học Anh ở Đại học Oxford.
+11685|这几天华北地区天气很冷，很多地方都下了大雪。|Mấy hôm nay vùng Hoa Bắc thời tiết rất lạnh, nhiều nơi có tuyết rơi dày.|北京在华北。|Bắc Kinh ở vùng Hoa Bắc.
+11686|国庆节是十月一日，我们一般放假。|Quốc khánh là ngày mùng một tháng mười, chúng tôi thường được nghỉ.|国庆节我们打算去旅游。|Dịp Quốc khánh chúng tôi định đi du lịch.
+11687|他把车停在车库里了。|Anh ấy đã đỗ xe trong gara.|我把车库改成了一个小工作室。|Tôi đã sửa gara thành một phòng làm việc nhỏ.
+11688|欧盟有很多成员国。|Liên minh châu Âu có nhiều nước thành viên.|中国和欧盟的贸易关系很密切。|Quan hệ thương mại giữa Trung Quốc và EU rất mật thiết.
+11689|洛杉矶是美国西部的大城市。|Los Angeles là thành phố lớn ở miền tây nước Mỹ.|我表姐住在洛杉矶。|Chị họ tôi sống ở Los Angeles.
+11690|渔夫把鱼线抛进了水里。|Người đánh cá quăng dây câu xuống nước.|渔夫每天很早就出海打鱼。|Người đánh cá ngày nào cũng ra khơi đánh cá từ rất sớm.
+11691|屈原是楚国人，也是有名的诗人。|Khuất Nguyên là người nước Sở, cũng là nhà thơ nổi tiếng.|楚国是战国时期的一个大国。|Nước Sở là một nước lớn thời Chiến Quốc.
+11692|地理老师告诉我们，火成岩是由岩浆冷却以后形成的。|Thầy địa lý nói với chúng tôi rằng đá mácma được hình thành sau khi dung nham nguội đi.|这座山上的石头大多是火成岩。|Đá trên ngọn núi này phần lớn là đá mácma.
+11693|这里地势较高，夏天不容易积水。|Ở đây địa thế khá cao, mùa hè không dễ bị ngập nước.|中国地势的特点是西高东低。|Đặc điểm địa hình Trung Quốc là cao ở phía tây, thấp ở phía đông.
+11694|除夕晚上，我们全家人坐在一起守岁，一直聊到十二点以后。|Đêm giao thừa, cả nhà chúng tôi ngồi cùng nhau đón giao thừa, trò chuyện đến tận sau mười hai giờ.|小时候守岁，我总是等不到十二点就睡着了。|Hồi nhỏ thức đón giao thừa, tôi lúc nào cũng chưa đến mười hai giờ đã ngủ mất.
+11695|他全神贯注地看书，连我进来都没发现。|Anh ấy chăm chú đọc sách, ngay cả khi tôi bước vào cũng không phát hiện.|考试的时候，大家都全神贯注。|Lúc thi, mọi người đều tập trung cao độ.
+11696|西汉时期，张骞出使西域，开辟了有名的丝绸之路。|Thời Tây Hán, Trương Khiên đi sứ Tây Vực, mở ra Con đường tơ lụa nổi tiếng.|西汉的首都是长安。|Kinh đô của nhà Tây Hán là Trường An.
+11697|鲁迅是中国有名的文学家。|Lỗ Tấn là nhà văn học nổi tiếng của Trung Quốc.|他从小就想成为一名文学家。|Từ nhỏ anh ấy đã muốn trở thành một nhà văn.
+11698|郁达夫是中国现代有名的作家，他的散文和小说都很受欢迎。|Úc Đạt Phu là nhà văn hiện đại nổi tiếng của Trung Quốc, tản văn và tiểu thuyết của ông đều rất được yêu thích.|我读过郁达夫写的《故都的秋》。|Tôi đã đọc bài “Mùa thu cố đô” của Úc Đạt Phu.
+11699|她申请到了斯坦福大学的研究生，下个月就要去美国读书了。|Cô ấy đã được nhận vào chương trình cao học của Đại học Stanford, tháng sau sẽ sang Mỹ học.|斯坦福大学在美国加州。|Đại học Stanford ở bang California, Mỹ.
+11700|科恩先生是我们公司新来的经理，他会说一点儿中文。|Ông Cohen là giám đốc mới đến của công ty chúng tôi, ông ấy biết nói một chút tiếng Trung.|科恩教授研究中国历史很多年了。|Giáo sư Cohen đã nghiên cứu lịch sử Trung Quốc nhiều năm rồi.
+11701|雨天让我情绪低落。|Trời mưa khiến tâm trạng tôi sa sút.|考试没考好，他这几天情绪很低落。|Thi không tốt nên mấy hôm nay anh ấy rất chán nản.
+11702|她为这款手机代言。|Cô ấy làm đại sứ thương hiệu cho mẫu điện thoại này.|很多明星都给这个品牌代言过。|Nhiều ngôi sao đã từng làm đại diện quảng cáo cho thương hiệu này.
+11703|梅西差一点就进球了，但裁判说他越位。|Messi suýt nữa đã ghi bàn, nhưng trọng tài nói anh ấy việt vị.|梅西是世界有名的足球运动员。|Messi là cầu thủ bóng đá nổi tiếng thế giới.
+11704|微信是腾讯公司开发的。|WeChat do công ty Tencent phát triển.|他大学毕业以后进了腾讯工作。|Sau khi tốt nghiệp đại học, anh ấy vào làm việc ở Tencent.
+11705|我表哥在马萨诸塞州的一所大学读书，那里冬天又长又冷。|Anh họ tôi học ở một trường đại học tại bang Massachusetts, mùa đông ở đó vừa dài vừa lạnh.|哈佛大学在马萨诸塞州。|Đại học Harvard nằm ở bang Massachusetts.
+11706|这座四合院的东西两边都有厢房。|Tứ hợp viện này hai bên đông và tây đều có nhà ngang.|客人来了就住在西厢房。|Khách đến thì ở phòng bên phía tây.
+11707|一条大金鱼在池塘里游。|Một con cá vàng to đang bơi trong ao.|我家养了三条金鱼。|Nhà tôi nuôi ba con cá vàng.
+11708|做生意光有理论是不够的，没有实际经验，只是纸上谈兵。|Làm ăn chỉ có lý thuyết là không đủ, không có kinh nghiệm thực tế thì chỉ là bàn suông trên giấy.|光说不做，就是纸上谈兵。|Chỉ nói mà không làm thì chỉ là lý thuyết suông.
+11709|战国时期有很多有名的思想家。|Thời Chiến Quốc có rất nhiều nhà tư tưởng nổi tiếng.|战国时期一共有七个大国。|Thời Chiến Quốc có tất cả bảy nước lớn.
+11710|赵国是战国时期的一个国家，历史课上我们学过它的故事。|Nước Triệu là một quốc gia thời Chiến Quốc, chúng tôi đã học về nó trong giờ lịch sử.|赵国的都城在邯郸。|Kinh đô nước Triệu ở Hàm Đan.
+11711|赵括只会纸上谈兵，结果打了败仗。|Triệu Quát chỉ biết bàn binh trên giấy, kết quả là thua trận.|赵括读了很多兵书，却没有实际经验。|Triệu Quát đọc rất nhiều binh thư nhưng lại không có kinh nghiệm thực tế.
+11712|你不介意我关窗吧？我有点着凉了。|Bạn không phiền nếu tôi đóng cửa sổ chứ? Tôi hơi bị nhiễm lạnh rồi.|晚上睡觉要盖好被子，别着凉了。|Buổi tối đi ngủ phải đắp chăn cẩn thận, đừng để bị cảm lạnh.
+11713|我们在海边看到了一只海龟。|Chúng tôi nhìn thấy một con rùa biển ở bờ biển.|海龟是爬行动物。|Rùa biển là loài bò sát.
+11714|这首诗的含意很深，老师讲了好几遍我们才明白。|Ý nghĩa của bài thơ này rất sâu xa, thầy giảng mấy lần chúng tôi mới hiểu.|你明白这句话的含意吗？|Bạn có hiểu hàm ý của câu nói này không?
+11715|《说文解字》是东汉许慎写的一部字典。|“Thuyết văn giải tự” là bộ tự điển do Hứa Thận thời Đông Hán biên soạn.|想了解汉字的来历，可以查一查《说文解字》。|Muốn tìm hiểu nguồn gốc chữ Hán, có thể tra “Thuyết văn giải tự”.
+11716|我姐姐在北京师范大学读研究生。|Chị tôi đang học cao học ở Đại học Sư phạm Bắc Kinh.|北京师范大学是一所有名的大学。|Đại học Sư phạm Bắc Kinh là một trường đại học nổi tiếng.
+11717|灰姑娘的故事大家都很熟悉。|Câu chuyện Cô bé Lọ Lem thì ai cũng quen thuộc.|她小时候最喜欢看《灰姑娘》。|Hồi nhỏ cô ấy thích xem “Cô bé Lọ Lem” nhất.
+11718|老师让我们先写提纲再写作文。|Thầy giáo bảo chúng tôi viết dàn ý trước rồi mới viết bài văn.|开会以前，他先列了一个发言提纲。|Trước cuộc họp, anh ấy lập trước một dàn ý phát biểu.
+11719|这句话少了一个标点。|Câu này thiếu một dấu câu.|写作文的时候要注意标点。|Khi viết văn phải chú ý dấu câu.
+11720|我们打算去夏威夷度假。|Chúng tôi định đi Hawaii nghỉ dưỡng.|夏威夷一年四季都很暖和。|Hawaii bốn mùa đều ấm áp.
+11721|不努力学习，成绩就会退步。|Không chăm chỉ học thì thành tích sẽ sa sút.|他的成绩最近退步了。|Gần đây thành tích của cậu ấy đã giảm sút.
+11722|印加文明是古代南美洲最有名的文明之一。|Nền văn minh Inca là một trong những nền văn minh nổi tiếng nhất Nam Mỹ thời cổ.|印加人在高山上建了很多城市。|Người Inca đã xây nhiều thành phố trên núi cao.
+11723|她每天都去医院探视那位老人。|Ngày nào cô ấy cũng đến bệnh viện thăm cụ già ấy.|医院的探视时间是下午三点到五点。|Giờ thăm bệnh của bệnh viện là từ ba đến năm giờ chiều.
+11724|我眼睁睁地看着公共汽车开走了。|Tôi trơ mắt nhìn chiếc xe buýt chạy mất.|他眼睁睁地看着风筝飞走了，却没有办法。|Cậu ấy trơ mắt nhìn con diều bay mất mà không làm gì được.
+11725|请用夹子把这些纸夹在一起。|Hãy dùng kẹp kẹp những tờ giấy này lại với nhau.|她用一个夹子把头发夹了起来。|Cô ấy dùng một chiếc kẹp để kẹp tóc lại.
+11726|我大学学的是国贸专业。|Ở đại học tôi học chuyên ngành thương mại quốc tế.|我们在国贸地铁站见面吧。|Chúng ta gặp nhau ở ga tàu điện ngầm Quốc Mậu nhé.
+11727|她以前是一名模特。|Trước đây cô ấy là một người mẫu.|她是个模特，经常走秀。|Cô ấy là người mẫu, thường xuyên trình diễn thời trang.
+11728|他排挤了他的对手。|Anh ta đã chèn ép đối thủ của mình.|新同事被其他人排挤，心里很难过。|Đồng nghiệp mới bị mọi người gạt ra ngoài, trong lòng rất buồn.
+11729|狐狸是一种很聪明的动物。|Cáo là một loài động vật rất thông minh.|你知道这座山上有狐狸吗？|Bạn có biết trên ngọn núi này có cáo không?
+11730|我养了一只白色的兔子。|Tôi nuôi một con thỏ trắng.|兔子喜欢吃胡萝卜。|Thỏ thích ăn cà rốt.
+11731|有些植物寄生在别的植物身上，靠吸收它们的营养生活。|Một số loài thực vật ký sinh trên cây khác, sống nhờ hút chất dinh dưỡng của chúng.|有些小虫子寄生在动物身上。|Có một số con côn trùng nhỏ ký sinh trên cơ thể động vật.
+11732|大家都叫他阿明。|Mọi người đều gọi anh ấy là A Minh.|阿强是我小时候的好朋友。|A Cường là bạn thân thời nhỏ của tôi.
+11733|办公室里新买了几把转椅。|Văn phòng mới mua mấy chiếc ghế xoay.|小孩子喜欢坐在转椅上转来转去。|Trẻ con thích ngồi trên ghế xoay xoay tới xoay lui.
+11734|你是在黑市买的吗？|Bạn mua nó ở chợ đen à?|在黑市上买东西没有保障。|Mua đồ ở chợ đen không có gì bảo đảm.
+11735|要发生的已经发生了，你摇头叹息也没用。|Chuyện gì phải xảy ra đã xảy ra rồi, bạn lắc đầu thở dài cũng vô ích.|老人看着旧照片，轻轻地叹息了一声。|Cụ già nhìn những tấm ảnh cũ, khẽ thở dài một tiếng.
+11736|这门课一部分在网上学，一部分是面授。|Môn học này một phần học trên mạng, một phần là học trực tiếp.|老师每个星期给我们面授一次。|Mỗi tuần thầy giáo dạy trực tiếp cho chúng tôi một lần.
+11737|他很忌妒你有新车。|Anh ta rất ghen tị vì bạn có xe mới.|别忌妒别人的成功。|Đừng đố kỵ với thành công của người khác.
+11738|你确定你的资料属实吗？|Bạn chắc chắn tài liệu của bạn là đúng sự thật chứ?|经过调查，他说的情况完全属实。|Qua điều tra, tình hình anh ấy nói hoàn toàn đúng sự thật.
+11739|他对父母的爱很深沉。|Tình yêu của anh ấy dành cho cha mẹ rất sâu nặng.|他是一个深沉的人，很少表达自己的感情。|Anh ấy là người kín đáo, ít khi bộc lộ tình cảm của mình.
+11740|今年我们学校的升学率又提高了，这是一个非常可喜的成绩。|Năm nay tỷ lệ lên lớp của trường chúng tôi lại tăng, đây là một thành tích rất đáng mừng.|他的汉语有了可喜的进步。|Tiếng Trung của anh ấy đã có tiến bộ đáng mừng.
+11741|很多病人化疗以后会掉头发。|Nhiều bệnh nhân sau khi hóa trị sẽ bị rụng tóc.|她化疗以后，身体慢慢好起来了。|Sau khi hóa trị, sức khỏe cô ấy dần dần khá lên.
+11742|妈妈给我安排了一次相亲。|Mẹ sắp xếp cho tôi một buổi xem mặt.|他们是通过相亲认识的。|Họ quen nhau qua một buổi xem mặt.
+11743|我们家是妈妈当家，家里的大事小事都听她的。|Nhà chúng tôi mẹ là người làm chủ, việc lớn việc nhỏ trong nhà đều nghe theo mẹ.|他二十岁就开始当家了。|Anh ấy mới hai mươi tuổi đã bắt đầu gánh vác việc nhà.
+11744|考试结束以后，老师给我们讲评了试卷。|Sau khi thi xong, thầy giáo đã chữa và nhận xét bài thi cho chúng tôi.|下节课老师要讲评作文。|Tiết sau thầy giáo sẽ nhận xét bài văn.
+11745|既然菜已经点错了，那就将错就错吧，说不定也很好吃。|Đã gọi nhầm món rồi thì cứ thế mà ăn, biết đâu cũng ngon.|事情已经这样了，就将错就错吧。|Sự việc đã như vậy rồi, cứ để sai thế mà làm tiếp thôi.
+11746|晚上没课的时候，我常常去图书馆上自习。|Buổi tối không có tiết học, tôi thường đến thư viện tự học.|老师不在，同学们在教室里自习。|Thầy giáo không có ở đây, các bạn học sinh tự học trong lớp.
+11747|长跑很需要耐力。|Chạy đường dài rất cần sức bền.|游泳可以提高人的耐力。|Bơi lội có thể nâng cao sức bền của con người.
+11748|经理责问他为什么没有按时完成工作，他一句话也说不出来。|Giám đốc chất vấn tại sao anh ấy không hoàn thành công việc đúng hạn, anh ấy không nói được câu nào.|妈妈责问他为什么这么晚才回家。|Mẹ trách hỏi cậu ấy tại sao về nhà muộn như vậy.
+11749|安妮是我的同学，她来自英国。|Annie là bạn học của tôi, cô ấy đến từ nước Anh.|安妮送给我一个很漂亮的礼物。|Annie tặng tôi một món quà rất đẹp.
+11750|他在学校负责教务工作。|Anh ấy phụ trách công tác giáo vụ ở trường.|学校的教务管理越来越规范了。|Công tác quản lý giáo vụ của trường ngày càng quy củ.
+11751|他不仅学习好，情商也很高。|Cậu ấy không chỉ học giỏi mà EQ cũng rất cao.|情商高的人更容易和别人相处。|Người có EQ cao dễ hòa hợp với người khác hơn.
+11752|这小子真聪明！|Thằng nhóc này thông minh thật!|这个穷小子后来成了一位有名的画家。|Cậu trai nghèo ấy về sau đã trở thành một họa sĩ nổi tiếng.
+11753|她性格沉静，平时话不多。|Cô ấy tính tình điềm tĩnh, bình thường ít nói.|夜晚的湖面十分沉静。|Mặt hồ ban đêm vô cùng tĩnh lặng.
+11754|虽然她没有明言，但是大家都看得出来她不太满意。|Tuy cô ấy không nói rõ, nhưng mọi người đều nhận ra cô ấy không hài lòng lắm.|他没有明言，但我知道他的意思。|Anh ấy không nói thẳng ra, nhưng tôi biết ý anh ấy.
+11755|她心地善良，经常帮助别人。|Cô ấy tâm địa lương thiện, thường giúp đỡ người khác.|这孩子心地很好。|Đứa trẻ này có tấm lòng rất tốt.
+11756|有很多事情萦绕在我的心头，我一晚上没睡好。|Có rất nhiều chuyện vương vấn trong lòng, cả đêm tôi ngủ không ngon.|一阵暖意涌上心头。|Một cảm giác ấm áp dâng lên trong lòng.
+11757|他不但是位书法家，还是位篆刻家。|Ông ấy không những là nhà thư pháp mà còn là nhà khắc ấn.|我想学篆刻，给自己刻一枚印章。|Tôi muốn học khắc ấn để tự khắc cho mình một con dấu.
+11758|王阿姨很喜欢给年轻人做媒。|Dì Vương rất thích làm mối cho người trẻ.|当年是我给他们做媒的。|Năm đó chính tôi làm mối cho họ.
+11759|他做事总是很有计划。|Anh ấy làm việc lúc nào cũng có kế hoạch.|他做事很认真，从来不马虎。|Anh ấy làm việc rất nghiêm túc, chưa bao giờ qua loa.
+11760|我爸爸周末喜欢打高尔夫。|Bố tôi thích chơi golf vào cuối tuần.|这附近有一个高尔夫球场。|Gần đây có một sân golf.
+11761|一出门，一阵冷风迎面吹来。|Vừa ra khỏi cửa, một cơn gió lạnh thổi thẳng vào mặt.|他迎面走来，向我打了个招呼。|Anh ấy đi về phía tôi, chào tôi một tiếng.
+11762|这把菜刀很锋利，切菜很快。|Con dao làm bếp này rất sắc, thái rau rất nhanh.|这把刀很锋利，小心别割到手。|Con dao này rất sắc, cẩn thận kẻo đứt tay.
+11763|他斩钉截铁地说他不会改变决定。|Anh ấy dứt khoát nói rằng sẽ không thay đổi quyết định.|我斩钉截铁地拒绝了。|Tôi đã từ chối một cách dứt khoát.
+11764|他虽年轻，但十分英明。|Tuy anh ấy còn trẻ nhưng vô cùng sáng suốt.|领导的决定很英明。|Quyết định của lãnh đạo rất sáng suốt.
+11765|喜马拉雅山脉是世界上最高的山脉。|Dãy Himalaya là dãy núi cao nhất thế giới.|中国西部有很多山脉。|Miền tây Trung Quốc có nhiều dãy núi.
+11766|这座山里有很多矿产。|Trong ngọn núi này có rất nhiều khoáng sản.|这个地区矿产丰富。|Khu vực này giàu khoáng sản.
+11767|老师用一个真实的案例说明这个问题。|Thầy giáo dùng một trường hợp có thật để giải thích vấn đề này.|这本书里有很多成功的案例。|Cuốn sách này có rất nhiều trường hợp thành công.
+11768|他每天工作到午夜才睡觉。|Ngày nào anh ấy cũng làm việc đến nửa đêm mới đi ngủ.|午夜的街道上几乎没有人。|Đường phố lúc nửa đêm gần như không có ai.
+11769|我们俩常常心有灵犀一点通，一个眼神就知道对方在想什么。|Hai chúng tôi thường tâm đầu ý hợp, chỉ một ánh mắt là biết đối phương đang nghĩ gì.|我们俩心有灵犀一点通，想到一块儿去了。|Hai chúng ta thật tâm đầu ý hợp, nghĩ giống hệt nhau.
+11770|老师正在改考卷。|Thầy giáo đang chấm bài thi.|请大家认真检查一次，再把考卷交上来。|Mọi người hãy kiểm tra kỹ một lượt rồi hãy nộp bài thi lên.
+11771|练书法要准备毛笔、宣纸和墨汁。|Luyện thư pháp cần chuẩn bị bút lông, giấy Tuyên và mực tàu.|小心别把墨汁弄到衣服上。|Cẩn thận đừng để mực dính lên quần áo.
+11772|医生说，妈妈的乳汁里有很多营养，对宝宝非常好。|Bác sĩ nói sữa mẹ có rất nhiều dinh dưỡng, rất tốt cho em bé.|刚出生的宝宝靠吃妈妈的乳汁长大。|Em bé mới sinh lớn lên nhờ bú sữa mẹ.
+11773|我一直把他当做自己的哥哥。|Tôi luôn coi anh ấy như anh trai của mình.|他把这次失败当做一次学习的机会。|Anh ấy coi lần thất bại này là một cơ hội để học hỏi.
+11774|我和他年纪相仿。|Tôi và anh ấy trạc tuổi nhau.|他们年龄相仿。|Họ xấp xỉ tuổi nhau.
+11775|行贿是违法的行为。|Đưa hối lộ là hành vi phạm pháp.|那个商人因为行贿被调查了。|Thương nhân đó bị điều tra vì tội đưa hối lộ.
+11776|妈妈的信里饱含着对女儿的思念。|Lá thư của mẹ chứa chan nỗi nhớ con gái.|他的眼睛里饱含着泪水。|Đôi mắt anh ấy ngấn đầy nước mắt.
+11777|因为全球变暖，北极的冰在近二十年里大量消融。|Do Trái Đất nóng lên, băng ở Bắc Cực đã tan chảy rất nhiều trong gần hai mươi năm qua.|春天来了，山上的积雪慢慢消融了。|Mùa xuân đến, tuyết đọng trên núi dần dần tan chảy.
+11778|教育是国家发展的百年大计。|Giáo dục là kế lớn trăm năm cho sự phát triển của đất nước.|保护环境是关系到子孙后代的大计。|Bảo vệ môi trường là kế lớn liên quan đến con cháu đời sau.
+11779|真是失迎了，我不知道您今天会来，请您多多原谅。|Thật là thất lễ vì không ra đón, tôi không biết hôm nay ngài đến, mong ngài thứ lỗi.|失迎失迎，快请进！|Xin lỗi đã không ra đón, mời vào mau!
+11780|他打开钱包一看，里面一分钱也没有，一下子就傻眼了。|Anh ấy mở ví ra xem, bên trong không có một xu nào, lập tức sững sờ.|看到考试成绩，他一下子傻眼了。|Nhìn thấy điểm thi, cậu ấy lập tức đứng hình.
+11781|天气的变化有时很难预知。|Sự thay đổi của thời tiết đôi khi rất khó biết trước.|谁也无法预知明天会发生什么。|Không ai có thể biết trước ngày mai sẽ xảy ra chuyện gì.
+11782|上课时不可大声说话。|Trong giờ học không được nói to.|这个问题非解决不可。|Vấn đề này không thể không giải quyết.
+11783|爷爷心胸开阔，从来不和别人计较。|Ông nội rộng lượng, chưa bao giờ so đo với người khác.|心胸开阔的人不会为小事生气。|Người rộng lượng sẽ không tức giận vì chuyện nhỏ.
+11784|遇到问题的时候，我们应该心平气和地坐下来谈一谈。|Khi gặp vấn đề, chúng ta nên bình tĩnh ngồi xuống nói chuyện với nhau.|他心平气和地听完了大家的意见。|Anh ấy bình thản nghe hết ý kiến của mọi người.
+11785|他们一边吃喝，一边聊天。|Họ vừa ăn uống vừa trò chuyện.|周末我们找个地方吃喝一顿吧。|Cuối tuần chúng ta tìm chỗ nào ăn uống một bữa nhé.
+11786|这家书店里有一个小茶座，看书累了可以喝杯茶。|Trong hiệu sách này có một góc uống trà nhỏ, đọc sách mệt có thể uống tách trà.|公园里有一个露天茶座。|Trong công viên có một quán trà ngoài trời.
+11787|上海是一座海纳百川的城市。|Thượng Hải là một thành phố bao dung, rộng mở như biển cả.|做人要有海纳百川的胸怀。|Làm người phải có tấm lòng bao dung như biển cả.
+11788|除夕夜，窗外雪落无声，屋里灯光温暖。|Đêm giao thừa, ngoài cửa sổ tuyết rơi không một tiếng động, trong nhà ánh đèn ấm áp.|他们无声地握了握手。|Họ lặng lẽ bắt tay nhau.
+11789|这把剪刀不好使。|Cây kéo này không dễ dùng.|他年纪大了，脑子还很好使。|Ông ấy đã có tuổi nhưng đầu óc vẫn rất minh mẫn.
+11790|词典是学习外语最重要的工具书。|Từ điển là sách công cụ quan trọng nhất khi học ngoại ngữ.|写论文的时候要常常查工具书。|Khi viết luận văn phải thường xuyên tra sách công cụ.
+11791|小狗看到主人回来，高兴得围着他打转。|Chú chó thấy chủ về, mừng rỡ chạy vòng quanh chủ.|她眼里的泪水一直在打转。|Nước mắt cứ chực trào trong mắt cô ấy.
+11792|爷爷年纪大了，身上有很多病痛，但是他每天都很乐观。|Ông nội tuổi đã cao, trên người có nhiều bệnh tật đau ốm, nhưng ngày nào ông cũng lạc quan.|他忍着病痛坚持上班。|Anh ấy chịu đựng cơn đau ốm, vẫn kiên trì đi làm.
+11793|我们今天去一所中学监考了。|Hôm nay chúng tôi đến một trường trung học coi thi.|今天的考试由王老师监考。|Buổi thi hôm nay do thầy Vương coi thi.
+11794|买二手车最好找个懂行的朋友一起去。|Mua xe cũ tốt nhất nên rủ một người bạn sành nghề đi cùng.|他对电脑很懂行。|Anh ấy rất rành về máy tính.
+11795|物质是由原子组成的。|Vật chất được cấu tạo từ nguyên tử.|原子非常小，用眼睛看不见。|Nguyên tử vô cùng nhỏ, mắt thường không nhìn thấy được.
+11796|如果你能设身处地为别人想一想，就能更好地理解他们。|Nếu bạn biết đặt mình vào vị trí người khác mà nghĩ, bạn sẽ hiểu họ hơn.|我们要学会设身处地地为他人着想。|Chúng ta phải học cách đặt mình vào hoàn cảnh người khác để suy nghĩ cho họ.
+11797|在别人面前说“弱智”这样的话是很不礼貌的。|Nói những từ như “thiểu năng” trước mặt người khác là rất bất lịch sự.|这所学校为弱智儿童提供专门的课程。|Ngôi trường này cung cấp chương trình học riêng cho trẻ em chậm phát triển trí tuệ.
+11798|他开了一个不太合适的玩笑，大家只是一笑了之。|Anh ấy đùa một câu không phù hợp lắm, mọi người chỉ cười cho qua.|对于别人的批评，他只是一笑了之。|Trước lời phê bình của người khác, anh ấy chỉ cười cho qua.
+11799|上海有不少小摊子，买东西可以讨价还价，也挺有情趣。|Thượng Hải có không ít sạp hàng nhỏ, mua đồ có thể mặc cả, cũng khá thú vị.|两个人之间，有时候需要一点情趣。|Giữa hai người, đôi khi cần một chút lãng mạn thú vị.
+11800|她在工作中一直很自重，大家都很尊重她。|Trong công việc cô ấy luôn biết tự trọng, mọi người đều rất tôn trọng cô ấy.|请你自重一点！|Xin anh hãy tự trọng một chút!
+H11604|đã đến; đến (lúc nào đó); (khẩu ngữ) rốt cuộc
+H11606|(xiàng) tướng mạo; ảnh chụp; (xiāng) lẫn nhau
+H11607|ngay trước mắt; sắp đến
+H11615|quý nhân hay quên (câu đùa trách người hay quên)
+H11616|quà nhẹ mà tình nặng
+H11630|châu Á
+H11633|quá cân (hành lý, hàng hóa); thừa cân
+H11640|mặt vẽ (hóa trang khuôn mặt trong hí khúc, Kinh kịch)
+H11653|Helen (tên người); Hải Luân (thành phố ở Hắc Long Giang)
+H11655|thê thảm; bi thảm; thảm thiết
+H11669|ngoại tuyến; trực tiếp (không qua mạng)
+H11675|Gala Tết (chương trình đêm giao thừa của Đài truyền hình Trung ương)
+H11704|Tencent (công ty Internet Trung Quốc)
+H11726|thương mại quốc tế (viết tắt); khu Quốc Mậu (Bắc Kinh)
+H11732|tiền tố trước tên gọi thân mật hoặc từ xưng hô (阿明, 阿姨)
+H11742|xem mặt (gặp gỡ để tìm hiểu tiến tới hôn nhân)
+H11751|chỉ số cảm xúc; EQ
+H11752|thằng nhóc; cậu trai; gã (cách gọi thân mật hoặc coi thường)

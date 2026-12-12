@@ -1,217 +1,220 @@
-11401|“见面”是一个离合词。|“见面” là một từ ly hợp.|离合词中间可以加别的词。|Ở giữa từ ly hợp có thể chèn thêm từ khác.
-11402|“一、二、三”都是数词。|“一, 二, 三” đều là số từ.|汉语的数词很好学。|Số từ trong tiếng Trung rất dễ học.
-11403|“的”是一个常用的助词。|“的” là một trợ từ thường dùng.|这个句子里有两个助词。|Trong câu này có hai trợ từ.
-11404|=|Chữ “老” trong “老师” là một tiền tố.|“第”也是一个常用的词头。|“第” cũng là một tiền tố thường dùng.
-11405|我在学俄文。|Tôi đang học tiếng Nga.|=|Anh ấy biết nói tiếng Nga, cũng biết viết chữ Nga.
-11406|我会说一点儿日文。|Tôi biết nói một chút tiếng Nhật.|这本书是日文的。|Cuốn sách này viết bằng tiếng Nhật.
-11407|她的西班牙文说得很好。|Cô ấy nói tiếng Tây Ban Nha rất giỏi.|我这学期学西班牙文。|Học kỳ này tôi học tiếng Tây Ban Nha.
-11408|这家商店的营业员很热情。|Nhân viên bán hàng của cửa hàng này rất nhiệt tình.|我姐姐是商店的营业员。|Chị tôi là nhân viên bán hàng ở cửa hàng.
-11409|这台电脑的主机坏了。|Thùng máy của chiếc máy tính này bị hỏng rồi.|请先打开电脑主机。|Hãy bật thùng máy tính trước.
-11410|=|Tôi viết bức thư này bằng tiếng Pháp.|你为什么学法文？|Tại sao bạn học tiếng Pháp?
-11411|您好，请问您找谁？|Xin chào, xin hỏi ông tìm ai ạ?|王老师，您好！|Em chào thầy Vương ạ!
-11412|晚上好，你吃饭了吗？|Chào buổi tối, bạn ăn cơm chưa?|各位观众，晚上好！|Xin chào quý vị khán giả, chúc buổi tối tốt lành!
-11413|早安，今天天气真好！|Chào buổi sáng, hôm nay trời đẹp quá!|=|Chào buổi sáng mọi người!
-11414|我是越南人。|Tôi là người Việt Nam.|越南的咖啡很有名。|Cà phê Việt Nam rất nổi tiếng.
-11415|=|Tiếng Việt thật sự khó học.|他会说越南语。|Anh ấy biết nói tiếng Việt.
-11416|大后天是我的生日。|Ngày kìa là sinh nhật tôi.|我们大后天去北京。|Ba ngày nữa chúng tôi đi Bắc Kinh.
-11417|泰国的水果很好吃。|Hoa quả Thái Lan rất ngon.|我想去泰国旅游。|Tôi muốn đi du lịch Thái Lan.
-11418|我明年要去柬埔寨工作。|Sang năm tôi sẽ sang Campuchia làm việc.|柬埔寨在越南旁边。|Campuchia ở bên cạnh Việt Nam.
-11419|我住在马来西亚。|Tôi sống ở Malaysia.|他是马来西亚人。|Anh ấy là người Malaysia.
-11420|=|Tôi muốn đi du lịch Úc.|=|Anh ấy lớn lên ở Úc.
-11421|这家小店的米粉很好吃。|Bún gạo của quán nhỏ này rất ngon.|我早上常常吃米粉。|Buổi sáng tôi thường ăn bún gạo.
-11422|我早上喜欢吃牛肉河粉。|Buổi sáng tôi thích ăn phở bò.|这碗河粉多少钱？|Bát phở này bao nhiêu tiền?
-11423|我要一份炒饭。|Tôi muốn một suất cơm rang.|妈妈做的炒饭很好吃。|Cơm rang mẹ làm rất ngon.
-11424|=|Quả xoài này rất ngọt.|=|Tôi muốn ăn xoài.
-11425|榴莲很香，可是我不喜欢吃。|Sầu riêng rất thơm, nhưng tôi không thích ăn.|这个榴莲多少钱一斤？|Quả sầu riêng này bao nhiêu tiền một cân?
-11426|甘蔗很甜。|Mía rất ngọt.|夏天我喜欢喝甘蔗汁。|Mùa hè tôi thích uống nước mía.
-11427|桂圆又甜又好吃。|Nhãn vừa ngọt vừa ngon.|我喜欢吃桂圆。|Tôi thích ăn nhãn.
-11428|妈妈买了很多龙眼。|Mẹ mua rất nhiều nhãn.|这些龙眼又大又甜。|Những quả nhãn này vừa to vừa ngọt.
-11429|杨桃切开像星星。|Quả khế cắt ra trông giống ngôi sao.|你吃过杨桃吗？|Bạn đã ăn khế bao giờ chưa?
-11430|我感冒了，吃了一些西药。|Tôi bị cảm, đã uống một ít thuốc Tây.|你喜欢吃中药还是西药？|Bạn thích uống thuốc Bắc hay thuốc Tây?
-11431|小路太窄，我们走大路吧。|Đường nhỏ hẹp quá, chúng ta đi đường lớn đi.|学校就在大路旁边。|Trường học ở ngay cạnh đường lớn.
-11432|这是我的相册。|Đây là album ảnh của tôi.|他在相册里看到了小时候的照片。|Anh ấy nhìn thấy ảnh hồi nhỏ trong album.
-11433|“口”字的第二笔是横折。|Nét thứ hai của chữ “口” là nét ngang gập.|横折这一笔不太好写。|Nét ngang gập này không dễ viết lắm.
-11434|=|Tháng Bảy thời tiết thường rất nóng.|=|Hôm nay là ngày hai mươi lăm tháng Bảy.
-11435|今天是十月十八日。|Hôm nay là ngày mười tám tháng Mười.|国庆节是十月一日。|Quốc khánh là ngày mùng một tháng Mười.
-11436|上海是一个大城市。|Thượng Hải là một thành phố lớn.|我想去上海工作。|Tôi muốn đến Thượng Hải làm việc.
-11437|山本是我的日本朋友。|Yamamoto là người bạn Nhật của tôi.|山本先生在北京工作。|Ông Yamamoto làm việc ở Bắc Kinh.
-11438|红绿灯有红、黄、绿三种颜色。|Đèn giao thông có ba màu đỏ, vàng, xanh.|过了红绿灯就到了。|Qua đèn giao thông là đến nơi.
-11439|罗兰是我的新同学。|Roland là bạn học mới của tôi.|罗兰是法国人。|Roland là người Pháp.
-11440|我有点儿拉肚子。|Tôi hơi bị đau bụng đi ngoài.|他吃了不干净的东西，拉肚子了。|Anh ấy ăn phải đồ không sạch nên bị tiêu chảy.
-11441|安娜是我的同屋。|Anna là bạn cùng phòng của tôi.|安娜这个月去中国。|Tháng này Anna đi Trung Quốc.
-11442|我很喜欢数学。|Tôi rất thích môn toán.|=|Anh ấy thích toán, nhưng tôi thì không.
-11443|=|Cuốn sổ ghi chép của tôi màu hồng.|=|Tôi thích nhất màu hồng.
-11444|我今天不想去超市。|Hôm nay tôi không muốn đi siêu thị.|她累了，不想说话。|Cô ấy mệt rồi, không muốn nói chuyện.
-11445|他数学考试拿了满分。|Bài thi toán anh ấy được điểm tuyệt đối.|这次考试有三个人得了满分。|Kỳ thi lần này có ba người đạt điểm tối đa.
-11446|请介绍一下你的新朋友。|Hãy giới thiệu một chút về người bạn mới của bạn.|等我一下，我马上来。|Đợi tôi một chút, tôi đến ngay.
-11447|这是你的书么？|Đây là sách của bạn à?|你明天来么？|Ngày mai bạn đến chứ?
-11448|我很喜欢紫色。|Tôi rất thích màu tím.|我的圆珠笔是紫色的。|Bút bi của tôi màu tím.
-11449|他生病了，在医院输液。|Anh ấy bị ốm, đang truyền dịch ở bệnh viện.|这瓶洗手液快用完了。|Chai nước rửa tay này sắp dùng hết rồi.
-11450|=|Hà Nội là thủ đô của Việt Nam.|我在河内工作。|Tôi làm việc ở Hà Nội.
-11451|她买了一辆银色的车。|Cô ấy mua một chiếc xe màu bạc.|我喜欢这个银色的手机。|Tôi thích chiếc điện thoại màu bạc này.
-11452|孩子要小便，我带他去厕所。|Đứa bé muốn đi tiểu, tôi đưa nó đi nhà vệ sinh.|医生问我小便正不正常。|Bác sĩ hỏi tôi đi tiểu có bình thường không.
-11453|我爸爸每天早上喝茶。|Bố tôi sáng nào cũng uống trà.|有的人喜欢喝茶，有的人喜欢喝咖啡。|Có người thích uống trà, có người thích uống cà phê.
-11454|这是茉莉花茶。|Đây là trà hoa nhài.|我妈妈喜欢喝花茶。|Mẹ tôi thích uống trà hoa.
-11455|周末我们去看了一部爱情片。|Cuối tuần chúng tôi đi xem một bộ phim tình cảm.|你喜欢看爱情片吗？|Bạn có thích xem phim tình cảm không?
-11456|=|Vật lý và hóa học, bạn thích môn nào hơn?|他的化学成绩很好。|Điểm hóa học của cậu ấy rất tốt.
-11457|=|Đừng coi thường anh ấy, anh ấy rất có năng lực.|我们不能轻视这个问题。|Chúng ta không thể xem nhẹ vấn đề này.
-11458|天黑了，开灯吧。|Trời tối rồi, bật đèn lên đi.|房间里很亮，不用开灯。|Trong phòng rất sáng, không cần bật đèn.
-11459|妈妈去逛街了。|Mẹ đi dạo phố rồi.|周末我喜欢和朋友逛街。|Cuối tuần tôi thích đi dạo phố với bạn bè.
-11460|=|Nhà của họ cách ga tàu rất xa.|=|Anh ấy đến ga tàu rồi gọi ngay một chiếc taxi.
-11461|=|Hãy cắm phích cắm vào ổ điện.|=|Hãy rút phích cắm ra.
-11462|请给我一个小碟子。|Làm ơn cho tôi một cái đĩa nhỏ.|桌子上有两个碟子。|Trên bàn có hai cái đĩa.
-11463|他在工厂受了工伤。|Anh ấy bị tai nạn lao động ở nhà máy.|这是工伤，公司要负责。|Đây là tai nạn lao động, công ty phải chịu trách nhiệm.
-11464|天上的乌云越来越多了。|Mây đen trên trời ngày càng nhiều.|她有一头乌黑的长发。|Cô ấy có mái tóc dài đen nhánh.
-11465|在这儿等一下，我马上回来。|Đợi ở đây một lát, tôi quay lại ngay.|等一下，我还没吃完。|Đợi một chút, tôi vẫn chưa ăn xong.
-11466|=|Tôi cũng muốn thử xem.|这件衣服你可以试一试。|Bạn có thể thử chiếc áo này xem.
-11467|我在哪儿可以买电话卡？|Tôi có thể mua thẻ điện thoại ở đâu?|我的电话卡没钱了。|Thẻ điện thoại của tôi hết tiền rồi.
-11468|课间休息的时候，我们去操场玩。|Giờ ra chơi giữa tiết, chúng tôi ra sân chơi.|课间只有十分钟。|Giờ nghỉ giữa tiết chỉ có mười phút.
-11469|祝你学习更上一层楼！|Chúc bạn học tập ngày càng tiến bộ!|希望我们的工作更上一层楼。|Mong công việc của chúng ta tiến thêm một bậc.
+11401|“见面”是一个离合词，可以说“见过面”。|“见面” là một từ ly hợp, có thể nói “见过面”.|离合词中间可以加别的成分。|Giữa từ ly hợp có thể chèn thêm thành phần khác.
+11402|“一、二、三”都是数词，我们每天都用。|“Một, hai, ba” đều là số từ, ngày nào chúng ta cũng dùng.|数词后面常常要加量词。|Sau số từ thường phải thêm lượng từ.
+11403|“的”是一个很常用的助词。|“的” là một trợ từ rất thường dùng.|“了”和“过”都是助词。|“了” và “过” đều là trợ từ.
+11404|“老师”的“老”是一个词头。|Chữ “老” trong “老师” là một tiền tố.|“阿姨”的“阿”也是词头。|Chữ “阿” trong “阿姨” cũng là tiền tố.
+11405|我和弟弟在做俄文作业。|Tôi và em trai đang làm bài tập tiếng Nga.|他会说俄语，也会写俄文。|Anh ấy biết nói tiếng Nga, cũng biết viết chữ Nga.
+11406|我们想学一些日文歌曲。|Chúng tôi muốn học vài bài hát tiếng Nhật.|这本书有日文版吗？|Cuốn sách này có bản tiếng Nhật không?
+11407|她的西班牙文说得很流利。|Cô ấy nói tiếng Tây Ban Nha rất trôi chảy.|我这个学期在学西班牙文。|Học kỳ này tôi đang học tiếng Tây Ban Nha.
+11408|这家商店的营业员很热情。|Nhân viên bán hàng của cửa hàng này rất nhiệt tình.|营业员问我想买什么。|Nhân viên bán hàng hỏi tôi muốn mua gì.
+11409|这台电脑的主机坏了。|Thùng máy của chiếc máy tính này hỏng rồi.|主机放在桌子下面。|Thùng máy được đặt dưới gầm bàn.
+11410|这封信是用法文写的。|Bức thư này được viết bằng tiếng Pháp.|她在大学学过两年法文。|Cô ấy từng học tiếng Pháp hai năm ở đại học.
+11411|您好，请问您找谁？|Xin chào, xin hỏi ông/bà tìm ai ạ?|王老师，您好！好久不见。|Chào thầy Vương! Lâu quá không gặp.
+11412|晚上好，欢迎来我家！|Chào buổi tối, chào mừng đến nhà tôi!|晚上好，今天工作累吗？|Chào buổi tối, hôm nay đi làm có mệt không?
+11413|早安，昨晚睡得好吗？|Chào buổi sáng, tối qua ngủ ngon không?|大家早安！|Chào buổi sáng mọi người!
+11414|我是越南人，来中国学汉语。|Tôi là người Việt Nam, đến Trung Quốc học tiếng Hán.|你去过越南吗？|Bạn đã từng đến Việt Nam chưa?
+11415|越南语真的难学。|Tiếng Việt thật sự khó học.|她会说一点儿越南语。|Cô ấy biết nói một chút tiếng Việt.
+11416|大后天是我的生日，你来我家吃饭吧。|Ngày kìa là sinh nhật tôi, bạn đến nhà tôi ăn cơm nhé.|我们大后天去北京。|Ngày kìa chúng tôi đi Bắc Kinh.
+11417|我想去泰国旅游。|Tôi muốn đi du lịch Thái Lan.|曼谷是泰国的首都。|Bangkok là thủ đô của Thái Lan.
+11418|柬埔寨和越南是邻国。|Campuchia và Việt Nam là hai nước láng giềng.|我去过柬埔寨两次。|Tôi đã đến Campuchia hai lần.
+11419|我姐姐在马来西亚工作。|Chị gái tôi làm việc ở Malaysia.|马来西亚的天气很热。|Thời tiết ở Malaysia rất nóng.
+11420|我想去澳大利亚旅行。|Tôi muốn đi du lịch Úc.|他在澳大利亚长大。|Anh ấy lớn lên ở Úc.
+11421|这家小店的米粉很好吃，我常常来吃。|Bún gạo của quán nhỏ này rất ngon, tôi thường đến ăn.|我早饭吃了一碗米粉。|Bữa sáng tôi ăn một bát bún gạo.
+11422|我早上喜欢吃一碗牛肉河粉。|Buổi sáng tôi thích ăn một bát phở bò.|越南的河粉很有名。|Phở Việt Nam rất nổi tiếng.
+11423|妈妈做的炒饭很好吃。|Cơm chiên mẹ làm rất ngon.|我要一份鸡蛋炒饭。|Tôi muốn một suất cơm chiên trứng.
+11424|这个芒果很甜。|Quả xoài này rất ngọt.|我想吃芒果。|Tôi muốn ăn xoài.
+11425|榴莲很香，可是我朋友不喜欢吃。|Sầu riêng rất thơm, nhưng bạn tôi không thích ăn.|你吃过榴莲吗？|Bạn đã ăn sầu riêng bao giờ chưa?
+11426|甘蔗很甜，夏天我很喜欢喝甘蔗汁。|Mía rất ngọt, mùa hè tôi rất thích uống nước mía.|这根甘蔗又长又甜。|Cây mía này vừa dài vừa ngọt.
+11427|桂圆是一种很甜的水果。|Long nhãn là một loại quả rất ngọt.|妈妈用桂圆煮了一锅甜汤。|Mẹ dùng long nhãn nấu một nồi chè.
+11428|妈妈买了很多龙眼，又大又甜。|Mẹ mua rất nhiều nhãn, vừa to vừa ngọt.|夏天是吃龙眼的季节。|Mùa hè là mùa ăn nhãn.
+11429|杨桃切开以后像一颗星星，很好看。|Quả khế cắt ra trông giống một ngôi sao, rất đẹp.|这个杨桃有点儿酸。|Quả khế này hơi chua.
+11430|我感冒了，吃了点儿西药。|Tôi bị cảm, đã uống một ít thuốc tây.|他不喜欢吃西药，喜欢吃中药。|Anh ấy không thích uống thuốc tây, thích uống thuốc bắc.
+11431|条条大路通罗马。|Đường nào cũng dẫn tới La Mã.|沿着这条大路一直走就到了。|Cứ đi thẳng theo con đường lớn này là đến.
+11432|这本相册里都是我小时候的照片。|Trong cuốn album này toàn là ảnh hồi nhỏ của tôi.|我把照片放进相册里了。|Tôi đã cho ảnh vào album rồi.
+11433|“口”字的第二笔是横折，你写对了吗？|Nét thứ hai của chữ “口” là nét ngang gập, bạn viết đúng chưa?|横折要先写横，再往下折。|Nét ngang gập phải viết nét ngang trước, rồi gập xuống.
+11434|七月天气经常很热。|Tháng Bảy thời tiết thường rất nóng.|我七月去北京旅游。|Tháng Bảy tôi đi du lịch Bắc Kinh.
+11435|我的生日是十月十八号。|Sinh nhật tôi là ngày 18 tháng 10.|国庆是每年的十月一日。|Quốc khánh (Trung Quốc) là ngày 1 tháng 10 hằng năm.
+11436|上海是一个很大的城市。|Thượng Hải là một thành phố rất lớn.|我明天坐火车去上海。|Ngày mai tôi đi tàu hỏa đến Thượng Hải.
+11437|山本也是我的一个朋友。|Yamamoto cũng là một người bạn của tôi.|山本是日本人，在北京学汉语。|Yamamoto là người Nhật, đang học tiếng Hán ở Bắc Kinh.
+11438|红绿灯有三个颜色：红色、黄色和绿色。|Đèn giao thông có ba màu: đỏ, vàng và xanh.|你一路往前走，过了红绿灯就到了。|Bạn cứ đi thẳng về phía trước, qua đèn giao thông là đến.
+11439|罗兰是我的新同学。|Roland là bạn học mới của tôi.|罗兰是法国人，会说一点儿汉语。|Roland là người Pháp, biết nói một chút tiếng Hán.
+11440|我有点拉肚子。|Tôi hơi bị tiêu chảy.|他昨天吃坏了东西，拉肚子了。|Hôm qua anh ấy ăn phải đồ hỏng nên bị tiêu chảy.
+11441|安娜是我的好朋友。|Anna là bạn thân của tôi.|安娜这个月去中国学习。|Tháng này Anna sang Trung Quốc học.
+11442|我的数学不太好。|Môn toán của tôi không giỏi lắm.|他喜欢数学，但我不喜欢。|Anh ấy thích môn toán, nhưng tôi thì không.
+11443|我的笔记本是粉色的。|Cuốn sổ của tôi màu hồng.|我最喜欢粉色。|Tôi thích màu hồng nhất.
+11444|他今天不想去超市买东西。|Hôm nay anh ấy không muốn đi siêu thị mua đồ.|我累了，不想说话。|Tôi mệt rồi, không muốn nói chuyện.
+11445|他这次数学考了满分。|Lần này anh ấy thi toán được điểm tối đa.|这次考试没有人得满分。|Kỳ thi lần này không ai được điểm tối đa.
+11446|我就是问一下，不用现在回答。|Tôi chỉ hỏi thử thôi, không cần trả lời ngay bây giờ.|请你看一下这个句子。|Bạn xem qua câu này một chút.
+11447|这些是你们昨天见到的人么？|Đây là những người các bạn gặp hôm qua à?|你不是说好了要来么？|Chẳng phải bạn đã hẹn là sẽ đến sao?
+11448|我的男朋友想把头发染成紫色。|Bạn trai tôi muốn nhuộm tóc màu tím.|她穿着一件紫色的毛衣。|Cô ấy mặc một chiếc áo len màu tím.
+11449|医生说他需要输液。|Bác sĩ nói anh ấy cần truyền dịch.|这瓶洗手液快用完了。|Chai nước rửa tay này sắp dùng hết rồi.
+11450|我在河内上大学。|Tôi học đại học ở Hà Nội.|河内的秋天很美。|Mùa thu Hà Nội rất đẹp.
+11451|她买了一辆银色的新车，非常漂亮。|Cô ấy mua một chiếc xe mới màu bạc, rất đẹp.|我想买一个银色的手机。|Tôi muốn mua một chiếc điện thoại màu bạc.
+11452|你上次小便是什么时候？|Lần gần nhất bạn đi tiểu là lúc nào?|孩子晚上常常起来小便。|Đứa bé buổi tối hay dậy đi tiểu.
+11453|爷爷每天早上都喝茶。|Sáng nào ông nội cũng uống trà.|我们一起去喝茶吧。|Chúng ta cùng đi uống trà nhé.
+11454|这是不是茉莉花茶？|Đây có phải là trà hoa nhài không?|妈妈很喜欢喝花茶。|Mẹ rất thích uống trà hoa.
+11455|周末我们去看了一部爱情片。|Cuối tuần chúng tôi đi xem một bộ phim tình cảm.|我不太喜欢看爱情片。|Tôi không thích xem phim tình cảm lắm.
+11456|她的化学成绩很好。|Điểm môn hóa của cô ấy rất tốt.|物理和化学你更喜欢哪个？|Vật lý và hóa học, bạn thích môn nào hơn?
+11457|不要轻视他，他很有能力。|Đừng coi thường anh ấy, anh ấy rất có năng lực.|我们不能轻视任何对手。|Chúng ta không được coi thường bất kỳ đối thủ nào.
+11458|这个房间很亮，下午不用开灯。|Căn phòng này rất sáng, buổi chiều không cần bật đèn.|天黑了，快开灯吧。|Trời tối rồi, mau bật đèn lên đi.
+11459|周末我常和妈妈去逛街。|Cuối tuần tôi thường cùng mẹ đi dạo phố.|她最喜欢逛街买衣服。|Cô ấy thích nhất là đi dạo phố mua quần áo.
+11460|火车站离这儿不远。|Ga tàu cách đây không xa.|我在火车站等你。|Tôi đợi bạn ở ga tàu.
+11461|这个插头太大了，插不进去。|Phích cắm này to quá, cắm không vào.|请把插头拔出来。|Hãy rút phích cắm ra.
+11462|请给我一个小碟子放酱油。|Cho tôi một chiếc đĩa nhỏ để đựng xì dầu.|桌上放着几个干净的碟子。|Trên bàn để mấy chiếc đĩa sạch.
+11463|他上个月在工厂受了工伤。|Tháng trước anh ấy bị tai nạn lao động ở nhà máy.|工伤的医疗费由公司出。|Chi phí chữa trị tai nạn lao động do công ty chi trả.
+11464|天空乌云密布，快下雨了。|Bầu trời đầy mây đen, sắp mưa rồi.|他的眼睛乌黑发亮。|Đôi mắt cậu ấy đen láy.
+11465|请等一下，我马上就来。|Xin chờ một chút, tôi đến ngay.|你在这儿等一下，我去买水。|Bạn đợi ở đây một chút, tôi đi mua nước.
+11466|我也想试一试。|Tôi cũng muốn thử xem.|这件衣服你可以试一试。|Bộ quần áo này bạn có thể mặc thử xem.
+11467|请问在哪儿可以买电话卡？|Xin hỏi có thể mua thẻ điện thoại ở đâu?|我的电话卡没钱了。|Thẻ điện thoại của tôi hết tiền rồi.
+11468|课间休息时，我们去操场踢球。|Giờ ra chơi giữa tiết, chúng tôi ra sân đá bóng.|课间只有十分钟。|Giờ nghỉ giữa tiết chỉ có mười phút.
+11469|祝你在新的一年里学习更上一层楼！|Chúc bạn năm mới học hành tiến bộ hơn nữa!|希望我们的汉语水平更上一层楼。|Mong trình độ tiếng Hán của chúng ta nâng lên một bậc nữa.
 11470|预祝你考试成功！|Chúc bạn thi thành công!|预祝大家周末愉快！|Chúc mọi người cuối tuần vui vẻ!
-11471|我不吃猪肉，只吃牛肉。|Tôi không ăn thịt lợn, chỉ ăn thịt bò.|这碗牛肉面很好吃。|Bát mì bò này rất ngon.
-11472|医生说他得了肠炎。|Bác sĩ nói anh ấy bị viêm ruột.|吃了不干净的东西容易得肠炎。|Ăn đồ không sạch dễ bị viêm ruột.
-11473|中国人喜欢睡午觉。|Người Trung Quốc thích ngủ trưa.|我每天都睡一会儿午觉。|Ngày nào tôi cũng ngủ trưa một lát.
-11474|=|Hãy mua một thùng sơn trắng.|门上的油漆还没干。|Sơn trên cửa vẫn chưa khô.
-11475|我每天上班先收发电子邮件。|Mỗi ngày đi làm, việc đầu tiên tôi làm là nhận và gửi email.|他在公司负责收发信件。|Anh ấy phụ trách nhận và gửi thư từ ở công ty.
-11476|田中是日本人。|Tanaka là người Nhật.|=|Hình như ông Tanaka đã thi đỗ rồi.
-11477|=|Buổi sáng tôi thích rửa mặt bằng nước mát.|我每天早上洗脸刷牙。|Sáng nào tôi cũng rửa mặt đánh răng.
-11478|吃饭前要先洗手。|Trước khi ăn cơm phải rửa tay.|回家以后要马上洗手。|Về nhà xong phải rửa tay ngay.
-11479|=|Sáng nào cô ấy cũng chải đầu.|=|Cô ấy chải đầu trước gương.
-11480|我要一间有淋浴的房间。|Tôi muốn một phòng có vòi sen.|我每天晚上都淋浴。|Tối nào tôi cũng tắm vòi sen.
-11481|=|Lúc điện thoại reo, tôi đang ngâm mình trong bồn tắm.|冬天泡澡很舒服。|Mùa đông ngâm bồn tắm rất dễ chịu.
-11482|我坐车去学校。|Tôi đi xe đến trường.|我走路比坐车快。|Tôi đi bộ còn nhanh hơn đi xe.
-11483|代数是我最喜欢的课。|Đại số là môn tôi thích nhất.|很多学生觉得代数很难。|Nhiều học sinh thấy đại số rất khó.
-11484|他在大学学社会科学。|Anh ấy học khoa học xã hội ở đại học.|经济学是一门社会科学。|Kinh tế học là một môn khoa học xã hội.
-11485|他是这本书的翻译者。|Anh ấy là người dịch cuốn sách này.|好的翻译者要懂两种文化。|Người dịch giỏi phải hiểu hai nền văn hóa.
-11486|工地上有一辆大推土机。|Ở công trường có một chiếc máy ủi lớn.|推土机正在推平地面。|Máy ủi đang san phẳng mặt đất.
-11487|农民开着拖拉机去种地。|Người nông dân lái máy kéo đi làm ruộng.|=|Tôi có thể lái máy kéo không?
-11488|爷爷每天骑三轮车去买菜。|Ông ngày nào cũng đạp xe ba bánh đi chợ.|我们坐三轮车去吧。|Chúng ta đi xích lô nhé.
-11489|孩子们每天坐校车上学。|Bọn trẻ ngày nào cũng đi xe buýt trường đến lớp.|校车七点来接我们。|Xe buýt trường bảy giờ đến đón chúng tôi.
-11490|消防车很快就来了。|Xe cứu hỏa đến rất nhanh.|消防车是红色的。|Xe cứu hỏa màu đỏ.
-11491|我弟弟很喜欢潜水艇。|Em trai tôi rất thích tàu ngầm.|你见过真的潜水艇吗？|Bạn đã từng thấy tàu ngầm thật chưa?
-11492|=|Bố tôi đang cạo râu trong phòng tắm.|他每天早上都刮胡子。|Sáng nào anh ấy cũng cạo râu.
-11493|=|Cô ấy đang đi vệ sinh.|老师，我可以上厕所吗？|Thưa thầy, em có thể đi vệ sinh không ạ?
-11494|太热了，我想脱衣服。|Nóng quá, tôi muốn cởi bớt quần áo.|孩子已经会自己脱衣服了。|Đứa bé đã biết tự cởi quần áo rồi.
-11495|=|Tôi không biết chơi đàn, nhưng cô ấy biết.|她每天晚上都弹琴。|Tối nào cô ấy cũng chơi đàn.
-11496|我弟弟喜欢玩轮滑。|Em trai tôi thích trượt patin.|她在学轮滑。|Cô ấy đang học trượt patin.
-11497|过年的时候，奶奶喜欢剪纸。|Dịp Tết, bà thích cắt giấy.|窗户上贴着红色的剪纸。|Trên cửa sổ dán những bức tranh cắt giấy màu đỏ.
-11498|我妈妈很喜欢养花。|Mẹ tôi rất thích trồng hoa.|爷爷退休后在家养花。|Ông nghỉ hưu rồi ở nhà trồng hoa.
-11499|她穿了一条猩红色的裙子。|Cô ấy mặc một chiếc váy màu đỏ tươi.|他的车是猩红色的。|Xe của anh ấy màu đỏ tươi.
-11500|这件靛蓝色的衬衫很好看。|Chiếc áo sơ mi màu xanh chàm này rất đẹp.|我喜欢靛蓝色的牛仔裤。|Tôi thích quần bò màu xanh chàm.
-11501|她有一头金色的头发。|Cô ấy có mái tóc màu vàng óng.|秋天的树叶变成了金色。|Lá cây mùa thu chuyển sang màu vàng óng.
-11502|我房间的墙是浅黄色的。|Tường phòng tôi màu vàng nhạt.|她穿着一件浅黄色的毛衣。|Cô ấy mặc một chiếc áo len màu vàng nhạt.
-11503|我想要棕色的鞋。|Tôi muốn đôi giày màu nâu.|那只棕色的小狗很可爱。|Chú chó nhỏ màu nâu kia rất đáng yêu.
-11504|爷爷的头发已经变成灰白色了。|Tóc ông đã chuyển sang màu xám bạc.|今天的天空是灰白色的。|Bầu trời hôm nay màu xám nhạt.
-11505|夏天我喜欢穿浅色的衣服。|Mùa hè tôi thích mặc quần áo màu nhạt.|这条裤子有浅色的吗？|Chiếc quần này có màu nhạt không?
-11506|天气冷，不多穿衣服容易得病。|Trời lạnh, không mặc thêm áo thì dễ bị ốm.|他得病以后瘦了很多。|Sau khi bị bệnh anh ấy gầy đi nhiều.
-11507|=|Tay tôi bị bỏng rồi.|他做饭时不小心烧伤了手。|Anh ấy nấu ăn không cẩn thận nên bị bỏng tay.
-11508|他吃了坏的东西，食物中毒了。|Anh ấy ăn phải đồ hỏng nên bị ngộ độc thực phẩm.|夏天要小心食物中毒。|Mùa hè phải cẩn thận ngộ độc thực phẩm.
+11471|这家饭馆的牛肉很好吃。|Thịt bò của quán ăn này rất ngon.|猪肉、牛肉和鸡蛋他都不吃。|Thịt lợn, thịt bò và trứng anh ấy đều không ăn.
+11472|医生说他得了急性肠炎。|Bác sĩ nói anh ấy bị viêm ruột cấp tính.|吃了不干净的东西，容易得肠炎。|Ăn đồ không sạch dễ bị viêm ruột.
+11473|很多中国人有睡午觉的习惯。|Nhiều người Trung Quốc có thói quen ngủ trưa.|我每天中午都睡一会儿午觉。|Trưa nào tôi cũng ngủ trưa một lát.
+11474|门上的油漆还没干。|Sơn trên cửa vẫn chưa khô.|请买一桶白色的油漆。|Hãy mua một thùng sơn màu trắng.
+11475|我每天上班先收发邮件。|Mỗi ngày đi làm, việc đầu tiên tôi làm là nhận và gửi email.|收发室在一楼。|Phòng nhận gửi thư từ ở tầng một.
+11476|说到田中先生，你最近见过他吗？|Nhắc đến ông Tanaka, gần đây bạn có gặp ông ấy không?|田中先生好像通过了考试。|Ông Tanaka hình như đã thi đỗ rồi.
+11477|他起床以后先洗脸。|Anh ấy ngủ dậy là rửa mặt trước tiên.|我每天早上洗脸。|Sáng nào tôi cũng rửa mặt.
+11478|上完厕所要洗手。|Đi vệ sinh xong phải rửa tay.|回家以后，请先洗手。|Về đến nhà, hãy rửa tay trước.
+11479|她每天早上都会梳头。|Sáng nào cô ấy cũng chải tóc.|她对着镜子梳头。|Cô ấy chải tóc trước gương.
+11480|我每天晚上淋浴。|Tối nào tôi cũng tắm vòi sen.|我要一间有淋浴的单人间。|Tôi muốn một phòng đơn có vòi sen.
+11481|电话响的时候，我正在泡澡。|Lúc điện thoại reo, tôi đang ngâm mình trong bồn tắm.|冬天泡澡很舒服。|Mùa đông ngâm bồn tắm rất dễ chịu.
+11482|坐车去机场要一个小时。|Đi xe ra sân bay mất một tiếng.|我家离学校很近，不用坐车。|Nhà tôi rất gần trường, không cần đi xe.
+11483|代数是我最喜欢的科目。|Đại số là môn học tôi thích nhất.|很多中学生觉得代数很难。|Nhiều học sinh trung học thấy đại số rất khó.
+11484|他在大学学的是社会科学。|Ở đại học anh ấy học ngành khoa học xã hội.|经济学属于社会科学。|Kinh tế học thuộc về khoa học xã hội.
+11485|翻译者要懂两种语言。|Người dịch phải hiểu hai ngôn ngữ.|这本书的翻译者是一位老教授。|Người dịch cuốn sách này là một vị giáo sư lớn tuổi.
+11486|工地上有一辆大推土机在工作。|Ở công trường có một chiếc máy ủi lớn đang làm việc.|推土机的声音很大。|Tiếng máy ủi rất to.
+11487|他的拖拉机坏了。|Máy kéo của anh ấy bị hỏng rồi.|爷爷会开拖拉机。|Ông nội biết lái máy kéo.
+11488|爷爷每天骑着三轮车去市场买菜。|Ngày nào ông nội cũng đạp xe ba bánh đi chợ mua thức ăn.|他骑三轮车送货。|Anh ấy đạp xe ba bánh đi giao hàng.
+11489|校车每天七点来接我们。|Xe buýt trường học ngày nào cũng đến đón chúng tôi lúc bảy giờ.|孩子们每天坐校车上学。|Ngày nào bọn trẻ cũng đi xe buýt trường học đến trường.
+11490|消防车很快就到了。|Xe cứu hỏa đã đến rất nhanh.|消防车是红色的。|Xe cứu hỏa có màu đỏ.
+11491|潜水艇可以在水下航行。|Tàu ngầm có thể di chuyển dưới nước.|弟弟有一个潜水艇玩具。|Em trai tôi có một món đồ chơi tàu ngầm.
+11492|离开前我必须刮胡子。|Trước khi đi tôi phải cạo râu.|我爸爸正在浴室里刮胡子。|Bố tôi đang cạo râu trong phòng tắm.
+11493|她在上厕所。|Cô ấy đang đi vệ sinh.|对不起，我想去上厕所。|Xin lỗi, tôi muốn đi vệ sinh.
+11494|孩子已经会自己脱衣服了。|Đứa bé đã biết tự cởi quần áo rồi.|外面很冷，别脱衣服。|Bên ngoài rất lạnh, đừng cởi áo ra.
+11495|我不会弹琴，不过她会。|Tôi không biết chơi đàn, nhưng cô ấy biết.|她每天下午都弹琴。|Chiều nào cô ấy cũng chơi đàn.
+11496|周末我常去公园玩轮滑。|Cuối tuần tôi hay ra công viên trượt patin.|他轮滑滑得很好。|Anh ấy trượt patin rất giỏi.
+11497|奶奶的剪纸很漂亮。|Tranh cắt giấy của bà nội rất đẹp.|过年时，窗户上贴着红色的剪纸。|Dịp Tết, trên cửa sổ dán những tranh cắt giấy màu đỏ.
+11498|我妈妈很喜欢养花。|Mẹ tôi rất thích trồng hoa.|养花需要很多耐心。|Trồng hoa cần rất nhiều kiên nhẫn.
+11499|她穿了一条猩红色的裙子。|Cô ấy mặc một chiếc váy màu đỏ tươi.|他送了我一束猩红色的玫瑰。|Anh ấy tặng tôi một bó hoa hồng đỏ tươi.
+11500|这件靛蓝色的衬衫很好看。|Chiếc áo sơ mi màu xanh chàm này rất đẹp.|她的书包是靛蓝色的。|Cặp sách của cô ấy màu xanh chàm.
+11501|她今天戴了一对金色的耳环。|Hôm nay cô ấy đeo một đôi bông tai màu vàng kim.|秋天，田里一片金色。|Mùa thu, ngoài đồng một màu vàng óng.
+11502|我房间的墙是浅黄色的。|Tường phòng tôi màu vàng nhạt.|这朵花是浅黄色的。|Bông hoa này màu vàng nhạt.
+11503|那个穿棕色大衣的女人是谁？|Người phụ nữ mặc áo khoác màu nâu kia là ai?|我想要棕色的鞋，不是黑色的。|Tôi muốn giày màu nâu, không phải màu đen.
+11504|爷爷的头发已经变成灰白色了。|Tóc ông nội đã chuyển sang màu xám bạc rồi.|天空是灰白色的，好像要下雪了。|Bầu trời màu xám trắng, hình như sắp có tuyết.
+11505|夏天我喜欢穿浅色的衣服。|Mùa hè tôi thích mặc quần áo màu nhạt.|浅色的衣服容易脏。|Quần áo màu nhạt dễ bẩn.
+11506|天冷要多穿衣服，不然容易得病。|Trời lạnh phải mặc thêm áo, nếu không dễ bị ốm.|他上个月得病住院了。|Tháng trước anh ấy bị bệnh phải nằm viện.
+11507|我的手烧伤了。|Tay tôi bị bỏng rồi.|医生正在给烧伤的病人换药。|Bác sĩ đang thay băng cho bệnh nhân bị bỏng.
+11508|吃了不新鲜的海鲜，他食物中毒了。|Ăn phải hải sản không tươi, anh ấy bị ngộ độc thực phẩm.|夏天天气热，要小心食物中毒。|Mùa hè trời nóng, phải cẩn thận ngộ độc thực phẩm.
 11509|孩子发烧了，妈妈给他吃了退烧药。|Đứa bé bị sốt, mẹ cho bé uống thuốc hạ sốt.|家里还有退烧药吗？|Ở nhà còn thuốc hạ sốt không?
-11510|多吃水果可以防止便秘。|Ăn nhiều hoa quả có thể phòng táo bón.|我最近有点儿便秘。|Dạo này tôi hơi bị táo bón.
-11511|我脸上长了红点，要去皮肤科。|Mặt tôi nổi mẩn đỏ, phải đi khám khoa da liễu.|皮肤科在二楼。|Khoa da liễu ở tầng hai.
-11512|护士在我手背的静脉上打针。|Y tá tiêm vào tĩnh mạch trên mu bàn tay tôi.|医生从他的静脉里抽了血。|Bác sĩ lấy máu từ tĩnh mạch của anh ấy.
-11513|老师站在讲台上讲课。|Thầy giáo đứng trên bục giảng giảng bài.|讲台上放着一本书。|Trên bục giảng có đặt một cuốn sách.
-11514|他以为自己听错了。|Anh ấy tưởng mình nghe nhầm.|对不起，我听错了。|Xin lỗi, tôi nghe nhầm rồi.
-11515|他从小就练柔道。|Anh ấy tập judo từ nhỏ.|柔道是从日本来的运动。|Judo là môn thể thao bắt nguồn từ Nhật Bản.
-11516|他每个周末都练习射箭。|Cuối tuần nào anh ấy cũng tập bắn cung.|射箭是一项很古老的运动。|Bắn cung là một môn thể thao rất lâu đời.
-11517|大学里有一个赛艇队。|Trong trường đại học có một đội đua thuyền.|他们每天早上去河上练赛艇。|Sáng nào họ cũng ra sông tập đua thuyền.
-11518|她在铅球比赛中得了第一名。|Cô ấy giành giải nhất trong cuộc thi đẩy tạ.|铅球很重，我扔不远。|Quả tạ rất nặng, tôi ném không xa được.
-11519|水球是在游泳池里打的球。|Bóng nước là môn bóng chơi trong bể bơi.|他是学校水球队的。|Anh ấy ở đội bóng nước của trường.
-11520|他参加了运动会的竞走比赛。|Anh ấy tham gia môn đi bộ thi đấu ở hội thao.|竞走的时候不能跑。|Khi thi đi bộ không được chạy.
-11521|冰球是冬天的运动。|Khúc côn cầu trên băng là môn thể thao mùa đông.|我哥哥很喜欢打冰球。|Anh trai tôi rất thích chơi khúc côn cầu trên băng.
-11522|我哥哥在大学参加了击剑俱乐部。|Anh trai tôi tham gia câu lạc bộ đấu kiếm ở đại học.|击剑是一项很有意思的运动。|Đấu kiếm là một môn thể thao rất thú vị.
-11523|很多孩子周末去学跆拳道。|Nhiều trẻ em cuối tuần đi học taekwondo.|跆拳道是从韩国来的。|Taekwondo bắt nguồn từ Hàn Quốc.
+11510|多吃水果可以防止便秘。|Ăn nhiều hoa quả có thể phòng ngừa táo bón.|最近我有点儿便秘。|Dạo này tôi hơi bị táo bón.
+11511|我要去医院的皮肤科看看。|Tôi phải đến khoa da liễu của bệnh viện khám thử.|皮肤科在三楼。|Khoa da liễu ở tầng ba.
+11512|护士在我手背的静脉上打了一针。|Y tá tiêm một mũi vào tĩnh mạch trên mu bàn tay tôi.|手上的静脉看起来是蓝色的。|Tĩnh mạch trên tay trông có màu xanh.
+11513|老师站在讲台上讲课。|Thầy giáo đứng trên bục giảng giảng bài.|讲台上放着一盒粉笔。|Trên bục giảng có để một hộp phấn.
+11514|他还以为自己听错了。|Anh ấy còn tưởng mình nghe nhầm.|对不起，我听错了你的名字。|Xin lỗi, tôi nghe nhầm tên bạn.
+11515|他从小就练柔道，现在已经很厉害了。|Anh ấy tập judo từ nhỏ, bây giờ đã rất giỏi rồi.|她每周去学两次柔道。|Mỗi tuần cô ấy đi học judo hai lần.
+11516|他从小就喜欢射箭。|Anh ấy thích bắn cung từ nhỏ.|射箭是奥运会的比赛项目。|Bắn cung là một môn thi đấu của Thế vận hội.
+11517|他是大学赛艇队的队员。|Anh ấy là thành viên đội đua thuyền của trường đại học.|赛艇队每天早上在河上训练。|Đội đua thuyền sáng nào cũng tập luyện trên sông.
+11518|运动会上，她得了铅球第一名。|Tại đại hội thể thao, cô ấy giành giải nhất môn đẩy tạ.|铅球很重，我推不远。|Quả tạ rất nặng, tôi đẩy không xa được.
+11519|水球是在水里进行的球类运动。|Bóng nước là môn thể thao bóng được chơi dưới nước.|我哥哥很喜欢打水球。|Anh trai tôi rất thích chơi bóng nước.
+11520|竞走时不能跑起来。|Khi đi bộ thi đấu không được chạy.|她参加了二十公里竞走比赛。|Cô ấy tham gia cuộc thi đi bộ 20 km.
+11521|冰球的球不是球形的。|Quả bóng của môn khúc côn cầu trên băng không có hình cầu.|冬天他们常在湖上打冰球。|Mùa đông họ thường chơi khúc côn cầu trên mặt hồ.
+11522|我哥哥在大学里参加了击剑俱乐部。|Anh trai tôi tham gia câu lạc bộ đấu kiếm ở trường đại học.|击剑运动员都要穿白色的衣服。|Vận động viên đấu kiếm đều phải mặc đồ màu trắng.
+11523|很多孩子周末去学跆拳道。|Nhiều trẻ em cuối tuần đi học taekwondo.|她练跆拳道已经三年了。|Cô ấy tập taekwondo đã ba năm rồi.
 11524|她从小就喜欢马，现在在学马术。|Cô ấy thích ngựa từ nhỏ, bây giờ đang học cưỡi ngựa.|马术比赛很好看。|Các cuộc thi cưỡi ngựa rất hay.
-11525|一群年轻人在操场上打手球。|Một nhóm thanh niên đang chơi bóng ném trên sân.|我们学校有手球队。|Trường chúng tôi có đội bóng ném.
-11526|他是学校短跑比赛的第一名。|Cậu ấy đứng nhất cuộc thi chạy nước rút của trường.|我喜欢短跑，不喜欢长跑。|Tôi thích chạy cự ly ngắn, không thích chạy đường dài.
-11527|学校早上七点开门。|Trường mở cổng lúc bảy giờ sáng.|书店几点开门？|Hiệu sách mấy giờ mở cửa?
-11528|这位司机正在机场接客。|Người tài xế này đang đón khách ở sân bay.|出租车在门口等着接客。|Taxi đang đợi đón khách ở cửa.
-11529|他考上了一所好大学。|Anh ấy đã đỗ vào một trường đại học tốt.|姐姐今年考上了北京大学。|Năm nay chị tôi đã đỗ Đại học Bắc Kinh.
-11530|这次考试我考过了。|Kỳ thi lần này tôi đã thi đỗ.|别担心，你一定能考过。|Đừng lo, bạn nhất định sẽ thi đỗ.
-11531|我妹夫是一名中学老师。|Em rể tôi là giáo viên trung học.|妹夫和妹妹下个月来我家。|Tháng sau em rể và em gái đến nhà tôi.
-11532|外面的噪音真恼人。|Tiếng ồn bên ngoài thật khó chịu.|这几天又湿又热，真恼人。|Mấy hôm nay vừa ẩm vừa nóng, thật khó chịu.
-11533|=|Hôm qua tôi đã thay ga trải giường mới.|这条床单是蓝色的。|Tấm ga trải giường này màu xanh lam.
-11534|我用吸尘器打扫房间。|Tôi dùng máy hút bụi dọn phòng.|这个吸尘器很好用。|Chiếc máy hút bụi này rất dễ dùng.
-11535|=|Anh ấy thích hát trong bồn tắm.|浴缸里放满了热水。|Bồn tắm đã đầy nước nóng.
-11536|客厅里挂着一盏漂亮的吊灯。|Trong phòng khách treo một chiếc đèn chùm đẹp.|这个吊灯太亮了。|Chiếc đèn treo này sáng quá.
-11537|我的衣服都放在衣柜里。|Quần áo của tôi đều để trong tủ quần áo.|这个衣柜太小了。|Cái tủ quần áo này nhỏ quá.
-11538|=|Bạn có thể lấy giúp tôi một tấm chăn không?|晚上冷，盖上毛毯吧。|Buổi tối lạnh, đắp chăn vào nhé.
-11539|这个床垫太软了。|Tấm nệm này mềm quá.|我们买了一个新床垫。|Chúng tôi đã mua một tấm nệm mới.
-11540|用香皂洗手吧。|Hãy rửa tay bằng xà phòng thơm.|这块香皂很香。|Bánh xà phòng này rất thơm.
-11541|请给我一把勺子。|Làm ơn cho tôi một cái thìa.|宝宝还不会用勺子。|Em bé vẫn chưa biết dùng thìa.
-11542|妈妈用平锅煎鸡蛋。|Mẹ dùng chảo rán trứng.|平锅里的饼快熟了。|Bánh trong chảo sắp chín rồi.
-11543|小心，菜刀很快！|Cẩn thận, dao bếp rất sắc!|厨房里有两把菜刀。|Trong bếp có hai con dao thái.
-11544|=|Bố ơi, vừa nãy bố làm gì thế?|你干嘛不早说？|Sao bạn không nói sớm?
-11545|他昨天没请假，算旷工一天。|Hôm qua anh ấy nghỉ không xin phép, tính là bỏ làm một ngày.|无故旷工是不对的。|Tự ý bỏ làm không lý do là không đúng.
-11546|学校有很多安全措施。|Trường có rất nhiều biện pháp an toàn.|工地上要做好安全措施。|Ở công trường phải làm tốt các biện pháp an toàn.
-11547|=|Người thợ kỹ thuật đó tay nghề rất giỏi.|他是汽车修理厂的技师。|Anh ấy là kỹ thuật viên ở xưởng sửa ô tô.
-11548|我爷爷年轻时是劳动模范。|Ông tôi hồi trẻ là lao động tiêu biểu.|她被评为劳动模范。|Cô ấy được bình chọn là lao động tiêu biểu.
-11549|他十六岁就去饭馆当学徒。|Anh ấy mười sáu tuổi đã vào nhà hàng học việc.|师傅带了三个学徒。|Người thợ cả kèm ba người học việc.
-11550|这家工厂需要很多技工。|Nhà máy này cần nhiều công nhân lành nghề.|他是一名有经验的技工。|Anh ấy là một công nhân kỹ thuật có kinh nghiệm.
-11551|很多国家不允许用童工。|Nhiều quốc gia không cho phép sử dụng lao động trẻ em.|使用童工是违法的。|Sử dụng lao động trẻ em là phạm pháp.
-11552|学校食堂的炊事员很早就开始做饭。|Nhân viên nhà bếp ở căng tin trường bắt đầu nấu ăn từ rất sớm.|他在部队当过炊事员。|Anh ấy từng làm anh nuôi trong quân đội.
-11553|暑假我在饭店当临时工。|Kỳ nghỉ hè tôi làm thời vụ ở nhà hàng.|公司最近找了几个临时工。|Gần đây công ty tuyển vài lao động thời vụ.
-11554|我姐姐在公司当采购员。|Chị tôi làm nhân viên mua hàng ở công ty.|采购员经常出差。|Nhân viên mua hàng thường xuyên đi công tác.
-11555|她是银行的出纳员。|Cô ấy là giao dịch viên ngân hàng.|出纳员每天都要数钱。|Thủ quỹ ngày nào cũng phải đếm tiền.
-11556|医生给我开了一张病假条。|Bác sĩ viết cho tôi một giấy nghỉ ốm.|请把病假条交给老师。|Hãy nộp giấy nghỉ ốm cho thầy giáo.
-11557|他考试作弊，被学校记过一次。|Cậu ấy gian lận khi thi, bị nhà trường ghi lỗi một lần.|再迟到就要记过了。|Còn đi muộn nữa sẽ bị ghi lỗi.
-11558|公司给了他十天婚假。|Công ty cho anh ấy mười ngày nghỉ cưới.|她正在休婚假。|Cô ấy đang nghỉ phép cưới.
-11559|他这个月缺勤了三天。|Tháng này anh ấy vắng mặt ba ngày.|缺勤太多会影响成绩。|Vắng mặt quá nhiều sẽ ảnh hưởng đến thành tích.
-11560|我感冒了，想请两天病假。|Tôi bị cảm, muốn xin nghỉ ốm hai ngày.|他今天请病假了。|Hôm nay anh ấy xin nghỉ ốm.
-11561|我家里有事，想请一天事假。|Nhà tôi có việc, tôi muốn xin nghỉ việc riêng một ngày.|他请了事假回老家。|Anh ấy xin nghỉ việc riêng để về quê.
-11562|马丁，快点，我们要迟到了！|Martin, nhanh lên, chúng ta sắp muộn rồi!|马丁是我的英国同学。|Martin là bạn học người Anh của tôi.
-11563|新加坡的天气很热。|Thời tiết ở Singapore rất nóng.|他下个月去新加坡。|Tháng sau anh ấy đi Singapore.
-11564|我买了苹果、香蕉什么的。|Tôi đã mua táo, chuối các thứ.|周末我喜欢看书、听音乐什么的。|Cuối tuần tôi thích đọc sách, nghe nhạc này nọ.
-11565|=|Hãy gửi tài liệu cho tôi qua email.|现在很多人用电子词典学外语。|Bây giờ nhiều người dùng từ điển điện tử để học ngoại ngữ.
-11566|火车马上要开了，请大家排队检票。|Tàu sắp chạy rồi, mời mọi người xếp hàng soát vé.|电影院门口有人检票。|Ở cửa rạp chiếu phim có người soát vé.
-11567|这台笔记本电脑又薄又轻。|Chiếc máy tính xách tay này vừa mỏng vừa nhẹ.|我的笔记本电脑坏了。|Máy tính xách tay của tôi bị hỏng rồi.
-11568|图书馆里不得吸烟。|Trong thư viện không được hút thuốc.|考试时不得使用手机。|Khi thi không được sử dụng điện thoại.
-11569|他在英国读了三年书。|Anh ấy đã học ba năm ở Anh.|我听说英国常常下雨。|Tôi nghe nói nước Anh thường xuyên mưa.
-11570|黄河是中国第二长的河。|Hoàng Hà là con sông dài thứ hai ở Trung Quốc.|黄河的水是黄色的。|Nước sông Hoàng Hà có màu vàng.
-11571|我们再等三十分钟吧。|Chúng ta đợi thêm ba mươi phút nữa nhé.|=|Lớp chúng tôi có ít nhất ba mươi học sinh.
-11572|学校会同警察检查了校园安全。|Nhà trường phối hợp với cảnh sát kiểm tra an ninh trong trường.|这件事由公司会同有关部门处理。|Việc này do công ty phối hợp với các bộ phận liên quan xử lý.
-11573|我已经办好了签证。|Tôi đã làm xong thị thực rồi.|你放心，这件事我一定办好。|Bạn yên tâm, việc này tôi nhất định sẽ làm tốt.
-11574|孩子们在公园里玩得很开心。|Bọn trẻ chơi rất vui trong công viên.|孩子们，上课了！|Các em ơi, vào học rồi!
-11575|小李是我的同事。|Tiểu Lý là đồng nghiệp của tôi.|李老师教我们汉语。|Thầy Lý dạy chúng tôi tiếng Trung.
-11576|形容词常常放在名词前面。|Tính từ thường đặt trước danh từ.|“桌子”是一个名词。|“桌子” là một danh từ.
-11577|他努了努嘴，让我看门口。|Anh ấy hất môi ra hiệu cho tôi nhìn ra cửa.|只要努力，就会进步。|Chỉ cần cố gắng là sẽ tiến bộ.
-11578|请到二楼会议室开会。|Mời lên phòng họp tầng hai để họp.|会议室里坐满了人。|Phòng họp đã chật kín người.
-11579|我喜欢在手机上看电子书。|Tôi thích đọc sách điện tử trên điện thoại.|电子书比纸质书便宜。|Sách điện tử rẻ hơn sách giấy.
-11580|我的大学同学住在长春。|Bạn đại học của tôi sống ở Trường Xuân.|长春的冬天特别冷，常常下大雪。|Mùa đông ở Trường Xuân đặc biệt lạnh, thường có tuyết rơi dày.
-11581|我们打算明年去南京旅游。|Chúng tôi định sang năm đi du lịch Nam Kinh.|南京离上海不太远。|Nam Kinh cách Thượng Hải không xa lắm.
-11582|他把门口的野狗赶走了。|Anh ấy đã đuổi con chó hoang ở cửa đi.|你不能把客人赶走。|Bạn không thể đuổi khách đi.
-11583|他的批评一语中的。|Lời phê bình của anh ấy nói trúng vấn đề.|他一箭中的，大家都为他鼓掌。|Anh ấy bắn một mũi tên trúng ngay đích, mọi người đều vỗ tay khen.
-11584|前几天我去看了一个老朋友。|Mấy hôm trước tôi đi thăm một người bạn cũ.|前几天天气很冷。|Mấy hôm trước trời rất lạnh.
-11585|您可以再说一遍吗？|Ông có thể nói lại một lần nữa không?|这本书我看了一遍。|Cuốn sách này tôi đã đọc hết một lượt.
-11586|这篇文章太冗长了，要删掉一些。|Bài viết này dài dòng quá, phải cắt bớt một ít.|会议又冗长又无聊。|Cuộc họp vừa dài dòng vừa nhàm chán.
-11587|这么难的事，我做不到。|Việc khó như vậy, tôi không làm được.|只要努力，没有做不到的事。|Chỉ cần cố gắng thì không có việc gì không làm được.
-11588|房租里包括水电费吗？|Tiền thuê nhà có bao gồm tiền điện nước không?|=|Nhà máy thủy điện này ngày nào cũng phát điện.
-11589|她一个人也能生活得很好。|Một mình cô ấy cũng có thể sống rất tốt.|晚上一个人出门要小心。|Buổi tối ra ngoài một mình phải cẩn thận.
-11590|我想去世界各地旅行。|Tôi muốn đi du lịch khắp nơi trên thế giới.|这所大学有来自世界各地的学生。|Trường đại học này có sinh viên đến từ khắp nơi trên thế giới.
-11591|小孩子喜欢学大人说话。|Trẻ con thích bắt chước người lớn nói chuyện.|你已经不是小孩子了。|Bạn không còn là trẻ con nữa.
-11592|上课要集中注意力。|Trong giờ học phải tập trung sự chú ý.|手机会影响孩子的注意力。|Điện thoại sẽ ảnh hưởng đến khả năng tập trung của trẻ.
-11593|一架飞机从头上飞过。|Một chiếc máy bay bay qua trên đầu.|几只小鸟从窗前飞过。|Mấy chú chim nhỏ bay qua trước cửa sổ.
-11594|中国是一个体育强国。|Trung Quốc là một cường quốc thể thao.|这个国家想成为经济强国。|Đất nước này muốn trở thành cường quốc kinh tế.
-11595|他是一位经验丰富的老师。|Ông ấy là một giáo viên giàu kinh nghiệm.|这位医生经验丰富，你放心吧。|Vị bác sĩ này rất giàu kinh nghiệm, bạn yên tâm đi.
-11596|在下姓王，请多关照。|Tại hạ họ Vương, mong được chiếu cố.|这件事在下也不太清楚。|Việc này tại hạ cũng không rõ lắm.
-11597|从另一个方面看，这也是好事。|Nhìn từ một khía cạnh khác, đây cũng là chuyện tốt.|他住在城市的另一边。|Anh ấy sống ở phía bên kia thành phố.
-11598|在越南买东西要用越南盾。|Mua đồ ở Việt Nam phải dùng tiền đồng Việt Nam.|一百块人民币能换多少越南盾？|Một trăm tệ đổi được bao nhiêu đồng Việt Nam?
-11599|明天可能下雨，带上伞吧。|Ngày mai có thể mưa, mang theo ô nhé.|出门别忘了带上护照。|Ra ngoài đừng quên mang theo hộ chiếu.
-11600|鸡蛋要煮熟了再吃。|Trứng phải luộc chín rồi mới ăn.|面条煮熟了，快来吃吧。|Mì chín rồi, mau đến ăn đi.
-H11421|bột gạo; bún gạo
-H11423|cơm rang; cơm chiên
-H11427|quả nhãn; long nhãn
-H11430|thuốc Tây
+11525|手球比赛每队有七名队员。|Trong trận bóng ném, mỗi đội có bảy cầu thủ.|一群年轻人在操场上打手球。|Một nhóm thanh niên đang chơi bóng ném trên sân.
+11526|他是我们班短跑最快的人。|Cậu ấy là người chạy nước rút nhanh nhất lớp chúng tôi.|我喜欢短跑，不喜欢长跑。|Tôi thích chạy nước rút, không thích chạy đường dài.
+11527|你知道那家书店开门了吗？|Bạn có biết hiệu sách kia đã mở cửa chưa?|学校的大门早上七点开门。|Cổng trường mở cửa lúc bảy giờ sáng.
+11528|出租车停在路边等着接客。|Chiếc taxi đỗ bên đường chờ đón khách.|酒店的车在火车站接客。|Xe của khách sạn đón khách ở ga tàu.
+11529|他考上了一所好大学。|Anh ấy đã thi đỗ vào một trường đại học tốt.|他努力学习，为的是能够考上大学。|Anh ấy chăm chỉ học tập là để có thể thi đỗ đại học.
+11530|我终于考过了汉语四级。|Cuối cùng tôi đã thi đỗ cấp bốn tiếng Hán.|他第二次才考过驾照。|Lần thứ hai anh ấy mới thi đỗ bằng lái.
+11531|我妹夫是一名中学老师，人很好。|Em rể tôi là giáo viên trung học, rất tốt bụng.|妹夫和妹妹下个月回国。|Em rể và em gái tôi tháng sau về nước.
+11532|这恼人的雨下了一个星期。|Cơn mưa khó chịu này đã kéo dài một tuần.|楼上的装修声真恼人。|Tiếng sửa nhà trên tầng thật phiền phức.
+11533|这条床单是新买的。|Tấm ga trải giường này mới mua.|你把床单收起来，我整理一下床。|Bạn cất ga trải giường đi, tôi dọn giường một chút.
+11534|这个吸尘器声音很小。|Chiếc máy hút bụi này chạy rất êm.|我用吸尘器打扫了客厅。|Tôi đã dùng máy hút bụi dọn phòng khách.
+11535|他喜欢在浴缸里唱歌。|Anh ấy thích hát trong bồn tắm.|浴缸里的水太热了。|Nước trong bồn tắm nóng quá.
+11536|客厅里挂着一盏很漂亮的吊灯。|Trong phòng khách treo một chiếc đèn chùm rất đẹp.|这盏吊灯是我们新买的。|Chiếc đèn treo này là chúng tôi mới mua.
+11537|衣柜里有很多衣服。|Trong tủ quần áo có rất nhiều quần áo.|我的衣柜太小了。|Tủ quần áo của tôi nhỏ quá.
+11538|能给我拿一条毛毯吗？|Có thể lấy cho tôi một tấm chăn không?|晚上冷，多盖一条毛毯吧。|Buổi tối lạnh, đắp thêm một tấm chăn nhé.
+11539|这个床垫太软了，我睡得腰疼。|Tấm nệm này mềm quá, tôi ngủ bị đau lưng.|我们买了一张新床垫。|Chúng tôi đã mua một tấm nệm mới.
+11540|请用香皂洗手。|Hãy rửa tay bằng xà phòng.|这块香皂很香。|Bánh xà phòng này rất thơm.
+11541|请用勺子把咖啡搅拌一下。|Hãy dùng thìa khuấy cà phê một chút.|宝宝还不会使用勺子。|Em bé vẫn chưa biết dùng thìa.
+11542|妈妈用平锅煎了两个鸡蛋。|Mẹ dùng chảo rán hai quả trứng.|这个平锅很好用。|Cái chảo này rất dễ dùng.
+11543|这把菜刀很快。|Con dao làm bếp này rất sắc.|用菜刀的时候要小心。|Khi dùng dao làm bếp phải cẩn thận.
+11544|你干嘛不高兴？|Sao bạn lại không vui thế?|爸爸，你刚才在干嘛？|Bố ơi, lúc nãy bố đang làm gì thế?
+11545|他没请假就没来上班，算旷工一天。|Anh ấy không xin phép mà nghỉ làm, bị tính là nghỉ không phép một ngày.|公司规定，旷工三天要扣工资。|Công ty quy định nghỉ không phép ba ngày sẽ bị trừ lương.
+11546|工厂要做好安全措施。|Nhà máy phải làm tốt các biện pháp an toàn.|这里的安全措施很完善。|Các biện pháp an toàn ở đây rất hoàn thiện.
+11547|这位技师修好了我的车。|Vị kỹ thuật viên này đã sửa xong xe của tôi.|他工作了十年，成了一名高级技师。|Anh ấy làm việc mười năm, đã trở thành kỹ thuật viên cao cấp.
+11548|爷爷年轻时是劳动模范。|Hồi trẻ ông nội là lao động tiêu biểu.|她被评为全市的劳动模范。|Cô ấy được bình chọn là lao động tiêu biểu của toàn thành phố.
+11549|他十六岁就去饭馆当学徒。|Mới mười sáu tuổi anh ấy đã vào quán ăn làm học việc.|这位老师傅带了三个学徒。|Bác thợ cả này kèm ba người học việc.
+11550|这家工厂需要很多有经验的技工。|Nhà máy này cần nhiều thợ lành nghề có kinh nghiệm.|他是一名汽车修理技工。|Anh ấy là một thợ sửa ô tô lành nghề.
+11551|法律禁止使用童工。|Pháp luật cấm sử dụng lao động trẻ em.|这家工厂因为用童工被罚款了。|Nhà máy này bị phạt tiền vì sử dụng lao động trẻ em.
+11552|食堂的炊事员每天很早起床。|Nhân viên nhà bếp của nhà ăn ngày nào cũng dậy rất sớm.|炊事员做的饭菜很好吃。|Cơm canh do nhân viên nhà bếp nấu rất ngon.
+11553|暑假他在超市当临时工。|Kỳ nghỉ hè anh ấy làm lao động thời vụ ở siêu thị.|公司最近招了几个临时工。|Gần đây công ty tuyển mấy lao động tạm thời.
+11554|我姐姐在一家公司当采购员。|Chị tôi làm nhân viên mua hàng ở một công ty.|采购员负责买公司需要的东西。|Nhân viên mua hàng phụ trách mua những thứ công ty cần.
+11555|她在银行当出纳员。|Cô ấy làm giao dịch viên ở ngân hàng.|出纳员每天都要把账算清楚。|Thủ quỹ ngày nào cũng phải tính toán sổ sách rõ ràng.
+11556|我感冒了，医生给我开了一张病假条。|Tôi bị cảm, bác sĩ viết cho tôi một tờ giấy nghỉ ốm.|明天记得把病假条交给老师。|Ngày mai nhớ nộp giấy nghỉ ốm cho thầy cô.
+11557|他考试作弊，被学校记过一次。|Cậu ấy gian lận trong kỳ thi, bị nhà trường ghi lỗi kỷ luật một lần.|他因为多次迟到被公司记过。|Anh ấy bị công ty ghi lỗi kỷ luật vì đi muộn nhiều lần.
+11558|他下个月结婚，公司给了他十天婚假。|Tháng sau anh ấy kết hôn, công ty cho anh ấy mười ngày nghỉ cưới.|她休完婚假就回来上班。|Cô ấy nghỉ phép cưới xong thì quay lại đi làm.
+11559|他这个月缺勤了两天。|Tháng này anh ấy vắng mặt hai ngày.|缺勤太多会影响成绩。|Vắng mặt quá nhiều sẽ ảnh hưởng đến kết quả học tập.
+11560|他感冒了，请了两天病假。|Anh ấy bị cảm, đã xin nghỉ ốm hai ngày.|她今天休病假，没来上班。|Hôm nay cô ấy nghỉ ốm, không đi làm.
+11561|我家里有点儿事，想请一天事假。|Nhà tôi có chút việc, tôi muốn xin nghỉ việc riêng một ngày.|事假是没有工资的。|Nghỉ việc riêng thì không được hưởng lương.
+11562|快点，马丁。我们已经迟到了！|Nhanh lên, Martin. Chúng ta muộn rồi!|马丁是我的美国同学。|Martin là bạn học người Mỹ của tôi.
+11563|很多新加坡人会说汉语。|Nhiều người Singapore biết nói tiếng Hán.|他下个月从新加坡回来。|Tháng sau anh ấy từ Singapore trở về.
+11564|我买了苹果、香蕉什么的。|Tôi đã mua táo, chuối các thứ.|周末我在家看看书、听听音乐什么的。|Cuối tuần tôi ở nhà đọc sách, nghe nhạc này nọ.
+11565|我收到了一封电子邮件。|Tôi đã nhận được một email.|这家商店卖各种电子产品。|Cửa hàng này bán đủ loại sản phẩm điện tử.
+11566|火车马上就要开了，请大家排好队，准备检票上车。|Tàu sắp chạy rồi, mời mọi người xếp hàng, chuẩn bị soát vé lên tàu.|检票口在二楼。|Cửa soát vé ở tầng hai.
+11567|我的笔记本电脑出故障了。|Máy tính xách tay của tôi bị trục trặc rồi.|他每天背着笔记本电脑去上班。|Ngày nào anh ấy cũng đeo máy tính xách tay đi làm.
+11568|公共场所不得吸烟。|Không được hút thuốc ở nơi công cộng.|考试时不得使用手机。|Trong giờ thi không được sử dụng điện thoại.
+11569|英国在欧洲的西北部。|Nước Anh nằm ở phía tây bắc châu Âu.|他在英国留过学。|Anh ấy từng du học ở Anh.
+11570|黄河是中国第二长的河。|Hoàng Hà là con sông dài thứ hai của Trung Quốc.|黄河从青海流到山东。|Sông Hoàng Hà chảy từ Thanh Hải đến Sơn Đông.
+11571|我想我们还是再多等三十分钟吧。|Tôi nghĩ chúng ta nên đợi thêm ba mươi phút nữa.|我们班至少有三十个学生。|Lớp chúng tôi có ít nhất ba mươi học sinh.
+11572|教育局会同卫生部门检查了学校食堂。|Sở Giáo dục phối hợp với ngành y tế kiểm tra nhà ăn của trường.|公司会同有关部门处理了这件事。|Công ty đã phối hợp với các cơ quan liên quan xử lý việc này.
+11573|出国前要先办好签证。|Trước khi ra nước ngoài phải làm xong thị thực.|这件事交给他，他一定能办好。|Việc này giao cho anh ấy, anh ấy chắc chắn làm được.
+11574|孩子们放学回家了。|Bọn trẻ đã tan học về nhà.|老师带孩子们去参观博物馆。|Cô giáo dẫn các em đi tham quan bảo tàng.
+11575|小李是我的同事。|Tiểu Lý là đồng nghiệp của tôi.|李老师教我们汉语。|Thầy Lý dạy chúng tôi tiếng Hán.
+11576|“桌子”是一个名词。|“桌子” là một danh từ.|汉语的形容词常放在名词前面。|Tính từ trong tiếng Hán thường đứng trước danh từ.
+11577|他努了努嘴，示意我看看门口站着的那个人。|Anh ấy bĩu môi ra hiệu cho tôi nhìn người đang đứng ở cửa.|他朝我努了努嘴，让我别说话。|Anh ấy bĩu môi về phía tôi, bảo tôi đừng nói.
+11578|经理在会议室等你。|Giám đốc đang đợi bạn ở phòng họp.|二楼会议室里正在开会。|Trong phòng họp tầng hai đang họp.
+11579|你认为电子书会取代纸质书吗？|Bạn có nghĩ sách điện tử sẽ thay thế sách giấy không?|我在手机上看电子书。|Tôi đọc sách điện tử trên điện thoại.
+11580|我的大学同学住在长春，冬天那里特别冷，常常下大雪。|Bạn đại học của tôi sống ở Trường Xuân, mùa đông ở đó rất lạnh, thường có tuyết rơi dày.|长春是吉林省的省会。|Trường Xuân là tỉnh lỵ của tỉnh Cát Lâm.
+11581|我们还没安排去南京的时间。|Chúng tôi vẫn chưa sắp xếp thời gian đi Nam Kinh.|南京是一座历史名城。|Nam Kinh là một thành phố lịch sử nổi tiếng.
+11582|他把树上的鸟赶走了。|Anh ấy đuổi lũ chim trên cây đi.|我们得想办法把蚊子赶走。|Chúng ta phải tìm cách đuổi muỗi đi.
+11583|他说话不多，但常常一语中的。|Anh ấy nói không nhiều nhưng thường nói trúng ngay vấn đề.|专家的点评一语中的，大家都很佩服。|Lời nhận xét của chuyên gia nói trúng trọng tâm, mọi người đều rất khâm phục.
+11584|前几天我发现了一本我父亲写的书。|Mấy hôm trước tôi phát hiện một cuốn sách do bố tôi viết.|前几天下了一场大雨。|Mấy hôm trước có một trận mưa lớn.
+11585|您可以再重复一遍刚才说的话吗？|Ông/bà có thể nhắc lại một lần những gì vừa nói không?|这本书我已经看了一遍。|Cuốn sách này tôi đã đọc qua một lượt.
+11586|这篇文章写得太冗长了，要删掉一些。|Bài văn này viết quá dài dòng, cần xóa bớt một ít.|这份报告内容冗杂，重点不突出。|Bản báo cáo này nội dung rườm rà, trọng điểm không nổi bật.
+11587|这件事我一个人做不到。|Việc này một mình tôi không làm được.|说到就要做到，做不到就别说。|Đã nói thì phải làm, không làm được thì đừng nói.
+11588|房租里包括水电费吗？|Tiền thuê nhà có bao gồm tiền điện nước không?|这座水电站每天都在发电。|Nhà máy thủy điện này ngày nào cũng phát điện.
+11589|她一个人住在北京。|Cô ấy sống một mình ở Bắc Kinh.|周末他常常一个人去看电影。|Cuối tuần anh ấy thường đi xem phim một mình.
+11590|世界各地的游客都来这里参观。|Du khách từ khắp nơi trên thế giới đều đến đây tham quan.|这家公司的产品卖到世界各地。|Sản phẩm của công ty này được bán đi khắp nơi trên thế giới.
+11591|小孩子都喜欢吃糖。|Trẻ con đều thích ăn kẹo.|小孩子喜欢模仿大人的说话方式。|Trẻ con thích bắt chước cách nói chuyện của người lớn.
+11592|上课时要集中注意力。|Trong giờ học phải tập trung sự chú ý.|玩手机太久会影响孩子的注意力。|Chơi điện thoại quá lâu sẽ ảnh hưởng đến khả năng tập trung của trẻ.
+11593|一只蝴蝶从窗前飞过。|Một con bướm bay qua trước cửa sổ.|一群鸟从头上飞过。|Một đàn chim bay qua trên đầu.
+11594|他们希望把国家建设成科技强国。|Họ mong xây dựng đất nước thành một cường quốc khoa học công nghệ.|这个国家已经成为经济强国。|Đất nước này đã trở thành một cường quốc kinh tế.
+11595|王医生经验丰富，大家都信任他。|Bác sĩ Vương giàu kinh nghiệm, mọi người đều tin tưởng ông ấy.|我们需要一位经验丰富的老师。|Chúng tôi cần một giáo viên giàu kinh nghiệm.
+11596|在下姓王，请多指教。|Tại hạ họ Vương, mong được chỉ giáo nhiều.|这件事在下实在不清楚。|Việc này tại hạ thực sự không rõ.
+11597|从另一方面看，这也是一个机会。|Nhìn từ một mặt khác, đây cũng là một cơ hội.|他住在城市的另一边。|Anh ấy sống ở phía bên kia thành phố.
+11598|在越南买东西要用越南盾，你可以在机场换一点儿。|Mua đồ ở Việt Nam phải dùng tiền đồng, bạn có thể đổi một ít ở sân bay.|一百元人民币能换多少越南盾？|Một trăm nhân dân tệ đổi được bao nhiêu đồng Việt Nam?
+11599|出门记得带上钥匙。|Ra ngoài nhớ mang theo chìa khóa.|天冷了，带上一件外套吧。|Trời lạnh rồi, mang theo một chiếc áo khoác nhé.
+11600|鸡蛋要煮熟了再吃，不然对身体不好。|Trứng phải luộc chín rồi mới ăn, nếu không sẽ không tốt cho sức khỏe.|面条已经煮熟了，快来吃吧。|Mì đã nấu chín rồi, mau đến ăn đi.
+H11423|cơm chiên; cơm rang
+H11427|long nhãn; quả nhãn (khô)
+H11430|thuốc tây
 H11443|màu hồng
 H11444|không muốn
 H11449|chất lỏng; dịch
-H11452|đi tiểu; nước tiểu
+H11452|nước tiểu; đi tiểu
 H11453|uống trà
-H11464|đen; con quạ
+H11464|màu đen; con quạ; họ Ô
+H11495|chơi đàn; đánh đàn
+H11509|thuốc hạ sốt
 H11510|táo bón
-H11528|đón khách; tiếp khách
-H11572|cùng với; phối hợp (với cơ quan khác)
-H11575|cây mận; họ Lý
-H11577|cố gắng (trong 努力); bĩu môi, hất môi ra hiệu (努嘴)
-H11594|cường quốc; nước mạnh
-H11596|tại hạ (khiêm xưng, văn cũ); bên dưới
+H11513|bục giảng
+H11528|tiếp khách; đón khách
+H11565|điện tử; electron
+H11570|sông Hoàng Hà
+H11572|phối hợp; cùng với (cơ quan khác)
+H11575|họ Lý; cây mận; quả mận
+H11581|Nam Kinh (thủ phủ tỉnh Giang Tô)
+H11594|cường quốc
