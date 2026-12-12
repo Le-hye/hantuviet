@@ -1,228 +1,218 @@
-12001|=|Bộ phim truyền hình này là một phim bi kịch, cảnh ngộ của nữ chính khiến nhiều khán giả bật khóc.|这首歌的歌词太苦情了，听得我心里难受。|Lời bài hát này bi thương quá, nghe mà lòng tôi khó chịu.
-12002|=|Sau khi kết hôn, cuộc sống của hai người không thể thiếu củi gạo dầu muối, những ngày lãng mạn cũng dần trở nên bình lặng.|过日子就是柴米油盐，哪有那么多浪漫？|Sống qua ngày là chuyện củi gạo dầu muối, làm gì có nhiều lãng mạn đến thế?
-12003|=|Khách hàng đua nhau trải nghiệm sản phẩm mới này.|春天到了，公园里的花争相开放。|Mùa xuân đến, hoa trong công viên đua nhau nở rộ.
-12004|=|Trước đây cô ấy là người dẫn bản tin của đài truyền hình, bây giờ tự livestream trên mạng giới thiệu đặc sản quê nhà.|这位主播说话很幽默，看他直播的人特别多。|Người dẫn này nói chuyện rất hài hước, số người xem anh ấy livestream rất đông.
-12005|=|Mấy năm gần đây, kinh tế nước ta luôn tăng trưởng ổn định, mức sống của người dân cũng không ngừng nâng cao.|公司今年的销售额稳步上升。|Doanh số năm nay của công ty tăng đều đặn.
-12006|毕业以后，他进了一家国企工作。|Sau khi tốt nghiệp, anh ấy vào làm ở một doanh nghiệp nhà nước.|很多人觉得在国企工作比较稳定。|Nhiều người cho rằng làm việc ở doanh nghiệp nhà nước khá ổn định.
-12007|这座城市已经形成了完整的汽车产业链。|Thành phố này đã hình thành chuỗi ngành ô tô hoàn chỉnh.|这家公司正在努力完善自己的产业链。|Công ty này đang nỗ lực hoàn thiện chuỗi sản xuất của mình.
-12008|=|Hội nghị lần này tập trung vào vấn đề giáo dục nông thôn, các chuyên gia đưa ra nhiều đề xuất giá trị.|摄影师把镜头聚焦在孩子的笑脸上。|Nhiếp ảnh gia lấy nét ống kính vào khuôn mặt tươi cười của đứa trẻ.
-12009|=|Cô ấy và chồng đang chuẩn bị mang thai, nên gần đây cả hai đều bỏ rượu và ngày nào cũng kiên trì tập thể dục.|医生建议备孕期间要注意饮食，少熬夜。|Bác sĩ khuyên trong thời gian chuẩn bị mang thai nên chú ý ăn uống, hạn chế thức khuya.
-12010|=|Hồ sơ đăng ký của bạn đã qua vòng xét duyệt đầu tiên, tiếp theo cần tham gia một buổi phỏng vấn.|这个案件的初审结果下个月公布。|Kết quả sơ thẩm vụ án này sẽ được công bố vào tháng sau.
-H12010|xét duyệt sơ bộ; vòng thẩm định đầu; (luật) sơ thẩm
-12011|=|Mỗi đứa trẻ đều nên được hưởng cơ hội học tập bình đẳng, dù chúng đến từ thành phố hay nông thôn.|我们把蛋糕分成了均等的八块。|Chúng tôi chia chiếc bánh thành tám phần bằng nhau.
-12012|政府出台了新政策，鼓励育龄夫妇生育。|Chính phủ ban hành chính sách mới, khuyến khích các cặp vợ chồng trong độ tuổi sinh đẻ sinh con.|社区医院为育龄妇女提供免费的健康检查。|Bệnh viện khu dân cư cung cấp dịch vụ khám sức khỏe miễn phí cho phụ nữ trong độ tuổi sinh đẻ.
-12013|=|Sau khi cha qua đời, gánh nặng nuôi gia đình đổ lên vai cậu mới mười tám tuổi.|她一个人挑起了照顾全家的重担。|Một mình cô ấy gánh vác trọng trách chăm sóc cả nhà.
-12014|=|Đường núi ở ngọn núi này vô cùng hiểm trở, khi leo núi nhất định phải chú ý an toàn.|华山以险峻闻名，每年都有很多人来挑战。|Hoa Sơn nổi tiếng hiểm trở, mỗi năm có rất nhiều người đến thử thách.
-12015|我们的船乘风破浪，向远方驶去。|Con thuyền của chúng tôi đạp gió rẽ sóng, tiến về phía xa.|祝你在新的岗位上乘风破浪，取得更大的成绩！|Chúc bạn ở vị trí mới vượt sóng vươn xa, đạt được thành tích lớn hơn!
-12016|别为这些鸡毛蒜皮的小事生气了。|Đừng giận vì mấy chuyện vặt vãnh này nữa.|=|Bố mẹ tôi suốt ngày cãi nhau vì những chuyện vặt vãnh, thật là phiền chết đi được!
-12017|=|Đứng trên đỉnh núi phóng tầm mắt nhìn ra, cảnh đẹp cả thành phố thu trọn vào tầm mắt.|年轻人要放眼世界，不要只看到眼前的一点儿利益。|Người trẻ phải nhìn ra thế giới, đừng chỉ thấy chút lợi ích trước mắt.
-12018|=|Loại thuốc này phải qua nhiều lần tinh chế mới đạt tiêu chuẩn điều trị bệnh.|工厂用新技术提纯海水中的盐。|Nhà máy dùng công nghệ mới để tinh chế muối từ nước biển.
-12019|孩子在妈妈怀里沉睡着。|Đứa bé đang ngủ say trong lòng mẹ.|这片土地下面沉睡着丰富的石油资源。|Dưới mảnh đất này tiềm ẩn nguồn tài nguyên dầu mỏ phong phú.
-12020|=|Có những người mua đồ có mới nới cũ, điện thoại mới dùng nửa năm đã muốn đổi cái mới, như vậy quá lãng phí.|在感情上喜新厌旧的人，很难让人信任。|Người có mới nới cũ trong tình cảm thì khó khiến người khác tin tưởng.
-12021|这座城市放宽了落户条件，吸引了很多年轻人。|Thành phố này đã nới lỏng điều kiện nhập hộ khẩu, thu hút rất nhiều người trẻ.|考试时间放宽到两个小时。|Thời gian thi được nới thêm thành hai tiếng.
-12022|=|Bản báo cáo này phải hoàn thành trong thời hạn quy định, nếu không sẽ ảnh hưởng đến tiến độ cả dự án.|这次比赛没有时限，大家可以慢慢做。|Cuộc thi lần này không giới hạn thời gian, mọi người có thể làm từ từ.
-12023|这场比赛以平局告终。|Trận đấu này kết thúc với tỷ số hòa.|=|Năm ngoái anh ấy đã thử bỏ thuốc lá nhưng rốt cuộc lại thất bại.
-12024|=|Nghe xong ý kiến của mọi người anh ấy không nói gì, mọi người đều tưởng anh ấy đã ngầm đồng ý.|这个软件默认的语言是英语，你可以改成中文。|Ngôn ngữ mặc định của phần mềm này là tiếng Anh, bạn có thể đổi sang tiếng Trung.
-12025|他用微薄的工资养活了一家人。|Anh ấy dùng đồng lương ít ỏi nuôi sống cả gia đình.|我愿意为灾区尽一点微薄之力。|Tôi sẵn lòng góp chút sức mọn cho vùng bị thiên tai.
-12026|=|Thời tuổi trẻ ngông cuồng, anh ấy đã làm nhiều chuyện ngốc nghếch, bây giờ nghĩ lại vẫn thấy ngại.|他刚取得一点成绩就变得轻狂起来。|Anh ấy vừa đạt chút thành tích đã trở nên ngông cuồng.
-12027|=|Để đảm bảo an toàn, trong dịp lễ khu du lịch đã kiểm soát chặt chẽ số lượng du khách.|公司加强了对成本的管控。|Công ty đã tăng cường kiểm soát chi phí.
-12028|=|Những đóng góp vĩ đại của nhà khoa học này đã mãi mãi được ghi vào sử sách.|这场胜利将被写进史册。|Chiến thắng này sẽ được ghi vào sử sách.
-H12028|sử sách; sách sử
-12029|学校食堂做的是大锅饭，味道一般。|Căng tin trường nấu cơm tập thể, mùi vị bình thường.|公司取消了大锅饭，按工作成绩发奖金。|Công ty đã bỏ chế độ "cào bằng", phát thưởng theo thành tích công việc.
-12030|一家大银行倒闭，引起了一系列连锁反应。|Một ngân hàng lớn phá sản đã gây ra hàng loạt phản ứng dây chuyền.|油价上涨会带来连锁反应，很多东西都会跟着涨价。|Giá xăng dầu tăng sẽ kéo theo phản ứng dây chuyền, nhiều thứ cũng sẽ tăng giá theo.
-12031|=|Giáo viên giỏi có thể khơi dậy tính chủ động và tính tích cực học tập của học sinh, khiến các em yêu thích việc học.|管理者要充分发挥员工的主观能动性。|Nhà quản lý phải phát huy đầy đủ tính năng động chủ quan của nhân viên.
-12032|=|Nhờ nỗ lực chung của chính quyền và người dân địa phương, ngôi làng miền núi này cuối cùng đã thoát nghèo.|发展旅游业帮助很多农民脱贫致富。|Phát triển du lịch đã giúp nhiều nông dân thoát nghèo làm giàu.
-12033|=|Mọi người bầu anh ấy làm lớp trưởng, anh ấy cũng không từ chối, hứa nhất định sẽ hết sức phục vụ các bạn.|遇到困难的任务，他总是当仁不让，第一个站出来。|Gặp nhiệm vụ khó, anh ấy luôn xung phong gánh vác, là người đầu tiên đứng ra.
-H12033|gặp việc nên làm thì chủ động gánh vác, không nhường cho người khác
-12034|=|Ca sĩ này gần đây lấn sân sang làm diễn viên, bộ phim đầu tiên anh ấy đóng đã rất được yêu thích.|这两个品牌跨界合作，推出了一款新饮料。|Hai thương hiệu này hợp tác xuyên ngành, tung ra một loại đồ uống mới.
-12035|这家饭馆的菜价格不贵，味道也还说得过去。|Món ăn ở quán này giá không đắt, mùi vị cũng tạm được.|你迟到半个小时，总得有个说得过去的理由吧？|Bạn đến muộn nửa tiếng, ít nhất cũng phải có lý do chấp nhận được chứ?
-12036|=|Rõ ràng đây là lỗi của anh ấy, vậy mà anh ấy vẫn không chịu thừa nhận.|他不接电话，明摆着是不想见你。|Anh ấy không nghe máy, rõ ràng là không muốn gặp bạn.
-12037|=|Trước khi phim mới công chiếu, hãng phim đã chi rất nhiều tiền tạo thế trên mạng để thu hút sự chú ý của khán giả.|新产品还没上市，公司就开始为它造势了。|Sản phẩm mới chưa ra mắt, công ty đã bắt đầu quảng bá rầm rộ cho nó.
-12038|=|Những gì anh ấy nói gần như hoàn hảo, nhưng tôi luôn cảm thấy có chỗ nào đó không ổn.|他总喜欢跟领导套近乎。|Anh ấy luôn thích làm thân với lãnh đạo.
-H12038|gần như; hầu như; (jìnhu) thân mật, làm thân (套近乎)
-12039|=|Bố mẹ đã lớn tuổi, chúng ta làm con cái lẽ ra nên về nhà thăm họ nhiều hơn.|他帮了我们这么多，理应好好感谢他。|Anh ấy đã giúp chúng ta nhiều như vậy, lẽ ra phải cảm ơn anh ấy thật chu đáo.
-12040|=|Cửa hàng này trắng trợn bán hàng giả, sau khi bị người tiêu dùng tố giác, cuối cùng đã bị cơ quan chức năng xử lý.|他竟然明目张胆地在考场上抄别人的答案。|Anh ta lại dám công khai chép bài của người khác ngay trong phòng thi.
-12041|=|Giang sơn dễ đổi, bản tính khó dời.|祖国的江山多么美丽！|Giang sơn của tổ quốc đẹp biết bao!
-H12041|non sông; giang sơn; đất nước
-12042|=|Tin này vừa đăng đã phủ sóng vòng bạn bè, hầu như ai cũng chia sẻ.|他的婚礼照片在朋友圈刷屏了。|Ảnh cưới của anh ấy tràn ngập vòng bạn bè.
-H12042|tràn ngập màn hình; phủ sóng mạng xã hội; đăng dồn dập làm trôi màn hình
-12043|=|Cô ấy chỉ mất một tuần đã thành thạo phần mềm chỉnh ảnh mới này, ảnh làm ra rất đẹp.|用这份攻略，你三天就能玩转北京。|Với cẩm nang này, bạn chỉ cần ba ngày là có thể chơi khắp Bắc Kinh.
-12044|=|Việc này vốn rất đơn giản, nhưng mấy bộ phận đùn đẩy lẫn nhau, kéo dài hơn một tháng vẫn chưa giải quyết.|别再扯皮了，赶快想办法解决问题吧。|Đừng cãi cọ đùn đẩy nữa, mau nghĩ cách giải quyết vấn đề đi.
-H12044|cãi cọ; đùn đẩy trách nhiệm (giữa các bên)
-12045|这家工厂严重污染了河流，环保部门责令它立即停产整改。|Nhà máy này gây ô nhiễm nghiêm trọng dòng sông, cơ quan môi trường đã buộc nhà máy lập tức ngừng sản xuất để chấn chỉnh.|法院责令他在十天内还清欠款。|Tòa án buộc anh ta trả hết khoản nợ trong vòng mười ngày.
-12046|最近他的学习成绩下滑得很厉害。|Gần đây thành tích học tập của cậu ấy giảm sút nghiêm trọng.|受天气影响，今年的销量有所下滑。|Do ảnh hưởng của thời tiết, doanh số năm nay có phần sụt giảm.
-12047|别人遇到困难，我们不应该幸灾乐祸。|Khi người khác gặp khó khăn, chúng ta không nên vui sướng trên nỗi đau của họ.|看到对手输了，他露出了幸灾乐祸的笑容。|Thấy đối thủ thua, anh ta nở nụ cười hả hê.
-H12047|vui sướng trên nỗi đau của người khác; hả hê trước tai họa của người khác
-12048|=|Đứng trên đỉnh núi ngắm mặt trời mọc, cảnh đẹp ấy thật không gì sánh được, khiến người ta nhớ mãi suốt đời.|这位钢琴家的演奏技巧无与伦比。|Kỹ thuật biểu diễn của nghệ sĩ piano này không ai sánh bằng.
-12049|=|Người Trung Quốc từ xưa đã rất coi trọng đạo hiếu, cho rằng hiếu thuận với cha mẹ là gốc rễ của đạo làm người.|他从小就懂得孝道，经常帮父母做家务。|Từ nhỏ cậu ấy đã hiểu đạo hiếu, thường giúp bố mẹ làm việc nhà.
-12050|既然他已经决定了，再劝也是徒劳。|Anh ấy đã quyết định rồi thì có khuyên nữa cũng vô ích.|我们找了一整天，最后还是徒劳无功。|Chúng tôi tìm cả ngày, cuối cùng vẫn uổng công vô ích.
-12051|警方希望知情人能提供线索。|Cảnh sát mong những người biết chuyện có thể cung cấp manh mối.|这件事他事先并不知情。|Việc này trước đó anh ấy hoàn toàn không hay biết.
-12052|=|Trong thời tiết sương mù dày đặc, tàu thuyền phải giảm tốc độ để tránh xảy ra tai nạn.|江面上的航船来来往往，十分繁忙。|Tàu thuyền trên mặt sông qua lại tấp nập, vô cùng nhộn nhịp.
-12053|=|Cứu người chữa bệnh là thiên chức của bác sĩ, dù bận và mệt đến đâu họ cũng hết sức cứu chữa từng bệnh nhân.|这家医院一直坚持救死扶伤的精神。|Bệnh viện này luôn giữ vững tinh thần cứu người chữa bệnh.
-12054|=|Thảm thực vật ở đây được bảo vệ rất tốt, khắp nơi là cây xanh và đồng cỏ, không khí cũng đặc biệt trong lành.|植被遭到破坏以后，水土流失越来越严重。|Sau khi thảm thực vật bị phá hoại, tình trạng xói mòn đất ngày càng nghiêm trọng.
-12055|=|Con đường núi này địa thế hiểm ác, một bên là núi cao, một bên là vách đá, khi lái xe nhất định phải đặc biệt cẩn thận.|他太单纯了，不知道社会有多险恶。|Cậu ấy quá ngây thơ, không biết xã hội hiểm ác đến mức nào.
-12056|=|Nhà văn này viết trong di thư rằng mong muốn hiến toàn bộ sách mình sưu tầm cho trường học ở quê nhà.|老人在遗书里把房子留给了小女儿。|Trong di chúc, ông cụ để lại căn nhà cho con gái út.
-12057|=|Trời lạnh như vậy mà anh ấy vẫn cứ kiên trì chạy bộ mỗi sáng, chưa từng ngừng.|这么重的箱子，她硬是一个人搬上了五楼。|Cái thùng nặng như vậy mà cô ấy vẫn một mình khiêng lên tầng năm.
-H12057|vẫn cứ; nhất quyết; cố sức làm bằng được
-12058|=|Trước đây thị trấn nhỏ này rất tẻ nhạt, từ khi phát triển du lịch, đường phố bỗng chốc trở nên náo nhiệt.|会议开得死气沉沉的，没有人愿意发言。|Cuộc họp diễn ra uể oải, không ai muốn phát biểu.
-12059|=|Nhìn xuống từ máy bay, những hồ nước lớn nhỏ rải rác khắp nơi, đẹp vô cùng.|这一带的小岛星罗棋布，风景很美。|Các hòn đảo nhỏ ở vùng này rải rác như sao, phong cảnh rất đẹp.
-12060|=|Câu trả lời của anh ấy rất mập mờ, rốt cuộc đồng ý hay không đồng ý, không ai nghe hiểu.|他喝多了，说话含混不清。|Anh ấy uống say, nói năng lè nhè không rõ.
-12061|他说错了一句话，成了大家的笑柄。|Anh ấy nói sai một câu và trở thành trò cười của mọi người.|这件事传出去，会成为别人的笑柄。|Chuyện này mà truyền ra ngoài thì sẽ thành trò cười cho người khác.
-12062|他的话里带着批评的意味。|Trong lời anh ấy có hàm ý phê bình.|这首诗写得意味深长。|Bài thơ này viết rất sâu sắc, đầy ý vị.
-12063|=|Một mình bà ấy nuôi nấng ba đứa con khôn lớn, chịu biết bao vất vả, bây giờ các con đều rất hiếu thảo với bà.|两个孩子在门口拉扯着，谁也不让谁。|Hai đứa trẻ giằng co nhau ở cửa, không ai chịu nhường ai.
-12064|=|Diễn viên trên sân khấu mặc sườn xám đẹp, dáng vẻ yêu kiều, nhận được tràng pháo tay nhiệt liệt của khán giả.|她虽然五十多岁了，依然风姿绰约。|Dù đã ngoài năm mươi, bà ấy vẫn duyên dáng yêu kiều.
-12065|孩子们在海边用沙子堆了一座城堡。|Bọn trẻ đắp một tòa lâu đài cát ở bờ biển.|这座古老的城堡已经有八百多年的历史了。|Tòa lâu đài cổ này đã có lịch sử hơn tám trăm năm.
-12066|他精彩的演讲让在场的人都深深折服。|Bài diễn thuyết đặc sắc của anh ấy khiến mọi người có mặt đều vô cùng khâm phục.|他的人品让大家十分折服。|Nhân cách của anh ấy khiến mọi người hết sức nể phục.
-12067|=|Phong tục quê tôi vô cùng chất phác.|山里的人很淳朴，对客人特别热情。|Người miền núi rất chất phác, đặc biệt nhiệt tình với khách.
-12068|这个杯子保温效果很好，热水放一天还是热的。|Chiếc cốc này giữ nhiệt rất tốt, nước nóng để cả ngày vẫn còn nóng.|冬天要给花盆做好保温。|Mùa đông phải giữ ấm tốt cho chậu hoa.
-12069|=|Giọng hát của ca sĩ này đã chinh phục vô số khán giả, vé buổi hòa nhạc vừa mở bán đã hết sạch.|大树被大风吹得倾倒在路边。|Cây lớn bị gió to thổi đổ nghiêng bên đường.
-12070|听到这个坏消息，会议室里的气氛一下子凝重起来。|Nghe tin xấu này, bầu không khí trong phòng họp bỗng chốc trở nên nặng nề.|医生走出手术室，脸色十分凝重。|Bác sĩ bước ra khỏi phòng mổ, sắc mặt vô cùng nghiêm trọng.
-12071|=|Để đưa thuốc lên vùng núi, các thành viên đội y tế đã lặn lội đường xa trong tuyết suốt hai ngày hai đêm.|他们翻山越岭，跋涉了几百公里。|Họ vượt núi băng đèo, lặn lội mấy trăm cây số.
-12072|=|Con phố này bình thường rất yên tĩnh, thỉnh thoảng có vài chiếc xe chạy qua.|他平时喜欢喝茶，间或也喝点咖啡。|Bình thường anh ấy thích uống trà, thỉnh thoảng cũng uống chút cà phê.
-12073|=|Khi quốc ca vang lên, lá cờ đỏ năm sao từ từ kéo lên, mọi người có mặt đều rất xúc động.|一轮红日从东方冉冉升起。|Vầng mặt trời đỏ từ từ nhô lên ở phương đông.
-12074|这家小店的装修独具匠心，吸引了很多年轻人来拍照。|Cách trang trí của cửa hàng nhỏ này rất độc đáo khéo léo, thu hút nhiều bạn trẻ đến chụp ảnh.|这件作品的设计独具匠心，获得了一等奖。|Thiết kế của tác phẩm này độc đáo tinh xảo, giành được giải nhất.
-12075|这座古代宫殿的建筑艺术令人叹为观止。|Nghệ thuật kiến trúc của cung điện cổ này khiến người ta phải trầm trồ thán phục.|杂技演员的精彩表演让观众叹为观止。|Màn biểu diễn đặc sắc của diễn viên xiếc khiến khán giả kinh ngạc thán phục.
-12076|=|Đón Tết ở nơi đất khách quê người, anh ấy đặc biệt nhớ những món ăn ở nhà và người thân.|这家餐厅充满了异国风情。|Nhà hàng này tràn ngập phong vị nước ngoài.
-H12076|nước khác; nước ngoài; xứ người
-12077|=|Diện mạo đứa trẻ này giống hệt bố nó hồi nhỏ, nhìn qua là biết hai bố con.|不能只凭相貌来判断一个人。|Không thể chỉ dựa vào diện mạo để đánh giá một người.
-12078|记者走访了几户村民，了解他们的生活情况。|Phóng viên đã đến thăm vài hộ dân trong làng để tìm hiểu đời sống của họ.|老师利用假期走访了每个学生的家庭。|Thầy giáo tranh thủ kỳ nghỉ đến thăm gia đình từng học sinh.
-12079|他每天都去图书馆查阅资料。|Ngày nào anh ấy cũng đến thư viện tra cứu tài liệu.|你可以在网上查阅考试成绩。|Bạn có thể tra cứu điểm thi trên mạng.
-12080|他带着球冲出重围，射门得分。|Anh ấy dẫn bóng thoát khỏi vòng vây dày đặc, sút cầu môn ghi bàn.|这家小公司在激烈的竞争中杀出了重围。|Công ty nhỏ này đã phá vỡ vòng vây trong cuộc cạnh tranh khốc liệt.
-H12080|vòng vây dày đặc; trùng vây
-12081|这首诗流传千古，到今天人们还在读。|Bài thơ này lưu truyền muôn đời, đến hôm nay người ta vẫn còn đọc.|他的名字将千古流芳。|Tên tuổi của ông ấy sẽ lưu danh muôn thuở.
-12082|=|Một người trong vòng một năm liên tiếp giành ba chức vô địch thế giới, điều này trong lịch sử là có một không hai.|这样的好机会绝无仅有，你一定要抓住。|Cơ hội tốt như thế này là hiếm có, bạn nhất định phải nắm lấy.
-12083|=|Cảnh sát dựa vào những dấu vết nhỏ để lại tại hiện trường, nhanh chóng tìm ra manh mối của vụ án.|他仔细检查了房间，没有发现任何蛛丝马迹。|Anh ấy kiểm tra kỹ căn phòng nhưng không phát hiện bất kỳ dấu vết nào.
-12084|这部推理小说的情节扑朔迷离，让人猜不到结局。|Tình tiết cuốn tiểu thuyết trinh thám này rắc rối khó lường, khiến người ta không đoán được kết cục.|事情变得越来越扑朔迷离了。|Sự việc ngày càng trở nên mơ hồ khó hiểu.
-12085|=|Mấy năm không gặp, ông ấy trông già đi nhiều, tóc bạc quá nửa, trên mặt cũng thêm nhiều nếp nhăn.|电话里传来父亲苍老的声音。|Từ đầu dây vang lên giọng nói già nua của cha.
-12086|看到年迈的父母还在为自己操心，他心里一阵酸楚。|Thấy cha mẹ già vẫn lo lắng cho mình, lòng anh ấy chợt xót xa.|回想起那段艰难的日子，她心里充满了酸楚。|Nhớ lại những ngày tháng gian khó ấy, lòng cô ấy đầy chua xót.
-H12086|chua xót; xót xa; đau buồn
-12087|=|Để cảm ơn sự giúp đỡ của mọi người, anh ấy mời tất cả bạn bè một bữa cơm.|他想用钱酬谢那位好心人，可是被拒绝了。|Anh ấy muốn dùng tiền để cảm tạ người tốt bụng đó, nhưng bị từ chối.
-12088|回到老家，物是人非，很多老邻居都搬走了。|Trở về quê cũ, cảnh vẫn còn đó mà người đã khác, nhiều hàng xóm cũ đã chuyển đi.|二十年后再来这里，真有一种物是人非的感觉。|Hai mươi năm sau quay lại đây, thật có cảm giác cảnh cũ còn đây mà người xưa đã khác.
-12089|我们把旧家具放进了储藏室。|Chúng tôi để đồ nội thất cũ vào nhà kho.|秋天，松鼠开始储藏过冬的食物。|Mùa thu, sóc bắt đầu tích trữ thức ăn để qua đông.
-12090|=|Chuyến đi giao lưu học tập ở nước ngoài lần này là cơ hội tốt hiếm có, bạn nhất định phải nắm bắt, đừng bỏ lỡ.|现在是买房的良机吗？|Bây giờ có phải là thời cơ tốt để mua nhà không?
-12091|=|Một quy hoạch đô thị tốt nên lấy con người làm gốc, để người dân sống thuận tiện và thoải mái hơn.|我们公司的管理理念是以人为本。|Triết lý quản lý của công ty chúng tôi là lấy con người làm gốc.
-12092|=|Năng lực và uy tín của anh ấy khiến mọi đối thủ đều phải khuất phục, trong công ty không ai không phục anh ấy.|他用严厉的目光慑服了吵闹的学生。|Ông ấy dùng ánh mắt nghiêm khắc khiến đám học sinh ồn ào phải sợ mà im lặng.
-12093|我们先去北京，而后再去上海。|Chúng tôi đi Bắc Kinh trước, sau đó mới đi Thượng Hải.|做重要的决定要三思而后行。|Đưa ra quyết định quan trọng thì phải suy nghĩ kỹ rồi mới làm.
-12094|=|Trong những tứ hợp viện ở Bắc Kinh xưa, khi vào cửa phải bước qua ngưỡng cửa cao, trẻ nhỏ thường bị vấp ngã.|他刚迈过门限，就听见屋里有人叫他。|Anh ấy vừa bước qua ngưỡng cửa đã nghe trong nhà có người gọi mình.
-12095|=|Hai màu này rất giống nhau, nếu không nhìn kỹ thì khó mà phân biệt.|圆周率的近似值是三点一四。|Giá trị gần đúng của số pi là 3,14.
-12096|=|Thời xưa, có những nơi bọn cường hào ức hiếp dân lành, đời sống người dân vô cùng khốn khổ.|这位清官不怕豪强，一心为百姓办事。|Vị quan thanh liêm này không sợ cường hào, một lòng làm việc vì dân.
-H12096|cường hào; kẻ có quyền thế ức hiếp người khác
-12097|=|Năm nay mưa thuận gió hòa, hoa màu tốt tươi, nông dân đều mong có một vụ mùa bội thu.|人们祈求新的一年风调雨顺。|Mọi người cầu mong năm mới mưa thuận gió hòa.
-12098|春节时，很多农民会在门上贴“五谷丰登”的春联。|Dịp Tết, nhiều nông dân dán câu đối "Ngũ cốc phong đăng" trên cửa.|今年五谷丰登，农民们的脸上都笑开了花。|Năm nay mùa màng bội thu, trên mặt nông dân ai cũng rạng rỡ nụ cười.
-12099|这座宫殿金碧辉煌，让游客们看得目不转睛。|Cung điện này vàng son lộng lẫy, khiến du khách ngắm không rời mắt.|酒店的大厅装修得金碧辉煌。|Sảnh khách sạn được trang trí lộng lẫy rực rỡ.
-12100|他把心里的苦痛都写进了日记。|Anh ấy viết hết nỗi đau trong lòng vào nhật ký.|时间会慢慢抚平内心的苦痛。|Thời gian sẽ dần xoa dịu nỗi đau trong lòng.
-12101|运动不仅能锻炼肉体，也能放松精神。|Vận động không chỉ rèn luyện thể xác mà còn giúp tinh thần thư giãn.|他忍受着肉体上的疼痛，坚持完成了比赛。|Anh ấy chịu đựng nỗi đau thể xác, kiên trì hoàn thành cuộc thi.
-H12101|thân thể; thể xác
-12102|我对这个问题的理解还很肤浅。|Hiểu biết của tôi về vấn đề này vẫn còn rất nông cạn.|只看外表来判断一个人是很肤浅的。|Chỉ nhìn bề ngoài để đánh giá một người là rất hời hợt.
-12103|=|Bài thơ này anh ấy đã thuộc làu, kể cả bảo đọc ngược anh ấy cũng đọc được.|这里的每条小路他都烂熟于心。|Mỗi con đường nhỏ ở đây anh ấy đều thuộc nằm lòng.
-12104|=|Sau khi hai nước cử sứ giả sang nhau, giao lưu về kinh tế và văn hóa giữa hai bên ngày càng nhiều.|汉朝曾派使节出使西域。|Nhà Hán từng cử sứ thần đi sứ Tây Vực.
-12105|=|Ý cảnh của bức tranh sơn thủy này rất đẹp, nhìn nó cứ như chính mình cũng bước vào trong tranh.|这首诗的意境非常优美。|Ý cảnh của bài thơ này vô cùng đẹp đẽ.
-12106|他二十岁就凭一首歌成名了。|Anh ấy nổi tiếng nhờ một bài hát ngay từ năm hai mươi tuổi.|成名以后，她还是和以前一样谦虚。|Sau khi nổi tiếng, cô ấy vẫn khiêm tốn như trước.
-12107|=|Anh ấy gửi số tiền tích góp mỗi tháng vào ngân hàng, định sau này dùng để mua nhà.|下了几天雨，路上积存了很多水。|Mưa mấy ngày liền, trên đường đọng lại rất nhiều nước.
-12108|=|Nghe bản nhạc mình yêu thích, cô ấy say sưa nhảy múa, hoàn toàn không để ý những người xung quanh đang nhìn mình.|孩子们在海边忘情地玩耍。|Bọn trẻ vui chơi quên trời đất ở bờ biển.
-H12108|say sưa quên mình; không kìm được cảm xúc; (văn cổ) dửng dưng, không vướng bận tình cảm
-12109|=|Trước cổng trường có một bức tượng Khổng Tử, sáng nào cũng có học sinh đọc sách ở đó.|广场中央有一座英雄的塑像。|Giữa quảng trường có một bức tượng anh hùng.
-12110|=|Do đơn hàng tăng đột ngột, công ty đã điều một số nhân viên từ các bộ phận khác sang giúp.|政府及时调配物资，送到了灾区。|Chính phủ kịp thời điều phối vật tư đưa đến vùng bị thiên tai.
-12111|=|Chiếc áo này quá rộng, mặc lên người cô ấy trông như một chiếc váy dài, cô ấy đành mang đi sửa nhỏ lại.|考虑到他是初犯，学校对他进行了宽大处理。|Xét thấy cậu ấy vi phạm lần đầu, nhà trường đã xử lý khoan hồng.
-12112|=|Nhiều chữ Hán hiện đại đã từng bước diễn biến từ chữ tượng hình thời cổ.|这个传说在流传过程中不断衍化。|Truyền thuyết này không ngừng biến đổi trong quá trình lưu truyền.
-12113|新来的经理表情冷峻，大家一开始都有点儿怕他。|Vị giám đốc mới đến có vẻ mặt lạnh lùng nghiêm nghị, ban đầu mọi người đều hơi sợ ông ấy.|他的文章风格冷峻，读起来很有力量。|Văn phong của ông ấy lạnh lùng sắc bén, đọc lên rất có sức nặng.
-12114|=|Từ nhỏ cậu ấy đã thích vận động nên thể chất rất tốt, quanh năm hiếm khi ốm.|当兵之前要先进行体格检查。|Trước khi nhập ngũ phải khám sức khỏe trước.
-12115|=|Bức ảnh này đã lưu giữ mãi mãi khoảnh khắc vui vẻ trong ngày tốt nghiệp của chúng tôi.|电影的最后一个镜头定格在女孩的笑脸上。|Cảnh quay cuối của bộ phim dừng lại trên khuôn mặt tươi cười của cô gái.
-12116|=|Hội nghị lần này, vài đại diện học sinh cũng được mời dự thính để nghe kế hoạch công tác năm tới của nhà trường.|他以观察员的身份列席了会议。|Ông ấy tham dự hội nghị với tư cách quan sát viên.
-12117|李白留下了很多优美的诗篇。|Lý Bạch để lại rất nhiều thi phẩm tuyệt đẹp.|这些动人的诗篇感动了一代又一代人。|Những bài thơ cảm động này đã lay động hết thế hệ này đến thế hệ khác.
-12118|这本教材内容简明，很适合初学者。|Nội dung cuốn giáo trình này ngắn gọn rõ ràng, rất phù hợp với người mới học.|请你简明地说一下事情的经过。|Xin bạn nói ngắn gọn diễn biến sự việc.
-12119|这张照片是一位老人笑脸的特写。|Bức ảnh này là cận cảnh khuôn mặt tươi cười của một cụ già.|报纸上登了一篇关于乡村教师的特写。|Trên báo đăng một bài phóng sự đặc biệt về giáo viên nông thôn.
-12120|=|Gần trường có một bệnh viện được chỉ định, học sinh ốm có thể đến đó khám.|这家工厂是政府定点生产口罩的企业。|Nhà máy này là doanh nghiệp được chính phủ chỉ định sản xuất khẩu trang.
-12121|=|Ở đây người ra vào lẫn lộn, buổi tối đi ra ngoài một mình nhất định phải chú ý an toàn.|空气中混杂着花香和泥土的味道。|Trong không khí lẫn lộn hương hoa và mùi đất.
-12122|=|Phát triển nông nghiệp phải tùy theo điều kiện từng nơi, vùng núi có thể trồng cây ăn quả, vùng đồng bằng có thể trồng lương thực.|各地应该因地制宜，发展有特色的产业。|Các địa phương nên căn cứ vào điều kiện riêng để phát triển những ngành nghề có đặc sắc.
-12123|=|Đạt được chút thành tích đã tự mãn thì sẽ không thể tiến bộ hơn nữa, chúng ta nên tiếp tục cố gắng.|他考了第一名，有点儿沾沾自喜。|Cậu ấy đứng nhất nên có phần tự đắc.
-H12123|tự mãn; dương dương tự đắc
-12124|天空的颜色从蓝色渐变成了橙色。|Màu bầu trời chuyển dần từ xanh lam sang cam.|这件衣服用了渐变色的设计，非常好看。|Chiếc áo này dùng thiết kế màu chuyển sắc, rất đẹp.
-12125|=|Sau mấy năm nỗ lực, trình độ tiếng Trung của anh ấy đã có bước thay đổi về chất, giờ đã có thể làm phiên dịch.|量变积累到一定程度就会引起质变。|Thay đổi về lượng tích lũy đến một mức độ nhất định sẽ dẫn đến thay đổi về chất.
-12126|=|Thông qua trò chơi và giao lưu, trẻ em dần dần xây dựng nên nhận thức của mình về thế giới.|我们需要建构一个更加公平的评价体系。|Chúng ta cần xây dựng một hệ thống đánh giá công bằng hơn.
-12127|=|Một số nhà quan sát quốc tế cho rằng hội nghị lần này có ý nghĩa rất quan trọng đối với sự phát triển quan hệ hai nước.|他是一位经验丰富的经济观察家。|Ông ấy là một nhà quan sát kinh tế giàu kinh nghiệm.
-12128|他能敏锐地洞察市场的变化。|Anh ấy có thể nhạy bén nhìn thấu những thay đổi của thị trường.|这位作家对人性有着深刻的洞察。|Nhà văn này có sự thấu hiểu sâu sắc về bản chất con người.
-12129|=|Sự phát triển của công ty nhỏ này luôn bị kìm hãm bởi vấn đề thiếu vốn.|我们的核心技术不能受制于人。|Công nghệ cốt lõi của chúng ta không thể để bị người khác chi phối.
-12130|这篇报道只听了一方的说法，观点难免有些偏颇。|Bài báo này chỉ nghe ý kiến một bên nên quan điểm khó tránh khỏi phần nào phiến diện.|看问题要全面，不能太偏颇。|Nhìn nhận vấn đề phải toàn diện, không thể quá thiên lệch.
-12131|=|Hiện vẫn chưa có bằng chứng xác thực cho thấy loại thực phẩm này có hại cho sức khỏe, mọi người không cần quá lo lắng.|科学家通过实验确证了这个猜想。|Các nhà khoa học đã xác nhận giả thuyết này thông qua thí nghiệm.
-12132|=|Tôi và bạn thân cách nhau hơn hai nghìn cây số, nhưng tuần nào chúng tôi cũng gọi video trò chuyện.|两次比赛相隔不到一个月。|Hai cuộc thi cách nhau chưa đến một tháng.
-12133|=|Sau cơn mưa, nước theo các rãnh ngói trên mái nhỏ xuống từng giọt, phát ra âm thanh dễ nghe.|这种瓦楞纸箱又轻又结实。|Loại thùng giấy carton sóng này vừa nhẹ vừa chắc.
-12134|=|Ở địa phương lưu truyền nhiều câu chuyện huyền bí về ngọn núi này, thu hút không ít du khách tò mò.|古书里记载了很多神异的动物。|Sách cổ ghi chép nhiều loài động vật kỳ lạ thần bí.
-12135|=|Ngày nào nông dân cũng dậy từ lúc trời vừa sáng, cho gia súc trong nhà ăn trước rồi mới ra đồng làm việc.|他把家里的畜生都赶进了圈里。|Anh ấy lùa hết gia súc trong nhà vào chuồng.
-H12135|gia súc; súc vật; (từ chửi) đồ súc sinh
-12136|=|Đứa bé này rất lanh lợi, học gì cũng nhanh.|=|Cô ấy ăn nói lưu loát.
-12137|=|Loài hoa này ở chỗ chúng tôi rất hiếm lạ, nhiều người lần đầu được thấy, ai nấy lấy điện thoại ra chụp.|这有什么希奇的？我早就见过了。|Cái này có gì lạ đâu? Tôi thấy từ lâu rồi.
-12138|=|Sau khi nghỉ hưu, ông ấy suốt ngày ở trong nhà, ít khi ra ngoài, người nhà đều rất lo cho ông.|他终日忙于工作，很少陪家人。|Anh ấy suốt ngày bận công việc, ít khi ở bên gia đình.
-12139|=|Dưới sự cảm hóa kiên nhẫn của thầy giáo, cậu học sinh trước đây hay đánh nhau cuối cùng đã bỏ được thói xấu.|她用爱心感化了身边的每一个人。|Cô ấy dùng tấm lòng nhân ái cảm hóa mọi người xung quanh.
-12140|他一进来就神色慌张，好像出了什么事。|Anh ấy vừa bước vào đã có vẻ hoảng hốt, dường như đã xảy ra chuyện gì.|听到这个消息，她的神色一下子变了。|Nghe tin này, sắc mặt cô ấy lập tức thay đổi.
-12141|=|Người trẻ nên đi đây đi đó nhiều, mở mang tầm mắt, như vậy mới mở rộng tầm nhìn và tăng thêm hiểu biết.|他没见过什么世面，一到大城市就紧张。|Anh ấy chưa từng trải nhiều, vừa đến thành phố lớn đã căng thẳng.
-12142|=|Mặc dù bên ngoài mưa to, cậu ấy vẫn như thường lệ đến trường đúng giờ, không trễ một phút.|放假期间，图书馆照旧开放。|Trong kỳ nghỉ, thư viện vẫn mở cửa như thường.
-12143|今年雨水少，收成不太好。|Năm nay ít mưa, thu hoạch không được tốt lắm.|农民们辛苦了一年，终于盼来了好收成。|Nông dân vất vả cả năm, cuối cùng cũng đón được vụ mùa bội thu.
-12144|历史上，这个地区发生过严重的饥荒。|Trong lịch sử, vùng này từng xảy ra nạn đói nghiêm trọng.|那年闹饥荒，很多人只能吃野菜。|Năm đó xảy ra nạn đói, nhiều người chỉ có thể ăn rau dại.
-12145|=|Ngôi làng nhỏ này nằm sâu trong núi, trước đây gần như cách biệt với thế giới bên ngoài, giờ cuối cùng cũng đã có đường cái.|他把自己关在房间里，与世隔绝。|Anh ấy tự nhốt mình trong phòng, cách biệt với thế giới.
-12146|由于长期分开生活，他和父亲之间有了隔膜。|Do sống xa nhau lâu ngày, giữa anh ấy và cha đã nảy sinh sự xa cách.|多沟通才能消除彼此的隔膜。|Giao tiếp nhiều mới có thể xóa bỏ khoảng cách giữa đôi bên.
-12147|=|Phong cách trang trí của quán cà phê này rất tối giản, tường trắng, bàn gỗ, khiến người ta cảm thấy rất dễ chịu.|她喜欢简约大方的衣服。|Cô ấy thích quần áo đơn giản mà thanh lịch.
-H12147|đơn giản; tối giản; ngắn gọn
-12148|这幅画是这位画家晚年的杰作。|Bức tranh này là kiệt tác thời cuối đời của họa sĩ.|这座桥是古代工匠的杰作。|Cây cầu này là kiệt tác của những người thợ thời cổ.
-12149|这样做无异于浪费时间。|Làm như vậy chẳng khác gì lãng phí thời gian.|他们对待我和对待家人无异。|Họ đối xử với tôi không khác gì với người trong nhà.
-12150|今年雨水充足，果园里的苹果长得特别丰盈。|Năm nay mưa nhiều, táo trong vườn mọc đặc biệt căng mọng.|她的身材比以前丰盈了一些。|Vóc dáng cô ấy đầy đặn hơn trước một chút.
-H12150|đầy đặn; sung túc; dồi dào
-12151|湿地是很多鸟类的栖息地。|Đất ngập nước là môi trường sống của nhiều loài chim.|保护动物的栖息地非常重要。|Bảo vệ môi trường sống của động vật là vô cùng quan trọng.
-12152|=|Nuôi dạy một đứa trẻ cần sự kiên nhẫn.|我永远不会忘记父母的养育之恩。|Tôi mãi mãi không quên công ơn nuôi dưỡng của cha mẹ.
-12153|=|Do thiếu nước, nhiều cây cối đã khô héo.|河水干枯了，河底露了出来。|Nước sông khô cạn, lòng sông lộ ra.
-12154|=|Bảo tàng trưng bày một xác ướp Ai Cập từ mấy nghìn năm trước, thu hút nhiều du khách đến tham quan.|木乃伊能保存这么久，真让人惊讶。|Xác ướp có thể bảo quản lâu như vậy, thật khiến người ta kinh ngạc.
-12155|=|Trong hang động này có rất nhiều tảng đá hình thù kỳ quái, có tảng giống động vật, có tảng giống người, rất thú vị.|天上的云奇形怪状，像各种各样的动物。|Mây trên trời hình thù kỳ lạ, giống đủ loại động vật.
-12156|几十年过去了，这里经历了沧海桑田的变化。|Mấy chục năm trôi qua, nơi đây đã trải qua những đổi thay bể dâu.|世事变化如沧海桑田，谁也无法预料。|Thế sự đổi thay như bãi bể nương dâu, không ai có thể đoán trước.
-12157|他的病情已经趋向稳定。|Bệnh tình của ông ấy đã có xu hướng ổn định.|现在年轻人的消费趋向越来越个性化。|Xu hướng tiêu dùng của người trẻ hiện nay ngày càng cá nhân hóa.
-12158|=|Anh ấy làm việc rất chăm chỉ, ba năm được thăng chức hai lần, bây giờ đã là trưởng phòng.|他不在乎升迁，只想做好自己的工作。|Anh ấy không màng thăng tiến, chỉ muốn làm tốt công việc của mình.
+12001|这部电视剧是一部苦情戏，女主人公的经历让很多观众都哭了。|Bộ phim truyền hình này là một phim bi lụy, cảnh ngộ của nữ chính khiến nhiều khán giả bật khóc.|这首歌写的是一个苦情故事，听了让人心酸。|Bài hát này kể một câu chuyện khổ đau, nghe xong thấy xót xa.
+12002|结婚以后，两个人的生活离不开柴米油盐，浪漫的日子也会变得平淡起来。|Sau khi kết hôn, cuộc sống của hai người không thể thiếu củi gạo dầu muối, những ngày lãng mạn cũng sẽ trở nên bình lặng.|她每天操心家里的柴米油盐，从来不喊累。|Ngày nào cô ấy cũng lo toan chuyện củi gạo dầu muối trong nhà, chưa bao giờ kêu mệt.
+12003|顾客们争相体验这个新产品。|Khách hàng đua nhau trải nghiệm sản phẩm mới này.|春天到了，公园里的花争相开放。|Mùa xuân đến, hoa trong công viên đua nhau nở rộ.
+12004|她以前是电视台的新闻主播，现在在网上介绍家乡特产。|Trước đây cô ấy là người dẫn bản tin của đài truyền hình, giờ thì giới thiệu đặc sản quê nhà trên mạng.|这位主播说话又快又清楚，很受观众欢迎。|Người dẫn chương trình này nói vừa nhanh vừa rõ, rất được khán giả yêu thích.
+12005|这几年，公司的销售额一直在稳步增长。|Mấy năm nay, doanh số của công ty luôn tăng trưởng ổn định.|只要每天坚持练习，你的口语就会稳步提高。|Chỉ cần ngày nào cũng kiên trì luyện tập, khẩu ngữ của bạn sẽ tiến bộ đều đặn.
+12006|他大学毕业以后进了一家国企工作。|Sau khi tốt nghiệp đại học, anh ấy vào làm ở một doanh nghiệp nhà nước.|很多年轻人觉得在国企上班比较稳定。|Nhiều người trẻ cảm thấy làm việc ở doanh nghiệp nhà nước khá ổn định.
+12007|这座城市已经形成了完整的汽车产业链。|Thành phố này đã hình thành chuỗi ngành ô tô hoàn chỉnh.|一家大工厂可以带动整条产业链的发展。|Một nhà máy lớn có thể kéo theo sự phát triển của cả chuỗi ngành.
+12008|这次会议聚焦农村教育问题，专家们提出了很多有价值的建议。|Hội nghị lần này tập trung vào vấn đề giáo dục nông thôn, các chuyên gia đã đưa ra nhiều kiến nghị có giá trị.|摄影师把镜头聚焦在孩子们的笑脸上。|Nhiếp ảnh gia lấy nét ống kính vào những khuôn mặt tươi cười của bọn trẻ.
+12009|她和丈夫正在备孕，所以两个人都戒了酒。|Cô ấy và chồng đang chuẩn bị mang thai, nên cả hai đều đã bỏ rượu.|医生建议备孕期间要注意饮食和休息。|Bác sĩ khuyên trong thời gian chuẩn bị mang thai cần chú ý ăn uống và nghỉ ngơi.
+12010|你的申请材料已经通过了初审，接下来还需要参加一次面试。|Hồ sơ xin của bạn đã qua vòng xét duyệt sơ bộ, tiếp theo còn cần tham gia một buổi phỏng vấn.|这篇稿子初审没有问题，下周交给主编复审。|Bản thảo này qua vòng duyệt đầu không có vấn đề gì, tuần sau sẽ giao cho tổng biên tập duyệt lại.
+12011|每个孩子都应该享有均等的受教育机会，不管他们来自城市还是农村。|Mỗi đứa trẻ đều nên được hưởng cơ hội học tập bình đẳng, dù các em đến từ thành phố hay nông thôn.|老师把蛋糕切成了均等的八块。|Cô giáo cắt chiếc bánh kem thành tám miếng đều nhau.
+12012|这项调查的对象是城市里的育龄女性。|Đối tượng của cuộc khảo sát này là phụ nữ trong độ tuổi sinh đẻ ở thành phố.|医院为育龄夫妇提供免费的健康检查。|Bệnh viện cung cấp dịch vụ khám sức khỏe miễn phí cho các cặp vợ chồng trong độ tuổi sinh đẻ.
+12013|父亲去世以后，养家的重担就落在了只有十八岁的他身上。|Sau khi cha qua đời, gánh nặng nuôi gia đình đổ lên vai cậu khi mới mười tám tuổi.|她一个人挑起了照顾全家的重担。|Một mình cô ấy gánh vác trọng trách chăm lo cho cả nhà.
+12014|这座山的山路十分险峻，爬山的时候一定要注意安全。|Đường núi của ngọn núi này rất hiểm trở, khi leo núi nhất định phải chú ý an toàn.|远处的山峰高大险峻，看起来很难爬上去。|Ngọn núi đằng xa cao lớn hiểm trở, trông rất khó leo lên.
+12015|一艘大船在海上乘风破浪，向远方驶去。|Một con tàu lớn đạp gió rẽ sóng trên biển, tiến về phía xa.|祝你们在新的一年里乘风破浪，取得更好的成绩。|Chúc các bạn năm mới vượt gió rẽ sóng, đạt được thành tích tốt hơn.
+12016|别为了这些鸡毛蒜皮的小事生气了。|Đừng vì những chuyện vặt vãnh này mà tức giận nữa.|我父母整天都在为鸡毛蒜皮的事情吵架，真是烦死人了！|Bố mẹ tôi suốt ngày cãi nhau vì những chuyện lặt vặt, thật là phiền chết đi được!
+12017|站在山顶上放眼望去，整座城市的美景都尽收眼底。|Đứng trên đỉnh núi phóng tầm mắt nhìn ra, cảnh đẹp của cả thành phố đều thu trọn vào tầm mắt.|做生意要放眼长远，不能只看眼前的利益。|Làm ăn phải nhìn xa trông rộng, không thể chỉ nhìn lợi ích trước mắt.
+12018|这种药物需要经过多次提纯，才能达到治疗疾病的标准。|Loại thuốc này cần qua nhiều lần tinh chế mới đạt tiêu chuẩn để chữa bệnh.|这些金属要先提纯，然后才能使用。|Những kim loại này phải tinh chế trước rồi mới có thể sử dụng.
+12019|孩子玩了一整天，现在已经沉睡了。|Đứa trẻ chơi cả ngày, giờ đã ngủ say rồi.|这片沉睡了多年的土地，现在变成了美丽的果园。|Mảnh đất ngủ yên bao năm nay giờ đã trở thành một vườn cây ăn quả xinh đẹp.
+12020|有些人买东西喜新厌旧，手机才用了半年就想换新的，这样太浪费了。|Có người mua sắm có mới nới cũ, điện thoại mới dùng nửa năm đã muốn đổi cái mới, như vậy quá lãng phí.|小孩子大多喜新厌旧，新玩具玩几天就不要了。|Trẻ con phần lớn có mới nới cũ, đồ chơi mới chơi vài hôm là bỏ.
+12021|为了吸引人才，这座城市放宽了落户条件。|Để thu hút nhân tài, thành phố này đã nới lỏng điều kiện nhập hộ khẩu.|老师同意把交作业的时间放宽到下周一。|Thầy giáo đồng ý gia hạn thời gian nộp bài tập đến thứ Hai tuần sau.
+12022|这份报告必须在规定的时限内完成，否则会影响整个项目的进度。|Bản báo cáo này phải hoàn thành trong thời hạn quy định, nếu không sẽ ảnh hưởng đến tiến độ của cả dự án.|这张优惠券有使用时限，过期就不能用了。|Phiếu giảm giá này có thời hạn sử dụng, hết hạn thì không dùng được nữa.
+12023|这次谈判最后以失败告终。|Cuộc đàm phán lần này cuối cùng đã kết thúc bằng thất bại.|他好几次想减肥，最后都以失败告终。|Anh ấy mấy lần muốn giảm cân, cuối cùng đều thất bại.
+12024|他听了大家的意见以后没有说话，大家都以为他默认了。|Nghe xong ý kiến của mọi người anh ấy không nói gì, ai cũng tưởng anh ấy đã ngầm đồng ý.|这个软件默认的语言是英文，你可以改成中文。|Ngôn ngữ mặc định của phần mềm này là tiếng Anh, bạn có thể đổi sang tiếng Trung.
+12025|他用自己微薄的工资养活了一家人。|Anh ấy dùng đồng lương ít ỏi của mình nuôi sống cả gia đình.|我愿意为社区的老人们尽一份微薄之力。|Tôi sẵn lòng góp một phần sức mọn cho những người già trong khu dân cư.
+12026|年少轻狂的时候，他做过很多傻事，现在想起来都觉得不好意思。|Hồi trẻ ngông cuồng, anh ấy đã làm nhiều chuyện ngốc nghếch, bây giờ nghĩ lại vẫn thấy ngại.|他取得了一点成绩就变得轻狂起来。|Mới đạt được chút thành tích, anh ta đã trở nên ngông nghênh.
+12027|为了保证安全，节假日期间景区对游客人数进行了严格管控。|Để đảm bảo an toàn, trong dịp lễ khu du lịch đã kiểm soát chặt chẽ số lượng du khách.|公司对成本的管控非常严格。|Công ty kiểm soát chi phí rất nghiêm ngặt.
+12028|这位科学家的伟大贡献已经永远载入了史册。|Những đóng góp to lớn của nhà khoa học này đã mãi mãi được ghi vào sử sách.|这场比赛的胜利将被写进中国足球的史册。|Chiến thắng trong trận đấu này sẽ được ghi vào sử sách bóng đá Trung Quốc.
+12029|以前工厂里吃大锅饭，干多干少都一样。|Trước đây trong nhà máy làm theo kiểu "cơm nồi chung", làm nhiều làm ít đều như nhau.|工地上的工人们中午一起吃大锅饭。|Buổi trưa, công nhân ở công trường cùng ăn cơm nấu nồi lớn.
+12030|一家大银行倒闭以后，引起了一系列的连锁反应。|Sau khi một ngân hàng lớn phá sản, đã gây ra một loạt phản ứng dây chuyền.|油价上涨会引起连锁反应，很多东西都会变贵。|Giá dầu tăng sẽ gây phản ứng dây chuyền, nhiều thứ sẽ đắt lên.
+12031|管理者应该充分发挥员工的能动性。|Người quản lý nên phát huy đầy đủ tính chủ động của nhân viên.|学习不能只靠老师，还要发挥自己的主观能动性。|Học tập không thể chỉ dựa vào thầy cô, mà còn phải phát huy tính năng động chủ quan của bản thân.
+12032|在政府和当地人民的共同努力下，这个山村终于脱贫了。|Nhờ nỗ lực chung của chính quyền và người dân địa phương, ngôi làng miền núi này cuối cùng đã thoát nghèo.|村民们靠种茶叶脱贫致富。|Dân làng thoát nghèo làm giàu nhờ trồng chè.
+12033|大家推选他当班长，他也当仁不让，表示一定会尽力为同学们服务。|Mọi người bầu cậu ấy làm lớp trưởng, cậu ấy cũng không chối từ, nói nhất định sẽ hết sức phục vụ các bạn.|遇到需要帮忙的事，他总是当仁不让。|Gặp việc cần giúp đỡ, anh ấy luôn xông xáo nhận làm.
+12034|这位歌手最近跨界当起了演员，他演的第一部电影就很受欢迎。|Ca sĩ này gần đây lấn sân sang làm diễn viên, bộ phim đầu tiên anh ấy đóng đã rất được yêu thích.|这两家公司跨界合作，推出了一款新饮料。|Hai công ty này hợp tác liên ngành, tung ra một loại đồ uống mới.
+12035|这次考试你考了八十分，还算说得过去。|Lần thi này bạn được tám mươi điểm, cũng tạm chấp nhận được.|你帮了他这么多，他请你吃顿饭也说得过去。|Bạn giúp anh ấy nhiều như vậy, anh ấy mời bạn một bữa cơm cũng là hợp lẽ.
+12036|这明摆着是他的错，可是他还不愿意承认。|Rõ ràng đây là lỗi của anh ta, vậy mà anh ta vẫn không chịu thừa nhận.|事实明摆着，你再解释也没用。|Sự thật đã rành rành, bạn có giải thích nữa cũng vô ích.
+12037|新电影上映之前，电影公司在网上大力造势。|Trước khi phim mới công chiếu, hãng phim đã ra sức tạo đà quảng bá trên mạng.|这家商场正在为周年庆活动造势。|Trung tâm thương mại này đang rầm rộ quảng bá cho sự kiện kỷ niệm thành lập.
+12038|他的这个计划近乎完美，挑不出什么毛病。|Kế hoạch này của anh ấy gần như hoàn hảo, khó tìm ra lỗi gì.|他这种做法近乎胡闹。|Cách làm này của anh ta gần như là làm càn.
+12039|父母年纪大了，我们做子女的理应多回家看看他们。|Bố mẹ đã lớn tuổi, chúng ta làm con lẽ ra phải về nhà thăm họ nhiều hơn.|这笔钱是你挣的，理应由你来安排。|Khoản tiền này là bạn kiếm được, lẽ đương nhiên do bạn sắp xếp.
+12040|这家商店明目张胆地卖假货。|Cửa hàng này trắng trợn bán hàng giả.|他上课明目张胆地玩手机，老师很生气。|Cậu ta trắng trợn chơi điện thoại trong giờ học, thầy giáo rất tức giận.
+12041|江山易改，本性难移。|Giang sơn dễ đổi, bản tính khó dời.|登上山顶，眼前的江山美得像一幅画。|Leo lên đỉnh núi, non sông trước mắt đẹp như một bức tranh.
+12042|这条新闻一发布就在朋友圈刷屏了，几乎每个人都在转发。|Tin này vừa đăng đã phủ kín vòng bạn bè, gần như ai cũng chia sẻ lại.|请大家不要在群里刷屏，有事可以私聊。|Mọi người đừng spam tin nhắn trong nhóm, có việc thì có thể nhắn riêng.
+12043|她只用了一个星期就玩转了这款修图软件。|Cô ấy chỉ mất một tuần đã sử dụng thành thạo phần mềm chỉnh ảnh này.|这本书教你如何用三天玩转北京。|Cuốn sách này hướng dẫn bạn cách khám phá trọn vẹn Bắc Kinh trong ba ngày.
+12044|这件事本来很简单，可是几个部门互相扯皮，拖了一个多月还没有解决。|Việc này vốn rất đơn giản, nhưng mấy phòng ban đùn đẩy cãi cọ nhau, kéo dài hơn một tháng vẫn chưa giải quyết.|我们别再扯皮了，先想办法解决问题吧。|Chúng ta đừng cãi cọ nữa, trước hết hãy nghĩ cách giải quyết vấn đề đi.
+12045|这家工厂污染了河流，被责令立即停产整改。|Nhà máy này làm ô nhiễm dòng sông, bị buộc phải lập tức ngừng sản xuất để chấn chỉnh.|老板责令他三天之内交出调查报告。|Ông chủ yêu cầu anh ấy nộp báo cáo điều tra trong vòng ba ngày.
+12046|最近几个月，这家公司的销量明显下滑。|Mấy tháng gần đây, doanh số của công ty này giảm rõ rệt.|他这学期玩游戏太多，成绩下滑得很厉害。|Học kỳ này cậu ấy chơi game quá nhiều, thành tích tụt dốc nghiêm trọng.
+12047|别人遇到困难，我们不应该幸灾乐祸。|Người khác gặp khó khăn, chúng ta không nên hả hê.|看到对手输了比赛，他露出了幸灾乐祸的表情。|Thấy đối thủ thua trận, anh ta lộ vẻ mặt hả hê.
+12048|在山顶上看日出，那景色真是无与伦比。|Ngắm mặt trời mọc trên đỉnh núi, cảnh sắc ấy thật sự không gì sánh bằng.|这位钢琴家的演奏技巧无与伦比。|Kỹ thuật biểu diễn của nghệ sĩ piano này không ai sánh kịp.
+12049|中国人自古以来就非常重视孝道，认为孝顺父母是做人的根本。|Người Trung Quốc từ xưa đã rất coi trọng đạo hiếu, cho rằng hiếu thuận với cha mẹ là gốc rễ của đạo làm người.|爷爷常常给我们讲古人尽孝道的故事。|Ông nội thường kể cho chúng tôi nghe những câu chuyện người xưa làm tròn đạo hiếu.
+12050|他想说服老板，可是一切都是徒劳。|Anh ấy muốn thuyết phục ông chủ, nhưng mọi cố gắng đều vô ích.|没有好的方法，再努力也可能是徒劳的。|Không có phương pháp tốt thì có cố gắng đến mấy cũng có thể là uổng công.
+12051|据知情人透露，这两家公司打算合并。|Theo người nắm rõ sự việc tiết lộ, hai công ty này dự định sáp nhập.|这件事我并不知情，你去问问经理吧。|Việc này tôi không hề biết, bạn đi hỏi giám đốc xem.
+12052|在大雾天气里，航船必须减慢速度，以免发生事故。|Trong thời tiết sương mù dày đặc, tàu thuyền phải giảm tốc độ để tránh xảy ra tai nạn.|每天早上都有一班航船从这里开往小岛。|Sáng nào cũng có một chuyến tàu từ đây chạy ra đảo nhỏ.
+12053|救死扶伤是医生的天职。|Cứu người chữa bệnh là thiên chức của bác sĩ.|这位老医生救死扶伤几十年，受到大家的尊敬。|Vị bác sĩ già này cứu chữa người bệnh mấy chục năm, được mọi người kính trọng.
+12054|这里的植被保护得很好，空气特别清新。|Thảm thực vật ở đây được bảo vệ rất tốt, không khí đặc biệt trong lành.|山上的植被被破坏以后，很容易发生水土流失。|Sau khi thảm thực vật trên núi bị phá hoại, rất dễ xảy ra xói mòn đất.
+12055|这条山路地势险恶，开车一定要特别小心。|Con đường núi này địa thế hiểm trở, lái xe nhất định phải đặc biệt cẩn thận.|他刚进入社会，还不了解人心的险恶。|Anh ấy mới bước vào đời, chưa hiểu được sự hiểm ác của lòng người.
+12056|这位作家在遗书中写道，希望把自己所有的藏书都捐给家乡的学校。|Nhà văn này viết trong di thư rằng mong muốn hiến toàn bộ sách mình sưu tầm cho trường học ở quê nhà.|这本诗集是诗人的遗书，在他去世以后才出版。|Tập thơ này là di cảo của nhà thơ, được xuất bản sau khi ông qua đời.
+12057|天气这么冷，他硬是坚持每天早上去跑步，从来没有停过。|Trời lạnh như thế, anh ấy vẫn cứ kiên trì sáng nào cũng đi chạy bộ, chưa bao giờ ngừng.|大家都劝他休息，他硬是不听。|Mọi người đều khuyên anh ấy nghỉ ngơi, anh ấy nhất quyết không nghe.
+12058|以前这个小镇死气沉沉的，现在热闹多了。|Trước đây thị trấn nhỏ này tẻ nhạt thiếu sức sống, giờ đã nhộn nhịp hơn nhiều.|会议开得死气沉沉，没有一个人发言。|Cuộc họp diễn ra ảm đạm, không một ai phát biểu.
+12059|从飞机上往下看，大大小小的湖泊星罗棋布，美极了。|Nhìn xuống từ máy bay, những hồ lớn nhỏ rải rác khắp nơi, đẹp vô cùng.|这一带的小岛星罗棋布，风景非常美。|Các hòn đảo nhỏ ở vùng này rải rác như sao trên trời, phong cảnh rất đẹp.
+12060|他的回答很含混，到底同意还是不同意，谁也听不明白。|Câu trả lời của anh ấy rất mập mờ, rốt cuộc là đồng ý hay không đồng ý, chẳng ai nghe hiểu.|他喝多了酒，说话含混不清。|Anh ấy uống say, nói năng lè nhè không rõ.
+12061|他把这件事搞砸了，成了全公司的笑柄。|Anh ấy làm hỏng việc này, trở thành trò cười của cả công ty.|你这么做，只会让自己成为别人的笑柄。|Bạn làm như vậy chỉ khiến mình trở thành trò cười cho người khác.
+12062|这首诗读起来很有意味。|Bài thơ này đọc lên rất có ý vị.|他看了我一眼，眼神里带着几分开玩笑的意味。|Anh ấy liếc nhìn tôi, ánh mắt mang vài phần ý đùa cợt.
+12063|她一个人把三个孩子拉扯大，吃了很多苦，现在孩子们都很孝顺她。|Một mình bà nuôi ba đứa con khôn lớn, chịu biết bao vất vả, giờ các con đều rất hiếu thảo với bà.|两个孩子在门口拉扯了半天，谁也不让谁。|Hai đứa trẻ giằng co nhau ở cửa hồi lâu, chẳng ai nhường ai.
+12064|舞台上的演员穿着旗袍，风姿绰约。|Nữ diễn viên trên sân khấu mặc sườn xám, dáng vẻ yêu kiều.|她虽然年过五十，依然风姿绰约。|Dù đã ngoài năm mươi, bà ấy vẫn duyên dáng mặn mà.
+12065|孩子们在海边用沙子堆了一座城堡。|Bọn trẻ dùng cát đắp một tòa lâu đài ở bờ biển.|这座古老的城堡已经有几百年的历史了。|Tòa lâu đài cổ này đã có lịch sử mấy trăm năm.
+12066|他精彩的演讲让在场的所有人都折服了。|Bài diễn thuyết xuất sắc của anh ấy khiến tất cả những người có mặt đều thán phục.|我被她的才华深深折服。|Tôi bị tài năng của cô ấy chinh phục hoàn toàn.
+12067|我家乡的民风非常淳朴。|Phong tục ở quê tôi rất chất phác.|山里的人淳朴热情，总是请我们去家里吃饭。|Người miền núi chất phác nhiệt tình, luôn mời chúng tôi về nhà ăn cơm.
+12068|这个杯子能保温十二个小时。|Chiếc cốc này có thể giữ nhiệt mười hai tiếng.|饭菜做好了，先放在锅里保温。|Cơm canh nấu xong rồi, cứ để trong nồi giữ ấm trước đã.
+12069|这位歌手的歌声倾倒了无数观众。|Giọng hát của ca sĩ này đã làm say mê vô số khán giả.|台风过后，路边有几棵大树倾倒了。|Sau cơn bão, mấy cây lớn bên đường đã bị đổ ngã.
+12070|听到这个消息，会议室里的气氛一下子变得凝重起来。|Nghe tin này, bầu không khí trong phòng họp lập tức trở nên nặng nề.|医生走出手术室，脸色十分凝重。|Bác sĩ bước ra khỏi phòng mổ, sắc mặt vô cùng nghiêm trọng.
+12071|医疗队在大雪中跋涉了两天，才把药品送到山区。|Đội y tế lặn lội hai ngày trong tuyết dày mới đưa được thuốc đến vùng núi.|经过长途跋涉，我们终于到达了目的地。|Sau chặng đường dài vất vả, cuối cùng chúng tôi đã đến nơi.
+12072|这条街平时很安静，间或有几辆车开过。|Con phố này thường ngày rất yên tĩnh, thỉnh thoảng có vài chiếc xe chạy qua.|他一边听，一边间或点点头。|Anh ấy vừa nghe vừa thỉnh thoảng gật gật đầu.
+12073|太阳从海面上冉冉升起。|Mặt trời từ từ nhô lên khỏi mặt biển.|热气球冉冉上升，越飞越高。|Khinh khí cầu từ từ bay lên, càng bay càng cao.
+12074|这家小店的装修独具匠心，吸引了很多年轻人来拍照。|Cách trang trí của tiệm nhỏ này độc đáo tinh tế, thu hút nhiều bạn trẻ đến chụp ảnh.|这件礼物的包装独具匠心，大家都很喜欢。|Cách gói món quà này thật độc đáo khéo léo, ai cũng thích.
+12075|这座古代宫殿的建筑艺术令人叹为观止。|Nghệ thuật kiến trúc của cung điện cổ này khiến người ta phải trầm trồ thán phục.|杂技演员的精彩表演让观众叹为观止。|Màn biểu diễn đặc sắc của các diễn viên xiếc khiến khán giả trầm trồ thán phục.
+12076|在异国他乡过春节的时候，他特别想念家人。|Khi đón Tết nơi đất khách quê người, anh ấy đặc biệt nhớ gia đình.|这家餐厅很有异国风情。|Nhà hàng này mang đậm phong vị nước ngoài.
+12077|这个孩子的相貌和他爸爸小时候一模一样。|Diện mạo của đứa bé này giống hệt bố nó hồi nhỏ.|看人不能只看相貌，更要看人品。|Đánh giá người khác không thể chỉ nhìn tướng mạo, quan trọng hơn là nhân phẩm.
+12078|记者走访了几十户农民，了解他们的生活情况。|Phóng viên đã đến thăm mấy chục hộ nông dân để tìm hiểu đời sống của họ.|春节前，校长走访了几位退休的老教师。|Trước Tết, hiệu trưởng đã đến thăm mấy thầy cô giáo đã nghỉ hưu.
+12079|写论文的时候，他查阅了大量资料。|Khi viết luận văn, anh ấy đã tra cứu rất nhiều tài liệu.|读者可以在图书馆免费查阅这些旧报纸。|Bạn đọc có thể tra cứu miễn phí những tờ báo cũ này tại thư viện.
+12080|球员带球冲出重围，射门得分。|Cầu thủ dẫn bóng thoát khỏi vòng vây dày đặc, sút bóng ghi bàn.|这家小公司在激烈的竞争中突破重围，成了行业第一。|Công ty nhỏ này đã vượt qua vòng vây trong cuộc cạnh tranh khốc liệt, trở thành số một trong ngành.
+12081|李白的很多诗句流传千古，到现在还有人背。|Nhiều câu thơ của Lý Bạch lưu truyền muôn đời, đến nay vẫn có người thuộc lòng.|这个故事成了千古佳话。|Câu chuyện này đã trở thành giai thoại muôn đời.
+12082|一个人连续拿到三个世界冠军，这在历史上是绝无仅有的。|Một người liên tiếp giành ba chức vô địch thế giới, điều này trong lịch sử là có một không hai.|这样的好机会绝无仅有，你千万别错过。|Cơ hội tốt như thế này hiếm có khó tìm, bạn nhất định đừng bỏ lỡ.
+12083|警察根据现场留下的蛛丝马迹，很快找到了线索。|Cảnh sát dựa vào những dấu vết nhỏ để lại ở hiện trường, đã nhanh chóng tìm ra manh mối.|妈妈从一些蛛丝马迹中发现了我的秘密。|Mẹ đã phát hiện ra bí mật của tôi từ một vài dấu vết nhỏ.
+12084|这部小说的情节扑朔迷离，一直到最后才有答案。|Tình tiết của cuốn tiểu thuyết này rối rắm khó đoán, mãi đến cuối mới có lời giải.|事情变得越来越扑朔迷离，谁也说不清真相。|Sự việc ngày càng trở nên mù mờ khó hiểu, không ai nói rõ được sự thật.
+12085|几年不见，他看起来苍老了很多。|Mấy năm không gặp, trông ông ấy già đi nhiều.|电话里传来奶奶苍老的声音。|Trong điện thoại vọng lại giọng nói già nua của bà nội.
+12086|看到年迈的父母还在为自己操心，他心里一阵酸楚。|Thấy cha mẹ già vẫn còn lo lắng cho mình, trong lòng anh ấy chợt thấy xót xa.|想起小时候的苦日子，她不禁感到酸楚。|Nhớ lại những ngày cực khổ hồi nhỏ, cô ấy không khỏi thấy chua xót.
+12087|为了酬谢大家的帮助，他请所有的朋友吃了一顿饭。|Để đáp tạ sự giúp đỡ của mọi người, anh ấy mời tất cả bạn bè đi ăn một bữa.|捡到钱包的人拒绝了失主的酬谢。|Người nhặt được ví đã từ chối quà cảm ơn của người đánh mất.
+12088|多年以后回到母校，真是物是人非。|Nhiều năm sau quay lại trường cũ, thật đúng là cảnh vẫn thế mà người đã khác.|看着老照片，他感叹物是人非，很多朋友都联系不上了。|Nhìn những tấm ảnh cũ, anh ấy cảm thán cảnh còn người đổi, nhiều người bạn đã không liên lạc được nữa.
+12089|这些白菜可以储藏一个冬天。|Chỗ cải thảo này có thể cất trữ được cả một mùa đông.|这个地区地下储藏着丰富的石油。|Dưới lòng đất khu vực này có trữ lượng dầu mỏ phong phú.
+12090|这次出国交流是一个难得的良机，你一定要好好把握。|Chuyến đi giao lưu nước ngoài lần này là một cơ hội tốt hiếm có, bạn nhất định phải nắm bắt cho tốt.|他犹豫了太久，结果错失了良机。|Anh ấy do dự quá lâu, kết quả đã bỏ lỡ thời cơ tốt.
+12091|一个好的城市规划应该以人为本，让市民生活得更方便、更舒服。|Một quy hoạch đô thị tốt nên lấy con người làm gốc, giúp người dân sống thuận tiện và thoải mái hơn.|我们公司的管理理念是以人为本。|Triết lý quản lý của công ty chúng tôi là lấy con người làm gốc.
+12092|他的能力和威望让所有的对手都慑服了。|Năng lực và uy tín của anh ấy khiến mọi đối thủ đều khiếp phục.|那只狗被主人严厉的声音慑服，乖乖地趴下了。|Con chó bị giọng nói nghiêm khắc của chủ làm cho khiếp sợ, ngoan ngoãn nằm xuống.
+12093|我们先去博物馆参观，而后去吃午饭。|Chúng ta đi tham quan bảo tàng trước, sau đó đi ăn trưa.|古人说，做事要三思而后行。|Người xưa nói, làm việc gì cũng phải suy nghĩ kỹ rồi mới làm.
+12094|老房子的门限很高，进门的时候要小心。|Ngưỡng cửa của ngôi nhà cũ rất cao, khi bước vào phải cẩn thận.|小孩子跨过门限的时候被绊倒了。|Đứa bé bị vấp ngã khi bước qua ngưỡng cửa.
+12095|这两种颜色非常近似，不仔细看很难分出来。|Hai màu này rất giống nhau, không nhìn kỹ thì khó phân biệt được.|这道题的答案近似于三点一四。|Đáp án của bài này xấp xỉ ba phẩy một bốn.
+12096|古时候，有些地方的豪强欺压百姓。|Thời xưa, ở một số nơi cường hào ức hiếp dân chúng.|这位清官不怕豪强，为老百姓办了很多实事。|Vị quan thanh liêm này không sợ cường hào, đã làm nhiều việc thiết thực cho dân.
+12097|今年风调雨顺，庄稼长得特别好。|Năm nay mưa thuận gió hòa, hoa màu phát triển rất tốt.|农民们都盼着明年也能风调雨顺。|Nông dân đều mong năm sau cũng được mưa thuận gió hòa.
+12098|过年的时候，农民们都希望来年五谷丰登。|Dịp Tết, nông dân đều mong năm tới được mùa bội thu.|今年五谷丰登，家家户户都很高兴。|Năm nay mùa màng bội thu, nhà nào cũng vui mừng.
+12099|这座宫殿金碧辉煌，游客们看得目不转睛。|Cung điện này nguy nga lộng lẫy, du khách ngắm nhìn không rời mắt.|酒店的大厅装修得金碧辉煌。|Sảnh khách sạn được trang trí lộng lẫy rực rỡ.
+12100|时间能慢慢冲淡心中的苦痛。|Thời gian có thể dần làm phai nhạt nỗi đau trong lòng.|他把生活中的苦痛都写进了自己的小说里。|Anh ấy viết hết những khổ đau trong cuộc sống vào tiểu thuyết của mình.
+12101|长时间的劳动让他肉体和精神都很疲劳。|Lao động trong thời gian dài khiến anh ấy mệt mỏi cả thể xác lẫn tinh thần.|运动不仅锻炼肉体，也能让心情变好。|Vận động không chỉ rèn luyện cơ thể mà còn giúp tâm trạng tốt hơn.
+12102|我对这个问题的理解还很肤浅。|Hiểu biết của tôi về vấn đề này vẫn còn rất nông cạn.|只看外表来判断一个人，是很肤浅的。|Chỉ nhìn vẻ ngoài để đánh giá một người là rất hời hợt.
+12103|这首诗他已经背得烂熟了。|Bài thơ này cậu ấy đã thuộc làu làu.|牛肉炖得烂熟，老人也能咬得动。|Thịt bò hầm nhừ, người già cũng nhai được.
+12104|两国互派使节以后，双方在经济和文化方面的交流越来越多了。|Sau khi hai nước cử sứ thần sang nhau, giao lưu về kinh tế và văn hóa giữa hai bên ngày càng nhiều.|古代的使节常常要走几个月才能到达别的国家。|Sứ thần thời xưa thường phải đi mấy tháng mới đến được nước khác.
+12105|这幅山水画的意境很美，看着它，仿佛自己也走进了画里。|Ý cảnh của bức tranh sơn thủy này rất đẹp, ngắm nó cứ như chính mình cũng bước vào trong tranh.|这首诗的意境很深远，值得慢慢体会。|Ý cảnh của bài thơ này rất sâu xa, đáng để từ từ cảm nhận.
+12106|她十八岁就凭一部电影成名了。|Mới mười tám tuổi cô ấy đã nổi tiếng nhờ một bộ phim.|很多作家成名以前都过得很辛苦。|Nhiều nhà văn trước khi nổi tiếng đều sống rất vất vả.
+12107|他把每个月积存下来的钱都存进了银行。|Anh ấy gửi hết số tiền tích góp được hằng tháng vào ngân hàng.|下水道里积存了很多垃圾，需要清理。|Trong cống ngầm tích tụ nhiều rác, cần dọn sạch.
+12108|听到喜欢的音乐，她忘情地跳起舞来。|Nghe bản nhạc yêu thích, cô ấy say sưa nhảy múa quên cả xung quanh.|孩子们在草地上忘情地奔跑。|Bọn trẻ say sưa chạy nhảy trên bãi cỏ.
+12109|学校门口立着一座孔子的塑像，每天早上都有学生在那里读书。|Trước cổng trường có một bức tượng Khổng Tử, sáng nào cũng có học sinh đọc sách ở đó.|这座塑像是用铜做的，已经有一百多年了。|Bức tượng này được đúc bằng đồng, đã có hơn một trăm năm.
+12110|订单突然增加，公司从其他部门调配了一些员工来帮忙。|Đơn hàng tăng đột ngột, công ty đã điều động một số nhân viên từ các phòng ban khác đến giúp.|酒店要合理调配房间，才能接待更多客人。|Khách sạn phải phân bổ phòng hợp lý mới có thể đón được nhiều khách hơn.
+12111|这件衣服太宽大了，她只好拿去改小一点儿。|Bộ quần áo này quá rộng, cô ấy đành mang đi sửa nhỏ lại một chút.|这间办公室宽大明亮。|Văn phòng này rộng rãi sáng sủa.
+12112|很多现代汉字都是从古代的象形文字衍化而来的。|Nhiều chữ Hán hiện đại đều được diễn hóa từ chữ tượng hình thời cổ.|这个节日的习俗在几千年中不断衍化。|Phong tục của ngày lễ này không ngừng biến đổi trong mấy nghìn năm.
+12113|新来的经理表情冷峻，很少笑。|Vị giám đốc mới đến vẻ mặt nghiêm nghị lạnh lùng, ít khi cười.|他的文章语言冷峻，读起来很有力量。|Văn của ông ấy ngôn từ lạnh lùng sắc sảo, đọc lên rất có sức mạnh.
+12114|他从小就喜欢运动，所以体格很好，一年到头很少生病。|Anh ấy từ nhỏ đã thích vận động nên thể chất rất tốt, quanh năm ít khi ốm.|新生入学前要先进行体格检查。|Học sinh mới trước khi nhập học phải khám sức khỏe trước.
+12115|这张照片把我们毕业那天的快乐时光永远定格了下来。|Bức ảnh này đã lưu giữ mãi mãi khoảnh khắc vui vẻ trong ngày tốt nghiệp của chúng tôi.|电影的最后一个镜头定格在女孩的笑脸上。|Cảnh cuối cùng của bộ phim dừng lại ở nụ cười của cô gái.
+12116|几位学生代表也被邀请列席这次会议。|Một vài đại diện học sinh cũng được mời dự thính cuộc họp lần này.|他只是列席会议，没有投票的权利。|Anh ấy chỉ dự họp với tư cách khách mời, không có quyền biểu quyết.
+12117|这本书收录了李白的很多著名诗篇。|Cuốn sách này tuyển chọn nhiều bài thơ nổi tiếng của Lý Bạch.|工人们用汗水写下了建设家乡的壮丽诗篇。|Những người công nhân đã dùng mồ hôi viết nên bản anh hùng ca tráng lệ về xây dựng quê hương.
+12118|这本词典解释简明，很适合初学者。|Cuốn từ điển này giải thích ngắn gọn rõ ràng, rất phù hợp với người mới học.|请用简明的语言介绍一下你的计划。|Xin hãy dùng ngôn ngữ ngắn gọn rõ ràng để giới thiệu kế hoạch của bạn.
+12119|这张照片是一位老人笑脸的特写。|Bức ảnh này là cận cảnh khuôn mặt tươi cười của một cụ già.|报纸上登了一篇关于乡村教师的人物特写。|Báo đã đăng một bài phóng sự chân dung về một giáo viên nông thôn.
+12120|学校附近有一家定点医院，学生生病了可以去那里看病。|Gần trường có một bệnh viện được chỉ định, học sinh bị ốm có thể đến đó khám.|垃圾要定点投放，不能随便乱扔。|Rác phải bỏ đúng nơi quy định, không được vứt bừa bãi.
+12121|这里人员混杂，晚上出门一定要注意安全。|Ở đây người qua lại phức tạp, buổi tối ra ngoài nhất định phải chú ý an toàn.|米里混杂着一些小石子，做饭前要挑出来。|Trong gạo lẫn một ít sạn nhỏ, trước khi nấu phải nhặt ra.
+12122|发展农业要因地制宜，山区可以种果树，平原地区可以种粮食。|Phát triển nông nghiệp phải tùy theo điều kiện từng nơi, vùng núi có thể trồng cây ăn quả, vùng đồng bằng có thể trồng lương thực.|建房子要因地制宜，不能完全照搬别人的设计。|Xây nhà phải tùy theo điều kiện địa phương, không thể sao chép hoàn toàn thiết kế của người khác.
+12123|取得一点儿成绩就沾沾自喜，是不会有更大进步的。|Đạt được chút thành tích đã tự mãn thì sẽ không thể tiến bộ hơn được.|他考了第一名，有点沾沾自喜。|Cậu ấy thi được hạng nhất, có phần dương dương tự đắc.
+12124|这件裙子的颜色从浅蓝渐变到深蓝，非常好看。|Màu của chiếc váy này chuyển dần từ xanh nhạt sang xanh đậm, rất đẹp.|气候的渐变往往不容易被人们察觉。|Sự biến đổi dần dần của khí hậu thường khó được người ta nhận ra.
+12125|经过几年的努力，他的汉语水平发生了质变。|Sau mấy năm nỗ lực, trình độ tiếng Trung của anh ấy đã có bước thay đổi về chất.|量的积累到一定程度，就会引起质变。|Tích lũy về lượng đến một mức độ nhất định sẽ dẫn đến thay đổi về chất.
+12126|孩子们通过游戏和交流，慢慢建构起自己对世界的认识。|Thông qua trò chơi và giao tiếp, trẻ em dần xây dựng nên nhận thức của mình về thế giới.|这门课帮助学生建构完整的知识体系。|Môn học này giúp học sinh xây dựng hệ thống kiến thức hoàn chỉnh.
+12127|一些经济观察家认为，明年房价会保持稳定。|Một số nhà quan sát kinh tế cho rằng năm sau giá nhà sẽ giữ ổn định.|他是一位有名的体育观察家，经常在电视上评论比赛。|Ông ấy là một nhà quan sát thể thao nổi tiếng, thường bình luận các trận đấu trên TV.
+12128|他能敏锐地洞察市场的变化。|Anh ấy có thể nhạy bén nhìn thấu những thay đổi của thị trường.|好的作家善于洞察人心。|Nhà văn giỏi rất giỏi thấu hiểu lòng người.
+12129|这家小公司的发展一直受制于资金不足的问题。|Sự phát triển của công ty nhỏ này luôn bị kìm hãm bởi vấn đề thiếu vốn.|我们不能在核心技术上受制于人。|Chúng ta không thể bị người khác khống chế về công nghệ cốt lõi.
+12130|这篇报道只听了一方的说法，观点难免有些偏颇。|Bài báo này chỉ nghe lời một phía, quan điểm khó tránh khỏi phần nào phiến diện.|你这样评价他，未免有点偏颇。|Bạn đánh giá anh ấy như vậy, e là hơi thiên lệch.
+12131|目前还没有确证表明这种食品对健康有害，大家不必太担心。|Hiện vẫn chưa có bằng chứng xác thực cho thấy thực phẩm này có hại cho sức khỏe, mọi người không cần quá lo lắng.|这个说法还需要进一步确证。|Cách nói này còn cần được xác minh thêm.
+12132|我和好朋友相隔两千多公里，但每周都会视频聊天。|Tôi và bạn thân cách nhau hơn hai nghìn cây số, nhưng tuần nào cũng gọi video trò chuyện.|两次比赛相隔不到一个月。|Hai trận đấu cách nhau chưa đến một tháng.
+12133|雨水顺着屋顶的瓦楞一滴一滴地往下流。|Nước mưa theo những rãnh ngói trên mái nhà nhỏ xuống từng giọt.|冬天的早上，瓦楞上结了一层白霜。|Sáng mùa đông, trên các hàng ngói đọng một lớp sương trắng.
+12134|当地流传着很多关于这座山的神异故事，吸引了不少好奇的游客。|Ở địa phương lưu truyền nhiều câu chuyện kỳ bí về ngọn núi này, thu hút không ít du khách tò mò.|古书里记载了不少神异的动物。|Sách cổ ghi chép không ít loài vật kỳ lạ thần bí.
+12135|农民们每天天一亮就起床，先喂家里的畜生。|Nông dân hằng ngày trời vừa sáng đã dậy, cho gia súc trong nhà ăn trước.|爷爷说，畜生也通人性，要好好对待它们。|Ông nội nói, gia súc cũng hiểu tính người, phải đối xử tốt với chúng.
+12136|这孩子很伶俐，学什么都快。|Đứa trẻ này rất lanh lợi, học gì cũng nhanh.|她口齿伶俐，很适合当主持人。|Cô ấy ăn nói lưu loát, rất hợp làm người dẫn chương trình.
+12137|这种花在我们这儿很希奇，很多人都是第一次见。|Loài hoa này ở chỗ chúng tôi rất hiếm, nhiều người lần đầu được thấy.|他会说五种语言，这有什么希奇的？|Anh ấy biết nói năm thứ tiếng, chuyện đó có gì lạ đâu?
+12138|他退休以后终日待在家里，很少出门。|Sau khi nghỉ hưu, ông ấy suốt ngày ở trong nhà, ít khi ra ngoài.|她为儿子的病终日忧心忡忡。|Cô ấy suốt ngày lo lắng không yên vì bệnh của con trai.
+12139|在老师耐心的感化下，这个学生终于改掉了坏习惯。|Được thầy giáo kiên nhẫn cảm hóa, cậu học sinh này cuối cùng đã bỏ được thói xấu.|他用自己的真诚感化了身边的每一个人。|Anh ấy dùng sự chân thành của mình cảm hóa mọi người xung quanh.
+12140|他一进门，我就看出他神色不对。|Anh ấy vừa vào cửa, tôi đã nhận ra sắc mặt anh ấy không ổn.|面对记者的提问，她神色平静，回答得很清楚。|Trước câu hỏi của phóng viên, cô ấy vẻ mặt bình thản, trả lời rất rõ ràng.
+12141|年轻人应该多出去走走，见见世面。|Người trẻ nên ra ngoài đi đây đi đó, mở mang tầm mắt.|他是见过大世面的人，什么场合都不紧张。|Anh ấy là người từng trải, dịp nào cũng không căng thẳng.
+12142|虽然外面下着大雨，但是他照旧按时来到了学校。|Mặc dù bên ngoài mưa to, nhưng cậu ấy vẫn đến trường đúng giờ như thường lệ.|明天的会议照旧在三楼举行。|Cuộc họp ngày mai vẫn tổ chức ở tầng ba như cũ.
+12143|今年的收成比去年好多了。|Thu hoạch năm nay tốt hơn năm ngoái nhiều.|农民们都盼着秋天能有个好收成。|Nông dân đều mong mùa thu năm nay được mùa.
+12144|那年天气大旱，很多地方都闹了饥荒。|Năm đó hạn hán lớn, nhiều nơi đều bị nạn đói.|为了给母亲看病，他家拉了不少饥荒。|Để chữa bệnh cho mẹ, nhà anh ấy đã mắc không ít nợ nần.
+12145|这个小村庄以前几乎与外界隔绝，现在终于通了公路。|Ngôi làng nhỏ này trước đây gần như cách biệt với thế giới bên ngoài, nay cuối cùng đã có đường ô tô thông tới.|这种材料可以隔绝空气，让食物保存得更久。|Loại vật liệu này có thể ngăn cách không khí, giúp thực phẩm bảo quản được lâu hơn.
+12146|由于长时间不在一起生活，他和父亲之间产生了隔膜。|Vì lâu ngày không sống cùng nhau, giữa anh ấy và cha đã nảy sinh sự xa cách.|只有多沟通，才能消除彼此之间的隔膜。|Chỉ có trò chuyện nhiều hơn mới xóa bỏ được khoảng cách giữa hai bên.
+12147|这家咖啡馆的装修风格非常简约，让人感觉很舒服。|Phong cách trang trí của quán cà phê này rất tối giản, khiến người ta cảm thấy dễ chịu.|她喜欢简约大方的衣服。|Cô ấy thích những bộ quần áo đơn giản mà thanh lịch.
+12148|这幅画是这位画家晚年的杰作。|Bức tranh này là kiệt tác thời cuối đời của họa sĩ.|《红楼梦》是中国古典小说的杰作。|"Hồng Lâu Mộng" là kiệt tác của tiểu thuyết cổ điển Trung Quốc.
+12149|不吃早饭就去跑步，无异于拿自己的健康开玩笑。|Không ăn sáng mà đi chạy bộ chẳng khác gì đùa giỡn với sức khỏe của mình.|他的病已经好了，跟正常人无异。|Bệnh của anh ấy đã khỏi, chẳng khác gì người bình thường.
+12150|她最近胖了一点儿，脸也比以前丰盈了。|Dạo này cô ấy béo lên một chút, khuôn mặt cũng đầy đặn hơn trước.|秋天到了，果园里的果实丰盈饱满。|Mùa thu đến, quả trong vườn căng mọng đầy đặn.
+12151|湿地为很多野生动物提供了食物和栖息地。|Vùng đất ngập nước cung cấp thức ăn và môi trường sống cho nhiều loài động vật hoang dã.|这片森林是熊猫重要的栖息地。|Khu rừng này là môi trường sống quan trọng của gấu trúc.
+12152|养育一个孩子需要耐心。|Nuôi dạy một đứa trẻ cần có sự kiên nhẫn.|父母的养育之恩，我们永远不能忘记。|Công ơn nuôi dưỡng của cha mẹ, chúng ta mãi mãi không thể quên.
+12153|由于缺水，许多植物干枯了。|Do thiếu nước, nhiều cây cối đã khô héo.|秋天，地上落满了干枯的树叶。|Mùa thu, trên mặt đất phủ đầy lá cây khô.
+12154|博物馆里展出了一具几千年前的埃及木乃伊。|Bảo tàng trưng bày một xác ướp Ai Cập có từ mấy nghìn năm trước.|这具木乃伊保存得非常完整。|Xác ướp này được bảo quản rất nguyên vẹn.
+12155|这个山洞里有很多奇形怪状的石头。|Trong hang núi này có rất nhiều tảng đá hình thù kỳ quái.|天上的云奇形怪状，有的像马，有的像狗。|Mây trên trời hình thù kỳ lạ, đám thì giống ngựa, đám thì giống chó.
+12156|几十年过去了，这里经历了沧海桑田的变化。|Mấy chục năm trôi qua, nơi đây đã trải qua biết bao biến đổi bể dâu.|小渔村变成了大城市，真是沧海桑田。|Làng chài nhỏ đã thành thành phố lớn, đúng là bãi bể nương dâu.
+12157|经过治疗，他的病情逐渐趋向稳定。|Sau khi điều trị, bệnh tình của anh ấy dần có xu hướng ổn định.|从目前的趋向来看，网上购物的人会越来越多。|Theo xu hướng hiện nay, số người mua sắm trên mạng sẽ ngày càng nhiều.
+12158|他工作非常努力，三年里升迁了两次。|Anh ấy làm việc rất chăm chỉ, trong ba năm được thăng chức hai lần.|她并不在乎升迁，只想做自己喜欢的工作。|Cô ấy không màng thăng tiến, chỉ muốn làm công việc mình thích.
 12159|心理学家认为，人的很多行为都受到潜意识的影响。|Các nhà tâm lý học cho rằng nhiều hành vi của con người đều chịu ảnh hưởng của tiềm thức.|他在潜意识里一直害怕失败。|Trong tiềm thức, anh ấy luôn sợ thất bại.
-12160|=|Mới đây thôi, điện thoại chỉ có thể gọi điện và nhắn tin, bây giờ đã có thể làm gần như mọi việc.|曾几何时，这里还是一片荒地。|Cách đây chưa lâu, nơi này vẫn còn là một bãi đất hoang.
-H12160|chưa bao lâu; mới đây thôi; cách đây không lâu
-12161|=|Anh ấy là một doanh nhân trẻ tuổi tài cao.|新来的校长年轻有为，很受老师们欢迎。|Hiệu trưởng mới trẻ tuổi mà đầy năng lực, rất được giáo viên quý mến.
-12162|这部电影讲的是一个复仇的故事。|Bộ phim này kể về một câu chuyện báo thù.|复仇解决不了问题，只会带来更多痛苦。|Báo thù không giải quyết được vấn đề, chỉ mang lại nhiều đau khổ hơn.
-12163|他刚考上大学，姐姐又结婚了，真是双喜临门。|Cậu ấy vừa đỗ đại học, chị gái lại kết hôn, đúng là song hỷ lâm môn.|他临门一脚，把球踢进了球门。|Anh ấy tung cú sút quyết định, đưa bóng vào lưới.
-H12163|đến cửa nhà (việc vui, khách khứa); (bóng đá) trước khung thành
-12164|这段古城墙已经十分残破了。|Đoạn tường thành cổ này đã rất đổ nát.|他从箱底找出一本残破的旧书。|Anh ấy tìm thấy một cuốn sách cũ rách nát dưới đáy hòm.
-12165|小狗饿了，一直在叫唤。|Con chó nhỏ đói nên cứ kêu mãi.|他摔了一跤，疼得直叫唤。|Anh ấy ngã một cái, đau đến mức kêu oai oái.
-12166|=|Buổi sáng trong núi sương mù dày đặc, những ngôi nhà ở xa ẩn hiện trong sương, giống như một bức tranh sơn thủy Trung Quốc.|月亮在云层中若隐若现。|Mặt trăng thấp thoáng ẩn hiện trong tầng mây.
-12167|不知不觉中，春天已经悄然来临。|Bất giác mùa xuân đã lặng lẽ đến.|他没有告诉任何人，悄然离开了这座城市。|Anh ấy không nói với ai, lặng lẽ rời khỏi thành phố này.
-12168|=|Câu chuyện về giao lưu hữu nghị giữa nhân dân hai nước đã trở thành một giai thoại đẹp trong lịch sử.|他们俩的爱情故事在当地传为佳话。|Câu chuyện tình yêu của hai người được truyền tụng thành giai thoại đẹp ở địa phương.
-12169|这本书收集了中国古代诗歌的精粹。|Cuốn sách này tuyển chọn tinh hoa của thơ ca cổ đại Trung Quốc.|他的演讲语言精粹，观点鲜明。|Bài diễn thuyết của anh ấy ngôn từ súc tích, quan điểm rõ ràng.
-H12169|tinh túy; tinh hoa; súc tích
-12170|=|Một số cửa hàng chỉ biết chạy theo lợi nhuận, vì kiếm tiền mà bất chấp sức khỏe người tiêu dùng, bán những sản phẩm chất lượng rất kém.|做生意不能唯利是图，还要讲诚信。|Làm ăn không thể chỉ biết chạy theo lợi nhuận, mà còn phải giữ chữ tín.
-12171|她是湖南人，特别能吃辣。|Cô ấy là người Hồ Nam, ăn cay rất giỏi.|湖南省的省会是长沙。|Tỉnh lỵ của tỉnh Hồ Nam là Trường Sa.
-12172|=|Trình Nghiễn Thu là nghệ sĩ biểu diễn Kinh kịch nổi tiếng của Trung Quốc, đến nay vẫn còn nhiều người học theo lối hát của ông.|程砚秋是京剧四大名旦之一。|Trình Nghiễn Thu là một trong "Tứ đại danh đán" của Kinh kịch.
-H12172|Trình Nghiễn Thu (1904-1958), nghệ sĩ Kinh kịch nổi tiếng, một trong Tứ đại danh đán
-12173|他衣着朴素，看起来很普通。|Anh ấy ăn mặc giản dị, trông rất bình thường.|参加面试时要注意衣着整洁。|Khi đi phỏng vấn phải chú ý ăn mặc gọn gàng.
-12174|=|Bác sĩ nói loại xét nghiệm này có độ đặc hiệu rất cao, có thể phát hiện khá chính xác vấn đề trong cơ thể.|这种药物的特异性强，副作用比较小。|Loại thuốc này có tính đặc hiệu cao, tác dụng phụ tương đối ít.
-12175|=|Tôi và đồng nghiệp mới rất hợp nhau, lần đầu gặp đã trò chuyện rất vui, bây giờ đã thành bạn tốt.|两个人说话很投缘，一聊就是一下午。|Hai người nói chuyện rất tâm đầu ý hợp, trò chuyện liền cả buổi chiều.
-12176|选择专业时，他一直在文学和法律之间游移不定。|Khi chọn ngành, anh ấy cứ phân vân giữa văn học và luật.|他的目光在人群中游移，好像在找什么人。|Ánh mắt anh ấy đảo quanh đám đông, như đang tìm ai đó.
-12177|这部电影讲述了一段纯情的校园爱情故事。|Bộ phim này kể về một chuyện tình học trò trong sáng.|他是个纯情的男孩，第一次约会就脸红了。|Cậu ấy là chàng trai ngây thơ trong sáng, lần đầu hẹn hò đã đỏ mặt.
-12178|=|Học tập không nên quá thực dụng, chỉ học vì thi cử thì khó mà thực sự học được kiến thức.|他交朋友很功利，只跟对自己有用的人来往。|Anh ta kết bạn rất vụ lợi, chỉ qua lại với người có ích cho mình.
+12160|曾几何时，手机还只能打电话和发短信。|Mới cách đây không lâu, điện thoại còn chỉ có thể gọi điện và nhắn tin.|曾几何时，这里还是一片农田，现在已经高楼林立。|Mới đây thôi, nơi này còn là một cánh đồng, giờ đã nhà cao tầng san sát.
+12161|他是个年轻有为的生意人。|Anh ấy là một doanh nhân trẻ tuổi tài cao.|新来的校长年轻有为，很受老师们欢迎。|Hiệu trưởng mới trẻ tuổi mà tài giỏi, rất được các thầy cô quý mến.
+12162|这部电影讲的是一个王子复仇的故事。|Bộ phim này kể câu chuyện về một hoàng tử báo thù.|上次输了比赛，这次他们一心想复仇。|Lần trước thua trận, lần này họ một lòng muốn phục thù.
+12163|他刚考上大学，姐姐又结婚了，真是双喜临门。|Cậu ấy vừa đỗ đại học, chị gái lại kết hôn, đúng là song hỷ lâm môn.|这场比赛他临门一脚踢偏了，太可惜了。|Trận đấu này cú dứt điểm trước khung thành của anh ấy bị đi chệch, thật đáng tiếc.
+12164|这段古城墙已经残破不堪了。|Đoạn tường thành cổ này đã đổ nát tàn tạ.|他在旧书店里买到了一本残破的老书。|Anh ấy mua được một cuốn sách cũ rách nát ở hiệu sách cũ.
+12165|小狗饿了，一直在门口叫唤。|Chú chó con đói rồi, cứ sủa mãi ở cửa.|他的腿受了点伤，疼得直叫唤。|Chân anh ấy bị thương nhẹ, đau đến kêu oai oái.
+12166|早上山里起了大雾，远处的房子在雾中若隐若现。|Buổi sáng trên núi sương mù dày đặc, những ngôi nhà đằng xa lúc ẩn lúc hiện trong sương.|月亮在云层后面若隐若现。|Mặt trăng lúc ẩn lúc hiện sau những tầng mây.
+12167|春天悄然来临，树枝上长出了新芽。|Mùa xuân lặng lẽ đến, trên cành cây đã nhú những chồi non.|他没有跟任何人告别，悄然离开了。|Anh ấy không chào tạm biệt ai, lặng lẽ ra đi.
+12168|他们俩从同学变成了夫妻，成了学校里的一段佳话。|Hai người họ từ bạn học trở thành vợ chồng, trở thành một giai thoại đẹp trong trường.|两国人民友好交往的故事传为佳话。|Câu chuyện giao lưu hữu nghị giữa nhân dân hai nước được truyền tụng thành giai thoại đẹp.
+12169|这本书收集了中国古代诗歌的精粹。|Cuốn sách này tập hợp tinh hoa của thi ca cổ đại Trung Quốc.|他的演讲语言精粹，很有说服力。|Bài diễn thuyết của anh ấy ngôn từ súc tích, rất có sức thuyết phục.
+12170|有些商家唯利是图，卖一些质量很差的产品。|Một số người bán hàng chỉ biết chạy theo lợi nhuận, bán những sản phẩm kém chất lượng.|做生意要讲诚信，不能唯利是图。|Làm ăn phải giữ chữ tín, không thể chỉ biết chạy theo lợi nhuận.
+12171|她是湖南人，说话带着一点儿湖南口音。|Cô ấy là người Hồ Nam, nói chuyện mang chút giọng Hồ Nam.|湖南菜很辣，我第一次吃的时候辣得直流眼泪。|Món ăn Hồ Nam rất cay, lần đầu ăn tôi cay đến chảy nước mắt.
+12172|程砚秋是中国有名的京剧表演艺术家。|Trình Nghiễn Thu là nghệ sĩ biểu diễn Kinh kịch nổi tiếng của Trung Quốc.|爷爷最爱听程砚秋的唱片。|Ông nội thích nghe đĩa hát của Trình Nghiễn Thu nhất.
+12173|她衣着朴素，看起来很干净。|Cô ấy ăn mặc giản dị, trông rất sạch sẽ.|参加面试的时候，衣着要整齐大方。|Khi đi phỏng vấn, trang phục phải gọn gàng lịch sự.
+12174|医生说，这种检查的特异性很高。|Bác sĩ nói loại xét nghiệm này có độ đặc hiệu rất cao.|这种药只对某一种细菌有特异性作用。|Loại thuốc này chỉ có tác dụng đặc hiệu với một loại vi khuẩn nhất định.
+12175|我和新来的同事很投缘，第一次见面就聊得很开心。|Tôi và đồng nghiệp mới rất hợp nhau, lần đầu gặp mặt đã trò chuyện rất vui.|两位老人越聊越投缘，后来成了好朋友。|Hai cụ càng nói chuyện càng hợp ý, sau này trở thành bạn thân.
+12176|在选择专业的时候，他一直在文学和法律之间游移不定。|Khi chọn chuyên ngành, anh ấy cứ phân vân mãi giữa văn học và luật.|他的目光在人群中游移，好像在找什么人。|Ánh mắt anh ấy đảo qua đảo lại giữa đám đông, như đang tìm ai đó.
+12177|这部电影讲述了一段纯情的校园爱情故事。|Bộ phim này kể về một chuyện tình học đường trong sáng.|他是个纯情的小伙子，一跟女孩子说话就脸红。|Anh ấy là một chàng trai ngây thơ trong sáng, cứ nói chuyện với con gái là đỏ mặt.
+12178|学习不应该太功利，只为了考试而学习，很难真正学到知识。|Học tập không nên quá thực dụng, chỉ học để thi thì khó thực sự tiếp thu được kiến thức.|他交朋友很功利，只跟对自己有用的人来往。|Anh ta kết bạn rất vụ lợi, chỉ qua lại với những người có ích cho mình.
+12179|临别的时候，同学们送给我一本相册。|Lúc chia tay, các bạn cùng lớp tặng tôi một cuốn album ảnh.|临别前，妈妈一再叮嘱我要照顾好自己。|Trước lúc chia tay, mẹ dặn đi dặn lại tôi phải tự chăm sóc bản thân thật tốt.
+12180|这位是王总家的千金，刚从国外留学回来。|Đây là con gái rượu nhà giám đốc Vương, vừa đi du học nước ngoài về.|这个好机会千金难买，你要好好珍惜。|Cơ hội tốt này ngàn vàng khó mua, bạn phải trân trọng.
+12181|他说话做事都很轻浮，让人觉得不可靠。|Anh ta ăn nói làm việc đều rất hời hợt, khiến người ta thấy không đáng tin.|她不喜欢那些态度轻浮的男生。|Cô ấy không thích những cậu con trai có thái độ cợt nhả.
+12182|他有很多独到的见解。|Anh ấy có nhiều kiến giải độc đáo.|这家店做菜的方法很独到，味道也特别好。|Cách nấu ăn của quán này rất độc đáo, hương vị cũng đặc biệt ngon.
+12183|他谈吐文雅，一看就是个有学问的人。|Anh ấy ăn nói nho nhã, nhìn là biết người có học thức.|一个人的谈吐能反映出他的修养。|Cách ăn nói của một người có thể phản ánh sự tu dưỡng của người đó.
+12184|他全然不顾自己的身体，每天都工作到深夜。|Anh ấy hoàn toàn không màng đến sức khỏe của mình, ngày nào cũng làm việc đến khuya.|对这件事，我全然不知。|Về việc này, tôi hoàn toàn không biết.
+12185|站在桥上往下看，黄河的水奔腾着向东流去。|Đứng trên cầu nhìn xuống, nước sông Hoàng Hà cuồn cuộn chảy về phía đông.|一群骏马在草原上奔腾。|Một đàn tuấn mã phi nước đại trên thảo nguyên.
+12186|他以前是个柔弱的小孩。|Trước đây cậu ấy là một đứa trẻ yếu ớt.|别看她外表柔弱，其实性格非常坚强。|Đừng thấy vẻ ngoài cô ấy yếu đuối, thực ra tính cách rất mạnh mẽ.
+12187|他一下班就径直回了家。|Anh ấy vừa tan làm đã đi thẳng về nhà.|她走进教室，径直走到了自己的座位上。|Cô ấy bước vào lớp, đi thẳng đến chỗ ngồi của mình.
+12188|请整理床铺。|Xin hãy dọn dẹp giường chiếu.|宿舍里的床铺又干净又整齐。|Giường trong ký túc xá vừa sạch sẽ vừa gọn gàng.
+12189|我喜欢看她欢笑的样子。|Tôi thích ngắm dáng vẻ vui cười của cô ấy.|节日的广场上充满了欢笑。|Quảng trường ngày lễ tràn ngập tiếng cười vui.
+12190|早上出海的时候还风平浪静，下午突然刮起了大风。|Sáng ra khơi còn sóng yên biển lặng, buổi chiều bỗng nổi gió lớn.|吵了一架以后，家里又恢复了风平浪静。|Sau trận cãi nhau, trong nhà lại trở về yên ả.
+12191|她大学学的是市场营销。|Ở đại học cô ấy học ngành marketing.|这家公司很会利用网络做营销。|Công ty này rất giỏi tận dụng mạng internet để làm tiếp thị.
+12192|这所大学创始于一九一一年。|Trường đại học này được thành lập vào năm 1911.|这家老字号创始于清朝末年。|Cửa hiệu lâu đời này được sáng lập vào cuối triều Thanh.
+12193|他虽然是个富二代，但是一点儿也不骄傲，工作比谁都努力。|Tuy anh ấy là con nhà giàu nhưng không hề kiêu ngạo, làm việc chăm chỉ hơn bất cứ ai.|网上有很多关于富二代的新闻。|Trên mạng có rất nhiều tin tức về con nhà giàu thế hệ thứ hai.
+12194|每年夏天，莘莘学子都要参加高考。|Mỗi mùa hè, đông đảo học sinh đều phải tham gia kỳ thi đại học.|学校门口，莘莘学子正排队进入考场。|Trước cổng trường, đông đảo sĩ tử đang xếp hàng vào phòng thi.
+12195|清明节那天，很多人都会去墓地祭拜去世的亲人。|Vào ngày Thanh minh, nhiều người đến nghĩa trang viếng người thân đã khuất.|春节前，我们全家回老家祭拜祖先。|Trước Tết, cả nhà chúng tôi về quê cúng bái tổ tiên.
+12196|不管出身多么卑微，只要努力，都有可能改变命运。|Dù xuất thân thấp kém đến đâu, chỉ cần nỗ lực đều có thể thay đổi số phận.|他从一份卑微的工作做起，后来开了自己的公司。|Anh ấy bắt đầu từ một công việc tầm thường, sau này mở công ty riêng.
+12197|很多人批评应试教育太注重考试成绩。|Nhiều người phê phán nền giáo dục chạy theo thi cử quá coi trọng điểm số.|在应试教育下，学生每天都有做不完的作业。|Dưới nền giáo dục chạy theo thi cử, học sinh ngày nào cũng có bài tập làm không hết.
+12198|在这个小山村里，能考上大学的孩子少之又少。|Ở ngôi làng miền núi nhỏ này, những đứa trẻ thi đỗ đại học rất hiếm hoi.|像他这样认真负责的人，现在少之又少。|Người nghiêm túc có trách nhiệm như anh ấy, bây giờ rất hiếm.
+12199|看到前面的路被堵住了，司机只好调转车头。|Thấy đường phía trước bị tắc, tài xế đành quay đầu xe.|她从销售部调转到了人事部。|Cô ấy được điều chuyển từ phòng kinh doanh sang phòng nhân sự.
+12200|天已经黑了，找到那只小猫的希望越来越渺茫。|Trời đã tối, hy vọng tìm thấy chú mèo con ngày càng mong manh.|他觉得自己的未来很渺茫，不知道该做什么。|Anh ấy cảm thấy tương lai của mình rất mờ mịt, không biết nên làm gì.
+H12007|chuỗi ngành; chuỗi sản xuất công nghiệp
+H12010|thẩm tra sơ bộ; xét duyệt vòng đầu; (luật) xét xử sơ thẩm
+H12033|việc nên làm thì không nhường ai; mạnh dạn đảm nhận trách nhiệm
+H12038|gần như; gần với; (khẩu ngữ) sự thân mật (套近乎)
+H12041|núi sông; giang sơn; đất nước
+H12042|(mạng) tràn ngập màn hình; lan truyền rầm rộ; spam tin nhắn
+H12047|vui sướng trên nỗi đau của người khác; hả hê khi người khác gặp nạn
+H12057|cứ nhất quyết; vẫn cứ (bất chấp); thật sự là
+H12076|nước ngoài; xứ lạ; đất khách
+H12080|vòng vây trùng trùng; vòng vây dày đặc
+H12096|cường hào; kẻ có thế lực ức hiếp dân
+H12108|say sưa quên hết mọi thứ; (cũ) dứt bỏ tình cảm
+H12135|gia súc; súc vật; (lời mắng) đồ súc sinh
+H12163|đến cửa; ập đến (喜事临门); (bóng đá) trước khung thành
+H12172|Trình Nghiễn Thu (1904–1958), nghệ sĩ Kinh kịch nổi tiếng, một trong Tứ đại danh đán
 H12178|công danh lợi lộc; thực dụng; vụ lợi
-12179|临别时，他送给我一本书作纪念。|Lúc chia tay, anh ấy tặng tôi một cuốn sách làm kỷ niệm.|临别前，妈妈嘱咐我一定要照顾好自己。|Trước lúc chia tay, mẹ dặn tôi nhất định phải chăm sóc bản thân thật tốt.
-12180|=|Đây là con gái của giám đốc Vương, vừa đi du học về, hiện đang làm việc ở công ty của bố.|一诺千金，答应别人的事一定要做到。|Một lời hứa đáng giá nghìn vàng, đã hứa với người khác thì nhất định phải làm.
-H12180|nghìn vàng, rất quý giá; (cách nói lịch sự) con gái nhà người khác, tiểu thư
-12181|他说话很轻浮，让人觉得不可靠。|Anh ta ăn nói cợt nhả, khiến người ta thấy không đáng tin.|她不喜欢那种举止轻浮的男人。|Cô ấy không thích kiểu đàn ông cử chỉ thiếu đứng đắn.
-H12181|nhẹ dạ; thiếu đứng đắn; cợt nhả
-12182|=|Anh ấy có rất nhiều kiến giải độc đáo.|这位老师的教学方法很独到。|Phương pháp giảng dạy của thầy giáo này rất độc đáo.
-12183|他谈吐文雅，一看就很有修养。|Anh ấy ăn nói nho nhã, nhìn qua là biết người có giáo dục.|从一个人的谈吐可以看出他的文化水平。|Qua cách ăn nói của một người có thể thấy được trình độ văn hóa của họ.
-12184|=|Anh ấy hoàn toàn không màng đến sức khỏe của mình, ngày nào cũng làm việc đến khuya, cuối cùng đã kiệt sức đổ bệnh.|他对这件事全然不知。|Anh ấy hoàn toàn không biết gì về việc này.
-12185|=|Đứng trên cầu nhìn xuống, nước sông Hoàng Hà cuồn cuộn chảy về phía đông, cảnh tượng vô cùng hùng vĩ.|一群骏马在草原上奔腾。|Một đàn tuấn mã phi nước đại trên thảo nguyên.
-H12185|chạy cuồn cuộn; (ngựa) phi nước đại; (sông) cuộn chảy; (từ mượn) Pentium, chip của Intel
-12186|=|Trước đây cậu ấy là một đứa trẻ yếu ớt.|她看起来很柔弱，其实性格非常坚强。|Cô ấy trông có vẻ yếu đuối, thật ra tính cách vô cùng kiên cường.
-12187|=|Vừa tan làm anh ấy đã đi thẳng về nhà, đến cơm tối cũng không kịp ăn đã bắt đầu chuẩn bị báo cáo cho ngày mai.|他走进教室，径直走到最后一排坐下。|Cậu ấy bước vào lớp, đi thẳng xuống hàng cuối ngồi.
-12188|请把你的床铺整理好。|Hãy dọn giường của bạn cho gọn gàng.|宿舍里的床铺又窄又硬。|Giường trong ký túc xá vừa hẹp vừa cứng.
-12189|公园里到处都是孩子们的欢笑声。|Khắp công viên vang tiếng cười đùa vui vẻ của trẻ em.|那段充满欢笑的日子，我永远不会忘记。|Những ngày tháng tràn ngập tiếng cười ấy, tôi mãi mãi không quên.
-12190|=|Buổi sáng lúc ra khơi biển còn sóng yên gió lặng, đến chiều mặt biển đột nhiên nổi gió lớn.|表面上看风平浪静，其实公司内部问题很多。|Bề ngoài trông yên ả, thật ra nội bộ công ty có rất nhiều vấn đề.
-12191|这家公司很重视网络营销。|Công ty này rất coi trọng tiếp thị trực tuyến.|=|Mục tiêu của bộ phận bán hàng và bộ phận tiếp thị không hẳn giống nhau.
-12192|他是这家公司的创始人之一。|Ông ấy là một trong những người sáng lập công ty này.|这所大学创始于一八九八年。|Trường đại học này được thành lập năm 1898.
-12193|=|Tuy là con nhà giàu nhưng anh ấy không hề kiêu ngạo, làm việc còn chăm chỉ hơn ai hết.|他不想被人叫作富二代，决定自己创业。|Anh ấy không muốn bị gọi là cậu ấm nhà giàu nên quyết định tự khởi nghiệp.
-H12193|thế hệ con nhà giàu thứ hai; con cái của những người giàu lên nhờ kinh doanh
-12194|=|Mỗi mùa hè, đông đảo học sinh đều tham gia kỳ thi đại học, nỗ lực phấn đấu vì tương lai của mình.|莘莘学子从全国各地来到这所大学。|Đông đảo sinh viên từ khắp cả nước đến ngôi trường đại học này.
-12195|=|Ngày Thanh minh, nhiều người mang hoa tươi đến nghĩa trang viếng người thân đã khuất.|春节前，我们全家回老家祭拜祖先。|Trước Tết, cả nhà chúng tôi về quê cúng bái tổ tiên.
-12196|=|Dù xuất thân của một người thấp kém đến đâu, chỉ cần cố gắng đều có thể thay đổi số phận của mình.|他从一个卑微的小职员做起，后来成了总经理。|Anh ấy bắt đầu từ một nhân viên nhỏ bé tầm thường, về sau trở thành tổng giám đốc.
-12197|=|Nhiều người chỉ trích lối giáo dục chạy theo thi cử quá chú trọng điểm số, xem nhẹ việc bồi dưỡng năng lực học sinh.|应试教育让很多学生压力很大。|Lối giáo dục chạy theo thi cử khiến nhiều học sinh chịu áp lực rất lớn.
-12198|=|Ở ngôi làng miền núi nhỏ này, những đứa trẻ thi đỗ đại học ít lại càng ít.|能坚持每天读书的人少之又少。|Người có thể kiên trì đọc sách mỗi ngày thì vô cùng hiếm.
-12199|=|Thấy đường phía trước bị tắc, tài xế đành quay đầu xe, đi đường khác.|他从销售部调转到了财务部。|Anh ấy được điều chuyển từ phòng kinh doanh sang phòng tài chính.
-12200|他觉得找到工作的希望很渺茫。|Anh ấy cảm thấy hy vọng tìm được việc rất mong manh.|远处的山在雾中显得十分渺茫。|Ngọn núi xa xa trông mờ mịt trong sương.
+H12185|phi nước đại; cuồn cuộn (dòng nước); Pentium (bộ vi xử lý Intel)
+H12193|thế hệ thứ hai nhà giàu; con nhà giàu
