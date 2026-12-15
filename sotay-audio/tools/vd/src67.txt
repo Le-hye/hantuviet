@@ -1,0 +1,74 @@
+13201|“能”“会”“可以”“想”“要”都是汉语里常用的能愿动词。|“能”, “会”, “可以”, “想”, “要” đều là những động từ năng nguyện thường dùng trong tiếng Hán.|能愿动词一般放在动词前面，表示能力、可能或意愿。|Động từ năng nguyện thường đứng trước động từ, biểu thị năng lực, khả năng hoặc ý muốn.
+H13201|động từ năng nguyện (động từ tình thái), như 能, 会, 可以, 想, 要
+13202|“谁”“什么”“哪儿”都是常用的疑问代词。|“谁”, “什么”, “哪儿” đều là những đại từ nghi vấn thường dùng.|疑问代词“怎么”可以问方式，也可以问原因。|Đại từ nghi vấn “怎么” có thể hỏi về cách thức, cũng có thể hỏi về nguyên nhân.
+H13202|đại từ nghi vấn (như 谁, 什么, 哪儿…)
+13203|“的”“地”“得”是汉语里常用的结构助词，很多学生常常用错。|“的”, “地”, “得” là những trợ từ kết cấu thường dùng trong tiếng Hán, nhiều học sinh hay dùng sai.|结构助词“地”一般用在动词前面，比如“认真地学习”。|Trợ từ kết cấu “地” thường dùng trước động từ, ví dụ “认真地学习” (chăm chỉ học tập).
+H13203|trợ từ kết cấu, như 的, 地, 得
+13204|今天热得要死，我们还是别出门了。|Hôm nay nóng chết đi được, chúng ta đừng ra ngoài thì hơn.|爬了一天的山，我累得要死。|Leo núi cả ngày, tôi mệt chết đi được.
+13205|他从小就习惯用左手写字。|Anh ấy từ nhỏ đã quen viết bằng tay trái.|她左手拿着手机，右手提着一个大包。|Cô ấy tay trái cầm điện thoại, tay phải xách một chiếc túi lớn.
+13206|瑞典在欧洲北部，冬天又冷又长。|Thụy Điển nằm ở phía bắc châu Âu, mùa đông vừa lạnh vừa dài.|我是芬兰人，不过我也会说瑞典语。|Tôi là người Phần Lan, nhưng tôi cũng biết nói tiếng Thụy Điển.
+13207|他从小就有哮喘，所以出门的时候总是随身带着药。|Anh ấy bị hen suyễn từ nhỏ, nên lúc ra ngoài lúc nào cũng mang theo thuốc bên người.|空气污染严重的时候，哮喘病人最好少出门。|Khi ô nhiễm không khí nghiêm trọng, người bị hen suyễn tốt nhất nên hạn chế ra ngoài.
+13208|老师在白板上写下了今天要学的几个生词，让我们先读一读。|Thầy giáo viết lên bảng trắng mấy từ mới hôm nay cần học, bảo chúng tôi đọc qua trước.|开会的时候，经理在白板上画了一张图。|Trong cuộc họp, giám đốc đã vẽ một sơ đồ lên bảng trắng.
+13209|每年春秋两季，很多外国商人都会来广州参加广交会。|Mỗi năm vào hai mùa xuân và thu, rất nhiều thương nhân nước ngoài đến Quảng Châu tham dự Hội chợ Quảng Châu.|我们公司在广交会上认识了不少新客户。|Công ty chúng tôi đã quen được khá nhiều khách hàng mới tại Hội chợ Quảng Châu.
+H13209|Hội chợ Xuất nhập khẩu Trung Quốc (Hội chợ Quảng Châu)
+13210|水立方是北京奥运会的游泳馆，现在已经成为一个很受欢迎的旅游景点。|Khối Nước là nhà thi đấu bơi lội của Thế vận hội Bắc Kinh, nay đã trở thành một điểm du lịch rất được ưa chuộng.|水立方的外形像一个蓝色的大盒子，晚上特别漂亮。|Khối Nước có hình dáng như một chiếc hộp lớn màu xanh, buổi tối đặc biệt đẹp.
+H13210|Khối Nước (Water Cube), tên gọi thân mật của Trung tâm Thể thao dưới nước Quốc gia Bắc Kinh
+13211|二〇〇八年的奥运会是在北京举办的。|Thế vận hội năm 2008 được tổ chức tại Bắc Kinh.|他从小的梦想就是参加奥运，为国家争光。|Ước mơ từ nhỏ của anh ấy là được tham dự Olympic, mang vinh quang về cho đất nước.
+H13211|Thế vận hội; Olympic (viết tắt của 奥林匹克运动会)
+13212|去医院看病的时候，记得带上你的病历，这样医生可以了解你以前的情况。|Khi đi khám bệnh, nhớ mang theo hồ sơ bệnh án của bạn, như vậy bác sĩ có thể nắm được tình trạng trước đây của bạn.|医生仔细地看了看我的病历，又问了几个问题。|Bác sĩ xem kỹ hồ sơ bệnh án của tôi, rồi hỏi thêm vài câu.
+13213|这台电脑可以分期付款，每个月只要还三百块钱，一年就能还完。|Chiếc máy tính này có thể trả góp, mỗi tháng chỉ cần trả ba trăm tệ, một năm là trả xong.|这个工程分期进行，第一期明年完工。|Công trình này được tiến hành theo từng giai đoạn, giai đoạn một sẽ hoàn thành vào năm sau.
+H13213|chia thành nhiều kỳ; theo từng giai đoạn; trả góp (分期付款)
+13214|我的办公桌上放着一本台历，重要的事情我都会在上面做个记号。|Trên bàn làm việc của tôi có đặt một cuốn lịch để bàn, việc gì quan trọng tôi cũng đánh dấu lên đó.|新年快到了，公司给每个员工送了一本台历。|Sắp đến năm mới, công ty tặng mỗi nhân viên một cuốn lịch để bàn.
+13215|附近有自动取款机吗？我想取点儿钱。|Gần đây có máy rút tiền tự động không? Tôi muốn rút ít tiền.|这台自动取款机坏了，我们去别的银行取钱吧。|Máy rút tiền tự động này hỏng rồi, chúng ta sang ngân hàng khác rút tiền nhé.
+13216|您好，这里是公司总机，请问您要找哪个部门？我帮您转过去。|Xin chào, đây là tổng đài của công ty, xin hỏi quý khách cần tìm bộ phận nào? Tôi sẽ chuyển máy giúp quý khách.|你可以先打总机，再请接线员转到人事部。|Bạn có thể gọi tổng đài trước, rồi nhờ nhân viên tổng đài chuyển sang phòng nhân sự.
+H13216|tổng đài điện thoại (của cơ quan, công ty)
+13217|我大姨住在农村，每年夏天放假的时候，我都会去她家住一段时间。|Dì cả tôi sống ở nông thôn, mỗi năm nghỉ hè tôi đều đến nhà dì ở một thời gian.|大姨是妈妈的姐姐，她对我特别好。|Dì cả là chị gái của mẹ, dì rất thương tôi.
+13218|这家书局已经有一百年的历史了。|Nhà sách này đã có lịch sử một trăm năm.|中华书局出版了很多古代文学方面的书。|Trung Hoa Thư cục đã xuất bản rất nhiều sách về văn học cổ đại.
+13219|周末我们全家去郊区的果园采摘草莓，自己摘的草莓吃起来特别甜。|Cuối tuần cả nhà chúng tôi đến vườn cây ăn quả ở ngoại ô hái dâu tây, dâu tự hái ăn thấy đặc biệt ngọt.|茶叶一般在春天采摘，这时候的茶最香。|Lá chè thường được hái vào mùa xuân, chè lúc này thơm nhất.
+13220|听了老师的鼓励，他信心百倍地参加了比赛。|Nghe lời động viên của thầy, cậu ấy tự tin gấp bội bước vào cuộc thi.|这家公司现在的规模是十年前的百倍。|Quy mô hiện nay của công ty này gấp trăm lần so với mười năm trước.
+13221|我们的球队在决赛中以一比二败北，虽然很遗憾，但是大家都已经尽力了。|Đội bóng của chúng tôi thua 1–2 trong trận chung kết, tuy rất tiếc nhưng mọi người đều đã cố gắng hết sức.|这位老将在第一轮就意外败北。|Vận động viên kỳ cựu này bất ngờ thua ngay từ vòng một.
+13222|画画能带给我很多乐趣，也能让我放松自己。|Vẽ tranh mang lại cho tôi nhiều niềm vui, cũng giúp tôi thư giãn.|他到了三十岁才开始画画。|Đến ba mươi tuổi anh ấy mới bắt đầu vẽ tranh.
+13223|学校组织我们去郊外秋游，同学们一边爬山，一边欣赏美丽的红叶。|Nhà trường tổ chức cho chúng tôi đi dã ngoại mùa thu ở ngoại ô, các bạn vừa leo núi vừa ngắm lá đỏ tuyệt đẹp.|下个星期我们班要去秋游，大家都很期待。|Tuần sau lớp chúng tôi sẽ đi dã ngoại mùa thu, mọi người đều rất mong chờ.
+13224|夏天我们去山里玩了一次漂流，坐在船上顺着河水往下漂，非常刺激。|Mùa hè chúng tôi vào núi chơi chèo thuyền vượt thác một lần, ngồi trên thuyền trôi xuôi theo dòng nước, rất kích thích.|一个漂流瓶在海上漂流了好几年，才被人捡到。|Một chiếc chai trôi dạt trên biển suốt mấy năm mới được người ta nhặt được.
+H13224|trôi dạt; trôi theo dòng nước; (thể thao) chèo thuyền vượt thác (rafting)
+13225|秋高气爽的季节最适合出去旅游，不冷也不热，到处都是美丽的风景。|Mùa thu trời cao khí mát là mùa thích hợp nhất để đi du lịch, không lạnh cũng không nóng, đâu đâu cũng là cảnh đẹp.|十月的北京秋高气爽，很多人去香山看红叶。|Tháng Mười, Bắc Kinh trời thu trong xanh mát mẻ, nhiều người đến Hương Sơn ngắm lá đỏ.
+13226|这家商店规定，买了衣服以后七天之内，如果不满意可以拿发票来退换。|Cửa hàng này quy định trong vòng bảy ngày sau khi mua quần áo, nếu không hài lòng có thể mang hóa đơn đến đổi trả.|打折商品一律不退换，请您考虑清楚再买。|Hàng giảm giá nhất loạt không đổi trả, quý khách vui lòng cân nhắc kỹ rồi hãy mua.
+H13226|đổi hoặc trả lại (hàng đã mua)
+13227|这笔钱是政府给学校的专款，只能用来买图书和教学设备，不能挪作他用。|Khoản tiền này là kinh phí chuyên dụng nhà nước cấp cho trường, chỉ được dùng để mua sách và thiết bị giảng dạy, không được dùng vào việc khác.|这笔专款必须专款专用，任何人都不能挪用。|Khoản kinh phí chuyên dụng này phải dùng đúng mục đích, không ai được phép sử dụng sai mục đích.
+13228|这个仓库由老王专管，别人不能随便进去。|Kho này do bác Vương chuyên trách quản lý, người khác không được tùy tiện vào.|公司有一个部门专管客户投诉。|Công ty có một bộ phận chuyên phụ trách khiếu nại của khách hàng.
+H13228|chuyên trách; chuyên quản lý (một việc)
+13229|这条路太窄了，我们不能并排走。|Con đường này hẹp quá, chúng ta không thể đi hàng ngang.|教室里两张桌子并排放在窗户旁边。|Trong lớp học, hai chiếc bàn được đặt cạnh nhau bên cửa sổ.
+13230|他在比赛中得了头等奖，非常高兴。|Anh ấy giành giải nhất trong cuộc thi, vô cùng vui mừng.|对我们来说，安全是头等大事。|Đối với chúng tôi, an toàn là việc quan trọng hàng đầu.
+13231|秦始皇在公元前二二一年统一了中国。|Tần Thủy Hoàng thống nhất Trung Quốc vào năm 221 trước Công nguyên.|秦始皇统一了文字、货币和度量衡。|Tần Thủy Hoàng đã thống nhất chữ viết, tiền tệ và đơn vị đo lường.
+H13231|Tần Thủy Hoàng (259–210 TCN), hoàng đế đầu tiên thống nhất Trung Quốc
+13232|周末一家人围坐在一起包饺子、聊天，其乐融融，非常温馨。|Cuối tuần cả nhà quây quần gói sủi cảo, trò chuyện, vui vẻ hòa thuận, vô cùng ấm áp.|春节晚上，爷爷奶奶家里其乐融融。|Tối Tết, nhà ông bà nội vô cùng vui vẻ, đầm ấm.
+13233|他每个月的工资除去房租和生活费，还有两千多块钱的结余。|Lương mỗi tháng của anh ấy sau khi trừ tiền thuê nhà và sinh hoạt phí vẫn còn dư hơn hai nghìn tệ.|年底一算账，家里结余了不少钱。|Cuối năm tính sổ, gia đình còn dư được khá nhiều tiền.
+13234|父母常常说，等我成家立业以后，他们就可以放心了。|Bố mẹ thường nói, đợi khi tôi lập gia đình và có sự nghiệp rồi thì họ mới yên lòng.|哥哥已经成家立业，在上海有了自己的公司。|Anh trai tôi đã yên bề gia thất, có công ty riêng ở Thượng Hải.
+13235|学习要注意劳逸结合，一直学习不休息，效率反而会降低。|Học tập cần chú ý kết hợp học và nghỉ, học liên tục không nghỉ thì hiệu quả ngược lại sẽ giảm.|工作再忙也要劳逸结合，别把身体累坏了。|Công việc bận đến mấy cũng phải biết cân bằng làm và nghỉ, đừng để kiệt sức.
+13236|节假日的时候很多人暴饮暴食，结果肠胃出了问题，只好去医院看病。|Vào các ngày lễ, nhiều người ăn uống vô độ, kết quả bị rối loạn tiêu hóa, đành phải đến bệnh viện khám.|晚上暴食对胃很不好。|Ăn quá nhiều vào buổi tối rất không tốt cho dạ dày.
+13237|很多年轻人都喜欢看日本动漫。|Rất nhiều bạn trẻ thích xem anime Nhật Bản.|她大学学的是动漫设计，现在在一家游戏公司工作。|Hồi đại học cô ấy học thiết kế hoạt hình, hiện làm việc ở một công ty game.
+13238|由于进口的商品比出口的多，这个国家今年出现了贸易逆差。|Do hàng nhập khẩu nhiều hơn hàng xuất khẩu, năm nay nước này bị thâm hụt thương mại.|去年两国之间的贸易逆差有所缩小。|Năm ngoái, thâm hụt thương mại giữa hai nước đã thu hẹp phần nào.
+13239|这首歌一推出就风靡全国，大街小巷都能听到人们在唱。|Bài hát này vừa ra mắt đã gây sốt khắp cả nước, đầu đường cuối ngõ đâu cũng nghe thấy mọi người hát.|这款手机游戏曾经风靡一时。|Trò chơi điện thoại này từng thịnh hành một thời.
+H13239|thịnh hành; gây sốt; lan rộng khắp nơi (như gió thổi)
+13240|这条老街以前热闹非凡，现在却无人问津，很多店都关门了。|Con phố cũ này trước kia vô cùng náo nhiệt, giờ lại chẳng ai ngó ngàng tới, nhiều cửa hàng đã đóng cửa.|这种产品价格太高，摆在店里很久都无人问津。|Sản phẩm này giá quá cao, bày trong cửa hàng rất lâu mà không ai hỏi mua.
+13241|她是一个追星族，只要她喜欢的歌手来开演唱会，她一定会去看。|Cô ấy là một fan hâm mộ thần tượng, hễ ca sĩ cô ấy thích đến tổ chức buổi hòa nhạc là cô ấy nhất định sẽ đi xem.|我弟弟是个追星族，房间里贴满了明星的照片。|Em trai tôi là một fan cuồng thần tượng, trong phòng dán đầy ảnh ngôi sao.
+13242|这个网站每天的访问量超过十万次。|Lượng truy cập mỗi ngày của trang web này vượt quá một trăm nghìn lượt.|新闻发布以后，网站的访问量一下子增加了好几倍。|Sau khi tin được đăng, lượng truy cập của trang web bỗng chốc tăng lên mấy lần.
+13243|节日期间，很多商家都推出了打折活动。|Trong dịp lễ, nhiều cửa hàng tung ra chương trình giảm giá.|如果服务不好，你可以向商家投诉。|Nếu phục vụ không tốt, bạn có thể khiếu nại với cửa hàng.
+H13243|cửa hàng; nhà buôn; bên bán; doanh nghiệp
+13244|双方的谈判已经僵持了三天，谁也不愿意让步，问题一直没有解决。|Cuộc đàm phán của hai bên đã giằng co ba ngày, không ai chịu nhượng bộ, vấn đề vẫn chưa được giải quyết.|比赛双方僵持了很久，最后还是主队赢了。|Hai đội giằng co rất lâu, cuối cùng đội chủ nhà vẫn thắng.
+13245|他工作认真，很受老板的赏识。|Anh ấy làm việc chăm chỉ, rất được sếp đánh giá cao.|经理很赏识她的能力，让她负责这个项目。|Giám đốc rất coi trọng năng lực của cô ấy, giao cho cô ấy phụ trách dự án này.
+13246|这次展览会吸引了来自世界各地的几千名采购商，签下了很多订单。|Triển lãm lần này đã thu hút mấy nghìn nhà thu mua từ khắp nơi trên thế giới, ký được rất nhiều đơn hàng.|我们正在寻找可靠的采购商，希望能长期合作。|Chúng tôi đang tìm kiếm nhà thu mua đáng tin cậy, mong có thể hợp tác lâu dài.
+H13246|nhà thu mua; bên mua hàng
+13247|研究发现，睡眠时间和学习成绩之间有很强的相关性。|Nghiên cứu phát hiện giữa thời gian ngủ và kết quả học tập có mối tương quan rất chặt chẽ.|这两组数据之间没有明显的相关性。|Giữa hai nhóm số liệu này không có sự tương quan rõ rệt.
+13248|这家公司负债太多，最后只好破产了。|Công ty này nợ quá nhiều, cuối cùng đành phải phá sản.|有些人为了买房负债累累。|Có người vì mua nhà mà nợ nần chồng chất.
+13249|他急着用钱，只好把手里的一些股票变现，用来支付医院的费用。|Anh ấy đang cần tiền gấp, đành phải bán một số cổ phiếu trong tay lấy tiền mặt để trả viện phí.|房子不像存款那样可以很快变现。|Nhà cửa không thể nhanh chóng chuyển thành tiền mặt như tiền gửi tiết kiệm.
+13250|这个球员在比赛前扬言一定要打败对手，结果却输得很惨。|Cầu thủ này trước trận lớn tiếng tuyên bố nhất định sẽ đánh bại đối thủ, kết quả lại thua rất thảm.|对方扬言要起诉我们，但一直没有行动。|Phía bên kia lớn tiếng tuyên bố sẽ kiện chúng tôi, nhưng mãi vẫn không có động tĩnh gì.
+H13250|lớn tiếng tuyên bố; rêu rao (thường mang ý đe dọa)
+13251|这种理财产品的年收益率大约是百分之三。|Sản phẩm đầu tư tài chính này có tỷ suất lợi nhuận hằng năm khoảng 3%.|收益率越高，风险往往也越大。|Tỷ suất lợi nhuận càng cao thì rủi ro thường càng lớn.
+13252|她从来不买奢侈品，觉得没有必要。|Cô ấy chưa bao giờ mua hàng xa xỉ, vì thấy không cần thiết.|过去手机是奢侈品，现在几乎人人都有。|Trước đây điện thoại di động là hàng xa xỉ, giờ hầu như ai cũng có.
+13253|路上没地方吃饭，我们只好买了几个面包充饥。|Trên đường không có chỗ ăn cơm, chúng tôi đành mua mấy cái bánh mì ăn cho đỡ đói.|冬天有些动物找不到食物，只能吃树皮充饥。|Mùa đông, có những loài động vật không tìm được thức ăn, chỉ có thể ăn vỏ cây cho đỡ đói.
+13254|“手机”顾名思义就是拿在手里的电话，现在几乎每个人都有一部。|“手机” đúng như tên gọi là chiếc điện thoại cầm trên tay, hiện nay hầu như ai cũng có một chiếc.|美食街，顾名思义，就是卖各种好吃的东西的街。|Phố ẩm thực, đúng như tên gọi, là con phố bán đủ loại món ngon.
+13255|一场暴风雪席卷了整个北方地区。|Một trận bão tuyết đã càn quét toàn bộ khu vực phía bắc.|金融危机很快席卷了全球。|Cuộc khủng hoảng tài chính nhanh chóng lan rộng ra toàn cầu.
+13256|由于国际市场需求减少，今年这个国家的经济增长速度明显放缓了。|Do nhu cầu của thị trường quốc tế giảm, năm nay tốc độ tăng trưởng kinh tế của nước này chậm lại rõ rệt.|进入山区以后，司机放缓了车速。|Sau khi vào vùng núi, tài xế giảm tốc độ xe.
+13257|经过多年的努力，这家公司的技术水平已经可以和国际一流企业比肩了。|Sau nhiều năm nỗ lực, trình độ kỹ thuật của công ty này đã có thể sánh ngang với các doanh nghiệp hàng đầu thế giới.|两个人比肩站在台上，一起接受了大家的祝贺。|Hai người đứng sát vai nhau trên sân khấu, cùng nhận lời chúc mừng của mọi người.
+H13257|kề vai, sát vai; (nghĩa bóng) sánh ngang, sánh kịp
