@@ -1,0 +1,218 @@
+12401|这家工厂每个工人每天都有生产定额，完成了才能下班。|Ở nhà máy này, mỗi công nhân mỗi ngày đều có định mức sản xuất, hoàn thành rồi mới được tan ca.|公司每个月给员工的交通补贴是有定额的。|Khoản trợ cấp đi lại mà công ty trả cho nhân viên mỗi tháng là có định mức.
+12402|有些自媒体为了吸引眼球，故意用耸人听闻的标题。|Một số trang tự truyền thông cố ý dùng những tiêu đề giật gân để thu hút sự chú ý.|这条新闻写得耸人听闻，其实事情并没有那么严重。|Bản tin này viết rất giật gân, thật ra sự việc không nghiêm trọng đến thế.
+12403|一个五岁的孩子竟然能背出一千多首古诗，真让人匪夷所思。|Một đứa trẻ năm tuổi mà thuộc lòng được hơn một nghìn bài thơ cổ, thật khiến người ta khó tin nổi.|他放着高薪不要，跑去深山里养蜂，家人都觉得匪夷所思。|Anh ấy bỏ mức lương cao để lên núi sâu nuôi ong, cả nhà đều thấy thật khó hiểu.
+12404|面对大家的质问，他矢口否认自己拿了那笔钱。|Trước những câu chất vấn của mọi người, anh ta một mực phủ nhận mình đã lấy khoản tiền đó.|证据就摆在眼前，他却仍然矢口否认。|Bằng chứng đã bày ra trước mắt, vậy mà anh ta vẫn một mực chối.
+12405|这位科学家英年早逝，年仅四十岁就离开了人世。|Nhà khoa học này mất sớm khi đang ở tuổi sung sức, mới bốn mươi tuổi đã qua đời.|人们常常为那些英年早逝的天才感到惋惜。|Người ta thường tiếc thương cho những thiên tài ra đi khi còn trẻ.
+12406|不管你有什么冠冕堂皇的理由，这样做是不对的。|Cho dù bạn có lý do nghe đường hoàng đến đâu, làm như vậy là không đúng.|他说了一大堆冠冕堂皇的话，其实就是不想帮忙。|Anh ta nói một tràng những lời nghe rất đường hoàng, thật ra chỉ là không muốn giúp.
+12407|冬天不要坐在风口，不然很容易感冒。|Mùa đông đừng ngồi chỗ gió lùa, nếu không rất dễ bị cảm.|人工智能是当下的风口，很多企业都想抓住这个机会。|Trí tuệ nhân tạo đang là xu hướng nóng hiện nay, nhiều doanh nghiệp đều muốn nắm lấy cơ hội này.
+12408|现在电竞已经成为一项正式的体育运动，很多年轻人都很喜欢。|Giờ đây thể thao điện tử đã trở thành một môn thể thao chính thức, rất nhiều bạn trẻ yêu thích.|他从小就喜欢打游戏，长大后成了一名职业电竞选手。|Từ nhỏ cậu ấy đã thích chơi game, lớn lên trở thành một tuyển thủ thể thao điện tử chuyên nghiệp.
+12409|互联网的发展催生了很多新的职业，比如外卖员和网络主播。|Sự phát triển của Internet đã làm nảy sinh nhiều nghề mới, chẳng hạn shipper giao đồ ăn và người dẫn livestream.|春节回家，很多年轻夫妻都要面对父母的催生。|Về nhà ăn Tết, nhiều cặp vợ chồng trẻ đều phải đối mặt với việc bố mẹ giục sinh con.
+12410|为了说服他留下来，几位领导轮番找他谈话。|Để thuyết phục anh ấy ở lại, mấy vị lãnh đạo thay phiên nhau tìm anh ấy nói chuyện.|几位记者轮番提问，他都一一作了回答。|Mấy phóng viên thay phiên nhau đặt câu hỏi, anh ấy đều trả lời từng câu một.
+12411|这部电影上映一周就吸金十多亿元。|Bộ phim này công chiếu một tuần đã thu về hơn một tỷ tệ.|这款手机游戏上线才三个月，吸金能力就让人吃惊。|Trò chơi điện thoại này mới ra mắt ba tháng mà khả năng hái ra tiền đã khiến người ta kinh ngạc.
+12412|超市把商品细分成很多类，找起来很方便。|Siêu thị chia nhỏ hàng hóa thành rất nhiều loại, tìm rất tiện.|医学还可以细分为很多不同的专业方向。|Y học còn có thể chia nhỏ thành nhiều chuyên ngành khác nhau.
+12413|去旅游以前，她在网上看了很多旅游攻略。|Trước khi đi du lịch, cô ấy xem rất nhiều cẩm nang du lịch trên mạng.|这一关太难了，我只好上网查攻略。|Màn này khó quá, tôi đành lên mạng tra hướng dẫn chơi.
+12414|这位游泳运动员在这届比赛中囊括了三项冠军。|Vận động viên bơi lội này đã giành trọn ba chức vô địch ở giải đấu lần này.|这本词典几乎囊括了所有的常用汉字。|Cuốn từ điển này gần như bao quát tất cả các chữ Hán thông dụng.
+12415|这套西装是在裁缝店里定制的，非常合身。|Bộ vest này được đặt may ở tiệm may, rất vừa người.|这家旅行社可以根据客人的需要定制旅游路线。|Công ty du lịch này có thể thiết kế lộ trình du lịch riêng theo nhu cầu của khách.
+12416|这所小学每年都招收附近社区的适龄儿童。|Hằng năm trường tiểu học này đều tuyển trẻ em đến tuổi đi học ở khu dân cư lân cận.|医院呼吁身体健康的适龄市民积极参加献血。|Bệnh viện kêu gọi người dân khỏe mạnh trong độ tuổi quy định tích cực hiến máu.
+12417|这家公司只用了五年时间，就赶超了很多老牌企业。|Công ty này chỉ mất năm năm đã đuổi kịp và vượt qua nhiều doanh nghiệp lâu đời.|他学习非常努力，很快就赶超了班上的其他同学。|Cậu ấy học hành rất chăm chỉ, chẳng mấy chốc đã vượt qua các bạn khác trong lớp.
+12418|他大学毕业以后没有去国企，而是选择了一家发展很快的私企。|Tốt nghiệp đại học xong, anh ấy không vào doanh nghiệp nhà nước mà chọn một doanh nghiệp tư nhân đang phát triển rất nhanh.|在私企工作压力比较大，但是收入也比较高。|Làm việc ở doanh nghiệp tư nhân áp lực khá lớn, nhưng thu nhập cũng khá cao.
+12419|在正式上市以前，这款新车已经通过了一系列严格的安全测评。|Trước khi chính thức ra thị trường, mẫu xe mới này đã vượt qua một loạt bài kiểm tra đánh giá an toàn nghiêm ngặt.|这个网站经常发布各种电子产品的测评文章。|Trang web này thường xuyên đăng các bài đánh giá đủ loại sản phẩm điện tử.
+12420|这款游戏很受欢迎，已经有几千万玩家了。|Trò chơi này rất được ưa chuộng, đã có mấy chục triệu người chơi.|他是一位资深的模型玩家，家里摆满了飞机模型。|Anh ấy là một người chơi mô hình lâu năm, trong nhà bày kín mô hình máy bay.
+12421|他在银行工作了十年，最近决定转行去做摄影。|Anh ấy làm ở ngân hàng mười năm, gần đây quyết định đổi nghề sang làm nhiếp ảnh.|转行需要很大的勇气，因为一切都要从头开始。|Đổi nghề cần rất nhiều dũng khí, vì mọi thứ đều phải bắt đầu lại từ đầu.
+12422|我们公司的员工来自五湖四海，大家相处得像一家人。|Nhân viên công ty chúng tôi đến từ khắp mọi miền, mọi người sống với nhau như người một nhà.|这所大学的学生来自五湖四海，说着各地的方言。|Sinh viên của trường đại học này đến từ khắp nơi, nói đủ thứ phương ngữ của các vùng.
+12423|那些年家里很穷，常常朝不保夕，现在的生活真是好太多了。|Những năm đó nhà rất nghèo, thường sống bữa nay lo bữa mai, cuộc sống bây giờ thật tốt hơn nhiều.|那时候他的小店生意很差，日子过得朝不保夕。|Hồi đó cửa hàng nhỏ của anh ấy buôn bán rất ế, cuộc sống bấp bênh từng ngày.
+12424|这个年轻选手初生牛犊不怕虎，第一次参赛就打败了名将。|Tuyển thủ trẻ này đúng là nghé con không sợ cọp, lần đầu dự thi đã đánh bại một tay cự phách.|初生牛犊不怕虎，他刚进公司就敢向老板提新方案。|Nghé con mới đẻ không sợ cọp, cậu ấy vừa vào công ty đã dám đề xuất phương án mới với sếp.
+12425|周末晚上，我们一家人喜欢一起看综艺节目。|Tối cuối tuần, cả nhà tôi thích cùng nhau xem chương trình tạp kỹ.|这档综艺请来了很多明星嘉宾，收视率很高。|Chương trình giải trí này mời rất nhiều khách mời là ngôi sao, tỷ suất người xem rất cao.
+12426|他刚到国外的时候不会说当地的语言，常常陷入窘境。|Hồi mới ra nước ngoài, anh ấy không biết nói tiếng địa phương nên thường rơi vào tình cảnh khó xử.|为了摆脱资金不足的窘境，公司开始寻找新的投资者。|Để thoát khỏi cảnh khó khăn vì thiếu vốn, công ty bắt đầu tìm nhà đầu tư mới.
+12427|这家公司的体量很大，在全国有一百多家分店。|Công ty này có quy mô rất lớn, có hơn một trăm chi nhánh trên cả nước.|这座新建的体育馆体量巨大，可以容纳五万名观众。|Nhà thi đấu mới xây này có quy mô khổng lồ, có thể chứa năm mươi nghìn khán giả.
+12428|越来越严格的环保要求倒逼很多工厂进行技术改造。|Yêu cầu bảo vệ môi trường ngày càng nghiêm ngặt buộc nhiều nhà máy phải cải tiến kỹ thuật.|激烈的市场竞争倒逼企业不断创新。|Cạnh tranh thị trường khốc liệt buộc doanh nghiệp phải không ngừng đổi mới.
+12429|第一轮面试后，公司筛除了一大半不符合要求的应聘者。|Sau vòng phỏng vấn đầu tiên, công ty đã loại hơn một nửa số ứng viên không đáp ứng yêu cầu.|系统会自动筛除重复的数据。|Hệ thống sẽ tự động lọc bỏ những dữ liệu trùng lặp.
+12430|公司每个月都会从工资里代扣个人的社保费用。|Hằng tháng công ty đều khấu trừ hộ phần phí bảo hiểm xã hội cá nhân từ tiền lương.|换了工作以后，别忘了把社保关系转过去。|Sau khi đổi việc, đừng quên chuyển hồ sơ bảo hiểm xã hội sang nơi mới.
+12431|这家小书店在网上书店的夹缝中生存了下来。|Hiệu sách nhỏ này đã trụ lại được trong khe hẹp giữa các hiệu sách trực tuyến.|墙上的夹缝里长出了一棵小草。|Từ khe nứt trên tường mọc ra một ngọn cỏ nhỏ.
+12432|她是一个很洒脱的人，失败了也不会难过太久，很快就能重新开始。|Cô ấy là người rất phóng khoáng, thất bại cũng không buồn lâu, rất nhanh đã có thể bắt đầu lại.|他说话做事一向很洒脱，从不计较小事。|Anh ấy ăn nói làm việc xưa nay rất thoải mái, không bao giờ so đo chuyện nhỏ.
+12433|他功成名就以后并没有忘记家乡，每年都捐钱给家乡的学校。|Sau khi thành danh, anh ấy không quên quê hương, năm nào cũng quyên tiền cho trường học ở quê.|很多人努力工作，就是希望有一天能功成名就。|Nhiều người làm việc chăm chỉ chính là mong một ngày nào đó công thành danh toại.
+12434|这家小公司既要面对大公司的竞争，又缺少资金，真是腹背受敌。|Công ty nhỏ này vừa phải đối mặt với sự cạnh tranh của các công ty lớn, vừa thiếu vốn, đúng là bị đánh cả trước lẫn sau.|上有老板催，下有客户投诉，他现在真是腹背受敌。|Trên thì sếp hối thúc, dưới thì khách hàng khiếu nại, anh ấy giờ thật sự bị kẹp từ hai phía.
+12435|这位运动员在比赛中遥遥领先，轻松拿到了冠军。|Vận động viên này dẫn trước rất xa trong cuộc thi, dễ dàng giành chức vô địch.|这家公司的销量在全国遥遥领先。|Doanh số của công ty này dẫn đầu cả nước với khoảng cách rất xa.
+12436|她既要照顾生病的母亲，又要上班，实在是分身乏术。|Cô ấy vừa phải chăm sóc mẹ bị ốm, vừa phải đi làm, thật sự không thể phân thân.|年底工作太多，经理一个人实在分身乏术。|Cuối năm công việc quá nhiều, một mình giám đốc thật sự lo không xuể.
+12437|对于医生来说，加班和值夜班已经是家常便饭了。|Đối với bác sĩ, tăng ca và trực đêm đã là chuyện cơm bữa.|他们家住在海边，吃海鲜就像家常便饭一样。|Nhà họ ở ven biển, ăn hải sản cứ như cơm bữa vậy.
+12438|这个孩子遇到不懂的问题总喜欢刨根问底，不弄明白就不罢休。|Đứa trẻ này gặp câu hỏi không hiểu là luôn thích hỏi đến tận cùng, chưa hiểu rõ thì chưa chịu thôi.|记者对这件事刨根问底，终于弄清了真相。|Phóng viên truy hỏi tận gốc chuyện này, cuối cùng đã làm rõ sự thật.
+12439|最近公司的事情特别多，他忙得焦头烂额，连周末都没有休息。|Gần đây việc ở công ty đặc biệt nhiều, anh ấy bận tối tăm mặt mũi, đến cuối tuần cũng không được nghỉ.|孩子突然生病，工作又出了问题，她弄得焦头烂额。|Con bỗng nhiên bị ốm, công việc lại gặp trục trặc, cô ấy rối bời cả lên.
+12440|她结婚以后辞去了工作，在家相夫教子，把家里照顾得很好。|Sau khi kết hôn, cô ấy nghỉ việc ở nhà chăm chồng dạy con, lo liệu nhà cửa rất chu đáo.|现在很多女性既要上班，又要相夫教子，非常辛苦。|Ngày nay nhiều phụ nữ vừa phải đi làm vừa phải chăm chồng dạy con, vô cùng vất vả.
+12441|在创业的路上，他们披荆斩棘，终于取得了成功。|Trên con đường khởi nghiệp, họ vượt qua bao chông gai và cuối cùng đã thành công.|当年的探险队披荆斩棘，在森林里开出了一条小路。|Đoàn thám hiểm năm ấy phát quang bụi gai, mở ra một con đường nhỏ trong rừng.
+12442|让土地闲置着太浪费了。|Để đất đai bỏ không như vậy thật quá lãng phí.|家里有很多闲置的旧衣服，我打算捐出去。|Nhà có rất nhiều quần áo cũ không dùng đến, tôi định đem quyên góp.
+12443|这家工厂专门为汽车公司生产各种零部件。|Nhà máy này chuyên sản xuất các loại linh kiện cho công ty ô tô.|这台机器的零部件都是从国外进口的。|Linh kiện của chiếc máy này đều được nhập khẩu từ nước ngoài.
+12444|我想换一家手机运营商，因为现在的流量太贵了。|Tôi muốn đổi nhà mạng điện thoại khác, vì dung lượng data hiện nay đắt quá.|这家地铁运营商宣布，明年将开通两条新线路。|Đơn vị vận hành tàu điện ngầm này thông báo năm sau sẽ khai thông hai tuyến mới.
+12445|这张演唱会的票我去不了了，想低价转卖给别人。|Vé buổi hòa nhạc này tôi không đi được nữa, muốn bán lại rẻ cho người khác.|他把刚买的二手车加价转卖了出去。|Anh ấy đã nâng giá bán lại chiếc xe cũ vừa mua.
+12446|很多年轻人喜欢买盲盒，因为打开前不知道里面是什么。|Nhiều bạn trẻ thích mua hộp mù, vì trước khi mở ra không biết bên trong là gì.|她花了一千多块钱买盲盒，就为了抽到一个隐藏款。|Cô ấy tiêu hơn một nghìn tệ mua hộp mù, chỉ để bốc được một mẫu ẩn.
+12447|这家公司发布了第三季度财报，收入比去年同期增长了两成。|Công ty này đã công bố báo cáo tài chính quý ba, doanh thu tăng hai mươi phần trăm so với cùng kỳ năm ngoái.|投资者都在等这家公司公布年度财报。|Các nhà đầu tư đều đang chờ công ty này công bố báo cáo tài chính năm.
+12448|这个月买了太多东西，下个月只能吃土了。|Tháng này mua sắm quá nhiều, tháng sau chỉ còn nước ăn đất thôi.|一到双十一就忍不住买买买，结果整个月都在吃土。|Cứ đến ngày 11/11 là không nhịn được mà mua sắm liên tục, kết quả cả tháng cháy túi.
+12449|对这家公司来说，核心技术就是它的命门。|Đối với công ty này, công nghệ cốt lõi chính là mạch sống của nó.|中医认为，命门是人体一个很重要的穴位。|Đông y cho rằng Mệnh Môn là một huyệt vị rất quan trọng của cơ thể.
+12450|在朋友的撮合下，他们俩终于走到了一起。|Nhờ bạn bè vun vào, cuối cùng hai người họ đã đến với nhau.|王阿姨很热心，总喜欢给年轻人撮合对象。|Cô Vương rất nhiệt tình, luôn thích mai mối cho các bạn trẻ.
+12451|签了合同就要按时履约，否则要承担法律责任。|Đã ký hợp đồng thì phải thực hiện đúng hạn, nếu không sẽ phải chịu trách nhiệm pháp lý.|这家公司一向重视履约，客户都很信任它。|Công ty này xưa nay luôn coi trọng việc thực hiện cam kết, khách hàng đều rất tin tưởng.
+12452|这位企业家用了二十年时间，缔造了一个商业王国。|Doanh nhân này đã mất hai mươi năm để gây dựng nên một đế chế kinh doanh.|这支球队缔造了连胜二十场的纪录。|Đội bóng này đã lập nên kỷ lục thắng liền hai mươi trận.
+12453|政府拿出了一笔专项资金，用来改善农村学校的条件。|Chính phủ đã chi một khoản ngân sách chuyên dụng để cải thiện điều kiện của các trường học nông thôn.|学校正在开展校园安全专项检查。|Nhà trường đang tiến hành đợt kiểm tra chuyên đề về an toàn học đường.
+12454|那座老桥正面临坍塌的危险。|Cây cầu cũ đó đang đứng trước nguy cơ sụp đổ.|连续下了几天大雨，山路有一段坍塌了。|Mưa to liên tục mấy ngày, một đoạn đường núi đã bị sạt lở.
+12455|这款手机价格便宜，功能实用，很适合普罗大众。|Chiếc điện thoại này giá rẻ, chức năng thiết thực, rất phù hợp với đại chúng.|艺术不应该只属于少数人，也应该走进普罗大众的生活。|Nghệ thuật không nên chỉ thuộc về số ít người, mà còn nên đi vào cuộc sống của người dân bình thường.
+12456|你能帮我把美元换算成人民币吗？|Bạn có thể giúp tôi quy đổi đô la Mỹ sang nhân dân tệ được không?|把一公里换算成米，就是一千米。|Quy đổi một ki-lô-mét ra mét thì được một nghìn mét.
+12457|经过几十年的努力，这片荒漠变成了绿洲。|Sau mấy chục năm nỗ lực, vùng hoang mạc này đã biến thành ốc đảo xanh.|那时候，这里还是一片荒漠，几乎没有人住。|Hồi đó, nơi đây vẫn còn là một vùng hoang mạc, hầu như không có người ở.
+12458|刚工作的时候，他常常囊中羞涩，连请朋友吃饭都难。|Hồi mới đi làm, anh ấy thường rỗng túi, đến mời bạn bè một bữa cơm cũng khó.|月底囊中羞涩，我只好每天吃泡面。|Cuối tháng túi tiền eo hẹp, tôi đành ngày nào cũng ăn mì gói.
+12459|他已经铁了心要去国外留学，谁劝都没有用。|Anh ấy đã quyết chí đi du học nước ngoài, ai khuyên cũng vô ích.|她铁了心要减肥，晚饭只吃一点儿蔬菜。|Cô ấy đã quyết tâm giảm cân, bữa tối chỉ ăn một ít rau.
+12460|这家咖啡馆放的都是一些比较小众的音乐。|Quán cà phê này toàn mở những bản nhạc khá kén người nghe.|越来越多的游客开始喜欢去小众景点旅游。|Ngày càng nhiều du khách bắt đầu thích đến những điểm du lịch ít người biết.
+12461|他心中的乌托邦是一个没有贫穷和争吵的世界。|Xứ sở lý tưởng trong lòng anh ấy là một thế giới không có nghèo đói và tranh cãi.|有人说，这种完美的社会只是一个乌托邦。|Có người nói, xã hội hoàn hảo như thế chỉ là một điều không tưởng.
+12462|这门课主要讨论意识形态对文学作品的影响。|Môn học này chủ yếu bàn về ảnh hưởng của hệ tư tưởng đối với tác phẩm văn học.|不同的意识形态会影响人们看待问题的方式。|Những hệ tư tưởng khác nhau sẽ ảnh hưởng đến cách con người nhìn nhận vấn đề.
+12463|到了年底，公司的销售额已经趋近今年的目标。|Đến cuối năm, doanh số của công ty đã tiến sát mục tiêu năm nay.|随着数字越来越大，这个分数的值趋近于零。|Khi con số ngày càng lớn, giá trị của phân số này tiến dần về không.
+12464|现在，智能手机几乎成了年轻人的标配。|Ngày nay, điện thoại thông minh gần như đã thành vật dụng tiêu chuẩn của giới trẻ.|这款车把倒车影像作为标配，不用另外加钱。|Mẫu xe này trang bị camera lùi như tính năng tiêu chuẩn, không phải trả thêm tiền.
+12465|很多互联网公司在发展初期都要烧钱，先吸引用户。|Nhiều công ty Internet ở giai đoạn đầu đều phải đốt tiền để thu hút người dùng trước.|拍电影是很烧钱的事，一部大片要花好几亿元。|Làm phim là việc rất tốn tiền, một bộ phim bom tấn phải chi mấy trăm triệu tệ.
+12466|老师把同学们的问题逐一记下来，然后在课上回答。|Thầy giáo ghi lại từng câu hỏi của học sinh, rồi trả lời trong giờ học.|工作人员对每位乘客的行李逐一进行检查。|Nhân viên kiểm tra lần lượt hành lý của từng hành khách.
+12467|作者用浓墨重彩描写了主人公在困难面前不放弃的精神。|Tác giả đã dùng ngòi bút đậm nét để khắc họa tinh thần không bỏ cuộc trước khó khăn của nhân vật chính.|这次改革在公司历史上留下了浓墨重彩的一笔。|Lần cải cách này đã để lại một dấu ấn đậm nét trong lịch sử công ty.
+12468|他一个人在家弹弹吉他、唱唱歌，自娱自乐。|Anh ấy một mình ở nhà đánh đàn guitar, hát hò, tự mua vui cho mình.|我写这些小诗只是自娱自乐，从来没想过发表。|Tôi viết những bài thơ nhỏ này chỉ để tự tiêu khiển, chưa bao giờ nghĩ đến chuyện đăng.
+12469|经历了很多挫折以后，他变得有些愤世嫉俗。|Sau khi trải qua nhiều thất bại, anh ấy trở nên có phần bất mãn với đời.|别总是愤世嫉俗的，这个世界还是有很多美好的东西。|Đừng lúc nào cũng hằn học với đời như vậy, thế giới này vẫn có rất nhiều điều tốt đẹp.
+12470|政府派了很多干部到农村去扶贫，帮助农民增加收入。|Chính phủ cử nhiều cán bộ xuống nông thôn xóa đói giảm nghèo, giúp nông dân tăng thu nhập.|这家公司每年都拿出一部分利润用于扶贫。|Hằng năm công ty này đều trích một phần lợi nhuận để hỗ trợ người nghèo.
+12471|这次比赛的胜利将载入学校的历史。|Chiến thắng trong cuộc thi lần này sẽ được ghi vào lịch sử của trường.|网页载入的速度太慢了，等了半天还没打开。|Tốc độ tải trang web chậm quá, đợi mãi vẫn chưa mở được.
+12472|随着最后一场比赛结束，本届运动会落下了帷幕。|Cùng với trận đấu cuối cùng kết thúc, đại hội thể thao lần này đã khép lại.|舞台上的帷幕慢慢拉开，演出开始了。|Tấm màn trên sân khấu từ từ kéo ra, buổi biểu diễn bắt đầu.
+12473|他只写了寥寥几句话，就把事情说清楚了。|Anh ấy chỉ viết vẻn vẹn vài câu mà đã nói rõ được sự việc.|雨下得很大，公园里只有寥寥几个人在散步。|Mưa rất to, trong công viên chỉ có lác đác vài người đi dạo.
+12474|农村实行联产承包责任制以后，农民种地的积极性提高了。|Sau khi nông thôn thực hiện chế độ khoán sản lượng, tinh thần làm ruộng của nông dân được nâng cao.|这个村实行联产计酬以后，大家干活更有劲了。|Sau khi làng này áp dụng cách tính công theo sản lượng, mọi người làm việc hăng hái hơn.
+12475|这件事事关全家人的安全，一定要认真对待。|Việc này liên quan đến sự an toàn của cả nhà, nhất định phải nghiêm túc xử lý.|环境保护事关每个人的健康。|Bảo vệ môi trường liên quan đến sức khỏe của mỗi người.
+12476|这几年民营企业发展得很快，为社会提供了大量的工作岗位。|Mấy năm nay doanh nghiệp tư nhân phát triển rất nhanh, tạo ra rất nhiều việc làm cho xã hội.|这家医院是民营的，看病不用排很长的队。|Bệnh viện này là bệnh viện tư, đi khám không phải xếp hàng dài.
+12477|由于工农业产品之间存在价格剪刀差，农民收入增长较慢。|Do giữa hàng công nghiệp và nông sản tồn tại chênh lệch giá cánh kéo, thu nhập của nông dân tăng khá chậm.|工农业产品价格剪刀差是经济学中的一个重要概念。|Chênh lệch giá cánh kéo giữa hàng công nghiệp và nông sản là một khái niệm quan trọng trong kinh tế học.
+12478|他压低声音说：“小心，老师来了。”|Cậu ấy hạ thấp giọng nói: “Cẩn thận, thầy đến rồi.”|买家一直想压低价格，可是卖家不同意。|Người mua cứ muốn ép giá xuống, nhưng người bán không đồng ý.
+12479|新机器的使用大大提高了工厂的生产力。|Việc sử dụng máy móc mới đã nâng cao đáng kể năng suất của nhà máy.|农业机械化解放了大量的农村生产力。|Cơ giới hóa nông nghiệp đã giải phóng một lượng lớn sức sản xuất ở nông thôn.
+12480|这几年，各种网上购物平台像雨后春笋一样出现了。|Mấy năm nay, đủ loại nền tảng mua sắm trực tuyến mọc lên như nấm sau mưa.|城市里的奶茶店如雨后春笋般冒了出来。|Các quán trà sữa trong thành phố mọc lên như nấm sau mưa.
+12481|他们轰轰烈烈地谈了一场恋爱，最后却分手了。|Họ đã có một cuộc tình nồng nhiệt sôi nổi, nhưng cuối cùng lại chia tay.|全校开展了一场轰轰烈烈的读书活动。|Toàn trường đã phát động một phong trào đọc sách rầm rộ.
+12482|这种药效果立竿见影，吃了半小时头就不疼了。|Loại thuốc này có hiệu quả tức thì, uống nửa tiếng là hết đau đầu.|学习外语不可能立竿见影，需要长期坚持。|Học ngoại ngữ không thể có kết quả ngay lập tức, cần kiên trì lâu dài.
+12483|长江浩浩荡荡，向东流入大海。|Sông Trường Giang cuồn cuộn mênh mông, chảy về phía đông đổ ra biển.|迎亲的车队浩浩荡荡地开进了村子。|Đoàn xe rước dâu rầm rộ tiến vào làng.
+12484|这次活动这么成功，可以说是天时地利人和。|Hoạt động lần này thành công như vậy, có thể nói là hội đủ thiên thời, địa lợi, nhân hòa.|做成一件大事，往往需要天时地利人和。|Làm nên một việc lớn thường cần có đủ thiên thời, địa lợi, nhân hòa.
+12485|两家公司因为合同纠纷对簿公堂。|Hai công ty vì tranh chấp hợp đồng mà đưa nhau ra tòa.|为了一点儿小事兄弟俩对簿公堂，真让人遗憾。|Chỉ vì một chuyện nhỏ mà hai anh em kiện nhau ra tòa, thật đáng tiếc.
+12486|这场婚礼最后变成了一场闹剧，两家人吵了起来。|Đám cưới này cuối cùng biến thành một trò hề, hai bên gia đình cãi nhau.|这场闹剧终于结束了，大家都松了一口气。|Màn kịch lố bịch này cuối cùng cũng kết thúc, mọi người đều thở phào nhẹ nhõm.
+12487|这家新开的火锅店生意非常火爆，每天都排长队。|Quán lẩu mới mở này làm ăn cực kỳ đắt khách, ngày nào cũng xếp hàng dài.|他脾气火爆，一点儿小事就会发火。|Anh ấy tính tình nóng nảy, chuyện nhỏ một chút cũng nổi cáu.
+12488|这次火灾的起因是有人在房间里抽烟。|Nguyên nhân vụ hỏa hoạn lần này là có người hút thuốc trong phòng.|他们吵架的起因其实只是一件小事。|Nguyên nhân họ cãi nhau thật ra chỉ là một chuyện nhỏ.
+12489|吃了一口这家的面条以后，他直呼太好吃了。|Ăn một miếng mì của quán này xong, anh ấy liền thốt lên là ngon quá.|在中国，晚辈一般不直呼长辈的名字。|Ở Trung Quốc, người bề dưới thường không gọi thẳng tên người bề trên.
+12490|这支球队有很好的人才梯队，每年都有年轻球员加入。|Đội bóng này có lớp kế cận rất tốt, năm nào cũng có cầu thủ trẻ gia nhập.|这家公司的手机销量已经进入了行业第一梯队。|Doanh số điện thoại của công ty này đã lọt vào nhóm dẫn đầu của ngành.
+12491|这个人故意倒在车前碰瓷，幸好行车记录仪拍下了全过程。|Người này cố tình ngã trước đầu xe để ăn vạ, may mà camera hành trình đã quay lại toàn bộ.|有些商家借名人的名字碰瓷，想提高自己的知名度。|Một số cửa hàng mượn tên người nổi tiếng để câu chú ý, muốn nâng cao độ nhận biết của mình.
+12492|恕我直言，你这个计划有很大的问题。|Thứ lỗi cho tôi nói thẳng, kế hoạch này của bạn có vấn đề lớn.|他是一个敢于直言的人，有意见就当面提出来。|Anh ấy là người dám nói thẳng, có ý kiến là nêu ra ngay trước mặt.
+12493|由于证据不足，他在这场官司中败诉了。|Do không đủ chứng cứ, anh ấy đã thua trong vụ kiện này.|法院判决这家公司败诉，要赔偿消费者的损失。|Tòa án xử công ty này thua kiện, phải bồi thường thiệt hại cho người tiêu dùng.
+12494|调查结束以后，这起事故被定性为意外事故。|Sau khi điều tra kết thúc, vụ việc này được xác định là tai nạn ngoài ý muốn.|化学实验中，我们要先对样品进行定性分析。|Trong thí nghiệm hóa học, chúng ta phải phân tích định tính mẫu trước.
+12495|这个包看起来像名牌，其实是高仿的。|Chiếc túi này trông như hàng hiệu, thật ra là hàng nhái cao cấp.|网上卖的很多高仿手表，质量其实很差。|Nhiều đồng hồ nhái bán trên mạng thật ra chất lượng rất kém.
+12496|对酒后驾车的人，一定要依法严惩。|Với người lái xe sau khi uống rượu, nhất định phải trừng phạt nghiêm khắc theo pháp luật.|学校决定严惩考试作弊的行为。|Nhà trường quyết định xử lý nghiêm hành vi gian lận trong thi cử.
+12497|有些人专门抢注有名的品牌，再高价卖给原来的公司。|Có những người chuyên đăng ký trước tên thương hiệu nổi tiếng, rồi bán giá cao lại cho công ty gốc.|这个网站的域名被别人抢注了。|Tên miền của trang web này đã bị người khác đăng ký mất.
+12498|他在这么短的时间里学会这门语言的可能性微乎其微。|Khả năng anh ấy học được ngôn ngữ này trong thời gian ngắn như vậy là cực kỳ nhỏ.|一个人的力量是微乎其微的，但大家一起努力就不一样了。|Sức một người là vô cùng nhỏ bé, nhưng khi mọi người cùng nỗ lực thì sẽ khác.
+12499|在工作中，与其总想着抱大腿，不如踏踏实实地提高自己的能力。|Trong công việc, thay vì lúc nào cũng nghĩ cách bám người có thế, chi bằng chăm chỉ nâng cao năng lực của mình.|想靠抱大腿成功是不现实的。|Muốn thành công nhờ bám víu người có thế lực là không thực tế.
+12500|这部动画片的故事脑洞大开，孩子和大人都爱看。|Câu chuyện của bộ phim hoạt hình này cực kỳ sáng tạo, cả trẻ con lẫn người lớn đều thích xem.|网友们脑洞大开，给这只猫起了很多有趣的名字。|Cư dân mạng tha hồ sáng tạo, đặt cho con mèo này rất nhiều cái tên thú vị.
+12501|我们以后井水不犯河水，你做你的事，我做我的事。|Sau này chúng ta nước sông không phạm nước giếng, ai làm việc nấy.|两家店虽然挨着，但卖的东西不同，向来井水不犯河水。|Hai cửa hàng tuy sát nhau nhưng bán đồ khác nhau, xưa nay chẳng ai đụng chạm ai.
+12502|这家公司的广告打擦边球，虽然不违法，但让很多人不舒服。|Quảng cáo của công ty này lách luật, tuy không phạm pháp nhưng khiến nhiều người khó chịu.|有些商家打擦边球，故意把小字印得很难看清。|Một số cửa hàng lách luật, cố ý in chữ nhỏ rất khó đọc.
+12503|我经常搭便车上班，省了不少路费。|Tôi thường đi nhờ xe đi làm, tiết kiệm được khá nhiều tiền đi lại.|这家小公司想搭便车，借着大品牌的名气卖自己的产品。|Công ty nhỏ này muốn ăn theo, mượn danh tiếng của thương hiệu lớn để bán sản phẩm của mình.
+12504|两位明星在网上打起了口水战。|Hai ngôi sao đã khẩu chiến với nhau trên mạng.|这种毫无意义的口水战，应该早点儿结束。|Cuộc khẩu chiến vô nghĩa này nên sớm chấm dứt.
+12505|大公司利用价格优势打压小公司，这是不公平的竞争。|Công ty lớn lợi dụng lợi thế về giá để chèn ép công ty nhỏ, đây là cạnh tranh không công bằng.|他总是打压新人的想法，让大家都不敢说话。|Anh ta luôn dập tắt ý tưởng của người mới, khiến mọi người đều không dám lên tiếng.
+12506|他是中国画坛的一代巨擘，作品影响很大。|Ông là bậc thầy một thời của giới hội họa Trung Quốc, tác phẩm có ảnh hưởng rất lớn.|这家企业是全球通信行业的巨擘之一。|Doanh nghiệp này là một trong những ông lớn của ngành viễn thông toàn cầu.
+12507|这份租房合同里有不少霸王条款，签字前一定要看清楚。|Hợp đồng thuê nhà này có không ít điều khoản bất công, trước khi ký nhất định phải đọc kỹ.|消费者遇到霸王条款，可以向有关部门投诉。|Người tiêu dùng gặp điều khoản bất công có thể khiếu nại với cơ quan liên quan.
+12508|他在业内很有名气，很多公司都想请他。|Anh ấy rất có tiếng trong ngành, nhiều công ty đều muốn mời anh ấy.|业内人士认为，明年房价不会有太大的变化。|Người trong ngành cho rằng năm sau giá nhà sẽ không thay đổi nhiều.
+12509|这个服务中心为市民提供一站式服务。|Trung tâm dịch vụ này cung cấp dịch vụ một cửa cho người dân.|在这家婚庆公司，从拍照到办酒席都可以一站式解决。|Ở công ty dịch vụ cưới này, từ chụp ảnh đến tổ chức tiệc đều được lo trọn gói.
+12510|有些商家在卖手机时搭售不需要的服务，消费者要注意。|Một số cửa hàng khi bán điện thoại thì bán kèm những dịch vụ không cần thiết, người tiêu dùng cần lưu ý.|买机票的时候，有些网站会悄悄搭售保险。|Khi mua vé máy bay, một số trang web sẽ lặng lẽ bán kèm bảo hiểm.
+12511|警察接到报案以后，马上立案调查。|Cảnh sát nhận được tin báo liền lập tức lập án điều tra.|法院已经正式立案，下个月开庭审理。|Tòa án đã chính thức thụ lý vụ án, tháng sau sẽ mở phiên xét xử.
+12512|他做生意的路数跟别人不一样，总能找到新机会。|Cách làm ăn của anh ấy khác người khác, lúc nào cũng tìm được cơ hội mới.|这位棋手的路数很怪，对手常常摸不清他想干什么。|Lối đánh của kỳ thủ này rất lạ, đối thủ thường không đoán được anh ấy định làm gì.
+12513|这家公司今年的营收超过了十亿元。|Doanh thu năm nay của công ty này đã vượt một tỷ tệ.|受天气影响，景区这个月的营收下降了不少。|Do ảnh hưởng của thời tiết, doanh thu tháng này của khu du lịch giảm khá nhiều.
+12514|听到妈妈的话，孩子乖乖地把玩具收拾好了。|Nghe lời mẹ, đứa bé ngoan ngoãn dọn dẹp đồ chơi gọn gàng.|乖乖，别哭了，妈妈马上就回来。|Cưng ơi, đừng khóc nữa, mẹ về ngay đây.
+12515|他承认自己违反了交通规则，愿意认罚。|Anh ấy thừa nhận mình đã vi phạm luật giao thông và sẵn sàng chịu phạt.|说好迟到的人要请大家喝奶茶，他只好认罚。|Đã giao hẹn ai đến muộn phải mời mọi người uống trà sữa, nên anh ấy đành chịu phạt.
+12516|过年的时候，很多人家里都会贴上“年年有余”。|Dịp Tết, nhiều nhà đều dán câu “năm nào cũng dư dả”.|这次旅行带的钱够用，还有余。|Tiền mang theo cho chuyến đi lần này đủ dùng, còn dư nữa.
+12517|他上个月开车超速，收到了两张罚单。|Tháng trước anh ấy lái xe quá tốc độ, nhận hai giấy phạt.|车停在路边不到十分钟，就被贴了罚单。|Xe đỗ bên đường chưa đầy mười phút đã bị dán giấy phạt.
+12518|检查组发现了一些安全问题，要求工厂一个月内整改。|Đoàn kiểm tra phát hiện một số vấn đề an toàn, yêu cầu nhà máy chấn chỉnh trong vòng một tháng.|这家餐厅卫生不合格，已经被要求停业整改。|Nhà hàng này không đạt tiêu chuẩn vệ sinh, đã bị yêu cầu tạm ngừng kinh doanh để chấn chỉnh.
+12519|他开始写小说以后一发不可收拾，三年写了五本书。|Từ khi bắt đầu viết tiểu thuyết, anh ấy cứ thế viết không dừng, ba năm viết được năm cuốn.|小问题如果不及时解决，以后可能会一发不可收拾。|Vấn đề nhỏ nếu không giải quyết kịp thời, về sau có thể sẽ vượt khỏi tầm kiểm soát.
+12520|朋友有困难的时候，我们应该帮忙，而不是落井下石。|Khi bạn bè gặp khó khăn, chúng ta nên giúp đỡ chứ không phải ném đá xuống giếng.|他失业以后，有些人不但不帮他，还落井下石。|Sau khi anh ấy thất nghiệp, có người chẳng những không giúp mà còn thừa cơ đạp thêm.
+12521|一边是好朋友，一边是公司的规定，他真是左右为难。|Một bên là bạn thân, một bên là quy định của công ty, anh ấy thật sự khó xử.|两个好朋友同时请我吃饭，我真是左右为难。|Hai người bạn thân cùng lúc mời tôi đi ăn, tôi thật không biết chọn bên nào.
+12522|他以为自己有关系就有恃无恐，经常迟到早退。|Anh ta tưởng mình có quan hệ nên chẳng sợ gì, thường xuyên đi muộn về sớm.|正因为父母总替他收拾烂摊子，他才这么有恃无恐。|Chính vì bố mẹ luôn dọn dẹp hậu quả cho cậu ta, nên cậu ta mới không biết sợ là gì như vậy.
+12523|楼上装修，每天从早吵到晚，邻居们苦不堪言。|Tầng trên sửa nhà, ngày nào cũng ồn từ sáng đến tối, hàng xóm khổ không kể xiết.|每天上下班要挤两个小时地铁，真是苦不堪言。|Mỗi ngày đi làm về phải chen chúc hai tiếng trên tàu điện ngầm, thật khổ không tả nổi.
+12524|两家大公司打价格战，结果让第三家公司坐收渔利。|Hai công ty lớn đánh nhau về giá, kết quả để công ty thứ ba ngư ông đắc lợi.|你们俩别再争了，小心让别人坐收渔利。|Hai người đừng tranh nhau nữa, coi chừng để người khác hưởng lợi.
+12525|这家店的服务员看人下菜碟儿，对穿得好的客人特别热情。|Nhân viên cửa hàng này trông mặt mà bắt hình dong, đặc biệt nhiệt tình với khách ăn mặc sang.|做生意不能看人下菜碟儿，对每位客人都要一样热情。|Làm ăn không được phân biệt đối xử, với khách nào cũng phải nhiệt tình như nhau.
+12526|看到有人欺负老人，大家都义愤填膺。|Thấy có người bắt nạt người già, ai nấy đều vô cùng phẫn nộ.|听说他被人骗走了所有积蓄，朋友们都义愤填膺。|Nghe tin anh ấy bị lừa mất toàn bộ tiền tiết kiệm, bạn bè ai cũng căm phẫn.
+12527|楼上每天半夜还在唱歌，我终于忍无可忍，上去敲了门。|Tầng trên ngày nào nửa đêm cũng hát hò, cuối cùng tôi hết chịu nổi, lên gõ cửa.|他一次又一次地撒谎，让大家忍无可忍。|Anh ta hết lần này đến lần khác nói dối, khiến mọi người không thể chịu đựng được nữa.
+12528|这位老教练身经百战，经验非常丰富。|Vị huấn luyện viên lão làng này đã trải qua trăm trận, kinh nghiệm vô cùng phong phú.|他是一位身经百战的谈判专家，什么场面都见过。|Ông ấy là một chuyên gia đàm phán dày dạn kinh nghiệm, cảnh tượng nào cũng đã từng gặp.
+12529|这家公司的产品占据了国内市场的半壁江山。|Sản phẩm của công ty này chiếm một nửa thị trường trong nước.|在这支球队里，年轻球员已经撑起了半壁江山。|Trong đội bóng này, các cầu thủ trẻ đã gánh vác một nửa lực lượng.
+12530|公司开除了一个经常迟到的员工，有敲山震虎的意思。|Công ty sa thải một nhân viên hay đi muộn, có ý răn đe những người khác.|经理当众批评了小王，其实是敲山震虎，提醒大家注意。|Giám đốc phê bình Tiểu Vương trước mặt mọi người, thật ra là đánh động để nhắc nhở cả nhóm.
+12531|时过境迁，以前热闹的老街现在变得很安静了。|Thời thế đổi thay, con phố cũ từng náo nhiệt nay đã trở nên rất yên tĩnh.|虽然时过境迁，但他还记得那年夏天的事。|Tuy cảnh cũ người xưa đã đổi thay, anh ấy vẫn nhớ chuyện mùa hè năm ấy.
+12532|拿到奥运会金牌是很多运动员的终极梦想。|Giành huy chương vàng Olympic là ước mơ tột bậc của nhiều vận động viên.|人生的终极目标是什么？每个人的答案都不一样。|Mục tiêu tối thượng của đời người là gì? Câu trả lời của mỗi người đều khác nhau.
+12533|病人呼吸非常困难，医生马上给他插管。|Bệnh nhân thở rất khó khăn, bác sĩ lập tức đặt ống nội khí quản cho ông ấy.|手术前，麻醉医生会先给病人插管。|Trước khi phẫu thuật, bác sĩ gây mê sẽ đặt ống nội khí quản cho bệnh nhân trước.
+12534|一个人如果没有理想，就像只剩下一副躯壳。|Một người nếu không có lý tưởng thì giống như chỉ còn lại cái xác không hồn.|失去了梦想，他觉得自己只是一具没有灵魂的躯壳。|Mất đi ước mơ, anh ấy cảm thấy mình chỉ là một thân xác không có linh hồn.
+12535|教书育人是老师的天职。|Dạy chữ dạy người là thiên chức của người thầy.|保护病人的生命和健康是医生的天职。|Bảo vệ tính mạng và sức khỏe của người bệnh là thiên chức của người bác sĩ.
+12536|凌迟是中国古代一种残酷的刑罚，清朝末年被废除了。|Lăng trì là một hình phạt tàn khốc thời cổ đại Trung Quốc, bị bãi bỏ vào cuối triều Thanh.|等待考试结果的那几天，对他来说简直是一种凌迟。|Mấy ngày chờ kết quả thi, đối với cậu ấy quả thật là một sự tra tấn.
+12537|我们恳请各位专家对这本书提出宝贵的意见。|Chúng tôi tha thiết mong các chuyên gia đóng góp ý kiến quý báu cho cuốn sách này.|他恳请老板再给他一次机会。|Anh ấy khẩn thiết xin sếp cho mình thêm một cơ hội.
+12538|他的肾出了问题，每周要去医院做三次透析。|Thận của anh ấy có vấn đề, mỗi tuần phải đến bệnh viện chạy thận ba lần.|这篇文章透析了年轻人不愿意结婚的原因。|Bài viết này phân tích thấu đáo nguyên nhân giới trẻ không muốn kết hôn.
+12539|爷爷心脏不好，去年装了一个心脏起搏器。|Ông nội bị bệnh tim, năm ngoái đã gắn một máy tạo nhịp tim.|装了起搏器的人要尽量远离强磁场。|Người đã gắn máy tạo nhịp tim nên tránh xa từ trường mạnh.
+12540|这种病到了末期就很难治了。|Bệnh này đến giai đoạn cuối thì rất khó chữa.|二十世纪末期，电脑开始走进普通家庭。|Cuối thế kỷ hai mươi, máy tính bắt đầu đi vào các gia đình bình thường.
+12541|演出结束以后，演员们一起上台谢幕。|Buổi diễn kết thúc, các diễn viên cùng lên sân khấu chào khán giả.|这位老演员在去年的演出后正式谢幕，告别了舞台。|Nam diễn viên lão thành này đã chính thức chào giã từ sau buổi diễn năm ngoái, từ biệt sân khấu.
+12542|这台用了二十多年的老电视终于寿终正寝了。|Chiếc TV cũ dùng hơn hai mươi năm này cuối cùng cũng hết đời.|奶奶九十八岁时在家中寿终正寝。|Bà nội qua đời thanh thản tại nhà ở tuổi chín mươi tám.
+12543|他们俩谈了一年多恋爱，最后无疾而终。|Hai người họ yêu nhau hơn một năm, cuối cùng chẳng đi đến đâu.|这个计划因为没有资金，最后无疾而终了。|Kế hoạch này vì không có vốn nên cuối cùng lặng lẽ bỏ dở.
+12544|失去了唯一的孩子，这位母亲痛不欲生。|Mất đi đứa con duy nhất, người mẹ này đau đớn tột cùng.|牙疼起来真是让人痛不欲生。|Đau răng lên thì thật khiến người ta đau đến chết đi sống lại.
+12545|汹涌的洪流冲垮了河边的小桥。|Dòng lũ cuồn cuộn đã cuốn sập cây cầu nhỏ bên sông.|在时代的洪流中，每个人都要不断学习。|Trong dòng chảy mạnh mẽ của thời đại, mỗi người đều phải không ngừng học hỏi.
+12546|几只小鸟栖息在树枝上，叽叽喳喳地叫着。|Mấy chú chim nhỏ đậu trên cành cây, kêu líu lo.|每年冬天，大批候鸟飞到这片湿地栖息。|Mùa đông hằng năm, rất nhiều chim di cư bay đến vùng đất ngập nước này trú ngụ.
+12547|照片里留下了她年轻时美丽的倩影。|Bức ảnh lưu lại bóng dáng xinh đẹp thời trẻ của bà ấy.|湖边的柳树下，留下了姑娘们的倩影。|Dưới hàng liễu bên hồ in lại bóng dáng yêu kiều của các cô gái.
+12548|每年春天是很多动物交配的季节。|Mùa xuân hằng năm là mùa giao phối của nhiều loài động vật.|研究人员正在观察这种鸟的交配和繁殖习性。|Các nhà nghiên cứu đang quan sát tập tính giao phối và sinh sản của loài chim này.
+12549|正是靠着坚忍不拔的精神，他最终取得了成功。|Chính nhờ tinh thần kiên cường bền bỉ, anh ấy cuối cùng đã thành công.|登山运动员需要坚忍不拔的意志。|Vận động viên leo núi cần có ý chí kiên cường không lay chuyển.
+12550|演唱会现场有很多保安在警戒。|Tại buổi hòa nhạc có rất nhiều nhân viên bảo vệ canh gác.|台风来临前，沿海地区都进入了警戒状态。|Trước khi bão đến, các vùng ven biển đều chuyển sang trạng thái cảnh giác.
+12551|这片森林是很多野生动物生息的家园。|Khu rừng này là ngôi nhà sinh sống của rất nhiều động vật hoang dã.|我们的祖先世世代代在这片土地上生息。|Tổ tiên chúng ta đời đời sinh sống trên mảnh đất này.
+12552|珍爱生命，开车时请不要看手机。|Hãy trân quý sinh mạng, khi lái xe xin đừng xem điện thoại.|这本旧相册是奶奶最珍爱的东西。|Cuốn album ảnh cũ này là thứ bà nội trân quý nhất.
+12553|周末我们开着一辆吉普车去郊外玩。|Cuối tuần chúng tôi lái một chiếc xe jeep đi chơi ngoại ô.|这种吉普车很适合在山路上开。|Loại xe jeep này rất thích hợp để chạy đường núi.
+12554|沧州被称为“武术之乡”，很多人从小就学武术。|Thương Châu được gọi là “quê hương võ thuật”, nhiều người học võ từ nhỏ.|沧州在河北省东南部，离天津不远。|Thương Châu nằm ở phía đông nam tỉnh Hà Bắc, cách Thiên Tân không xa.
+12555|第一次吃到这家的小龙虾，我的胃就彻底沦陷了。|Lần đầu ăn tôm hùm đất của quán này, dạ dày tôi đã hoàn toàn đầu hàng.|一场暴雨过后，好几条马路都沦陷了，变成了小河。|Sau một trận mưa lớn, mấy con đường đều bị nhấn chìm, biến thành sông nhỏ.
+12556|他的歌声高亢有力，赢得了观众的掌声。|Giọng hát của anh ấy cao vút mạnh mẽ, nhận được tràng pháo tay của khán giả.|秦腔的唱腔高亢激昂，很有特色。|Làn điệu Tần xoang cao vút sôi nổi, rất có nét đặc sắc.
+12557|这家公司连续亏损好几年，现在只能靠借钱苟延残喘。|Công ty này thua lỗ liên tục mấy năm, giờ chỉ có thể vay tiền để cầm cự lay lắt.|天冷了，几只苍蝇还在窗边苟延残喘。|Trời đã lạnh, mấy con ruồi vẫn còn thoi thóp bên cửa sổ.
+12558|一分耕耘，一分收获。|Có cày cấy mới có thu hoạch.|他在教育领域默默耕耘了三十年。|Ông ấy đã lặng lẽ miệt mài trong lĩnh vực giáo dục suốt ba mươi năm.
+12559|这几个地方细究起来都有问题。|Mấy chỗ này mà xem xét kỹ thì đều có vấn đề.|这件事已经过去了，就不要再细究了。|Chuyện này đã qua rồi, đừng truy xét nữa.
+12560|这座古庙香火很旺，每逢节假日游客特别多。|Ngôi miếu cổ này hương khói rất thịnh, cứ ngày lễ là du khách đặc biệt đông.|过去，人们非常看重延续家族的香火。|Ngày xưa, người ta rất coi trọng việc nối dõi hương hỏa của gia tộc.
+12561|现在有些年轻人结婚以前会先同居一段时间。|Bây giờ một số bạn trẻ trước khi kết hôn sẽ sống chung với nhau một thời gian.|他们同居两年以后，决定明年结婚。|Sau hai năm sống chung, họ quyết định năm sau sẽ kết hôn.
+12562|社会动乱时期，很多珍贵的古书都丢失了。|Trong thời kỳ xã hội loạn lạc, rất nhiều sách cổ quý giá đã bị thất lạc.|长期的动乱让很多百姓离开了家乡。|Loạn lạc kéo dài khiến nhiều người dân phải rời bỏ quê hương.
+12563|这个小木盒做得非常精巧，上面还刻着花纹。|Chiếc hộp gỗ nhỏ này được làm rất tinh xảo, bên trên còn khắc hoa văn.|这座园林的设计十分精巧，一步一景。|Khu vườn này được thiết kế vô cùng tinh tế, mỗi bước là một cảnh.
+12564|古代修建长城，主要是为了防止北方的敌人进犯。|Thời xưa xây Vạn Lý Trường Thành chủ yếu là để ngăn kẻ địch phương bắc xâm phạm.|如果有别的狼进犯自己的领地，狼群就会把它赶走。|Nếu có con sói khác xâm phạm lãnh địa của mình, bầy sói sẽ đuổi nó đi.
+12565|动物园规定，游客不能向动物投掷食物。|Vườn thú quy định du khách không được ném thức ăn cho động vật.|他在运动会上投掷标枪，拿了第一名。|Anh ấy thi ném lao ở đại hội thể thao và giành giải nhất.
+12566|一只小鸟被几只乌鸦围攻，最后终于飞走了。|Một chú chim nhỏ bị mấy con quạ vây đánh, cuối cùng cũng bay thoát được.|他在网上发表了一个观点，结果遭到很多网友围攻。|Anh ấy đăng một quan điểm lên mạng, kết quả bị rất nhiều cư dân mạng công kích.
+12567|这套房子有三个居室，一家五口住正合适。|Căn hộ này có ba phòng, gia đình năm người ở là vừa vặn.|他把居室布置得简单而温馨。|Anh ấy bày trí phòng ở đơn giản mà ấm cúng.
+12568|山脚下的房子错落有致，像一幅美丽的画。|Những ngôi nhà dưới chân núi cao thấp đan xen hài hòa, như một bức tranh đẹp.|公园里的花草树木错落有致，非常好看。|Hoa cỏ cây cối trong công viên được bố trí so le hài hòa, rất đẹp mắt.
+12569|一场大雪从天而降，整个城市都变白了。|Một trận tuyết lớn từ trên trời đổ xuống, cả thành phố đều trắng xóa.|他做梦都没想到，这么大的好运会从天而降。|Anh ấy nằm mơ cũng không ngờ vận may lớn như vậy lại từ trên trời rơi xuống.
+12570|这个小花园的布置别具匠心，处处都很漂亮。|Cách bố trí khu vườn nhỏ này thật độc đáo khéo léo, chỗ nào cũng đẹp.|每一件手工艺品都凝聚着手艺人的匠心。|Mỗi món đồ thủ công đều kết tinh sự tận tâm khéo léo của người thợ.
+12571|这起失窃案过去了二十年，到现在还是一桩悬案。|Vụ trộm này đã qua hai mươi năm, đến nay vẫn là một vụ án chưa có lời giải.|这个问题在学术界一直是一桩悬案。|Vấn đề này trong giới học thuật luôn là một câu hỏi chưa có lời đáp.
+12572|在古代，犯了重罪的人有时会被斩首。|Thời xưa, người phạm trọng tội đôi khi bị xử chém đầu.|这部历史剧里有斩首的情节，不适合小孩子看。|Bộ phim lịch sử này có tình tiết xử chém, không thích hợp cho trẻ nhỏ xem.
+12573|在激烈的市场竞争中，这家小公司靠创新成功突围。|Giữa cạnh tranh thị trường khốc liệt, công ty nhỏ này đã nhờ đổi mới mà thoát vây thành công.|他在小组赛中成功突围，进入了决赛。|Anh ấy đã vượt qua vòng bảng thành công và vào đến trận chung kết.
+12574|他一直信奉“诚信为本”的经营理念。|Ông ấy luôn tin theo triết lý kinh doanh “lấy chữ tín làm gốc”.|爷爷信奉“早睡早起身体好”，每天九点就睡觉。|Ông nội tin vào câu “ngủ sớm dậy sớm thì khỏe”, ngày nào chín giờ cũng đi ngủ.
+12575|这个理由太牵强了，没有人会相信。|Lý do này quá gượng ép, sẽ chẳng ai tin.|这可能听起来有点儿牵强，但却是一个真实的问题。|Điều này nghe có thể hơi gượng gạo, nhưng lại là một vấn đề có thật.
+12576|在大漠里旅行一定要准备足够的水。|Du lịch trong sa mạc nhất định phải chuẩn bị đủ nước.|夕阳下的大漠显得特别壮美。|Sa mạc dưới ánh hoàng hôn trông đặc biệt hùng vĩ.
+12577|这座山的山顶终年积雪。|Đỉnh núi này quanh năm phủ tuyết.|这位老画家终年九十二岁。|Vị họa sĩ lão thành này hưởng thọ chín mươi hai tuổi.
+12578|过去北方农村很多房子都是用土坯盖的。|Trước đây ở nông thôn miền bắc, nhiều ngôi nhà được xây bằng gạch đất không nung.|爷爷年轻时自己做土坯，盖了三间房子。|Hồi trẻ ông nội tự đóng gạch đất, dựng được ba gian nhà.
+12579|在这个游戏里，玩家要组队攻打对方的城堡。|Trong trò chơi này, người chơi phải lập đội để tấn công lâu đài của đối phương.|历史上，这座古城曾经被攻打过好几次。|Trong lịch sử, tòa thành cổ này từng bị tấn công nhiều lần.
+12580|市场风云变幻，企业必须随时调整自己的策略。|Thị trường biến đổi khôn lường, doanh nghiệp phải luôn điều chỉnh chiến lược của mình.|山顶上风云变幻，刚才还是晴天，一会儿就下雨了。|Trên đỉnh núi mây gió thay đổi thất thường, vừa nãy còn nắng, một lát đã mưa.
+12581|这个小姑娘长得很秀气，说话也很温柔。|Cô bé này trông rất thanh tú, nói năng cũng rất dịu dàng.|他的字写得很秀气，一看就很认真。|Chữ anh ấy viết rất thanh nhã, nhìn là biết rất cẩn thận.
+12582|他刚工作的时候，多亏了老领导的提携。|Hồi mới đi làm, anh ấy được nhờ nhiều vào sự dìu dắt của lãnh đạo cũ.|老教授很愿意提携年轻人，经常给他们机会。|Vị giáo sư già rất sẵn lòng nâng đỡ người trẻ, thường tạo cơ hội cho họ.
+12583|古时候，送信的人会在驿站休息和换马。|Thời xưa, người đưa thư sẽ nghỉ ngơi và đổi ngựa ở trạm dịch.|小区门口新开了一家快递驿站，取快递很方便。|Trước cổng khu dân cư mới mở một trạm nhận hàng chuyển phát, lấy hàng rất tiện.
+12584|以前几个铜板就能买一个烧饼。|Ngày xưa vài đồng xu là mua được một cái bánh nướng.|博物馆里展出了很多清朝的铜板。|Bảo tàng trưng bày rất nhiều đồng xu thời nhà Thanh.
+12585|这次出差我在上海勾留了三天。|Chuyến công tác lần này tôi dừng chân ở Thượng Hải ba ngày.|他在杭州勾留了几日，游览了西湖。|Anh ấy lưu lại Hàng Châu mấy ngày, đi thăm Tây Hồ.
+12586|老电影里，茶房端着茶壶给客人倒茶。|Trong phim xưa, người hầu trà bưng ấm rót trà cho khách.|旧时的火车上也有茶房，专门给旅客送水。|Trên tàu hỏa ngày xưa cũng có người phục vụ, chuyên mang nước cho hành khách.
+12587|过年的时候，至亲好友聚在一起吃饭聊天。|Dịp Tết, người thân ruột thịt và bạn bè thân thiết quây quần ăn uống trò chuyện.|他是我的至亲，我不能不管他。|Anh ấy là người thân ruột thịt của tôi, tôi không thể bỏ mặc anh ấy.
+12588|老板差使他去机场接客人。|Ông chủ sai anh ấy ra sân bay đón khách.|他不愿意被人差使来差使去。|Anh ấy không muốn bị người khác sai bảo hết việc này đến việc kia.
+12589|这家公司把业务版图扩展到了东南亚。|Công ty này đã mở rộng bản đồ kinh doanh sang Đông Nam Á.|在外卖市场的版图上，这两家公司占了大部分。|Trên bản đồ thị trường giao đồ ăn, hai công ty này chiếm phần lớn.
+12590|天太热了，他光着膀子在院子里干活。|Trời nóng quá, anh ấy cởi trần làm việc ngoài sân.|搬了一天的家，我的膀子又酸又疼。|Chuyển nhà cả một ngày, cánh tay tôi vừa mỏi vừa đau.
+12591|在中国，亲戚之间的称谓非常复杂。|Ở Trung Quốc, cách xưng hô giữa họ hàng rất phức tạp.|“先生”这个称谓在不同的场合有不同的意思。|Cách gọi “tiên sinh” có ý nghĩa khác nhau trong những hoàn cảnh khác nhau.
+12592|看着父亲远去的背影，我的眼泪流了下来。|Nhìn bóng lưng cha xa dần, nước mắt tôi tuôn rơi.|从背影看，我还以为那是你呢。|Nhìn từ phía sau, tôi còn tưởng đó là bạn.
+12593|她抽搭着说：“我的小狗不见了。”|Cô bé vừa thút thít vừa nói: “Con chó nhỏ của con mất rồi.”|孩子哭了半天，现在还在抽搭。|Đứa bé khóc một hồi lâu, giờ vẫn còn nức nở.
+12594|他辞职以后在家赋闲了半年。|Sau khi nghỉ việc, anh ấy ở nhà không làm gì nửa năm.|退休以后，他不愿意在家赋闲，又找了一份工作。|Sau khi nghỉ hưu, ông ấy không muốn ở nhà ngồi không nên lại tìm một công việc.
+12595|这么好的光景，不出去走走太可惜了。|Cảnh trời đẹp thế này mà không ra ngoài dạo một chút thì phí quá.|这几年家里的光景越来越好了。|Mấy năm nay hoàn cảnh gia đình ngày càng khá lên.
+12596|检察官在法庭上宣读了起诉书。|Công tố viên đã đọc bản cáo trạng tại tòa.|她大学学的是法律，现在是一名检察官。|Cô ấy học luật ở đại học, giờ là một công tố viên.
+12597|小宝宝降生的那一刻，全家人都高兴极了。|Khoảnh khắc em bé chào đời, cả nhà đều vui mừng khôn xiết.|他降生在一个普通的农民家庭。|Anh ấy chào đời trong một gia đình nông dân bình thường.
+12598|晚会结束以后，大厅里一片狼藉。|Sau khi buổi dạ hội kết thúc, đại sảnh bừa bộn ngổn ngang.|孩子们走了以后，客厅里狼藉不堪。|Bọn trẻ đi rồi, phòng khách bừa bãi không chịu nổi.
+12599|很多国家已经进入了老龄社会。|Nhiều quốc gia đã bước vào xã hội già hóa.|社区为老龄人群开设了健康讲座。|Khu dân cư mở các buổi tọa đàm sức khỏe cho người cao tuổi.
+12600|爷爷已经离休二十多年了，每天在家看书写字。|Ông nội đã nghỉ hưu hơn hai mươi năm, ngày nào cũng ở nhà đọc sách viết chữ.|他离休以后，还经常到社区给孩子们讲故事。|Sau khi nghỉ hưu, ông ấy vẫn thường đến khu dân cư kể chuyện cho bọn trẻ.
+H12403|khó tin; không thể tưởng tượng nổi; kỳ quặc (thành ngữ)
+H12406|nghe có vẻ đường hoàng; ra vẻ chính đáng (thành ngữ)
+H12407|chỗ gió lùa; cửa gió; (nghĩa bóng) xu hướng nóng, thời cơ
+H12409|thúc đẩy ra đời; làm nảy sinh; giục sinh con; (sản khoa) kích thích chuyển dạ
+H12427|quy mô; khối lượng; tầm cỡ
+H12455|đại chúng; người dân bình thường
+H12465|đốt tiền; tiêu tốn rất nhiều tiền
+H12467|nét mực đậm, màu sắc đậm (thành ngữ); (ví von) miêu tả đậm nét, làm nổi bật
+H12472|màn che; màn sân khấu; (ví von) màn (mở màn, hạ màn của sự kiện)
+H12477|chênh lệch giá cánh kéo (giữa hàng công nghiệp và nông sản)
+H12478|hạ thấp (giọng); ép (giá) xuống
+H12489|thốt lên; buột miệng kêu; gọi thẳng (tên)
+H12506|ngón tay cái; (nghĩa bóng) bậc thầy, nhân vật hàng đầu
+H12525|(phương ngữ) trông mặt mà bắt hình dong; phân biệt đối xử tùy người (thành ngữ)
+H12563|tinh xảo; khéo léo
+H12449|(Đông y) huyệt Mệnh Môn; (nghĩa bóng) mạch sống, điểm yếu chí mạng
+H12529|một nửa giang sơn; (ví von) một nửa (thị trường, lực lượng)
+H12560|hương khói (ở đền chùa); hương hỏa, nối dõi tông đường
