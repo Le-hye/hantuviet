@@ -1,0 +1,229 @@
+12601|几百年前，这里还是一片蛮荒之地，现在已经发展成为一座繁华的城市。|Vài trăm năm trước, nơi đây vẫn còn là một vùng đất hoang vu, nay đã phát triển thành một thành phố phồn hoa.|探险队深入蛮荒地带，寻找从未被记录过的植物。|Đoàn thám hiểm đi sâu vào vùng hoang dã để tìm những loài thực vật chưa từng được ghi chép.
+12602|走进漆黑的隧道后，我们什么也看不见了。|Sau khi đi vào đường hầm tối đen như mực, chúng tôi không nhìn thấy gì nữa.|停电以后，屋子里一片漆黑，伸手不见五指。|Sau khi mất điện, căn phòng tối đen như mực, giơ tay không thấy năm ngón.
+12603|警察正在事故现场拍照取证，周围的车辆只能慢慢地绕行。|Cảnh sát đang chụp ảnh thu thập chứng cứ tại hiện trường vụ tai nạn, xe cộ xung quanh chỉ có thể chạy chậm vòng qua.|律师花了很长时间调查取证，终于找到了关键证据。|Luật sư mất rất nhiều thời gian điều tra, thu thập chứng cứ, cuối cùng đã tìm ra bằng chứng then chốt.
+12604|这里没有椅子，我们权且坐在台阶上休息一会儿吧。|Ở đây không có ghế, chúng ta tạm ngồi trên bậc thềm nghỉ một lát nhé.|我的电脑坏了，权且用你的旧电脑写完这份报告吧。|Máy tính của tôi hỏng rồi, tạm dùng máy cũ của bạn để viết xong bản báo cáo này vậy.
+12605|随着年龄的增长，奶奶的身体日渐衰弱。|Tuổi càng cao, sức khỏe của bà nội ngày một suy yếu.|这座小镇的旅游业日渐兴旺，来的游客越来越多。|Ngành du lịch của thị trấn nhỏ này ngày càng phát đạt, du khách đến ngày càng đông.
+12606|有人觉得人生很虚无，其实找到自己喜欢的事，生活就会很有意义。|Có người thấy đời người thật hư vô, thật ra tìm được việc mình yêu thích thì cuộc sống sẽ rất có ý nghĩa.|失业以后，他一度感到生活很虚无，找不到方向。|Sau khi mất việc, có một thời gian anh ấy thấy cuộc sống thật trống rỗng, không tìm được phương hướng.
+12607|这部电影里有很多血腥的镜头，不适合孩子看。|Bộ phim này có nhiều cảnh máu me, không phù hợp cho trẻ em xem.|他闻到一股血腥味，才发现自己的手被划破了。|Anh ấy ngửi thấy mùi máu tanh, lúc đó mới phát hiện tay mình bị cứa rách.
+12608|那段快乐的童年时光，我永远不会忘却。|Quãng thời thơ ấu vui vẻ ấy, tôi sẽ mãi mãi không quên.|他想用忙碌的工作来忘却心中的痛苦。|Anh ấy muốn dùng công việc bận rộn để quên đi nỗi đau trong lòng.
+12609|在一百年前的北京，很多人靠拉洋车生活，每天要在城里跑很远的路。|Ở Bắc Kinh một trăm năm trước, nhiều người sống bằng nghề kéo xe, mỗi ngày phải chạy những quãng đường rất xa trong thành phố.|老舍的小说《骆驼祥子》讲的是一个拉洋车的年轻人的故事。|Tiểu thuyết "Lạc Đà Tường Tử" của Lão Xá kể câu chuyện về một chàng trai trẻ kéo xe.
+12610|在这次国际比赛中，我们国家的年轻运动员大放异彩，获得了好几枚金牌。|Trong cuộc thi quốc tế lần này, các vận động viên trẻ của nước ta tỏa sáng rực rỡ, giành được mấy tấm huy chương vàng.|各地的民间艺术异彩纷呈，让游客们大开眼界。|Nghệ thuật dân gian các nơi muôn màu rực rỡ, khiến du khách được mở rộng tầm mắt.
+12611|她穿着一件鲜红的连衣裙，在人群中特别显眼。|Cô ấy mặc một chiếc váy liền đỏ tươi, rất nổi bật giữa đám đông.|她把一个鲜红的苹果递给了我。|Cô ấy đưa cho tôi một quả táo đỏ tươi.
+12612|这首古诗意蕴深远，每读一遍，都会有新的理解和感受。|Bài thơ cổ này hàm ý sâu xa, mỗi lần đọc lại đều có hiểu biết và cảm nhận mới.|这幅山水画意蕴丰富，值得慢慢欣赏。|Bức tranh sơn thủy này hàm chứa nhiều ý nghĩa, đáng để thưởng thức từ từ.
+12613|俗话说“铁打的营盘流水的兵”，公司里的员工来来去去，但是公司一直都在。|Tục ngữ có câu "doanh trại bằng sắt, lính như nước chảy", nhân viên công ty đến rồi đi, nhưng công ty thì vẫn luôn ở đó.|古代军队每到一个地方，都要先扎好营盘。|Quân đội thời xưa mỗi khi đến một nơi đều phải dựng doanh trại trước.
+12614|比赛一开始，主队就掌控了场上的节奏。|Trận đấu vừa bắt đầu, đội chủ nhà đã kiểm soát nhịp độ trên sân.|父母不应该掌控孩子生活中的每一件事。|Cha mẹ không nên kiểm soát mọi việc trong cuộc sống của con cái.
+12615|他在大家面前表现得很关心她，其实只是在做戏，大家心里都很清楚。|Trước mặt mọi người anh ta tỏ ra rất quan tâm cô ấy, thật ra chỉ là đóng kịch, ai cũng biết rõ trong lòng.|你别再做戏了，大家都知道你是装的。|Bạn đừng diễn kịch nữa, mọi người đều biết bạn giả vờ.
+12616|这座古城当年壁垒森严，敌人很难攻进来。|Tòa thành cổ này năm xưa được phòng thủ nghiêm ngặt, quân địch rất khó đánh vào.|这家公司的技术壁垒森严，其他企业很难在短时间内赶上。|Rào cản kỹ thuật của công ty này rất kiên cố, các doanh nghiệp khác khó đuổi kịp trong thời gian ngắn.
+12617|这条铁路穿过崇山峻岭，修建的时候遇到了很多困难。|Tuyến đường sắt này xuyên qua núi non trùng điệp hiểm trở, khi xây dựng đã gặp rất nhiều khó khăn.|我们坐车穿行在崇山峻岭之间，一路风景如画。|Chúng tôi đi xe xuyên qua giữa núi non trùng điệp, dọc đường phong cảnh đẹp như tranh.
+12618|既然这个方法行不通，我们不如另辟蹊径，试试别的办法。|Nếu cách này không được thì chúng ta chi bằng tìm lối đi khác, thử cách khác xem sao.|这位导演另辟蹊径，用全新的方式讲述了一个老故事。|Vị đạo diễn này chọn một hướng đi riêng, kể lại một câu chuyện cũ theo cách hoàn toàn mới.
+12619|白宫是美国总统办公和居住的地方。|Nhà Trắng là nơi làm việc và sinh sống của tổng thống Mỹ.|很多游客到华盛顿旅游时，都会在白宫外面拍照留念。|Nhiều du khách khi đến Washington du lịch đều chụp ảnh lưu niệm bên ngoài Nhà Trắng.
+12620|甘肃有很多有名的历史古迹，比如敦煌莫高窟，每年都吸引很多游客。|Cam Túc có nhiều di tích lịch sử nổi tiếng, chẳng hạn hang Mạc Cao ở Đôn Hoàng, mỗi năm đều thu hút rất nhiều du khách.|甘肃的兰州牛肉面在全国都很有名。|Mì bò Lan Châu của Cam Túc nổi tiếng khắp cả nước.
+12621|从格尔木坐火车去拉萨，一路上可以看到很多美丽的高原风景。|Đi tàu hỏa từ Golmud đến Lhasa, dọc đường có thể ngắm nhiều cảnh cao nguyên tươi đẹp.|格尔木位于青海省，是青藏铁路上的一个重要城市。|Golmud nằm ở tỉnh Thanh Hải, là một thành phố quan trọng trên tuyến đường sắt Thanh Hải – Tây Tạng.
+12622|这只小小的瓷杯是明代成化年间做的，现在已经非常珍贵了。|Chiếc chén sứ nhỏ này được làm vào niên hiệu Thành Hóa đời Minh, nay đã vô cùng quý giá.|这件成化年间的瓷器在拍卖会上卖出了很高的价格。|Món đồ sứ thời Thành Hóa này đã được bán với giá rất cao tại buổi đấu giá.
+12623|客家人有很多独特的风俗习惯，他们的土楼建筑也非常有名。|Người Khách Gia có nhiều phong tục tập quán độc đáo, kiến trúc nhà đất (thổ lâu) của họ cũng rất nổi tiếng.|她是客家人，从小就会说客家话。|Cô ấy là người Khách Gia, từ nhỏ đã biết nói tiếng Khách Gia.
+12624|昆仑山在中国古代神话里有很重要的地位，被认为是神仙住的地方。|Núi Côn Lôn có vị trí rất quan trọng trong thần thoại cổ Trung Quốc, được coi là nơi thần tiên ở.|昆仑山海拔很高，山顶终年覆盖着积雪。|Núi Côn Lôn rất cao, đỉnh núi quanh năm phủ tuyết.
+12625|我的表姐在兰州大学读书，她说兰州的牛肉面是她吃过最好吃的面。|Chị họ tôi học ở Đại học Lan Châu, chị ấy nói mì bò Lan Châu là món mì ngon nhất chị từng ăn.|兰州大学是甘肃省有名的高校之一。|Đại học Lan Châu là một trong những trường đại học nổi tiếng của tỉnh Cam Túc.
+12626|罗马有很多古老的建筑，被称为一座露天博物馆。|Rome có rất nhiều công trình kiến trúc cổ, được gọi là một bảo tàng ngoài trời.|条条大路通罗马，解决问题的方法不止一种。|Đường nào cũng dẫn tới thành Rome, cách giải quyết vấn đề không chỉ có một.
+12627|他在这个行当里干了二十多年，经验非常丰富。|Anh ấy đã làm trong nghề này hơn hai mươi năm, kinh nghiệm vô cùng phong phú.|京剧的行当主要分为生、旦、净、丑四种。|Các loại vai trong Kinh kịch chủ yếu chia thành bốn loại: sinh, đán, tịnh, sửu.
+12628|京剧演员的水袖舞得非常漂亮，一甩一收之间，就能表现出人物的心情。|Diễn viên Kinh kịch múa ống tay áo dài rất đẹp, chỉ trong một lần vung một lần thu đã thể hiện được tâm trạng nhân vật.|她穿着戏服，轻轻一甩水袖，台下立刻响起了掌声。|Cô ấy mặc trang phục biểu diễn, khẽ vung ống tay áo dài, dưới khán đài lập tức vang lên tiếng vỗ tay.
+12629|核反应堆的安全是核电站最重要的问题，必须要有严格的管理和检查。|An toàn của lò phản ứng hạt nhân là vấn đề quan trọng nhất của nhà máy điện hạt nhân, phải được quản lý và kiểm tra nghiêm ngặt.|核反应堆运行时会产生大量的热，可以用来发电。|Lò phản ứng hạt nhân khi vận hành sinh ra lượng nhiệt lớn, có thể dùng để phát điện.
+12630|傍晚的时候，我们在什刹海边散步，看着湖面上的游船，感觉特别惬意。|Lúc chiều tối, chúng tôi tản bộ bên hồ Thập Sát Hải, ngắm thuyền du lịch trên mặt hồ, cảm thấy vô cùng thư thái.|冬天什刹海结冰以后，很多人在冰面上滑冰。|Mùa đông sau khi Thập Sát Hải đóng băng, rất nhiều người trượt băng trên mặt băng.
+12631|二、四、六、八都是偶数。|Hai, bốn, sáu, tám đều là số chẵn.|偶数乘以奇数是偶数，奇数乘以奇数是奇数。|Số chẵn nhân số lẻ ra số chẵn, số lẻ nhân số lẻ ra số lẻ.
+12632|斗拱是中国古代建筑中很有特色的一部分，既好看又能支撑屋顶。|Đấu củng là một bộ phận rất đặc sắc trong kiến trúc cổ Trung Quốc, vừa đẹp vừa có thể đỡ mái nhà.|故宫太和殿的斗拱做得非常精美。|Hệ đấu củng của điện Thái Hòa trong Cố Cung được làm vô cùng tinh xảo.
+12633|古人常用“九州”来指代整个中国。|Người xưa thường dùng "Cửu Châu" để chỉ toàn bộ Trung Quốc.|传说大禹治水以后，把天下分为九州。|Truyền thuyết kể rằng sau khi trị thủy, vua Đại Vũ chia thiên hạ thành chín châu.
+12634|他讲的鬼神故事把孩子们吓得不敢睡觉。|Những câu chuyện ma quỷ thần linh anh ấy kể làm bọn trẻ sợ đến không dám ngủ.|孔子主张对鬼神要“敬而远之”。|Khổng Tử chủ trương đối với quỷ thần thì "kính nhi viễn chi" (tôn kính nhưng giữ khoảng cách).
+12635|中国古代人认为世界是由金、木、水、火、土五行组成的。|Người Trung Quốc thời xưa cho rằng thế giới được tạo thành từ ngũ hành kim, mộc, thủy, hỏa, thổ.|五行学说对中医理论有很大的影响。|Học thuyết ngũ hành có ảnh hưởng rất lớn đến lý luận Đông y.
+12636|在中国古代传说中，黄帝被认为是中华民族的祖先之一。|Trong truyền thuyết cổ Trung Quốc, Hoàng Đế được coi là một trong những thủy tổ của dân tộc Trung Hoa.|很多中国人称自己是“炎黄子孙”，其中的“黄”指的就是黄帝。|Nhiều người Trung Quốc tự gọi mình là "con cháu Viêm Hoàng", trong đó chữ "Hoàng" chính là chỉ Hoàng Đế.
+12637|唐朝后期，地方藩镇的力量越来越强，中央政府逐渐控制不了它们。|Cuối đời Đường, thế lực các phiên trấn địa phương ngày càng mạnh, chính quyền trung ương dần dần không kiểm soát nổi.|藩镇割据是唐朝后期的一个严重问题。|Phiên trấn cát cứ là một vấn đề nghiêm trọng của nhà Đường thời kỳ cuối.
+12638|公园里有很多参天大树，夏天走在树下，一点儿也不觉得热。|Trong công viên có nhiều cây cao chọc trời, mùa hè đi dưới tán cây không thấy nóng chút nào.|山上古木参天，空气特别清新。|Trên núi cây cổ thụ cao vút tận trời, không khí đặc biệt trong lành.
+12639|春天来了，广阔的原野上开满了各种颜色的野花，美极了。|Mùa xuân đến rồi, trên cánh đồng rộng lớn nở đầy hoa dại đủ màu sắc, đẹp vô cùng.|火车在辽阔的原野上飞驰。|Đoàn tàu lao vun vút trên cánh đồng bao la.
+12640|一个国家要想强盛起来，就必须重视教育和科技的发展。|Một đất nước muốn trở nên hùng mạnh thì phải coi trọng sự phát triển của giáo dục và khoa học công nghệ.|唐朝是中国历史上最强盛的朝代之一。|Nhà Đường là một trong những triều đại hùng mạnh nhất trong lịch sử Trung Quốc.
+12641|晚饭后，我们常常在河边漫步。|Sau bữa tối, chúng tôi thường đi dạo bên bờ sông.|我不介意在雨中漫步。|Tôi không ngại đi dạo dưới mưa.
+12642|学校三令五申不准学生带手机进教室，可是还是有一些学生偷偷地带。|Nhà trường đã nhiều lần nhắc đi nhắc lại cấm học sinh mang điện thoại vào lớp, vậy mà vẫn có một số em lén mang vào.|公司三令五申，上班时间不许玩手机游戏。|Công ty đã nhiều lần ra lệnh không được chơi game điện thoại trong giờ làm việc.
+12643|景泰蓝是北京有名的传统手工艺品，很多外国游客都喜欢买来送给朋友。|Cảnh Thái Lam là đồ thủ công mỹ nghệ truyền thống nổi tiếng của Bắc Kinh, nhiều du khách nước ngoài thích mua về tặng bạn bè.|这只景泰蓝花瓶颜色鲜艳，做工十分精细。|Chiếc bình hoa Cảnh Thái Lam này màu sắc tươi tắn, tay nghề chế tác rất tinh xảo.
+12644|站在海边，望着浩瀚的大海，我的心情一下子开朗了。|Đứng bên bờ biển, ngắm nhìn biển cả mênh mông, lòng tôi bỗng chốc rộng mở.|夜晚躺在草地上，可以仰望浩瀚的星空。|Buổi tối nằm trên bãi cỏ, có thể ngước nhìn bầu trời sao bao la.
+12645|他刚睡醒还有点儿发蒙，别人问他问题，他半天都没反应过来。|Anh ấy vừa ngủ dậy còn hơi ngơ ngác, người khác hỏi gì mãi anh ấy cũng chưa phản ứng kịp.|这道题太复杂了，我越看越发蒙。|Bài này phức tạp quá, tôi càng xem càng thấy rối.
+12646|这首儿歌每句都押韵，孩子们很容易记住。|Bài đồng dao này câu nào cũng có vần, trẻ con rất dễ nhớ.|写古诗不但要押韵，还要注意平仄。|Làm thơ cổ không chỉ phải gieo vần mà còn phải chú ý luật bằng trắc.
+12647|老师的教诲我一直记在心里，毕业多年以后也没有忘记。|Lời dạy bảo của thầy tôi luôn ghi nhớ trong lòng, tốt nghiệp nhiều năm rồi vẫn không quên.|父母的教诲让我懂得了做人要诚实。|Lời dạy dỗ của cha mẹ giúp tôi hiểu rằng làm người phải trung thực.
+12648|公司管理混乱，纲纪松弛，员工经常迟到早退。|Công ty quản lý lộn xộn, kỷ cương lỏng lẻo, nhân viên thường xuyên đi muộn về sớm.|新校长上任后整顿纲纪，学校的风气好了很多。|Sau khi hiệu trưởng mới nhậm chức chấn chỉnh kỷ cương, nề nếp của trường đã tốt lên nhiều.
+12649|大自然赐予了我们清新的空气和干净的水。|Thiên nhiên đã ban tặng cho chúng ta không khí trong lành và nguồn nước sạch.|古代皇帝常常把土地和金银赐予有功的大臣。|Hoàng đế thời xưa thường ban đất đai và vàng bạc cho các đại thần có công.
+12650|孔子被后人尊称为“圣人”。|Khổng Tử được người đời sau tôn xưng là "bậc thánh".|人非圣人，谁能不犯错呢？|Con người đâu phải thánh nhân, ai mà không mắc lỗi chứ?
+12651|佛家讲究心平气和，凡事不要太执着，这对现代人的生活也很有启发。|Nhà Phật coi trọng sự bình thản trong lòng, việc gì cũng đừng quá chấp niệm, điều này cũng rất gợi mở cho cuộc sống người hiện đại.|“放下”是佛家常说的一个词。|"Buông bỏ" là một từ mà nhà Phật thường nói.
+12652|宋代的瓷器非常有名，很多作品现在都收藏在博物馆里。|Đồ sứ đời Tống rất nổi tiếng, nhiều tác phẩm hiện được lưu giữ trong viện bảo tàng.|苏轼是宋代最有名的文学家之一。|Tô Thức là một trong những nhà văn nổi tiếng nhất đời Tống.
+12653|大学的哲学课上，教授花了很长时间给我们讲解形而上学的基本概念。|Trong giờ triết học ở đại học, giáo sư đã dành rất nhiều thời gian giảng cho chúng tôi các khái niệm cơ bản của siêu hình học.|亚里士多德被认为是形而上学的奠基人。|Aristotle được coi là người đặt nền móng cho siêu hình học.
+12654|儒家主张积极入世，为社会做贡献。|Nho gia chủ trương tích cực nhập thế, đóng góp cho xã hội.|他刚刚入世，对社会上的很多事情还不了解。|Anh ấy mới bước vào đời, còn chưa hiểu nhiều chuyện trong xã hội.
+12655|他刚跑完十公里，全身大汗淋漓，衣服都湿透了。|Anh ấy vừa chạy xong mười cây số, toàn thân mồ hôi đầm đìa, quần áo ướt sũng.|这篇文章把人物的性格写得淋漓尽致。|Bài văn này miêu tả tính cách nhân vật vô cùng sâu sắc, trọn vẹn.
+12656|诸葛亮是三国时期有名的政治家和军事家。|Gia Cát Lượng là nhà chính trị và nhà quân sự nổi tiếng thời Tam Quốc.|俗话说：“三个臭皮匠，顶个诸葛亮。”|Tục ngữ có câu: "Ba ông thợ da hôi, bằng một Gia Cát Lượng."
+12657|这位老禅师说话很简单，可是每一句话里都有很深的道理。|Vị thiền sư già này nói năng rất giản dị, nhưng câu nào cũng chứa đạo lý sâu xa.|这位禅师住在山上的一座小寺庙里。|Vị thiền sư này sống trong một ngôi chùa nhỏ trên núi.
+12658|这个年轻人才华横溢，不到三十岁就已经出版了好几本小说。|Chàng trai trẻ này tài hoa xuất chúng, chưa đến ba mươi tuổi đã xuất bản mấy cuốn tiểu thuyết.|他是一位才华横溢的音乐家。|Anh ấy là một nhạc sĩ tài hoa xuất chúng.
+12659|东晋时期出了很多有名的书法家，其中最有名的就是王羲之。|Thời Đông Tấn có nhiều nhà thư pháp nổi tiếng, trong đó nổi tiếng nhất là Vương Hy Chi.|陶渊明是东晋时期的著名诗人。|Đào Uyên Minh là nhà thơ nổi tiếng thời Đông Tấn.
+12660|他对朋友一片赤诚，只要朋友有困难，他总是第一个站出来帮忙。|Anh ấy hết lòng chân thành với bạn bè, hễ bạn gặp khó khăn là anh luôn là người đầu tiên đứng ra giúp.|他以一颗赤诚之心对待每一位病人。|Ông ấy đối xử với mỗi bệnh nhân bằng một tấm lòng chân thành tha thiết.
+12661|去杭州旅游的人，大多会去西湖的断桥看一看，那里有个美丽的爱情传说。|Người đi du lịch Hàng Châu phần lớn đều ghé xem Cầu Gãy ở Tây Hồ, nơi đó gắn với một truyền thuyết tình yêu đẹp.|冬天下雪以后，西湖断桥的景色特别美。|Mùa đông sau khi tuyết rơi, cảnh Cầu Gãy ở Tây Hồ đặc biệt đẹp.
+12662|中医的理论听起来很玄妙，但是很多治疗方法在生活中确实很有效。|Lý luận Đông y nghe có vẻ huyền diệu, nhưng nhiều phương pháp chữa trị trong đời sống quả thật rất hiệu quả.|这个魔术看起来很玄妙，其实原理非常简单。|Trò ảo thuật này trông rất huyền bí, thật ra nguyên lý vô cùng đơn giản.
+12663|这些奇形怪状的山石，让人不得不感叹造化的神奇。|Những tảng đá núi hình thù kỳ lạ này khiến người ta không khỏi cảm thán sự kỳ diệu của tạo hóa.|造化弄人，两个相爱的人最后没能在一起。|Tạo hóa trêu ngươi, hai người yêu nhau cuối cùng lại không thể đến được với nhau.
+12664|在国外留学的时候，房东一家对他关怀备至，让他感到像在家里一样温暖。|Khi du học ở nước ngoài, gia đình chủ nhà quan tâm anh ấy hết mực, khiến anh thấy ấm áp như ở nhà.|护士们对这位老人照顾备至。|Các y tá chăm sóc cụ già này hết sức chu đáo.
+12665|这个人性格孤傲，很少和别人来往，所以在公司里几乎没有朋友。|Người này tính tình cao ngạo, ít giao du với người khác nên ở công ty hầu như không có bạn.|这位画家为人孤傲，很少参加社交活动。|Họa sĩ này tính tình cao ngạo, rất ít tham gia các hoạt động xã giao.
+12666|这两支球队多次交手，每次比赛都非常精彩。|Hai đội bóng này đã nhiều lần chạm trán, trận nào cũng vô cùng hấp dẫn.|两位棋手第一次交手，就下了四个多小时。|Hai kỳ thủ lần đầu đối đầu đã đánh hơn bốn tiếng đồng hồ.
+12667|这支球队的防守非常强悍，对手很难得分。|Hàng phòng ngự của đội bóng này rất đáng gờm, đối thủ khó mà ghi điểm.|这款手机的性能十分强悍，玩大型游戏也不卡。|Hiệu năng của chiếc điện thoại này cực kỳ mạnh mẽ, chơi game nặng cũng không bị giật.
+12668|他看起来有点儿木讷，不太会说话，可是做起事来非常认真负责。|Anh ấy trông hơi chậm chạp ít nói, không khéo ăn nói, nhưng làm việc thì rất nghiêm túc và có trách nhiệm.|他平时木讷寡言，一上讲台却讲得头头是道。|Bình thường anh ấy chất phác ít lời, nhưng vừa lên bục giảng lại nói rất mạch lạc.
+12669|这里的风景实在太美了，游客们流连忘返，天黑了还舍不得离开。|Phong cảnh ở đây thật sự quá đẹp, du khách mải mê quên cả lối về, trời tối rồi vẫn không nỡ rời đi.|这座古镇的美食和风景让人流连忘返。|Ẩm thực và phong cảnh của thị trấn cổ này khiến người ta lưu luyến quên về.
+12670|老师突然叫他回答问题，他一点儿准备也没有，站在那里有些发窘。|Thầy giáo đột nhiên gọi cậu ấy trả lời câu hỏi, cậu không chuẩn bị gì cả nên đứng đó có phần lúng túng.|被大家这样夸奖，她反而有点儿发窘。|Được mọi người khen như vậy, cô ấy lại thấy hơi ngượng ngùng.
+12671|在这座博物馆里，我们看到了很多关于北京猿人的资料和化石。|Trong viện bảo tàng này, chúng tôi đã xem nhiều tư liệu và hóa thạch về người vượn Bắc Kinh.|北京猿人已经学会了使用火。|Người vượn Bắc Kinh đã biết sử dụng lửa.
+12672|屋檐下的燕子在呢喃，好像在告诉人们春天已经来了。|Đàn én dưới mái hiên ríu rít, như đang báo cho mọi người biết mùa xuân đã về.|妈妈在孩子耳边轻声呢喃，孩子很快就睡着了。|Mẹ thì thầm khe khẽ bên tai con, đứa bé chẳng mấy chốc đã ngủ say.
+12673|同事们朝夕相处，彼此都很了解。|Đồng nghiệp sớm tối bên nhau nên ai cũng hiểu rõ nhau.|这项工作不是朝夕之间就能完成的。|Công việc này không thể hoàn thành trong sớm chiều được.
+12674|由于环境被破坏，很多野生动物已经濒于灭绝。|Do môi trường bị phá hoại, nhiều loài động vật hoang dã đã gần đến bờ tuyệt chủng.|这家工厂一度濒于破产，后来靠新产品渡过了难关。|Nhà máy này từng có lúc đứng bên bờ phá sản, sau nhờ sản phẩm mới mà vượt qua khó khăn.
+12675|他说话很有条理，大家一听就明白。|Anh ấy nói năng rất mạch lạc, mọi người nghe là hiểu ngay.|他的工作安排很有条理。|Công việc của anh ấy được sắp xếp rất ngăn nắp.
+12676|我刚要给他打电话，正巧他就给我打过来了。|Tôi vừa định gọi điện cho anh ấy thì đúng lúc anh ấy gọi đến.|我到车站的时候，正巧赶上最后一班车。|Lúc tôi đến bến xe thì vừa khéo kịp chuyến xe cuối cùng.
+12677|他退休以后仍然四处讲学，为传统文化布道。|Sau khi nghỉ hưu ông ấy vẫn đi khắp nơi giảng dạy, truyền bá văn hóa truyền thống.|这些年他到处为环保布道，号召大家少用塑料袋。|Mấy năm nay anh ấy đi khắp nơi truyền bá về bảo vệ môi trường, kêu gọi mọi người dùng ít túi nilon.
+12678|经过一个月的装修，这间老房子焕然一新，看起来跟新的一样。|Sau một tháng sửa sang, căn nhà cũ này đã thay da đổi thịt, trông như nhà mới.|经过整修，老街焕然一新，吸引了很多游客。|Sau khi tu sửa, con phố cổ khoác lên diện mạo mới, thu hút rất nhiều du khách.
+12679|在一次旅行中，他和现在的妻子在火车上邂逅，两个人一见钟情。|Trong một chuyến du lịch, anh ấy tình cờ gặp người vợ hiện nay trên tàu hỏa, hai người yêu nhau từ cái nhìn đầu tiên.|没想到我在国外邂逅了多年未见的老同学。|Không ngờ tôi lại tình cờ gặp người bạn học cũ nhiều năm không gặp ở nước ngoài.
+12680|这家图书馆的书门类齐全，从文学到科技，什么书都有。|Sách ở thư viện này đủ mọi thể loại, từ văn học đến khoa học kỹ thuật, sách gì cũng có.|中国的传统手工艺门类繁多。|Các ngành thủ công truyền thống của Trung Quốc rất đa dạng.
+12681|这家老工厂正在转轨，从生产传统产品转向生产新能源产品。|Nhà máy cũ này đang chuyển đổi hướng đi, từ sản xuất sản phẩm truyền thống sang sản xuất sản phẩm năng lượng mới.|从计划经济向市场经济转轨，需要一个过程。|Chuyển đổi từ kinh tế kế hoạch sang kinh tế thị trường cần có một quá trình.
+12682|学习是一个从量变到质变的过程，每天坚持一点点，就会有很大的进步。|Học tập là một quá trình từ thay đổi về lượng đến thay đổi về chất, mỗi ngày kiên trì một chút thì sẽ tiến bộ rất nhiều.|量变积累到一定程度，就会引起质变。|Sự thay đổi về lượng tích lũy đến một mức nhất định sẽ dẫn đến thay đổi về chất.
+12683|在芸芸众生中，我们都只是普通的一员。|Giữa muôn vàn chúng sinh, chúng ta đều chỉ là một người bình thường.|这部小说描写了城市里的众生百态。|Cuốn tiểu thuyết này miêu tả muôn mặt cuộc sống của mọi tầng lớp người trong thành phố.
+12684|我们不应该只看一个人的外在条件。|Chúng ta không nên chỉ nhìn vào điều kiện bên ngoài của một người.|比起外在的美，内在的修养更重要。|So với vẻ đẹp bên ngoài, sự tu dưỡng bên trong quan trọng hơn.
+12685|写作文的时候不要太拘泥于形式，最重要的是表达自己的真实想法。|Khi viết văn đừng quá câu nệ hình thức, quan trọng nhất là bày tỏ suy nghĩ thật của mình.|做事要灵活一点，不要拘泥于老办法。|Làm việc phải linh hoạt một chút, đừng khư khư theo cách cũ.
+12686|他一边修车，一边诅咒这糟糕的天气。|Anh ấy vừa sửa xe vừa nguyền rủa thời tiết tồi tệ này.|童话里，公主中了巫婆的诅咒，沉睡了一百年。|Trong truyện cổ tích, nàng công chúa trúng lời nguyền của mụ phù thủy, ngủ say suốt một trăm năm.
+12687|在古代，很多有学问的人都会去当大官的幕僚，为他们出主意。|Thời xưa, nhiều người có học vấn đi làm mưu sĩ cho các quan lớn, bày mưu tính kế cho họ.|曾国藩的幕僚中有很多有才能的人。|Trong số các mưu sĩ của Tăng Quốc Phiên có rất nhiều người tài giỏi.
+12688|春雨过后，大地苏生，田野里到处都是绿色的新芽。|Sau cơn mưa xuân, đất trời hồi sinh, khắp cánh đồng đâu đâu cũng là chồi non xanh biếc.|万物苏生的季节到了，到处鸟语花香。|Mùa vạn vật hồi sinh đã đến, khắp nơi chim hót hoa thơm.
+12689|寺庙的大殿前面放着一个大香炉，来烧香的人在那里点上香，许下愿望。|Trước chính điện của ngôi chùa đặt một chiếc lư hương lớn, người đến thắp hương châm hương ở đó và cầu nguyện.|桌上放着一只铜香炉，屋里飘着淡淡的香味。|Trên bàn đặt một chiếc lư hương bằng đồng, trong phòng thoang thoảng mùi hương nhẹ.
+12690|秋天的公园里落叶满地，显得有些萧索，散步的人也比夏天少了很多。|Công viên mùa thu lá rụng đầy mặt đất, trông có phần hiu quạnh, người đi dạo cũng ít hơn mùa hè nhiều.|冬天的小镇冷冷清清，显得十分萧索。|Thị trấn nhỏ vào mùa đông vắng vẻ quạnh quẽ, trông rất tiêu điều.
+12691|这首曲子的旋律十分悲凉，很多观众听着听着就流下了眼泪。|Giai điệu bản nhạc này vô cùng thê lương, nhiều khán giả nghe mãi rồi rơi nước mắt.|老人独自坐在门口，背影显得有些悲凉。|Ông cụ ngồi một mình trước cửa, bóng lưng trông có phần buồn bã.
+12692|他的歌声有如天籁，让人陶醉。|Giọng hát của anh ấy như âm thanh của trời, khiến người nghe say đắm.|这里的湖水清澈透明，有如一面镜子。|Nước hồ ở đây trong vắt, giống như một tấm gương.
+12693|我们都姓张，五百年前说不定是本家呢。|Chúng ta đều họ Trương, năm trăm năm trước biết đâu lại là người cùng họ hàng.|他回老家的时候，本家的叔叔伯伯都来看他。|Khi anh ấy về quê, các chú các bác trong họ đều đến thăm.
+12694|春节的时候，全家老小齐集一堂，一起吃年夜饭。|Vào dịp Tết, cả nhà già trẻ quây quần đông đủ, cùng ăn bữa cơm tất niên.|来自全国各地的选手齐集北京，参加这次比赛。|Các thí sinh đến từ khắp cả nước tập trung tại Bắc Kinh để tham gia cuộc thi này.
+12695|工人们正在把货物搬运到仓库里。|Công nhân đang khuân vác hàng hóa vào kho.|这些家具太重了，我们请了专门的公司来搬运。|Những món đồ đạc này nặng quá, chúng tôi đã thuê công ty chuyên nghiệp đến vận chuyển.
+12696|上数学课的时候，老师让我们带上圆规和直尺，准备画几个图形。|Trong giờ toán, thầy giáo bảo chúng tôi mang theo com-pa và thước kẻ để chuẩn bị vẽ vài hình.|他用圆规在纸上画了一个圆。|Cậu ấy dùng com-pa vẽ một hình tròn trên giấy.
+12697|他觉得经理的决定很不公平，愤愤地离开了会议室。|Anh ấy thấy quyết định của giám đốc rất không công bằng, tức giận bỏ ra khỏi phòng họp.|她愤愤地把门关上，一句话也没说。|Cô ấy giận dữ đóng sập cửa, không nói một lời.
+12698|他说起话来妙语连珠，常常把大家逗得哈哈大笑。|Anh ấy hễ nói là lời hay ý đẹp tuôn ra liên tục, thường làm mọi người cười ha hả.|雨点连珠般地落在窗户上。|Những hạt mưa nối nhau như chuỗi hạt rơi xuống cửa sổ.
+12699|过去，有钱人家的仆人都称主人为“老爷”。|Ngày xưa, người hầu trong nhà giàu đều gọi chủ là "ông chủ".|他在家什么活儿都不干，真把自己当老爷了。|Ở nhà anh ta chẳng làm việc gì, đúng là coi mình như ông chủ.
+12700|请大家稍候片时，经理马上就到。|Xin mọi người đợi giây lát, giám đốc sẽ đến ngay.|他闭上眼睛休息了片时，又继续工作。|Anh ấy nhắm mắt nghỉ một lát rồi lại tiếp tục làm việc.
+12701|海边的人都知道，潮汐和月亮的运动有着密切的关系。|Người sống ven biển đều biết thủy triều có quan hệ mật thiết với sự chuyển động của Mặt Trăng.|人们正在研究如何更好地利用潮汐发电。|Người ta đang nghiên cứu cách tận dụng thủy triều để phát điện hiệu quả hơn.
+12702|整理旧房子的时候，我们在柜子里发现了一本尘封多年的日记。|Khi dọn dẹp căn nhà cũ, chúng tôi phát hiện trong tủ một cuốn nhật ký phủ bụi nhiều năm.|这段尘封已久的历史终于被人们重新发现。|Đoạn lịch sử bị vùi lấp bấy lâu nay cuối cùng đã được người ta phát hiện lại.
+12703|父母最终同意了他们的婚事，成全了这对年轻人。|Cuối cùng cha mẹ đã đồng ý cuộc hôn nhân, tác thành cho đôi bạn trẻ.|你就成全我吧，让我试一次。|Bạn cứ giúp tôi toại nguyện đi, để tôi thử một lần.
+12704|这块玉经过工匠的精心雕琢，变成了一件非常漂亮的艺术品。|Khối ngọc này qua bàn tay chạm khắc tỉ mỉ của người thợ đã trở thành một tác phẩm nghệ thuật rất đẹp.|他的文章朴实自然，没有刻意雕琢的痕迹。|Văn của anh ấy mộc mạc tự nhiên, không có dấu vết gọt giũa cố ý.
+12705|这番话触及了他内心最痛的地方。|Lời nói này chạm đến chỗ đau nhất trong lòng anh ấy.|这次改革触及了很多人的切身利益。|Cuộc cải cách lần này đụng chạm đến lợi ích thiết thân của nhiều người.
+12706|放暑假的时候，他在附近的超市打短工，赚了一些零花钱。|Nghỉ hè, cậu ấy làm thời vụ ở siêu thị gần nhà, kiếm được ít tiền tiêu vặt.|过去，很多农民农闲的时候进城打短工。|Ngày trước, nhiều nông dân lúc nông nhàn lên thành phố làm thuê thời vụ.
+12707|这两根绳子的粗细不一样，你帮我拿那根粗一点儿的。|Hai sợi dây này to nhỏ khác nhau, bạn lấy giúp tôi sợi to hơn một chút.|这种面条粗细均匀，煮出来很好吃。|Loại mì này sợi to nhỏ đều nhau, nấu lên rất ngon.
+12708|他断然拒绝了对方的要求。|Anh ấy dứt khoát từ chối yêu cầu của đối phương.|在这种情况下，我们必须断然采取措施。|Trong tình huống này, chúng ta phải kiên quyết áp dụng biện pháp.
+12709|这件事情错综复杂，一时很难说清楚。|Chuyện này rắc rối phức tạp, nhất thời khó mà nói rõ được.|这部小说的人物关系错综复杂，要仔细读才能看懂。|Quan hệ giữa các nhân vật trong cuốn tiểu thuyết này chằng chịt phức tạp, phải đọc kỹ mới hiểu.
+12710|每当想起小时候老师对我的帮助，我都会感念不已。|Mỗi khi nhớ lại sự giúp đỡ của thầy cô hồi nhỏ, tôi lại vô cùng biết ơn và xúc động.|村民们感念医生的恩情，送来了一面锦旗。|Dân làng nhớ ơn bác sĩ nên đã mang đến tặng một lá cờ thêu.
+12711|过去写文章都是写在稿纸上的，一个格子写一个字，改起来很麻烦。|Ngày trước viết bài đều viết trên giấy kẻ ô, mỗi ô một chữ, sửa rất phiền.|他在稿纸上写了又改，改了又写。|Anh ấy viết rồi sửa, sửa rồi lại viết trên giấy bản thảo.
+12712|“己所不欲，勿施于人”是一句古训，到现在还有很重要的意义。|"Điều mình không muốn thì đừng làm cho người khác" là một lời dạy cổ, đến nay vẫn còn ý nghĩa rất quan trọng.|“百善孝为先”是中国人常说的一句古训。|"Trong trăm điều thiện, hiếu đứng đầu" là một câu cổ huấn mà người Trung Quốc thường nói.
+12713|经过多年的发展，这家公司已经跻身全国十强企业。|Sau nhiều năm phát triển, công ty này đã lọt vào top mười doanh nghiệp mạnh nhất cả nước.|这位年轻歌手凭借一首新歌跻身一线明星的行列。|Ca sĩ trẻ này nhờ một bài hát mới đã bước vào hàng ngôi sao hạng nhất.
+12714|两个好朋友因为一件小事吵了一架，最后竟然决裂了，再也没有联系过。|Hai người bạn thân cãi nhau vì một chuyện nhỏ, cuối cùng lại cắt đứt quan hệ, không còn liên lạc nữa.|因为经营理念不同，两个合伙人最终决裂了。|Vì quan điểm kinh doanh khác nhau, hai người hợp tác cuối cùng đã đoạn tuyệt.
+12715|这位歌唱家在告别演出上的表演成了绝唱，之后他再也没有登上过舞台。|Màn trình diễn của ca sĩ này trong buổi diễn chia tay đã trở thành khúc hát cuối cùng, từ đó ông không bao giờ bước lên sân khấu nữa.|鲁迅称《史记》为“史家之绝唱”。|Lỗ Tấn gọi "Sử ký" là "tuyệt tác của các nhà viết sử".
+12716|最近人民币的汇率一直很坚挺，出国旅游的人比去年多了很多。|Gần đây tỷ giá nhân dân tệ luôn vững, số người đi du lịch nước ngoài nhiều hơn năm ngoái rất nhiều.|最近这一带的房价依然坚挺，没有下降的迹象。|Gần đây giá nhà ở khu này vẫn giữ vững, không có dấu hiệu giảm.
+12717|每个宗教都有自己的教义，教人们如何做一个好人。|Mỗi tôn giáo đều có giáo lý riêng, dạy con người cách làm một người tốt.|这本书简要介绍了几大宗教的基本教义。|Cuốn sách này giới thiệu ngắn gọn giáo lý cơ bản của mấy tôn giáo lớn.
+12718|毕业典礼上，老师祝大家前程锦绣。|Tại lễ tốt nghiệp, thầy cô chúc mọi người tiền đồ rộng mở tươi sáng.|站在山顶望去，到处是一片锦绣河山。|Đứng trên đỉnh núi nhìn ra, khắp nơi là non sông tươi đẹp như gấm vóc.
+12719|他工作认真，并且乐于帮助同事。|Anh ấy làm việc nghiêm túc và sẵn lòng giúp đỡ đồng nghiệp.|关于新的设计方案，我们乐于听取大家的意见。|Về phương án thiết kế mới, chúng tôi rất sẵn lòng lắng nghe ý kiến của mọi người.
+12720|他小小年纪就有如许的成就，真是让人佩服。|Tuổi còn nhỏ mà cậu ấy đã có thành tựu như vậy, thật khiến người ta khâm phục.|问渠那得清如许？为有源头活水来。|Hỏi sao kênh nước trong đến thế? Vì có dòng nước sống từ nguồn chảy về.
+12721|这条被子软绵绵的，盖着特别舒服。|Chiếc chăn này mềm mại, đắp vào rất dễ chịu.|生病以后，他浑身软绵绵的，一点儿力气也没有。|Sau khi ốm, anh ấy người mềm nhũn, chẳng có chút sức lực nào.
+12722|这把刀很锐利，切菜的时候一定要小心，别切到手。|Con dao này rất sắc, khi thái rau nhất định phải cẩn thận, đừng để đứt tay.|老鹰的眼睛非常锐利，能看清很远的地方。|Mắt chim ưng rất tinh, có thể nhìn rõ những nơi rất xa.
+12723|这本古书有几页缺损了，专家们正在想办法修复它。|Cuốn sách cổ này có mấy trang bị hư hỏng, các chuyên gia đang tìm cách phục chế nó.|这批零件有缺损，必须退回工厂。|Lô linh kiện này bị sứt mẻ, phải trả lại nhà máy.
+12724|这个办法确乎有效，用了以后，我的睡眠质量好了很多。|Cách này quả thật có hiệu quả, dùng rồi chất lượng giấc ngủ của tôi tốt lên nhiều.|他这一年的进步确乎很大，大家都看在眼里。|Một năm nay anh ấy quả thật tiến bộ rất nhiều, mọi người đều thấy rõ.
+12725|博物馆里展出了这位作家的很多手稿，上面还有他修改的痕迹。|Bảo tàng trưng bày nhiều bản thảo viết tay của nhà văn này, trên đó còn dấu vết ông sửa chữa.|这份珍贵的手稿已经保存了一百多年。|Bản thảo viết tay quý giá này đã được lưu giữ hơn một trăm năm.
+12726|教授微微笑了一下。|Giáo sư khẽ mỉm cười.|听到这个消息，她微微点了点头。|Nghe tin này, cô ấy khẽ gật đầu.
+12727|这条公路要穿过一个很长的隧洞，开车进去以前记得打开车灯。|Con đường này phải đi qua một đường hầm rất dài, trước khi lái xe vào nhớ bật đèn.|工人们花了两年时间才把这条隧洞挖通。|Công nhân mất hai năm mới đào thông được đường hầm này.
+12728|鲁迅是中国现代文学史上的一位文豪，他的作品影响了几代人。|Lỗ Tấn là một văn hào trong lịch sử văn học hiện đại Trung Quốc, tác phẩm của ông ảnh hưởng đến nhiều thế hệ.|莎士比亚是英国历史上最伟大的文豪之一。|Shakespeare là một trong những văn hào vĩ đại nhất trong lịch sử nước Anh.
+12729|考古队在这里发现了一批古代陶器。|Đội khảo cổ đã phát hiện một loạt đồ gốm cổ ở đây.|这只箱子里装的是陶器，搬的时候要小心。|Trong chiếc thùng này đựng đồ gốm, khi khiêng phải cẩn thận.
+12730|她看起来很纤弱，可是性格非常坚强，遇到困难从来不轻易放弃。|Cô ấy trông rất mảnh mai yếu ớt, nhưng tính cách vô cùng kiên cường, gặp khó khăn không bao giờ dễ dàng bỏ cuộc.|这株小花看起来很纤弱，却在石缝中顽强地生长。|Cây hoa nhỏ này trông rất mỏng manh, vậy mà vẫn kiên cường mọc lên trong khe đá.
+12731|事情太多了，我一时理不出头绪，不知道应该先做哪一件。|Việc nhiều quá, tôi nhất thời không tìm ra đầu mối, không biết nên làm việc nào trước.|警察调查了好几天，终于找到了一点头绪。|Cảnh sát điều tra mấy ngày liền, cuối cùng cũng tìm ra được chút manh mối.
+12732|昨天我在路上摔了一跤，幸而没有受伤，只是衣服弄脏了。|Hôm qua tôi bị ngã trên đường, may mà không bị thương, chỉ bẩn quần áo.|那天下了大雨，幸而我带了伞。|Hôm đó trời mưa to, may mà tôi có mang ô.
+12733|科学家通过研究发现，这种植物的很多性状都是由遗传决定的。|Các nhà khoa học nghiên cứu phát hiện nhiều đặc tính của loài thực vật này đều do di truyền quyết định.|这种新品种的水稻性状稳定，产量也很高。|Giống lúa mới này có đặc tính ổn định, năng suất cũng rất cao.
+12734|他从小就立下了当医生的志向。|Từ nhỏ cậu ấy đã đặt ra chí hướng làm bác sĩ.|年轻人应该有远大的志向。|Người trẻ nên có hoài bão lớn lao.
+12735|他写的毛笔字龙飞凤舞，很有气势，可是有些字我不太认识。|Chữ thư pháp anh ấy viết bay bướm như rồng bay phượng múa, rất có khí thế, nhưng có vài chữ tôi không nhận ra.|医生写的处方龙飞凤舞，我一个字也看不懂。|Đơn thuốc bác sĩ viết chữ bay bướm, tôi chẳng đọc được chữ nào.
+12736|这部电影的结尾发人深思，看完以后很多观众都在讨论。|Cái kết của bộ phim này khiến người ta suy ngẫm, xem xong nhiều khán giả đều bàn luận.|这位老人的一番话发人深思，让我久久不能忘记。|Lời nói của cụ già này gợi nhiều suy ngẫm, khiến tôi mãi không quên.
+12737|老师讲的这个小故事发人深省，让我们明白了做人要诚实的道理。|Câu chuyện nhỏ thầy kể khiến người nghe tỉnh ngộ, giúp chúng tôi hiểu đạo lý làm người phải trung thực.|这次事故发人深省，安全问题绝不能马虎。|Sự cố lần này là bài học đáng suy ngẫm, vấn đề an toàn tuyệt đối không được qua loa.
+12738|这个广告做得俗不可耐，看了让人很不舒服，根本不想买他们的产品。|Quảng cáo này làm thô tục không chịu nổi, xem xong rất khó chịu, chẳng muốn mua sản phẩm của họ chút nào.|这家餐厅的装修金光闪闪，显得俗不可耐。|Nhà hàng này trang trí vàng chóe lấp lánh, trông thô kệch không chịu nổi.
+12739|郭沫若是中国现代有名的文学家和历史学家，写过很多诗歌和剧本。|Quách Mạt Nhược là nhà văn và nhà sử học nổi tiếng thời hiện đại của Trung Quốc, đã viết nhiều thơ ca và kịch bản.|郭沫若的诗集《女神》在当时影响很大。|Tập thơ "Nữ thần" của Quách Mạt Nhược có ảnh hưởng rất lớn vào thời đó.
+12740|奥地利是音乐之乡，莫扎特就出生在那里。|Áo là quê hương của âm nhạc, Mozart sinh ra ở đó.|瑞士位于法国、意大利、奥地利和德国之间。|Thụy Sĩ nằm giữa Pháp, Ý, Áo và Đức.
+12741|白居易是唐代有名的诗人，他的诗写得通俗易懂，很多人都能背诵。|Bạch Cư Dị là nhà thơ nổi tiếng đời Đường, thơ ông viết dễ hiểu, nhiều người thuộc lòng.|《长恨歌》是白居易的代表作之一。|"Trường hận ca" là một trong những tác phẩm tiêu biểu của Bạch Cư Dị.
+12742|柏拉图是古希腊有名的哲学家，他是苏格拉底的学生。|Platon là nhà triết học nổi tiếng của Hy Lạp cổ đại, ông là học trò của Socrates.|柏拉图的《理想国》至今仍然有很多人在读。|Cuốn "Cộng hòa" của Platon đến nay vẫn có rất nhiều người đọc.
+12743|你们可以乘火车从华盛顿去纽约。|Các bạn có thể đi tàu hỏa từ Washington đến New York.|乔治·华盛顿是美国的第一任总统。|George Washington là tổng thống đầu tiên của nước Mỹ.
+12744|黄海位于中国大陆和朝鲜半岛之间。|Hoàng Hải nằm giữa lục địa Trung Quốc và bán đảo Triều Tiên.|黄海因为海水的颜色发黄而得名。|Hoàng Hải có tên gọi như vậy vì nước biển có màu vàng.
+12745|黄土高原是世界上面积最大的黄土地区，这里的窑洞很有特色。|Cao nguyên Hoàng Thổ là vùng đất hoàng thổ rộng nhất thế giới, những ngôi nhà hang ở đây rất đặc sắc.|黄土高原水土流失严重，植树造林非常重要。|Cao nguyên Hoàng Thổ bị xói mòn đất nghiêm trọng, việc trồng cây gây rừng vô cùng quan trọng.
+12746|成都是四川省的省会，以美食和大熊猫闻名。|Thành Đô là thủ phủ tỉnh Tứ Xuyên, nổi tiếng với ẩm thực và gấu trúc lớn.|我们在成都吃了火锅，还去看了大熊猫。|Ở Thành Đô chúng tôi đã ăn lẩu và còn đi xem gấu trúc.
+12747|保护环境是实现可持续发展的关键，每个人都应该从身边的小事做起。|Bảo vệ môi trường là chìa khóa để phát triển bền vững, mỗi người nên bắt đầu từ những việc nhỏ quanh mình.|这座城市提出了绿色、可持续发展的目标。|Thành phố này đã đề ra mục tiêu phát triển xanh và bền vững.
+12748|鲁迅是中国现代最有影响力的作家之一。|Lỗ Tấn là một trong những nhà văn có sức ảnh hưởng lớn nhất thời hiện đại của Trung Quốc.|《狂人日记》是鲁迅写的第一篇白话小说。|"Nhật ký người điên" là truyện ngắn bạch thoại đầu tiên Lỗ Tấn viết.
+12749|这次书法比赛是由市文联主办的，吸引了很多书法爱好者参加。|Cuộc thi thư pháp lần này do Hội Văn học Nghệ thuật thành phố tổ chức, thu hút nhiều người yêu thư pháp tham gia.|他退休后在县文联工作，负责组织文艺活动。|Sau khi nghỉ hưu, ông ấy làm việc ở Hội Văn học Nghệ thuật huyện, phụ trách tổ chức các hoạt động văn nghệ.
+12750|西藏的布达拉宫每年都吸引很多游客。|Cung điện Potala ở Tây Tạng mỗi năm đều thu hút rất nhiều du khách.|去西藏旅游以前，最好先了解一下高原反应。|Trước khi đi du lịch Tây Tạng, tốt nhất nên tìm hiểu trước về chứng sốc độ cao.
+12751|希腊是西方文明的发源地之一。|Hy Lạp là một trong những cái nôi của văn minh phương Tây.|他似乎对希腊文学有深厚的学养。|Anh ấy dường như có kiến thức sâu rộng về văn học Hy Lạp.
+12752|日喀则是西藏第二大城市，很多游客从这里出发去珠穆朗玛峰。|Shigatse là thành phố lớn thứ hai của Tây Tạng, nhiều du khách xuất phát từ đây đến đỉnh Everest.|日喀则海拔很高，刚到那里的游客要注意休息。|Shigatse ở độ cao lớn, du khách mới đến cần chú ý nghỉ ngơi.
+12753|《诗经》是中国最早的一部诗歌总集，里面收集了三百多首古代的诗歌。|"Kinh Thi" là tổng tập thơ ca sớm nhất của Trung Quốc, trong đó sưu tầm hơn ba trăm bài thơ cổ.|“关关雎鸠，在河之洲”是《诗经》里的名句。|"Quan quan thư cưu, tại hà chi châu" là câu thơ nổi tiếng trong "Kinh Thi".
+12754|荷花是一种常见的水生植物。|Hoa sen là một loài thực vật thủy sinh phổ biến.|这个湖里生活着很多水生动物。|Trong hồ này có rất nhiều động vật thủy sinh sinh sống.
+12755|苏东坡不仅是伟大的诗人，还很会做菜，据说东坡肉就是他发明的。|Tô Đông Pha không chỉ là nhà thơ vĩ đại mà còn nấu ăn rất giỏi, nghe nói món thịt Đông Pha là do ông sáng tạo.|苏东坡曾经在杭州做官，主持修建了苏堤。|Tô Đông Pha từng làm quan ở Hàng Châu và chủ trì xây dựng đê Tô.
+12756|苏格拉底是古希腊有名的哲学家。|Socrates là nhà triết học nổi tiếng của Hy Lạp cổ đại.|苏格拉底常常在街上和年轻人讨论问题。|Socrates thường thảo luận các vấn đề với những người trẻ trên đường phố.
+12757|《左传》是中国古代一部重要的历史著作，记录了春秋时期很多国家的历史。|"Tả truyện" là một bộ sử quan trọng của Trung Quốc cổ đại, ghi chép lịch sử của nhiều nước thời Xuân Thu.|他每天晚上都会读几页《左传》。|Tối nào anh ấy cũng đọc vài trang "Tả truyện".
+12758|泰山是中国有名的五岳之一，位于山东省。|Thái Sơn là một trong Ngũ Nhạc nổi tiếng của Trung Quốc, nằm ở tỉnh Sơn Đông.|很多人半夜开始爬泰山，为了在山顶看日出。|Nhiều người bắt đầu leo Thái Sơn từ nửa đêm để ngắm mặt trời mọc trên đỉnh núi.
+12759|“天问一号”成功到达火星，这是中国航天事业发展中一个重要的里程碑。|"Thiên Vấn 1" đã đến được sao Hỏa thành công, đây là một cột mốc quan trọng trong sự phát triển ngành hàng không vũ trụ Trung Quốc.|《天问》是屈原写的一首长诗，提出了很多关于天地自然的问题。|"Thiên vấn" là một bài thơ dài của Khuất Nguyên, đặt ra nhiều câu hỏi về trời đất tự nhiên.
+12760|森林里生活着各种飞禽走兽。|Trong rừng có đủ loại chim muông thú vật sinh sống.|这座公园里养着孔雀、天鹅等各种飞禽。|Công viên này nuôi đủ loại chim như công, thiên nga.
+12761|看到这个小孩子能说三种语言，大家都感到非常惊异。|Thấy đứa trẻ này nói được ba thứ tiếng, mọi người đều vô cùng kinh ngạc.|他用惊异的目光看着我，好像不认识我一样。|Anh ấy nhìn tôi bằng ánh mắt kinh ngạc, như thể không quen biết tôi.
+12762|这座小城位于中国西部的腹地，交通不太方便，但是风景非常美丽。|Thị trấn nhỏ này nằm sâu trong nội địa miền Tây Trung Quốc, giao thông không thuận tiện lắm nhưng phong cảnh rất đẹp.|这条铁路一直通到沙漠腹地。|Tuyến đường sắt này chạy thẳng vào giữa lòng sa mạc.
+12763|置身于这片大草原，我感到自己非常渺小。|Đứng giữa thảo nguyên mênh mông này, tôi cảm thấy bản thân thật nhỏ bé.|这件事和他有关，他不可能置身事外。|Chuyện này có liên quan đến anh ấy, anh ấy không thể đứng ngoài cuộc.
+12764|天黑以后，池塘里的荷花慢慢合拢了花瓣，好像也要睡觉了。|Sau khi trời tối, hoa sen trong ao từ từ khép cánh lại, như cũng sắp đi ngủ.|他把书合拢，放回了书架上。|Anh ấy gấp sách lại và đặt về giá sách.
+12765|你对书法有兴趣吗？|Bạn có hứng thú với thư pháp không?|如果你有兴趣，可以跟我们一起去爬山。|Nếu bạn có hứng thú thì có thể cùng chúng tôi đi leo núi.
+12766|这座小镇的建筑和周围的山水浑然一体，看起来就像一幅画。|Kiến trúc của thị trấn nhỏ này hòa quyện làm một với núi sông xung quanh, trông như một bức tranh.|他的书法和绘画浑然一体，风格十分独特。|Thư pháp và hội họa của ông ấy hòa quyện làm một, phong cách rất độc đáo.
+12767|他在这次比赛中取得了骄人的成绩，全家人都为他感到骄傲。|Anh ấy đạt thành tích đáng tự hào trong cuộc thi này, cả nhà đều tự hào về anh.|这家公司去年的销售业绩十分骄人。|Doanh số năm ngoái của công ty này rất ấn tượng.
+12768|这部电影讲述了一段悲壮的历史，很多观众看完以后久久不能平静。|Bộ phim kể về một giai đoạn lịch sử bi tráng, nhiều khán giả xem xong lâu lắm vẫn không thể bình tâm.|这首歌的旋律悲壮有力，让人热血沸腾。|Giai điệu bài hát này bi tráng mạnh mẽ, khiến người nghe sôi sục nhiệt huyết.
+12769|听到国歌响起的那一刻，他的心情激荡，眼里含满了泪水。|Khoảnh khắc nghe quốc ca vang lên, lòng anh ấy dâng trào cảm xúc, mắt ngấn lệ.|海浪激荡着岩石，发出巨大的响声。|Sóng biển vỗ mạnh vào ghềnh đá, phát ra tiếng động lớn.
+12770|他的事业心很强，常常加班到深夜。|Anh ấy rất tận tụy với sự nghiệp, thường làm thêm đến khuya.|一个人有事业心是好事，但也要照顾好家庭。|Một người có chí tiến thủ trong sự nghiệp là điều tốt, nhưng cũng phải chăm lo cho gia đình.
+12771|在很多人眼里，她是一个贤妻良母，把家里照顾得井井有条。|Trong mắt nhiều người, cô ấy là người vợ hiền mẹ đảm, chăm lo gia đình đâu ra đấy.|她既是贤妻良母，也是一位出色的医生。|Cô ấy vừa là vợ hiền mẹ đảm, vừa là một bác sĩ xuất sắc.
+12772|我们班新来了一位姓欧阳的同学，这是一个比较少见的复姓。|Lớp chúng tôi mới có một bạn họ Âu Dương, đây là một họ kép khá hiếm gặp.|欧阳修是宋代有名的文学家。|Âu Dương Tu là nhà văn nổi tiếng đời Tống.
+12773|这个马戏团的小丑表演逗得观众哈哈大笑。|Màn biểu diễn của chú hề trong đoàn xiếc này làm khán giả cười ha hả.|马戏团来我们城里演出了，孩子们都吵着要去看。|Đoàn xiếc đến thành phố chúng tôi biểu diễn, bọn trẻ đều đòi đi xem.
+12774|诚然，这个方法有一些缺点，但是在目前的情况下，它是最好的选择。|Đúng là cách này có một số nhược điểm, nhưng trong tình hình hiện nay, nó là lựa chọn tốt nhất.|他诚然很聪明，但是不够努力。|Cậu ấy quả thật rất thông minh, nhưng chưa đủ chăm chỉ.
+12775|小宝宝出世以后，全家人都忙得不得了，但是每个人都很开心。|Sau khi em bé chào đời, cả nhà bận rộn vô cùng, nhưng ai cũng rất vui.|孩子还没出世，他们就已经买好了婴儿床。|Đứa bé còn chưa ra đời, họ đã mua sẵn cũi em bé rồi.
+12776|仲夏的夜晚，我们坐在院子里乘凉，听着树上的蝉叫，看着天上的星星。|Đêm giữa hè, chúng tôi ngồi hóng mát trong sân, nghe ve kêu trên cây, ngắm sao trên trời.|莎士比亚写过一部喜剧，叫《仲夏夜之梦》。|Shakespeare từng viết một vở hài kịch tên là "Giấc mộng đêm hè".
+12777|他为人真率，有什么说什么，从来不在背后议论别人，所以朋友很多。|Anh ấy sống chân thật thẳng thắn, có gì nói nấy, không bao giờ bàn tán sau lưng người khác nên có rất nhiều bạn.|孩子们真率的笑容打动了在场的每一个人。|Nụ cười chân thật hồn nhiên của bọn trẻ đã làm xúc động tất cả mọi người có mặt.
+12778|京剧表演有一套固定的程式。|Biểu diễn Kinh kịch có một bộ khuôn thức cố định.|写公文要按照一定的程式。|Viết công văn phải theo một thể thức nhất định.
+12779|周总理一生为人民服务，到现在还有很多中国人非常怀念他。|Thủ tướng Chu cả đời phục vụ nhân dân, đến nay vẫn còn nhiều người Trung Quốc rất tưởng nhớ ông.|周总理一生勤俭，生活非常朴素。|Thủ tướng Chu cả đời cần kiệm, sống rất giản dị.
+12780|这家公司始终坚持顾客至上的原则。|Công ty này luôn kiên trì nguyên tắc khách hàng là trên hết.|在他看来，健康至上，其他都是次要的。|Theo anh ấy, sức khỏe là trên hết, những thứ khác đều là thứ yếu.
+12781|这对恋人手拉着手在西湖边散步。|Đôi tình nhân này nắm tay nhau đi dạo bên Tây Hồ.|他们从同学变成了恋人，最后结了婚。|Họ từ bạn học trở thành người yêu, cuối cùng đã kết hôn.
+12782|每种语言都有它固有的特点。|Mỗi ngôn ngữ đều có những đặc điểm vốn có của nó.|我们要打破固有的思维方式。|Chúng ta phải phá bỏ lối tư duy cố hữu.
+12783|这位年轻的教授才识过人，三十岁就已经在国际杂志上发表了很多论文。|Vị giáo sư trẻ này tài năng và hiểu biết hơn người, ba mươi tuổi đã công bố nhiều bài báo trên tạp chí quốc tế.|这个职位需要有才识、有经验的人来担任。|Vị trí này cần một người có tài năng, hiểu biết và kinh nghiệm đảm nhận.
+12784|他去过很多国家旅行，每次说起旅途中的趣事，总是津津乐道。|Anh ấy đã đi du lịch nhiều nước, mỗi lần kể chuyện thú vị trên đường đi đều say sưa không dứt.|这件趣事至今还被村里人津津乐道。|Chuyện thú vị này đến nay vẫn được người trong làng say sưa nhắc đến.
+12785|他在车祸中下肢受了重伤，经过半年的治疗和锻炼，现在终于可以走路了。|Anh ấy bị thương nặng ở chi dưới trong vụ tai nạn xe, sau nửa năm điều trị và tập luyện, giờ đã đi lại được.|长时间坐着不动，容易导致下肢血液循环不好。|Ngồi lâu không vận động dễ khiến máu ở chi dưới lưu thông kém.
+12786|他熬了一个通宵，眼睛充血，红红的，看起来非常疲劳。|Anh ấy thức trắng một đêm, mắt sung huyết đỏ ngầu, trông rất mệt mỏi.|感冒的时候鼻子充血，呼吸很不舒服。|Khi bị cảm, mũi bị sung huyết, thở rất khó chịu.
+12787|这位舞蹈演员的动作非常灵动，就像一只在花丛中飞舞的蝴蝶。|Động tác của vũ công này rất uyển chuyển linh hoạt, như một chú bướm bay lượn giữa khóm hoa.|这个小姑娘有一双灵动的大眼睛。|Cô bé này có một đôi mắt to lanh lợi.
+12788|女儿每天早上出门上学的时候，都会笑着跟我说：“妈妈，拜拜！”|Sáng nào con gái ra khỏi nhà đi học cũng cười nói với tôi: "Mẹ ơi, bái bai!"|我先走了，拜拜！明天见。|Tôi đi trước nhé, bye bye! Mai gặp lại.
+12789|这场比赛竞争十分惨烈，最后只有三个人进入了决赛。|Cuộc thi này cạnh tranh vô cùng khốc liệt, cuối cùng chỉ có ba người vào chung kết.|那场大火的场面十分惨烈，很多房子都被烧毁了。|Cảnh tượng trận hỏa hoạn ấy vô cùng thảm khốc, rất nhiều nhà cửa bị thiêu rụi.
+12790|有的工作只是工作，有的工作是你毕生的事业。|Có những công việc chỉ là công việc, có những công việc là sự nghiệp cả đời của bạn.|他把毕生的精力都献给了教育事业。|Ông ấy đã cống hiến trọn đời tâm sức cho sự nghiệp giáo dục.
+12791|茂密的大树为小鸟提供了庇护。|Những cây to rậm rạp là nơi che chở cho các chú chim nhỏ.|父母不能永远庇护孩子，孩子总要自己长大。|Cha mẹ không thể che chở con cái mãi mãi, con cái rồi cũng phải tự lớn lên.
+12792|他为人处世很有分寸，大家都愿意和他交往。|Anh ấy đối nhân xử thế rất có chừng mực, ai cũng muốn kết giao với anh.|这本书讲的是做人处世的道理。|Cuốn sách này nói về đạo lý làm người và cách cư xử ở đời.
+12793|孩子们纯真的笑容让人感到温暖。|Nụ cười trong sáng của bọn trẻ khiến người ta thấy ấm lòng.|他们之间的友谊非常纯真。|Tình bạn giữa họ vô cùng trong sáng.
+12794|院子里的那棵老槐树枝叶繁茂，夏天的时候，大家都喜欢在树下乘凉。|Cây hòe già trong sân cành lá sum suê, mùa hè ai cũng thích hóng mát dưới gốc cây.|雨水充足的地方，植物长得特别繁茂。|Ở những nơi mưa nhiều, cây cối mọc đặc biệt tươi tốt.
+12795|方才还是晴天，现在却下起雨来了。|Vừa nãy trời còn nắng, giờ lại đổ mưa rồi.|你方才说的话，我都听见了。|Những lời bạn vừa nói, tôi đều nghe thấy cả.
+12796|这个小女孩非常聪明可爱，大家都叫她“小精灵”。|Cô bé này rất thông minh đáng yêu, mọi người đều gọi em là "tiểu tiên nữ".|童话里的小精灵住在森林深处。|Những chú tiên nhỏ trong truyện cổ tích sống ở sâu trong rừng.
+12797|兄弟俩长得很像，性格却截然不同。|Hai anh em trông rất giống nhau, nhưng tính cách lại hoàn toàn khác biệt.|我们俩对这件事的看法截然相反。|Hai chúng tôi có quan điểm hoàn toàn trái ngược nhau về việc này.
+12798|秋天到了，田野里的稻子一片金黄，农民们开始忙着收割了。|Mùa thu đến, lúa ngoài đồng vàng óng một màu, nông dân bắt đầu tất bật gặt hái.|她把鸡蛋煎得两面金黄。|Cô ấy rán trứng vàng ruộm cả hai mặt.
+12799|一打开窗户，清新的空气扑面而来。|Vừa mở cửa sổ, không khí trong lành đã phả vào mặt.|春风扑面，带来了花草的香味。|Gió xuân phả vào mặt, mang theo hương thơm của hoa cỏ.
+12800|她的穿着很前卫，走在街上回头率很高。|Cô ấy ăn mặc rất táo bạo hợp mốt, đi trên phố rất nhiều người ngoái lại nhìn.|这位建筑师的设计理念非常前卫。|Ý tưởng thiết kế của kiến trúc sư này vô cùng tiên phong.
+H12605|ngày một; ngày càng (tăng, thay đổi dần theo ngày)
+H12613|doanh trại; trại lính
+H12621|Golmud (Cách Nhĩ Mộc), thành phố ở tỉnh Thanh Hải, Trung Quốc
+H12623|người Khách Gia (Hakka), một nhóm người Hán sống chủ yếu ở miền Nam Trung Quốc
+H12634|quỷ thần; ma quỷ và thần linh
+H12637|phiên trấn (thế lực quân sự cát cứ ở địa phương thời Đường)
+H12643|đồ đồng tráng men Cảnh Thái Lam (cloisonné), đặt theo niên hiệu Cảnh Thái nhà Minh
+H12645|bối rối; ngơ ngác; lúng túng
+H12646|gieo vần; hiệp vần
+H12656|Gia Cát Lượng (181–234), thừa tướng nước Thục thời Tam Quốc; (nghĩa bóng) người mưu trí
+H12665|cao ngạo; kiêu ngạo, khó gần
+H12666|giao đấu; đọ sức; chạm trán
+H12681|chuyển hướng; chuyển đổi (cơ chế, mô hình)
+H12714|đoạn tuyệt; cắt đứt quan hệ
+H12715|tuyệt tác (đỉnh cao khó ai vượt); khúc hát cuối cùng
+H12723|sứt mẻ; hư hỏng; khuyết thiếu
+H12731|đầu mối; manh mối; trật tự (của sự việc)
+H12739|Quách Mạt Nhược (1892–1978), nhà văn, nhà sử học Trung Quốc
+H12748|Lỗ Tấn (1881–1936), nhà văn hiện đại nổi tiếng nhất của Trung Quốc
+H12749|Hội Liên hiệp Văn học Nghệ thuật (viết tắt của 中国文学艺术界联合会)
+H12750|Tây Tạng
+H12752|Shigatse (Nhật Khách Tắc), thành phố ở Tây Tạng
+H12757|Tả truyện, bộ sử biên niên thời Xuân Thu
+H12759|Thiên Vấn (chương trình thám hiểm sao Hỏa của Trung Quốc); "Thiên vấn", bài thơ của Khuất Nguyên
+H12763|đặt mình vào; ở vào (hoàn cảnh nào đó)
+H12765|có hứng thú; quan tâm
+H12779|Thủ tướng Chu Ân Lai (1898–1976)
+H12787|linh hoạt; uyển chuyển; sinh động
+H12789|thảm khốc; khốc liệt
