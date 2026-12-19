@@ -1,0 +1,174 @@
+@BD19
+昨天下午下大雨，我没带伞，衣服都湿了。|Chiều hôm qua trời mưa to, tôi không mang ô, quần áo ướt hết.
+晚上回到家，我觉得头疼，还有点儿发烧。|Tối về đến nhà, tôi thấy đau đầu, còn hơi sốt.
+今天早上，我开始咳嗽，嗓子也很疼，就去了医院。|Sáng nay tôi bắt đầu ho, cổ họng cũng rất đau, nên đã đi bệnh viện.
+医生给我检查了一下，说我感冒了，不太严重。|Bác sĩ khám cho tôi một chút, nói tôi bị cảm, không nghiêm trọng lắm.
+我问要不要打针，医生说不用，吃点儿药就行。|Tôi hỏi có cần tiêm không, bác sĩ nói không cần, uống chút thuốc là được.
+医生告诉我，这个药一天吃三次，一次两片，饭后吃。|Bác sĩ dặn tôi, thuốc này mỗi ngày uống ba lần, mỗi lần hai viên, uống sau bữa ăn.
+他还说，我要多喝水，好好休息，别喝冰水。|Bác sĩ còn nói tôi phải uống nhiều nước, nghỉ ngơi cho tốt, đừng uống nước đá.
+我想明天去上班，可是医生说最好在家休息两天。|Tôi muốn mai đi làm, nhưng bác sĩ nói tốt nhất là ở nhà nghỉ hai ngày.
+吃了药，睡了一个下午，我觉得舒服多了。|Uống thuốc và ngủ cả buổi chiều, tôi thấy dễ chịu hơn nhiều.
+W=舒服|dễ chịu; 头疼|đau đầu; 发烧|sốt; 感冒|cảm cúm; 药|thuốc; 休息|nghỉ ngơi; 伞|ô, dù; 湿|ướt; 咳嗽|ho; 嗓子|cổ họng; 检查|kiểm tra, khám; 打针|tiêm; 严重|nghiêm trọng; 片|viên (lượng từ của thuốc); 最好|tốt nhất là
+@BD25
+今天下午，朋友小林问我晚上有没有空。|Chiều nay, bạn tôi là Tiểu Lâm hỏi tôi tối nay có rảnh không.
+她听说有一个新电影很好看，想和我一起去看。|Bạn ấy nghe nói có một bộ phim mới rất hay, muốn cùng tôi đi xem.
+这是一个中国电影，讲一个女孩去北京上大学的故事。|Đây là một bộ phim Trung Quốc, kể câu chuyện một cô gái lên Bắc Kinh học đại học.
+我觉得听起来不错，就马上说好。|Tôi thấy nghe có vẻ hay, liền đồng ý ngay.
+电影是七点半的，小林已经买好票了。|Phim chiếu lúc bảy giờ rưỡi, Tiểu Lâm đã mua vé rồi.
+电影院在学校东边，我们六点半在学校门口见面。|Rạp chiếu phim ở phía đông trường, sáu giờ rưỡi chúng tôi gặp nhau ở cổng trường.
+看电影以前，我们先去旁边的面馆吃了点儿东西。|Trước khi xem phim, chúng tôi ghé quán mì cạnh rạp ăn chút gì đó.
+电影真的很好看，让我想起了我的大学生活。|Bộ phim thật sự rất hay, khiến tôi nhớ lại thời đại học của mình.
+看完电影，我们高高兴兴地回家了。|Xem phim xong, chúng tôi vui vẻ về nhà.
+W=有空|rảnh; 电影|phim; 听说|nghe nói; 好看|hay, đẹp; 故事|câu chuyện; 听起来|nghe có vẻ; 票|vé; 电影院|rạp chiếu phim; 东边|phía đông; 门口|cổng, cửa; 见面|gặp mặt; 面馆|quán mì; 想起|nhớ ra, nhớ lại; 生活|cuộc sống
+@BD32
+中午，我和同事去公司旁边的饭馆吃饭。|Buổi trưa, tôi và đồng nghiệp đến quán ăn cạnh công ty ăn cơm.
+服务员给了我们菜单，说今天的鱼很新鲜。|Phục vụ đưa thực đơn cho chúng tôi, nói hôm nay cá rất tươi.
+鱼是红烧的，有一点儿辣，很多客人都喜欢。|Cá được om kiểu hồng thiêu, hơi cay một chút, nhiều khách rất thích.
+我们要了一条鱼、一个青菜和两碗米饭。|Chúng tôi gọi một con cá, một đĩa rau xanh và hai bát cơm.
+服务员说他们的饺子也很好吃，我们又要了一盘饺子。|Phục vụ nói sủi cảo ở quán cũng rất ngon, chúng tôi gọi thêm một đĩa sủi cảo.
+喝的有茶、果汁和啤酒，我们要了两杯绿茶。|Đồ uống có trà, nước hoa quả và bia, chúng tôi gọi hai cốc trà xanh.
+因为我们一点还要上班，所以请服务员快一点儿上菜。|Vì một giờ chúng tôi còn phải đi làm, nên nhờ phục vụ mang món ra nhanh một chút.
+红烧鱼非常好吃，饺子也不错。|Cá om hồng thiêu rất ngon, sủi cảo cũng khá.
+吃完饭，我们一共花了一百二十八块。|Ăn xong, chúng tôi tiêu tổng cộng một trăm hai mươi tám tệ.
+W=服务员|phục vụ; 菜单|thực đơn; 新鲜|tươi; 红烧|om kiểu hồng thiêu (kho với xì dầu, đường); 辣|cay; 客人|khách; 青菜|rau xanh; 碗|bát; 饺子|sủi cảo; 盘|đĩa; 果汁|nước hoa quả; 啤酒|bia; 上菜|mang món lên; 一共|tổng cộng; 同事|đồng nghiệp
+@BD34
+下个星期我要参加朋友的生日晚会，所以今天去商店买衣服。|Tuần sau tôi phải đi dự tiệc sinh nhật của bạn, nên hôm nay tôi đi cửa hàng mua quần áo.
+一进门，售货员就笑着说：“欢迎光临！”|Vừa vào cửa, người bán hàng đã tươi cười nói: "Chào mừng quý khách!"
+她给我看了一件衣服，说这是今年最新的。|Cô ấy cho tôi xem một chiếc áo, nói đây là kiểu mới nhất năm nay.
+衣服很漂亮，可是要两百块，有点儿贵。|Chiếc áo này rất đẹp, nhưng giá hai trăm tệ, hơi đắt.
+我请她便宜一点儿，她说一百八，不能再便宜了。|Tôi nhờ cô ấy bớt một chút, cô ấy nói một trăm tám mươi, không thể rẻ hơn nữa.
+我去试衣间试了试，觉得有点儿小。|Tôi vào phòng thử đồ mặc thử, thấy hơi chật.
+售货员又给我拿了一件大号的，有白色和红色两种。|Người bán hàng lại lấy cho tôi chiếc cỡ lớn, có hai màu trắng và đỏ.
+我很喜欢红色的，就买了一件。|Tôi rất thích màu đỏ, nên đã mua một chiếc.
+我用手机付了钱。|Tôi trả tiền bằng điện thoại.
+我想，朋友们一定也会喜欢。|Tôi nghĩ các bạn chắc chắn cũng sẽ thích.
+W=衣服|quần áo; 参加|tham gia, dự; 晚会|buổi tiệc tối, dạ hội; 售货员|người bán hàng; 欢迎光临|chào mừng quý khách; 贵|đắt; 便宜|rẻ; 试|thử; 试衣间|phòng thử đồ; 大号|cỡ lớn; 白色|màu trắng; 红色|màu đỏ; 付钱|trả tiền; 漂亮|đẹp
+@BD52
+今天我第一次来这个城市，想去火车站，可是不认识路。|Hôm nay lần đầu tôi đến thành phố này, muốn đi ga tàu nhưng không biết đường.
+我问了路边的一位老人。|Tôi hỏi một cụ già bên đường.
+他告诉我，一直往前走，到路口往右走就到了。|Cụ bảo tôi cứ đi thẳng về phía trước, đến ngã tư rẽ phải là tới.
+火车站离这儿不太远，走路十分钟就到了。|Ga tàu cách đây không xa lắm, đi bộ mười phút là tới.
+路口有一个大超市，很容易找。|Ở ngã tư có một siêu thị lớn, rất dễ tìm.
+他说我也可以坐三路公共汽车，两站就到。|Cụ nói tôi cũng có thể đi xe buýt số 3, hai bến là tới.
+车站就在前边，银行的对面。|Bến xe ở ngay phía trước, đối diện ngân hàng.
+我的行李不多，所以我决定走路去。|Hành lý của tôi không nhiều, nên tôi quyết định đi bộ.
+老人还告诉我，火车站旁边有一家饭馆，菜很好吃。|Cụ còn nói với tôi, cạnh ga tàu có một quán ăn, món ăn rất ngon.
+我对他说“谢谢”，他笑着祝我旅行快乐。|Tôi nói "cảm ơn" với cụ, cụ cười chúc tôi đi chơi vui vẻ.
+W=火车站|ga tàu hỏa; 认识|quen, biết; 一直|thẳng, liên tục; 往|về phía; 路口|ngã tư; 右|bên phải; 离|cách; 超市|siêu thị; 容易|dễ; 公共汽车|xe buýt; 站|bến, trạm; 银行|ngân hàng; 对面|đối diện; 行李|hành lý; 旅行|du lịch
+@BD53
+今天早上，我的同学小明脸色不太好。|Sáng nay, sắc mặt của Tiểu Minh, bạn cùng lớp tôi, không tốt lắm.
+他说他头疼，还有点儿发烧。|Cậu ấy nói bị đau đầu, còn hơi sốt.
+他从昨天晚上开始发烧，今天早上还是三十八度。|Cậu ấy sốt từ tối hôm qua, sáng nay vẫn còn ba mươi tám độ.
+他已经吃了药，可是我觉得他应该去医院看看。|Cậu ấy đã uống thuốc rồi, nhưng tôi thấy cậu ấy nên đi bệnh viện khám.
+医院离学校不远，我陪他坐出租车去，十分钟就到了。|Bệnh viện cách trường không xa, tôi đi cùng cậu ấy bằng taxi, mười phút là tới.
+小明下午还有课，他很担心。|Chiều nay Tiểu Minh còn có tiết học, cậu ấy rất lo.
+我告诉他别担心，我会帮他跟老师说一下，身体最重要。|Tôi bảo cậu ấy đừng lo, tôi sẽ nói với thầy giúp cậu ấy, sức khỏe là quan trọng nhất.
+回来以后，他多喝水，很早就睡觉了。|Về rồi, cậu ấy uống nhiều nước, đi ngủ từ rất sớm.
+晚上他给我打电话，说觉得好多了，还说我真是他的好朋友。|Buổi tối cậu ấy gọi điện cho tôi, nói đã thấy đỡ nhiều, còn nói tôi đúng là bạn tốt của cậu ấy.
+W=脸色|sắc mặt; 头疼|đau đầu; 发烧|sốt; 度|độ; 药|thuốc; 应该|nên; 医院|bệnh viện; 陪|đi cùng; 出租车|taxi; 担心|lo lắng; 身体|sức khỏe, cơ thể; 重要|quan trọng; 打电话|gọi điện thoại
+@BD55
+我学汉语已经一年了。|Tôi học tiếng Trung đã được một năm rồi.
+很多人问我：“汉语难吗？”|Nhiều người hỏi tôi: "Tiếng Trung có khó không?"
+我觉得说汉语不太难，但是写汉字很难。|Tôi thấy nói tiếng Trung không khó lắm, nhưng viết chữ Hán thì rất khó.
+所以我每天练习一个小时。|Vì vậy ngày nào tôi cũng luyện tập một tiếng.
+我每天写二十个汉字，第二天再写一次，这样就不容易忘。|Mỗi ngày tôi viết hai mươi chữ Hán, ngày hôm sau viết lại một lần, như vậy sẽ không dễ quên.
+中国人说得慢的话，我能听懂一些；说得快的话，我就听不懂了。|Nếu người Trung Quốc nói chậm, tôi có thể nghe hiểu một phần; nếu nói nhanh thì tôi không hiểu được.
+为了练习听力，我常常看中国电影。|Để luyện nghe, tôi thường xem phim Trung Quốc.
+我学汉语，是因为我想去中国留学，以后还想当汉语老师。|Tôi học tiếng Trung vì tôi muốn sang Trung Quốc du học, sau này còn muốn làm giáo viên tiếng Trung.
+我的朋友说我很努力，她也想学汉语。|Bạn tôi nói tôi rất chăm chỉ, bạn ấy cũng muốn học tiếng Trung.
+现在，我们每天一起学习，一起进步。|Bây giờ, ngày nào chúng tôi cũng cùng nhau học, cùng nhau tiến bộ.
+W=觉得|cảm thấy; 难|khó; 但是|nhưng; 汉字|chữ Hán; 练习|luyện tập; 小时|tiếng, giờ đồng hồ; 第二天|ngày hôm sau; 容易|dễ; 听力|kỹ năng nghe; 听懂|nghe hiểu; 电影|phim; 留学|du học; 当|làm, trở thành; 努力|chăm chỉ, cố gắng; 进步|tiến bộ
+@BD08
+今天我要坐飞机去中国出差，早上九点就到了机场。|Hôm nay tôi phải đi máy bay sang Trung Quốc công tác, chín giờ sáng đã đến sân bay.
+我先去柜台办手续，把护照和机票给了工作人员。|Tôi đến quầy làm thủ tục trước, đưa hộ chiếu và vé máy bay cho nhân viên.
+我想要一个靠窗的座位，可是靠窗的座位已经没有了。|Tôi muốn một chỗ ngồi cạnh cửa sổ, nhưng chỗ cạnh cửa sổ đã hết rồi.
+工作人员问我靠走廊的可以吗，我说没关系，坐在走廊边上去洗手间比较方便。|Nhân viên hỏi tôi chỗ cạnh lối đi có được không, tôi nói không sao, ngồi cạnh lối đi thì đi nhà vệ sinh tiện hơn.
+我有一个箱子要托运，大概二十公斤，还有一个小包要带上飞机。|Tôi có một chiếc vali cần ký gửi, khoảng hai mươi cân, còn một túi nhỏ mang lên máy bay.
+我告诉她，充电宝在小包里，因为充电宝不能托运，只能随身带。|Tôi nói với cô ấy, sạc dự phòng ở trong túi nhỏ, vì sạc dự phòng không được ký gửi, chỉ được mang theo người.
+我的箱子二十一公斤，没有超重。|Vali của tôi hai mươi mốt cân, không quá cân.
+她说飞机会按时起飞，十一点半开始登机，请我提前二十分钟到登机口。|Cô ấy nói máy bay sẽ cất cánh đúng giờ, mười một giờ rưỡi bắt đầu lên máy bay, đề nghị tôi đến cửa lên máy bay trước hai mươi phút.
+然后，她把登机牌给了我，我的登机口是十二号。|Sau đó, cô ấy đưa thẻ lên máy bay cho tôi, cửa lên máy bay của tôi là số mười hai.
+过了安检以后，我往左走，一直走就到了十二号登机口。|Qua kiểm tra an ninh, tôi rẽ trái, cứ đi thẳng là đến cửa số mười hai.
+离登机还有一个多小时，我买了一杯咖啡，坐下来看书。|Còn hơn một tiếng nữa mới lên máy bay, tôi mua một cốc cà phê, ngồi xuống đọc sách.
+W=出差|đi công tác; 柜台|quầy; 手续|thủ tục; 护照|hộ chiếu; 靠窗|cạnh cửa sổ; 座位|chỗ ngồi; 走廊|hành lang, lối đi; 托运|ký gửi; 充电宝|sạc dự phòng; 随身|mang theo người; 超重|quá cân; 起飞|cất cánh; 登机口|cửa lên máy bay; 登机牌|thẻ lên máy bay; 安检|kiểm tra an ninh
+@BD87
+我是越南明光公司的销售经理，我姓阮。|Tôi là giám đốc kinh doanh của công ty Minh Quang Việt Nam, tôi họ Nguyễn.
+上个星期，我第一次去中国见一位新客户。|Tuần trước, lần đầu tiên tôi sang Trung Quốc gặp một khách hàng mới.
+客户姓王，负责他们公司的采购。|Khách hàng họ Vương, phụ trách mua hàng của công ty họ.
+见面的时候，我们先互相给了名片，我还对他说了一句“请多关照”。|Khi gặp mặt, chúng tôi trao danh thiếp cho nhau trước, tôi còn nói với ông ấy một câu "Mong được chiếu cố".
+这次我带去了一些样品，是我们公司做的茶杯。|Lần này tôi mang theo một số hàng mẫu, là những chiếc cốc trà do công ty chúng tôi làm.
+王经理觉得这些茶杯做得很漂亮，问我是不是手工做的。|Giám đốc Vương thấy những chiếc cốc này làm rất đẹp, hỏi tôi có phải làm thủ công không.
+我告诉他，这些茶杯都是工人用手做的，所以每个都有点儿不一样。|Tôi nói với ông ấy, những chiếc cốc này đều do công nhân làm bằng tay, vì vậy mỗi chiếc đều hơi khác nhau.
+一个茶杯十五块人民币，如果买一千个以上，可以便宜百分之十。|Một chiếc cốc giá mười lăm tệ, nếu mua từ một nghìn chiếc trở lên thì được giảm mười phần trăm.
+王经理觉得价格还可以，又问我们多长时间能把货送到。|Giám đốc Vương thấy giá cả cũng được, lại hỏi chúng tôi bao lâu thì giao được hàng.
+我说一般二十天左右，如果着急，也可以快一点儿。|Tôi nói thường khoảng hai mươi ngày, nếu gấp cũng có thể nhanh hơn một chút.
+他说要先跟同事商量一下，下个星期给我打电话。|Ông ấy nói phải bàn bạc với đồng nghiệp trước, tuần sau sẽ gọi điện cho tôi.
+我把样品留给了他，中午他还请我吃了饭。|Tôi để lại hàng mẫu cho ông ấy, buổi trưa ông ấy còn mời tôi ăn cơm.
+W=销售|bán hàng; 经理|giám đốc; 客户|khách hàng; 负责|phụ trách; 采购|mua hàng; 互相|lẫn nhau; 名片|danh thiếp; 关照|chiếu cố, giúp đỡ; 样品|hàng mẫu; 手工|thủ công; 价格|giá cả; 以上|trở lên; 着急|gấp, sốt ruột; 商量|bàn bạc
+@BD06
+上个月，我参加了一次很重要的面试。|Tháng trước, tôi đã tham gia một buổi phỏng vấn rất quan trọng.
+那天，面试官先请我简单介绍一下自己。|Hôm đó, đầu tiên người phỏng vấn mời tôi giới thiệu ngắn gọn về bản thân.
+我告诉他，我叫阿明，今年二十四岁，大学学的是国际贸易，会说中文和英语。|Tôi nói với ông ấy, tôi tên là A Minh, năm nay hai mươi bốn tuổi, ở đại học học ngành thương mại quốc tế, biết nói tiếng Trung và tiếng Anh.
+接着，他问我为什么想来他们公司。|Tiếp đó, ông ấy hỏi tôi tại sao muốn vào công ty họ.
+我回答说，贵公司在越南发展很快，我希望能在这里积累经验，跟公司一起成长。|Tôi trả lời rằng quý công ty phát triển rất nhanh ở Việt Nam, tôi hy vọng có thể tích lũy kinh nghiệm ở đây, cùng trưởng thành với công ty.
+然后，面试官想了解我以前的工作经验。|Sau đó, người phỏng vấn muốn tìm hiểu kinh nghiệm làm việc trước đây của tôi.
+大四的时候，我在一家进出口公司实习了半年，主要负责联系中国客户。|Năm thứ tư đại học, tôi thực tập nửa năm ở một công ty xuất nhập khẩu, chủ yếu phụ trách liên hệ với khách hàng Trung Quốc.
+他又问我实习的时候遇到过什么困难，是怎么解决的。|Ông ấy lại hỏi khi thực tập tôi đã gặp khó khăn gì, đã giải quyết thế nào.
+我讲了一件事：有一次，客户突然要求提前一个星期发货，时间非常紧张。|Tôi kể một chuyện: có một lần, khách hàng đột nhiên yêu cầu giao hàng sớm một tuần, thời gian vô cùng gấp.
+我马上跟工厂商量，重新安排了生产计划，最后按时把货发了出去。|Tôi lập tức bàn bạc với nhà máy, sắp xếp lại kế hoạch sản xuất, cuối cùng đã gửi hàng đi đúng hạn.
+面试官点了点头，又问我有什么缺点。|Người phỏng vấn gật đầu, lại hỏi tôi có khuyết điểm gì.
+我诚实地说，我做事有时候太着急，不过现在我会先列好计划，再一步一步地完成。|Tôi thành thật nói rằng đôi khi tôi làm việc quá vội vàng, nhưng bây giờ tôi sẽ lập kế hoạch trước, rồi hoàn thành từng bước một.
+最后，他问我如果被录取，什么时候可以开始上班，我说下个月一号就可以。|Cuối cùng, ông ấy hỏi nếu được tuyển thì khi nào tôi có thể bắt đầu đi làm, tôi nói mùng một tháng sau là được.
+面试结束的时候，他说下周会通知我结果，我真诚地感谢他给了我这次机会。|Khi buổi phỏng vấn kết thúc, ông ấy nói tuần sau sẽ thông báo kết quả cho tôi, tôi chân thành cảm ơn ông ấy đã cho tôi cơ hội này.
+一个星期以后，我接到了公司的电话：我被录取了！|Một tuần sau, tôi nhận được điện thoại của công ty: tôi đã được tuyển!
+W=面试|phỏng vấn; 简单|đơn giản, ngắn gọn; 国际贸易|thương mại quốc tế; 积累|tích lũy; 经验|kinh nghiệm; 成长|trưởng thành; 实习|thực tập; 负责|phụ trách; 客户|khách hàng; 解决|giải quyết; 提前|sớm hơn, trước thời hạn; 商量|bàn bạc; 按时|đúng giờ, đúng hạn; 缺点|khuyết điểm; 诚实|thành thật; 录取|tuyển, nhận; 通知|thông báo
+@BD88
+上个星期，我作为越南明光公司的采购员，去中国一家公司询价。|Tuần trước, với tư cách nhân viên thu mua của công ty Minh Quang Việt Nam, tôi đến một công ty Trung Quốc để hỏi giá.
+负责接待我的是王先生，他很热情，请我先坐下来喝杯茶。|Người phụ trách tiếp đón tôi là ông Vương, ông ấy rất nhiệt tình, mời tôi ngồi xuống uống chén trà trước.
+我们对他们公司的一款产品很感兴趣，所以我先问了价格。|Chúng tôi rất quan tâm đến một sản phẩm của công ty họ, nên tôi hỏi giá trước.
+王先生说，如果订购一千件以上，每件二十美元。|Ông Vương nói, nếu đặt mua từ một nghìn chiếc trở lên, mỗi chiếc hai mươi đô la Mỹ.
+我觉得这个价格有点儿高，希望他能再便宜一些。|Tôi thấy giá này hơi cao, mong ông ấy có thể giảm thêm một chút.
+他解释说，这已经是最低的价格了，因为他们用的材料质量都很好。|Ông ấy giải thích rằng đây đã là giá thấp nhất rồi, vì nguyên liệu họ dùng đều có chất lượng rất tốt.
+我告诉他，我们这次打算订购的数量比较大，可能有五千件左右，以后还会长期合作。|Tôi nói với ông ấy rằng số lượng chúng tôi định đặt lần này khá lớn, có thể khoảng năm nghìn chiếc, sau này còn hợp tác lâu dài.
+听了这些话，王先生说如果订购五千件，可以给我们打九五折。|Nghe vậy, ông Vương nói nếu đặt năm nghìn chiếc thì có thể giảm giá năm phần trăm cho chúng tôi.
+我还是觉得有点儿贵，就问他能不能打九折。|Tôi vẫn thấy hơi đắt, bèn hỏi ông ấy có thể giảm mười phần trăm không.
+他说这件事他做不了主，得先问问老板，有消息会马上告诉我。|Ông ấy nói việc này ông ấy không tự quyết được, phải hỏi ông chủ trước, có tin sẽ báo cho tôi ngay.
+另外，我还了解到，价格里不包括运费，运费要根据数量和地址另外计算。|Ngoài ra, tôi còn được biết giá chưa bao gồm phí vận chuyển, phí vận chuyển phải tính riêng tùy theo số lượng và địa chỉ.
+我请他把详细的报价单发到我的邮箱，他答应当天下午就发给我。|Tôi nhờ ông ấy gửi bảng báo giá chi tiết vào hộp thư của tôi, ông ấy hứa ngay chiều hôm đó sẽ gửi cho tôi.
+报价单里会写清楚每种产品的价格和交货时间。|Trong bảng báo giá sẽ ghi rõ giá và thời gian giao hàng của từng loại sản phẩm.
+回到公司以后，我把情况告诉了经理，我们商量了一下，第二天就给了王先生答复。|Về đến công ty, tôi báo tình hình cho giám đốc, chúng tôi bàn bạc một chút, ngày hôm sau đã trả lời ông Vương.
+W=询价|hỏi giá; 采购员|nhân viên thu mua; 接待|tiếp đón; 产品|sản phẩm; 价格|giá cả; 订购|đặt mua; 材料|nguyên liệu, vật liệu; 质量|chất lượng; 数量|số lượng; 合作|hợp tác; 打折|giảm giá; 做主|quyết định, làm chủ; 运费|phí vận chuyển; 计算|tính toán; 报价单|bảng báo giá; 商量|bàn bạc; 答复|trả lời
+@BD89
+我们公司从中国订了一批货，这批货很急，最晚下个月十号就要到。|Công ty chúng tôi đặt một lô hàng từ Trung Quốc, lô hàng này rất gấp, muộn nhất ngày mùng mười tháng sau phải đến.
+所以，我专门去找李经理谈交货时间的问题。|Vì vậy, tôi đặc biệt đến gặp giám đốc Lý để bàn về vấn đề thời gian giao hàng.
+李经理说，他们一定尽量满足我们的要求，可是生产需要三个星期，再加上运输，时间有点儿紧。|Giám đốc Lý nói họ nhất định sẽ cố gắng đáp ứng yêu cầu của chúng tôi, nhưng sản xuất cần ba tuần, cộng thêm vận chuyển, thời gian hơi gấp.
+原来，最近他们的订单特别多，工人每天都在加班，生产线一刻也没停过。|Hóa ra gần đây đơn hàng của họ đặc biệt nhiều, công nhân ngày nào cũng tăng ca, dây chuyền sản xuất không dừng phút nào.
+我们最需要的是第一批五百件，于是我问他能不能先发一部分。|Thứ chúng tôi cần nhất là lô đầu tiên năm trăm chiếc, vì thế tôi hỏi ông ấy có thể gửi trước một phần không.
+李经理同意先空运五百件，其余的海运。|Giám đốc Lý đồng ý gửi trước năm trăm chiếc bằng đường hàng không, phần còn lại đi đường biển.
+从他们那里到胡志明市，海运一般要十天左右。|Từ chỗ họ đến Thành phố Hồ Chí Minh, đường biển thường mất khoảng mười ngày.
+关于运费，我们说好空运的费用由我们负责，海运的费用由他们承担。|Về phí vận chuyển, chúng tôi thống nhất phí đường hàng không do chúng tôi chịu, phí đường biển do họ gánh.
+我还担心他们不能按时交货。|Tôi còn lo họ không giao hàng đúng hạn.
+李经理请我放心，他说会把交货时间写进合同里，如果晚了，他们会按合同赔偿。|Giám đốc Lý bảo tôi yên tâm, ông ấy nói sẽ ghi thời gian giao hàng vào hợp đồng, nếu chậm họ sẽ bồi thường theo hợp đồng.
+另外，货到了以后，如果发现质量有问题，我们可以在收货后七天内联系他们，他们负责退换。|Ngoài ra, sau khi hàng đến, nếu phát hiện có vấn đề về chất lượng, chúng tôi có thể liên hệ với họ trong vòng bảy ngày kể từ khi nhận hàng, họ chịu trách nhiệm đổi trả.
+谈完这些问题，我放心多了。|Bàn xong những vấn đề này, tôi yên tâm hơn nhiều.
+我们决定第二天上午就签合同，希望以后合作愉快。|Chúng tôi quyết định sáng hôm sau sẽ ký hợp đồng, mong sau này hợp tác vui vẻ.
+W=交货|giao hàng; 批|lô (hàng); 尽量|cố gắng hết mức; 满足|đáp ứng; 生产|sản xuất; 运输|vận chuyển; 订单|đơn hàng; 加班|tăng ca; 空运|vận chuyển hàng không; 其余|phần còn lại; 海运|vận chuyển đường biển; 承担|gánh vác, chịu; 按时|đúng hạn; 合同|hợp đồng; 赔偿|bồi thường; 退换|đổi trả
+@BD93
+上周一早上，售后部的小李接到了一个投诉电话。|Sáng thứ Hai tuần trước, Tiểu Lý ở bộ phận hậu mãi nhận được một cuộc điện thoại khiếu nại.
+打电话的是河内明光贸易公司的阮红女士，她们上个月在公司订了一千套茶具。|Người gọi là bà Nguyễn Hồng của công ty thương mại Minh Quang Hà Nội, tháng trước họ đã đặt một nghìn bộ ấm chén ở công ty.
+阮女士说，上周收到的货有一部分损坏了，大约有五十件，包装箱也被压坏了。|Bà Nguyễn nói lô hàng nhận tuần trước có một phần bị hư hỏng, khoảng năm mươi chiếc, thùng đóng gói cũng bị đè hỏng.
+小李很快查到了她的订单，先向她表示歉意，然后仔细询问了损坏的情况。|Tiểu Lý nhanh chóng tra được đơn hàng của bà, trước tiên bày tỏ lời xin lỗi, sau đó hỏi kỹ tình hình hư hỏng.
+阮女士收货的时候就发现箱子变形了，所以小李判断，货很可能是在运输过程中被压坏的。|Khi nhận hàng bà Nguyễn đã phát hiện thùng bị méo, nên Tiểu Lý phán đoán hàng rất có thể bị đè hỏng trong quá trình vận chuyển.
+按照规定，收货时应该请司机签字确认，可是当时司机急着走，她们只拍了照片。|Theo quy định, khi nhận hàng nên mời tài xế ký xác nhận, nhưng lúc đó tài xế vội đi, họ chỉ chụp ảnh.
+小李告诉她，有照片就可以，请她把照片发过来，公司核实以后会马上补发。|Tiểu Lý nói với bà có ảnh là được, nhờ bà gửi ảnh qua, công ty xác minh xong sẽ gửi bù ngay.
+阮女士最关心的是时间，因为这批货她们下个星期就要用。|Điều bà Nguyễn quan tâm nhất là thời gian, vì tuần sau họ đã phải dùng lô hàng này.
+小李非常理解客户的心情，于是决定改用空运，运费由公司承担，保证三天之内送到。|Tiểu Lý rất hiểu tâm trạng của khách hàng, vì thế quyết định chuyển sang vận chuyển đường hàng không, phí do công ty chịu, bảo đảm giao đến trong vòng ba ngày.
+不过，阮女士也直接指出，这已经不是第一次出现这种问题了。|Tuy nhiên, bà Nguyễn cũng thẳng thắn chỉ ra rằng đây không phải lần đầu xảy ra vấn đề này.
+上次也有十几个杯子破了，虽然数量不多，但是对她们的销售影响很大。|Lần trước cũng có hơn chục chiếc cốc bị vỡ, tuy số lượng không nhiều nhưng ảnh hưởng rất lớn đến việc kinh doanh của họ.
+小李认真记下了她反映的问题，并表示会马上报告经理，请包装部门查明原因。|Tiểu Lý ghi chép cẩn thận những vấn đề bà phản ánh, đồng thời cho biết sẽ báo cáo giám đốc ngay, đề nghị bộ phận đóng gói tìm rõ nguyên nhân.
+挂电话之前，小李再次感谢她的理解，并承诺处理结果一出来，就第一时间通知她。|Trước khi cúp máy, Tiểu Lý một lần nữa cảm ơn sự thông cảm của bà, và cam kết có kết quả xử lý sẽ thông báo cho bà ngay lập tức.
+第二天，包装部门就找到了原因：箱子里面的泡沫太薄，经不起长途运输。|Ngày hôm sau, bộ phận đóng gói đã tìm ra nguyên nhân: lớp xốp bên trong thùng quá mỏng, không chịu nổi vận chuyển đường dài.
+于是公司决定，以后所有出口的茶具都要换成更厚的泡沫和更结实的箱子。|Vì thế công ty quyết định, sau này tất cả bộ ấm chén xuất khẩu đều phải dùng xốp dày hơn và thùng chắc chắn hơn.
+三天以后，补发的茶具按时到了河内，阮女士特意打来电话表示满意。|Ba ngày sau, bộ ấm chén gửi bù đến Hà Nội đúng hạn, bà Nguyễn đặc biệt gọi điện đến bày tỏ sự hài lòng.
+通过这件事，小李深深地体会到：处理投诉不仅要解决眼前的问题，更要找到问题的根源，防止同样的事情再次发生。|Qua việc này, Tiểu Lý thấm thía rằng: xử lý khiếu nại không chỉ phải giải quyết vấn đề trước mắt, mà còn phải tìm ra gốc rễ của vấn đề, ngăn chặn chuyện tương tự xảy ra lần nữa.
+W=售后|hậu mãi; 投诉|khiếu nại; 茶具|bộ ấm chén; 损坏|hư hỏng; 包装|đóng gói; 订单|đơn hàng; 变形|biến dạng, méo; 运输|vận chuyển; 签字|ký tên; 确认|xác nhận; 核实|xác minh; 补发|gửi bù; 空运|vận chuyển đường hàng không; 承担|chịu, gánh vác; 反映|phản ánh; 查明|tìm rõ, điều tra rõ; 根源|gốc rễ, nguồn gốc
