@@ -1,0 +1,12 @@
+/** TẠM: thêm/cập nhật bài Luyện đọc mới (FILE) – ghi cột A–K */
+function tamXemMC() {
+  const R = JSON.parse(UrlFetchApp.fetch('https://raw.githubusercontent.com/le-hye/hantuviet/main/sotay-audio/tools/rd/FILE?t=' + Date.now()).getContentText());
+  const d = docData_(); let up = 0, add = 0;
+  const have = {}; d.rows.forEach(x => have[x.code] = x.row);
+  Object.keys(R).forEach(k => { const v = R[k];
+    if (have[k]) { d.sh.getRange(have[k], 1, 1, 11).setValues([v]); up++; }
+    else { d.sh.appendRow(v); add++; } });
+  try { cacheXoaHet_(); } catch (e) {}
+  try { renderDocList_(sheet_(READ3)); } catch (e) { Logger.log('list: ' + e); }
+  Logger.log('Luyện đọc: thêm ' + add + ', cập nhật ' + up + ' bài');
+}
