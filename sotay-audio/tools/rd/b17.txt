@@ -1,0 +1,40 @@
+@BD44
+今天九月十号，星期三。|Hôm nay là ngày 10 tháng 9, thứ Tư.
+明天是我的生日，我二十岁了。|Ngày mai là sinh nhật tôi, tôi hai mươi tuổi rồi.
+我的朋友小王知道了，很高兴。|Bạn tôi là Tiểu Vương biết chuyện, rất vui.
+他说，明天请我吃饭。|Bạn ấy nói ngày mai sẽ mời tôi ăn cơm.
+我们明天中午去学校前面的饭店。|Trưa mai chúng tôi sẽ đến nhà hàng phía trước trường.
+我很喜欢那儿的菜。|Tôi rất thích món ăn ở đó.
+W=号|ngày (trong tháng); 星期|tuần, thứ; 生日|sinh nhật; 岁|tuổi; 请|mời; 高兴|vui; 饭店|nhà hàng
+@BD45
+今天下午，我去商店买水果。|Chiều nay tôi đi cửa hàng mua hoa quả.
+商店里的苹果很大，也很好看。|Táo ở cửa hàng rất to, lại rất đẹp.
+我问苹果多少钱一斤，卖苹果的人说五块。|Tôi hỏi táo bao nhiêu tiền một cân, người bán táo nói năm đồng.
+我很喜欢吃苹果，就买了三斤。|Tôi rất thích ăn táo, nên đã mua ba cân.
+三斤一共十五块钱。|Ba cân tổng cộng mười lăm đồng.
+回家以后，我和妈妈一起吃苹果，苹果很好吃。|Về nhà, tôi và mẹ cùng ăn táo, táo rất ngon.
+W=水果|hoa quả; 苹果|táo; 多少|bao nhiêu; 钱|tiền; 斤|cân (nửa ký); 卖|bán; 一共|tổng cộng
+@BD47
+今天天气很热，我不想出去。|Hôm nay trời rất nóng, tôi không muốn ra ngoài.
+电视上说明天会下雨。|Trên ti vi nói ngày mai sẽ mưa.
+我给朋友打电话，问他明天想做什么。|Tôi gọi điện cho bạn, hỏi bạn ấy ngày mai muốn làm gì.
+他说下雨天不想出去。|Bạn ấy nói ngày mưa không muốn ra ngoài.
+我们说好了，明天在我家看电影。|Chúng tôi hẹn nhau rồi, ngày mai ở nhà tôi xem phim.
+我很喜欢和朋友一起看电影。|Tôi rất thích cùng bạn bè xem phim.
+W=天气|thời tiết; 热|nóng; 电视|ti vi; 明天|ngày mai; 下雨|mưa; 打电话|gọi điện thoại; 电影|phim
+@BD49
+今天上午，我给李老师打电话。|Sáng nay tôi gọi điện cho thầy Lý.
+我是李老师的学生，我叫大明。|Tôi là học sinh của thầy Lý, tôi tên là Đại Minh.
+李老师不在家，他去医院了。|Thầy Lý không có nhà, thầy đi bệnh viện rồi.
+他家里的人说，他下午四点回来。|Người nhà thầy nói bốn giờ chiều thầy sẽ về.
+我说下午再给老师打电话。|Tôi nói chiều sẽ gọi lại cho thầy.
+下午四点，我再打电话，李老师在家了。|Bốn giờ chiều, tôi gọi lại, thầy Lý đã ở nhà.
+W=打电话|gọi điện thoại; 老师|thầy giáo, cô giáo; 学生|học sinh; 医院|bệnh viện; 下午|buổi chiều; 回来|trở về; 再|lại, nữa
+@BD50
+中午我和朋友去吃饭。|Buổi trưa tôi và bạn đi ăn cơm.
+学校前面有一个饭店，我们去了那个饭店。|Phía trước trường có một nhà hàng, chúng tôi đến nhà hàng đó.
+我想吃米饭和菜，朋友也想吃米饭。|Tôi muốn ăn cơm và rau, bạn tôi cũng muốn ăn cơm.
+我喝水，朋友喝茶。|Tôi uống nước, bạn tôi uống trà.
+那个饭店的菜很好吃，也不贵。|Món ăn ở nhà hàng đó rất ngon, cũng không đắt.
+我们都很喜欢那儿。|Chúng tôi đều rất thích nơi đó.
+W=中午|buổi trưa; 想|muốn; 饭店|nhà hàng; 米饭|cơm; 菜|món ăn, rau; 水|nước; 茶|trà

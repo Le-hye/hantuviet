@@ -1,0 +1,137 @@
+{
+ "BD44": {
+  "han": [
+   "今天九月十号，星期三。",
+   "明天是我的生日，我二十岁了。",
+   "我的朋友小王知道了，很高兴。",
+   "他说，明天请我吃饭。",
+   "我们明天中午去学校前面的饭店。",
+   "我很喜欢那儿的菜。"
+  ],
+  "py": [
+   "Jīntiān jiǔyuè shí hào, xīngqīsān.",
+   "Míngtiān shì wǒ de shēngrì, wǒ èrshí suì le.",
+   "Wǒ de péngyou Xiǎo Wáng zhīdao le, hěn gāoxìng.",
+   "Tā shuō, míngtiān qǐng wǒ chīfàn.",
+   "Wǒmen míngtiān zhōngwǔ qù xuéxiào qiánmiàn de fàndiàn.",
+   "Wǒ hěn xǐhuan nàr de cài."
+  ],
+  "vi": [
+   "Hôm nay là ngày 10 tháng 9, thứ Tư.",
+   "Ngày mai là sinh nhật tôi, tôi hai mươi tuổi rồi.",
+   "Bạn tôi là Tiểu Vương biết chuyện, rất vui.",
+   "Bạn ấy nói ngày mai sẽ mời tôi ăn cơm.",
+   "Trưa mai chúng tôi sẽ đến nhà hàng phía trước trường.",
+   "Tôi rất thích món ăn ở đó."
+  ],
+  "w": "号|ngày (trong tháng); 星期|tuần, thứ; 生日|sinh nhật; 岁|tuổi; 请|mời; 高兴|vui; 饭店|nhà hàng"
+ },
+ "BD45": {
+  "han": [
+   "今天下午，我去商店买水果。",
+   "商店里的苹果很大，也很好看。",
+   "我问苹果多少钱一斤，卖苹果的人说五块。",
+   "我很喜欢吃苹果，就买了三斤。",
+   "三斤一共十五块钱。",
+   "回家以后，我和妈妈一起吃苹果，苹果很好吃。"
+  ],
+  "py": [
+   "Jīntiān xiàwǔ, wǒ qù shāngdiàn mǎi shuǐguǒ.",
+   "Shāngdiàn li de píngguǒ hěn dà, yě hěn hǎokàn.",
+   "Wǒ wèn píngguǒ duōshao qián yì jīn, mài píngguǒ de rén shuō wǔ kuài.",
+   "Wǒ hěn xǐhuan chī píngguǒ, jiù mǎile sān jīn.",
+   "Sān jīn yígòng shíwǔ kuài qián.",
+   "Huí jiā yǐhòu, wǒ hé māma yìqǐ chī píngguǒ, píngguǒ hěn hǎochī."
+  ],
+  "vi": [
+   "Chiều nay tôi đi cửa hàng mua hoa quả.",
+   "Táo ở cửa hàng rất to, lại rất đẹp.",
+   "Tôi hỏi táo bao nhiêu tiền một cân, người bán táo nói năm đồng.",
+   "Tôi rất thích ăn táo, nên đã mua ba cân.",
+   "Ba cân tổng cộng mười lăm đồng.",
+   "Về nhà, tôi và mẹ cùng ăn táo, táo rất ngon."
+  ],
+  "w": "水果|hoa quả; 苹果|táo; 多少|bao nhiêu; 钱|tiền; 斤|cân (nửa ký); 卖|bán; 一共|tổng cộng"
+ },
+ "BD47": {
+  "han": [
+   "今天天气很热，我不想出去。",
+   "电视上说明天会下雨。",
+   "我给朋友打电话，问他明天想做什么。",
+   "他说下雨天不想出去。",
+   "我们说好了，明天在我家看电影。",
+   "我很喜欢和朋友一起看电影。"
+  ],
+  "py": [
+   "Jīntiān tiānqì hěn rè, wǒ bù xiǎng chūqu.",
+   "Diànshì shang shuō míngtiān huì xià yǔ.",
+   "Wǒ gěi péngyou dǎ diànhuà, wèn tā míngtiān xiǎng zuò shénme.",
+   "Tā shuō xià yǔ tiān bù xiǎng chūqu.",
+   "Wǒmen shuōhǎo le, míngtiān zài wǒ jiā kàn diànyǐng.",
+   "Wǒ hěn xǐhuan hé péngyou yìqǐ kàn diànyǐng."
+  ],
+  "vi": [
+   "Hôm nay trời rất nóng, tôi không muốn ra ngoài.",
+   "Trên ti vi nói ngày mai sẽ mưa.",
+   "Tôi gọi điện cho bạn, hỏi bạn ấy ngày mai muốn làm gì.",
+   "Bạn ấy nói ngày mưa không muốn ra ngoài.",
+   "Chúng tôi hẹn nhau rồi, ngày mai ở nhà tôi xem phim.",
+   "Tôi rất thích cùng bạn bè xem phim."
+  ],
+  "w": "天气|thời tiết; 热|nóng; 电视|ti vi; 明天|ngày mai; 下雨|mưa; 打电话|gọi điện thoại; 电影|phim"
+ },
+ "BD49": {
+  "han": [
+   "今天上午，我给李老师打电话。",
+   "我是李老师的学生，我叫大明。",
+   "李老师不在家，他去医院了。",
+   "他家里的人说，他下午四点回来。",
+   "我说下午再给老师打电话。",
+   "下午四点，我再打电话，李老师在家了。"
+  ],
+  "py": [
+   "Jīntiān shàngwǔ, wǒ gěi Lǐ lǎoshī dǎ diànhuà.",
+   "Wǒ shì Lǐ lǎoshī de xuésheng, wǒ jiào Dàmíng.",
+   "Lǐ lǎoshī bú zài jiā, tā qù yīyuàn le.",
+   "Tā jiā li de rén shuō, tā xiàwǔ sì diǎn huílai.",
+   "Wǒ shuō xiàwǔ zài gěi lǎoshī dǎ diànhuà.",
+   "Xiàwǔ sì diǎn, wǒ zài dǎ diànhuà, Lǐ lǎoshī zài jiā le."
+  ],
+  "vi": [
+   "Sáng nay tôi gọi điện cho thầy Lý.",
+   "Tôi là học sinh của thầy Lý, tôi tên là Đại Minh.",
+   "Thầy Lý không có nhà, thầy đi bệnh viện rồi.",
+   "Người nhà thầy nói bốn giờ chiều thầy sẽ về.",
+   "Tôi nói chiều sẽ gọi lại cho thầy.",
+   "Bốn giờ chiều, tôi gọi lại, thầy Lý đã ở nhà."
+  ],
+  "w": "打电话|gọi điện thoại; 老师|thầy giáo, cô giáo; 学生|học sinh; 医院|bệnh viện; 下午|buổi chiều; 回来|trở về; 再|lại, nữa"
+ },
+ "BD50": {
+  "han": [
+   "中午我和朋友去吃饭。",
+   "学校前面有一个饭店，我们去了那个饭店。",
+   "我想吃米饭和菜，朋友也想吃米饭。",
+   "我喝水，朋友喝茶。",
+   "那个饭店的菜很好吃，也不贵。",
+   "我们都很喜欢那儿。"
+  ],
+  "py": [
+   "Zhōngwǔ wǒ hé péngyou qù chīfàn.",
+   "Xuéxiào qiánmiàn yǒu yí ge fàndiàn, wǒmen qùle nàge fàndiàn.",
+   "Wǒ xiǎng chī mǐfàn hé cài, péngyou yě xiǎng chī mǐfàn.",
+   "Wǒ hē shuǐ, péngyou hē chá.",
+   "Nàge fàndiàn de cài hěn hǎochī, yě bú guì.",
+   "Wǒmen dōu hěn xǐhuan nàr."
+  ],
+  "vi": [
+   "Buổi trưa tôi và bạn đi ăn cơm.",
+   "Phía trước trường có một nhà hàng, chúng tôi đến nhà hàng đó.",
+   "Tôi muốn ăn cơm và rau, bạn tôi cũng muốn ăn cơm.",
+   "Tôi uống nước, bạn tôi uống trà.",
+   "Món ăn ở nhà hàng đó rất ngon, cũng không đắt.",
+   "Chúng tôi đều rất thích nơi đó."
+  ],
+  "w": "中午|buổi trưa; 想|muốn; 饭店|nhà hàng; 米饭|cơm; 菜|món ăn, rau; 水|nước; 茶|trà"
+ }
+}
