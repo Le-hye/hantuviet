@@ -1,0 +1,156 @@
+@BD98
+我是学生，现在在北京学习汉语。|Tôi là sinh viên, hiện đang học tiếng Trung ở Bắc Kinh.
+星期一到星期五，我上午去学校学习。|Từ thứ Hai đến thứ Sáu, buổi sáng tôi đến trường học.
+我们的汉语老师是中国人，她叫王小月。|Cô giáo tiếng Trung của chúng tôi là người Trung Quốc, cô ấy tên là Vương Tiểu Nguyệt.
+王老师很漂亮，也很喜欢我们。|Cô Vương rất xinh, cũng rất quý chúng tôi.
+中午，我和同学们在学校吃饭。|Buổi trưa, tôi và các bạn cùng lớp ăn cơm ở trường.
+下午我不去学校，我在家看书、写汉字。|Buổi chiều tôi không đến trường, tôi ở nhà đọc sách, viết chữ Hán.
+星期六上午，我去商店买东西，买一些水果和茶。|Sáng thứ Bảy, tôi đi cửa hàng mua đồ, mua ít hoa quả và trà.
+星期六下午，我和朋友一起去看电影。|Chiều thứ Bảy, tôi và bạn cùng đi xem phim.
+星期天我不学习，我在家睡觉、看电视。|Chủ nhật tôi không học, tôi ở nhà ngủ, xem ti vi.
+晚上，我给妈妈打电话。|Buổi tối, tôi gọi điện cho mẹ.
+妈妈问我在北京怎么样，我说我很好，每天都很高兴。|Mẹ hỏi tôi ở Bắc Kinh thế nào, tôi nói tôi rất khỏe, ngày nào cũng rất vui.
+我很喜欢我的学校，也很喜欢北京。|Tôi rất thích trường của mình, cũng rất thích Bắc Kinh.
+星期五晚上，我常常和同学们去饭店吃饭，我们喜欢吃饺子。|Tối thứ Sáu, tôi thường cùng các bạn đi nhà hàng ăn cơm, chúng tôi thích ăn sủi cảo.
+我想明年也在这儿学习。|Tôi muốn năm sau vẫn học ở đây.
+W=学生|học sinh, sinh viên; 学习|học tập; 星期|tuần, thứ; 上午|buổi sáng; 同学|bạn cùng lớp; 汉字|chữ Hán; 商店|cửa hàng; 水果|hoa quả; 电影|phim; 睡觉|ngủ; 电视|ti vi; 打电话|gọi điện thoại
+@BD99
+今天是星期六，天气很好，不冷也不热。|Hôm nay là thứ Bảy, trời rất đẹp, không lạnh cũng không nóng.
+上午十点，我和妈妈去商店买东西。|Mười giờ sáng, tôi và mẹ đi cửa hàng mua đồ.
+这个商店很大，里面有很多东西。|Cửa hàng này rất lớn, bên trong có rất nhiều đồ.
+妈妈想买一些水果，我们先去买水果。|Mẹ muốn mua ít hoa quả, chúng tôi đi mua hoa quả trước.
+苹果很好，八块钱一斤，妈妈买了两斤。|Táo rất ngon, tám đồng một cân, mẹ mua hai cân.
+爸爸喜欢喝茶，我们给爸爸买了一些中国茶。|Bố thích uống trà, chúng tôi mua cho bố ít trà Trung Quốc.
+我想买一本汉语书，妈妈说："好，你喜欢就买吧。"|Tôi muốn mua một cuốn sách tiếng Trung, mẹ nói: "Được, con thích thì mua đi."
+妈妈也想买衣服，她看了很多衣服。|Mẹ cũng muốn mua quần áo, mẹ xem rất nhiều quần áo.
+有一件衣服很漂亮，可是太大了，妈妈没有买。|Có một chiếc áo rất đẹp nhưng to quá, mẹ không mua.
+我们买了很多东西，一共三百多块钱。|Chúng tôi mua rất nhiều đồ, tổng cộng hơn ba trăm đồng.
+中午十二点，我们坐出租车回家。|Mười hai giờ trưa, chúng tôi đi taxi về nhà.
+今天我很高兴。|Hôm nay tôi rất vui.
+我们还买了一些米和菜，晚上妈妈要给爸爸做中国菜。|Chúng tôi còn mua ít gạo và rau, tối nay mẹ sẽ nấu món Trung Quốc cho bố.
+回家以后，爸爸看见我们买的茶，很高兴。|Về đến nhà, bố thấy trà chúng tôi mua, rất vui.
+W=商店|cửa hàng; 东西|đồ, đồ vật; 水果|hoa quả; 苹果|táo; 斤|cân (nửa ký); 茶|trà; 衣服|quần áo; 漂亮|đẹp; 一共|tổng cộng; 出租车|taxi
+@BD100
+我家有一只小猫，它叫咪咪。|Nhà tôi có một con mèo nhỏ, nó tên là Mimi.
+咪咪是去年来我家的，现在一岁了。|Mimi đến nhà tôi từ năm ngoái, bây giờ được một tuổi rồi.
+它很小，也很漂亮。|Nó rất nhỏ, cũng rất xinh.
+咪咪喜欢吃鱼，不喜欢吃米饭。|Mimi thích ăn cá, không thích ăn cơm.
+每天早上，我去学校的时候，咪咪在门口看我。|Mỗi sáng, lúc tôi đi học, Mimi ngồi ở cửa nhìn tôi.
+下午我回家，它很高兴，来我前面叫我。|Chiều tôi về nhà, nó rất vui, chạy đến trước mặt kêu tôi.
+咪咪喜欢睡觉，一天睡十几个小时。|Mimi thích ngủ, một ngày ngủ hơn mười tiếng.
+它喜欢在椅子上睡觉，也喜欢在我的书上睡觉。|Nó thích ngủ trên ghế, cũng thích ngủ trên sách của tôi.
+我在桌子上写字的时候，它也想来看看。|Lúc tôi viết chữ trên bàn, nó cũng muốn đến xem.
+我的朋友小明家有一只小狗。|Nhà bạn tôi là Tiểu Minh có một con chó nhỏ.
+小明喜欢狗，我喜欢猫。|Tiểu Minh thích chó, tôi thích mèo.
+星期天，小明和他的小狗来我家，咪咪不太高兴。|Chủ nhật, Tiểu Minh và con chó của bạn ấy đến nhà tôi, Mimi không vui lắm.
+我很爱咪咪，它是我的好朋友。|Tôi rất yêu Mimi, nó là bạn tốt của tôi.
+晚上我看书的时候，咪咪喜欢坐在我的桌子上。|Buổi tối lúc tôi đọc sách, Mimi thích ngồi trên bàn của tôi.
+有时候它也坐在电脑前面，看我写字。|Có lúc nó cũng ngồi trước máy tính, xem tôi viết chữ.
+W=猫|mèo; 只|con (lượng từ cho con vật); 岁|tuổi; 鱼|cá; 门口|cửa, cổng; 睡觉|ngủ; 椅子|ghế; 桌子|bàn; 狗|chó; 爱|yêu
+@BD101
+明天我要去北京，我想坐飞机去。|Ngày mai tôi sẽ đi Bắc Kinh, tôi muốn đi máy bay.
+飞机是上午九点的，我七点就要去机场。|Máy bay lúc chín giờ sáng, bảy giờ tôi đã phải ra sân bay.
+我家在学校后面，机场很远。|Nhà tôi ở phía sau trường, sân bay rất xa.
+爸爸说："明天你坐出租车去吧。"|Bố nói: "Ngày mai con đi taxi nhé."
+今天晚上，我给出租车公司打了电话。|Tối nay, tôi đã gọi điện cho hãng taxi.
+第二天早上六点半，出租车来了。|Sáng hôm sau, sáu giờ rưỡi, taxi đến.
+开车的先生姓李，他很好，问我去哪儿。|Người lái xe là ông Lý, ông ấy rất tốt, hỏi tôi đi đâu.
+我说我去机场，坐飞机去北京。|Tôi nói tôi ra sân bay, đi máy bay đến Bắc Kinh.
+李先生说他也很喜欢北京，他去年去过。|Ông Lý nói ông ấy cũng rất thích Bắc Kinh, năm ngoái ông ấy đã đi.
+我们在车上说汉语，我很高兴。|Chúng tôi nói tiếng Trung trên xe, tôi rất vui.
+四十分钟以后，我们到机场了。|Bốn mươi phút sau, chúng tôi đến sân bay.
+一共是八十块钱，我给了李先生钱，说："谢谢您！"|Tổng cộng tám mươi đồng, tôi đưa tiền cho ông Lý và nói: "Cảm ơn ông!"
+李先生说："不客气，再见！"|Ông Lý nói: "Không có gì, tạm biệt!"
+我先去机场里面买了一杯茶。|Tôi vào trong sân bay mua một cốc trà trước.
+九点，我坐上了飞机，心里想：北京，我来了！|Chín giờ, tôi lên máy bay, trong lòng nghĩ: Bắc Kinh, tôi đến đây!
+W=飞机|máy bay; 机场|sân bay; 后面|phía sau; 远|xa; 出租车|taxi; 打电话|gọi điện thoại; 开车|lái xe; 先生|ông, ngài; 分钟|phút; 不客气|không có gì
+@BD102
+昨天我身体不太好，有点儿热，也不想吃东西。|Hôm qua tôi thấy không khỏe lắm, hơi nóng người, cũng không muốn ăn gì.
+妈妈说："你去医院看看吧。"|Mẹ nói: "Con đi bệnh viện khám đi."
+上午九点，妈妈和我坐出租车去医院。|Chín giờ sáng, mẹ và tôi đi taxi đến bệnh viện.
+医院里人很多，我们在椅子上坐了二十分钟。|Trong bệnh viện rất đông người, chúng tôi ngồi trên ghế hai mươi phút.
+医生是一个四十多岁的先生，他问我哪儿不好。|Bác sĩ là một ông khoảng hơn bốn mươi tuổi, ông hỏi tôi khó chịu ở đâu.
+我说我很热，不想吃饭，也不想喝水。|Tôi nói tôi rất nóng người, không muốn ăn cơm, cũng không muốn uống nước.
+医生看了看我，说："没关系，你要多喝水，多睡觉。"|Bác sĩ khám qua cho tôi, nói: "Không sao, cháu phải uống nhiều nước, ngủ nhiều vào."
+他还说，明天和后天不要去学校，在家睡觉。|Ông ấy còn nói, ngày mai và ngày kia đừng đi học, ở nhà ngủ.
+回家以后，妈妈给我做了米饭和菜，我吃了一点儿。|Về nhà, mẹ nấu cơm và món ăn cho tôi, tôi ăn một chút.
+下午我睡了三个小时，现在好一点儿了。|Buổi chiều tôi ngủ ba tiếng, bây giờ đỡ hơn một chút rồi.
+晚上，我的同学给我打电话，问我怎么样。|Buổi tối, bạn cùng lớp gọi điện hỏi tôi thế nào.
+我说："谢谢你，我好多了，星期四我就能去学校了。"|Tôi nói: "Cảm ơn bạn, mình đỡ nhiều rồi, thứ Năm là mình đi học được rồi."
+W=身体|sức khỏe, cơ thể; 医院|bệnh viện; 医生|bác sĩ; 椅子|ghế; 没关系|không sao; 喝水|uống nước; 睡觉|ngủ; 米饭|cơm; 小时|tiếng, giờ đồng hồ; 同学|bạn cùng lớp
+@BD103
+我爸爸是医生，他在北京的一家医院工作。|Bố tôi là bác sĩ, ông làm việc ở một bệnh viện tại Bắc Kinh.
+那家医院很大，有很多医生。|Bệnh viện đó rất lớn, có nhiều bác sĩ.
+爸爸每天早上七点去医院，晚上六点回家。|Mỗi sáng bố đi bệnh viện lúc bảy giờ, sáu giờ tối về nhà.
+他的工作很多，有时候中午也不能吃饭。|Công việc của bố rất nhiều, có lúc buổi trưa cũng không ăn cơm được.
+爸爸喜欢他的工作，他说做医生很好。|Bố thích công việc của mình, ông nói làm bác sĩ rất tốt.
+我妈妈是老师，她在一个中学教汉语。|Mẹ tôi là giáo viên, mẹ dạy tiếng Trung ở một trường trung học.
+妈妈的学生都很喜欢她。|Học sinh của mẹ đều rất quý mẹ.
+星期六和星期天，爸爸妈妈都不工作。|Thứ Bảy và Chủ nhật, bố mẹ đều không đi làm.
+我们一家人在家吃饭、看电视，有时候也去饭店吃饭。|Cả nhà tôi ở nhà ăn cơm, xem ti vi, có khi cũng đi nhà hàng ăn.
+爸爸很会做菜，他做的中国菜很好吃。|Bố nấu ăn rất giỏi, món Trung Quốc bố nấu rất ngon.
+我现在是学生，在大学学习汉语。|Bây giờ tôi là sinh viên, học tiếng Trung ở trường đại học.
+我想以后和妈妈一样，做一个汉语老师。|Tôi muốn sau này giống như mẹ, làm một giáo viên tiếng Trung.
+爸爸妈妈工作都很忙，可是他们每天都和我说话。|Bố mẹ đều bận công việc, nhưng ngày nào cũng trò chuyện với tôi.
+W=医生|bác sĩ; 医院|bệnh viện; 工作|làm việc, công việc; 有时候|có lúc; 老师|giáo viên; 教|dạy; 饭店|nhà hàng; 做菜|nấu ăn; 大学|trường đại học; 一样|giống nhau
+@BD104
+我很喜欢吃中国菜。|Tôi rất thích ăn món Trung Quốc.
+我家前面有一个中国饭店，饭店不大，可是菜很好吃。|Trước nhà tôi có một nhà hàng Trung Quốc, nhà hàng không lớn nhưng đồ ăn rất ngon.
+饭店的老板是北京人，姓张。|Ông chủ nhà hàng là người Bắc Kinh, họ Trương.
+张先生的饭店里有很多菜，也有米饭和饺子。|Nhà hàng của ông Trương có nhiều món, có cả cơm và sủi cảo.
+我最喜欢吃饺子，一个星期吃两三次。|Tôi thích ăn sủi cảo nhất, một tuần ăn hai ba lần.
+饺子十五块钱一盘，一盘有十二个。|Sủi cảo mười lăm đồng một đĩa, một đĩa có mười hai cái.
+我的朋友大卫是美国人，他也喜欢中国菜。|Bạn tôi là David người Mỹ, cậu ấy cũng thích món Trung Quốc.
+昨天中午，我和大卫去张先生的饭店吃饭。|Trưa hôm qua, tôi và David đến nhà hàng của ông Trương ăn cơm.
+我们点了饺子、两个菜和两碗米饭。|Chúng tôi gọi sủi cảo, hai món và hai bát cơm.
+我喝茶，大卫喝水。|Tôi uống trà, David uống nước.
+大卫说中国菜太好吃了，他想学做中国菜。|David nói món Trung Quốc ngon quá, cậu ấy muốn học nấu món Trung Quốc.
+张先生听了很高兴，说他能教大卫做饺子。|Ông Trương nghe vậy rất vui, nói ông có thể dạy David làm sủi cảo.
+我们吃了很多，一共八十块钱。|Chúng tôi ăn rất nhiều, tổng cộng tám mươi đồng.
+下个星期六，我们还想去那儿。|Thứ Bảy tuần sau, chúng tôi còn muốn đến đó.
+W=中国菜|món Trung Quốc; 饭店|nhà hàng; 老板|ông chủ; 米饭|cơm; 饺子|sủi cảo; 盘|đĩa; 碗|bát; 茶|trà; 好吃|ngon; 教|dạy
+@BD105
+星期天下午，天气很好，我不想在家看电视。|Chiều Chủ nhật trời rất đẹp, tôi không muốn ở nhà xem ti vi.
+我给同学小丽打电话，问她想不想去公园。|Tôi gọi điện cho bạn cùng lớp Tiểu Lệ, hỏi bạn ấy có muốn đi công viên không.
+小丽说她很想去，可是她三点以后才能去。|Tiểu Lệ nói bạn ấy rất muốn đi, nhưng phải sau ba giờ mới đi được.
+三点半，我们在公园前面见面。|Ba giờ rưỡi, chúng tôi gặp nhau trước cổng công viên.
+公园里人很多，有老人，也有很多小孩儿。|Trong công viên rất đông người, có người già, cũng có nhiều trẻ em.
+我们看见几个人在下中国象棋，也看见很多人在打太极拳。|Chúng tôi thấy mấy người đang chơi cờ tướng, cũng thấy nhiều người đang tập Thái Cực quyền.
+小丽说她爸爸也会打太极拳。|Tiểu Lệ nói bố bạn ấy cũng biết tập Thái Cực quyền.
+我们坐在树下面的椅子上，喝水，吃水果。|Chúng tôi ngồi trên ghế dưới gốc cây, uống nước, ăn hoa quả.
+小丽给我看她的照片，她的照片很漂亮。|Tiểu Lệ cho tôi xem ảnh của bạn ấy, ảnh rất đẹp.
+五点的时候，天有点儿冷了。|Lúc năm giờ, trời hơi lạnh rồi.
+我们去公园旁边的饭店吃了晚饭。|Chúng tôi đến nhà hàng cạnh công viên ăn tối.
+今天下午我们都很高兴，下个星期天我们还想来。|Chiều nay chúng tôi đều rất vui, Chủ nhật tuần sau chúng tôi còn muốn đến.
+我想，明天我也要学打太极拳。|Tôi nghĩ, ngày mai tôi cũng muốn học Thái Cực quyền.
+W=公园|công viên; 见面|gặp mặt; 小孩儿|trẻ em; 看见|nhìn thấy; 象棋|cờ tướng; 太极拳|Thái Cực quyền; 椅子|ghế; 照片|ảnh; 冷|lạnh; 晚饭|bữa tối
+@BD106
+我的汉语老师姓李，是北京人。|Thầy giáo tiếng Trung của tôi họ Lý, là người Bắc Kinh.
+李老师今年三十五岁，他有一个女儿，今年五岁。|Thầy Lý năm nay ba mươi lăm tuổi, thầy có một con gái, năm nay năm tuổi.
+李老师很高，说话很慢，我们都能听懂。|Thầy Lý rất cao, nói rất chậm, chúng tôi đều nghe hiểu được.
+我们班有十二个学生，有中国人，也有美国人和日本人。|Lớp chúng tôi có mười hai học sinh, có người Trung Quốc, cũng có người Mỹ và người Nhật.
+上课的时候，李老师先读课文，我们听。|Lúc lên lớp, thầy Lý đọc bài khóa trước, chúng tôi nghe.
+然后我们一起读，再写汉字。|Sau đó chúng tôi cùng đọc, rồi viết chữ Hán.
+有的汉字很难，李老师写在黑板上，一个一个地教我们。|Có những chữ Hán rất khó, thầy Lý viết lên bảng, dạy chúng tôi từng chữ một.
+我们说错了，李老师说："没关系，再说一次。"|Chúng tôi nói sai, thầy Lý nói: "Không sao, nói lại lần nữa."
+下课以后，李老师有时候和我们一起吃饭。|Tan học, có khi thầy Lý cùng chúng tôi đi ăn cơm.
+他告诉我们很多中国的事，我们都很喜欢听。|Thầy kể cho chúng tôi nghe nhiều chuyện về Trung Quốc, chúng tôi đều rất thích nghe.
+我学汉语快一年了，现在我能说很多汉语。|Tôi học tiếng Trung đã gần một năm, bây giờ tôi có thể nói được nhiều tiếng Trung.
+我很爱我的汉语老师。|Tôi rất quý thầy giáo tiếng Trung của mình.
+明年我想去北京看看李老师的家。|Năm sau tôi muốn đến Bắc Kinh thăm nhà thầy Lý.
+W=老师|thầy giáo, cô giáo; 女儿|con gái; 听懂|nghe hiểu; 班|lớp; 上课|lên lớp; 课文|bài khóa; 汉字|chữ Hán; 黑板|bảng đen; 没关系|không sao; 下课|tan học
+@BD107
+新年快到了，我们家很忙。|Năm mới sắp đến, nhà tôi rất bận.
+十二月三十号，妈妈去商店买了很多东西。|Ngày ba mươi tháng mười hai, mẹ đi cửa hàng mua rất nhiều đồ.
+她买了水果、茶，还给我买了一件新衣服。|Mẹ mua hoa quả, trà, còn mua cho tôi một bộ quần áo mới.
+爸爸在家做菜，他做了很多好吃的菜。|Bố ở nhà nấu ăn, bố nấu rất nhiều món ngon.
+十二月三十一号晚上，爷爷奶奶来我家。|Tối ngày ba mươi mốt tháng mười hai, ông bà nội đến nhà tôi.
+我们一家人坐在桌子前面，一起吃饭，一起说话。|Cả nhà tôi ngồi quanh bàn, cùng ăn cơm, cùng trò chuyện.
+吃饭以后，我们一起看电视。|Ăn cơm xong, chúng tôi cùng xem ti vi.
+十二点的时候，外面很热闹，很多人在说"新年快乐"。|Lúc mười hai giờ, bên ngoài rất náo nhiệt, nhiều người đang nói "Chúc mừng năm mới".
+我对爷爷奶奶说："新年快乐，身体好！"|Tôi nói với ông bà: "Chúc mừng năm mới, chúc ông bà mạnh khỏe!"
+爷爷奶奶很高兴，给了我一些钱。|Ông bà rất vui, cho tôi ít tiền.
+一月一号上午，我给我的老师和同学们打电话，说新年快乐。|Sáng ngày mồng một tháng một, tôi gọi điện cho thầy cô và các bạn cùng lớp chúc mừng năm mới.
+我很喜欢新年，因为一家人能在一起。|Tôi rất thích năm mới, vì cả nhà được ở bên nhau.
+新年的时候，我们还去看了朋友。|Dịp năm mới, chúng tôi còn đi thăm bạn bè.
+W=新年|năm mới; 快到了|sắp đến; 东西|đồ, đồ vật; 衣服|quần áo; 做菜|nấu ăn; 爷爷|ông nội; 奶奶|bà nội; 热闹|náo nhiệt; 快乐|vui vẻ; 身体|sức khỏe
