@@ -1,6 +1,6 @@
 /* ================= Giáo trình New HSK (HSK 3.0 – bản tiếng Việt) ================= */
 /* Dữ liệu: newhsk.js (NHC). Trang: #nhc, #nhc-B (danh sách bài), #nhc-B-N (bài học). */
-const NHB={1:{n:"New HSK 1",c:"#e8505b",sub:"Giáo trình New HSK 1 · chuẩn HSK 3.0 · 15 bài"},2:{n:"New HSK 2",c:"#2b9fd9",sub:"Giáo trình New HSK 2 · chuẩn HSK 3.0"},3:{n:"New HSK 3",c:"#f08a24",sub:"Giáo trình New HSK 3 · chuẩn HSK 3.0"}};
+const NHB={1:{n:"New HSK 1",c:"#e8505b",sub:"Giáo trình New HSK 1 · chuẩn HSK 3.0 · 15 bài"},2:{n:"New HSK 2",c:"#2b9fd9",sub:"Giáo trình New HSK 2 · chuẩn HSK 3.0"},3:{n:"New HSK 3",c:"#f08a24",sub:"Giáo trình New HSK 3 · chuẩn HSK 3.0"},4:{n:"New HSK 4 (Quyển thượng)",c:"#7c5cff",sub:"Giáo trình New HSK 4A · chuẩn HSK 3.0 · 10 bài · dịch tiếng Việt"}};
 const NHBOOKS=()=>Object.keys(typeof NHC!=="undefined"?NHC:{}).map(Number).sort();
 /* từ vựng của sách → gắn bài & bổ sung từ còn thiếu vào kho từ */
 const NHWL={};
