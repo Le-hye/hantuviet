@@ -21,6 +21,8 @@ function buildDLib(){
   for(let i=0;i<s5.length;i+=8){const g=s5.slice(i,i+8);if(g.length<5)break;L.push({id:"g5-"+(i/8+1),lv:5,title:`Nghe câu HSK 5 – số ${i/8+1}`,sub:"Ngữ pháp: "+[...new Set(g.map(x=>x.w))].slice(0,3).join(" · "),src:"Tổng hợp ngữ pháp HSK 5",emo:"📐",sent:g})}
   // HSK 6: đoạn nghe sách bài tập
   LISTEN6.forEach(o=>o.p.forEach((p,k)=>{const ss=splitSent(p[0]);L.push({id:`n6-${o.n}-${k}`,lv:6,title:`Bài ${o.n} – đoạn ${k+1}`,sub:(o.t||"").replace(/^[^一-鿿“]+/,"")||"Nghe hiểu HSK 6",src:"Sách bài tập HSK 6 (phần ghi âm)",emo:"🎧",sent:ss.map(s=>({zh:s,py:"",vi:""}))})}));
+  // Giáo trình New HSK (HSK 3.0)
+  if(typeof nhDLib==="function")nhDLib(L);
   // Tự chọn
   store.get("dcustom",[]).forEach(c=>L.push({...c,lv:"tc",custom:1,emo:c.emo||"🎬"}));
   DLIB.list=L;return L;
