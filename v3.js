@@ -248,7 +248,7 @@ function tans(btn){const q=T.qs[T.k],ok=btn.dataset.ok==="1";document.querySelec
 function renderExamHub(){
   const hist=store.get("tests",[]).slice(-6).reverse();
   $("#app").innerHTML=`<div class="hhead"><div><h1>📝 Luyện thi HSK</h1><p>Đề tạo ngẫu nhiên từ từ vựng, hội thoại và câu ví dụ trong giáo trình – mỗi lần làm là một đề mới</p></div></div>
-  <div class="lgrid">${LVS.map(l=>`<div class="card lc"><span class="ln" style="background:${LV_INFO[l].c}">${LV_INFO[l].n}</span><h3 style="margin:8px 0">Đề thi thử ${LV_INFO[l].n}</h3><small class="muted">${VOCAB[l].length} từ trong ngân hàng đề</small>
+  ${typeof dkHubCards==="function"?`<h3 style="margin:14px 0 6px">📄 Đề kiểm tra ôn tập (dạng đề giấy)</h3><div class="lgrid">${dkHubCards()}</div><h3 style="margin:18px 0 6px">🎲 Đề thi thử ngẫu nhiên</h3>`:""}<div class="lgrid">${LVS.map(l=>`<div class="card lc"><span class="ln" style="background:${LV_INFO[l].c}">${LV_INFO[l].n}</span><h3 style="margin:8px 0">Đề thi thử ${LV_INFO[l].n}</h3><small class="muted">${VOCAB[l].length} từ trong ngân hàng đề</small>
    <div class="m">20 câu · 4 phần: Nghe (5) · Chọn nghĩa (5) · Chọn từ (5) · Điền từ vào câu (5)</div>
    <div class="ctl"><button class="pill blue" onclick="startExam(${l})">▶ Làm đề mới</button><button class="pill" onclick="openQuizLv(${l})">Ôn nhanh 10 câu</button></div></div>`).join("")}</div>
   <section class="card sec" style="margin:18px 0 24px"><h3>🕘 Kết quả gần đây</h3>${hist.length?hist.map(h=>`<div class="rk"><b class="big">${h.s}/${h.n}</b><div><b>${esc(h.t)}</b><div class="muted">${new Date(h.d).toLocaleString("vi-VN")}</div></div></div>`).join(""):`<p class="muted">Chưa có bài thi nào.</p>`}</section>`;
