@@ -63,7 +63,7 @@ const lRef=()=>{const [a,b]=lRange();return LX.x.sent.slice(a,b).map(s=>s.zh).jo
 function lPlay(slow,cb){const [a,b]=lRange(),S=LX.x.sent,s0=S[a],s1=S[b-1];const cap=$("#lcap");if(cap)cap.textContent=LX.tab==="ln"?"🎧 Câu "+(a+1):s0.zh;
   if(LX.yp&&LX.ready&&s0.t!=null){const st=Math.max(0,s0.t-0.15),en=(s1.e!=null?s1.e:s1.t+6)+0.2;try{LX.yp.setPlaybackRate(slow?0.75:1);LX.yp.seekTo(st,true);LX.yp.playVideo()}catch(e){}
     clearInterval(LX.tm);LX.tm=setInterval(()=>{try{if(LX.yp.getCurrentTime()>=en){LX.yp.pauseVideo();clearInterval(LX.tm);cb&&cb((en-st)*1000)}}catch(e){clearInterval(LX.tm)}},100)}
-  else{try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(lRef());u.lang="zh-CN";u.rate=slow?.55:.85;const cn=voices.filter(v=>/CN|cmn/i.test(v.lang));if(cn.length)u.voice=cn[0];const t0=Date.now();u.onend=()=>cb&&cb(Date.now()-t0);speechSynthesis.speak(u)}catch(e){}}}
+  else{try{stopSpeak();const t0=Date.now();speakTo(lRef(),{slow},()=>cb&&cb(Date.now()-t0))}catch(e){}}}
 
 /* --- danh sách phụ đề --- */
 function lSubs(){const x=LX.x,el=$("#vsubs");if(!el)return;const done=x.sent.filter((_,k)=>LX.res[k]&&LX.res[k].score>=90).length;$("#vcnt").textContent=`(${done}/${x.sent.length})`;$("#vsubt").textContent=LX.showSub?"⌃ Ẩn":"⌄ Hiện";
