@@ -1,0 +1,88 @@
+#BD256
+几十年前，机器人还只是科幻小说和电影里的角色；而今天，机器人已经走进了工厂、医院、餐厅甚至我们的家里。	Jǐ shí nián qián, jīqìrén hái zhǐshì kēhuàn xiǎoshuō hé diànyǐng li de juésè; ér jīntiān, jīqìrén yǐjīng zǒujìnle gōngchǎng, yīyuàn, cāntīng shènzhì wǒmen de jiā li.
+工厂里的机械手臂不知疲倦地组装汽车，医院里的手术机器人帮助医生完成精细的手术，餐厅里的送餐机器人穿梭在桌子之间，家里的扫地机器人每天自动打扫房间。	Gōngchǎng li de jīxiè shǒubì bù zhī píjuàn de zǔzhuāng qìchē, yīyuàn li de shǒushù jīqìrén bāngzhù yīshēng wánchéng jīngxì de shǒushù, cāntīng li de sòngcān jīqìrén chuānsuō zài zhuōzi zhījiān, jiā li de sǎodì jīqìrén měi tiān zìdòng dǎsǎo fángjiān.
+随着人工智能技术的飞速发展，机器人变得越来越"聪明"，不仅能够完成复杂的任务，还能和人对话，甚至做出自己的判断。	Suízhe réngōng zhìnéng jìshù de fēisù fāzhǎn, jīqìrén biàn de yuè lái yuè "cōngming", bùjǐn nénggòu wánchéng fùzá de rènwu, hái néng hé rén duìhuà, shènzhì zuòchū zìjǐ de pànduàn.
+然而，在享受机器人带来的便利的同时，一系列伦理问题也摆在了人们面前。	Rán'ér, zài xiǎngshòu jīqìrén dàilái de biànlì de tóngshí, yíxìliè lúnlǐ wèntí yě bǎi zàile rénmen miànqián.
+早在一九四二年，美国科幻作家阿西莫夫就在小说中提出了著名的"机器人三定律"：机器人不得伤害人类；机器人必须服从人类的命令，除非这条命令与第一条相违背；机器人必须保护自己，但不能违背前两条。	Zǎo zài yī jiǔ sì èr nián, Měiguó kēhuàn zuòjiā Āxīmòfū jiù zài xiǎoshuō zhōng tíchūle zhùmíng de "jīqìrén sān dìnglǜ": jīqìrén bùdé shānghài rénlèi; jīqìrén bìxū fúcóng rénlèi de mìnglìng, chúfēi zhè tiáo mìnglìng yǔ dì-yī tiáo xiāng wéibèi; jīqìrén bìxū bǎohù zìjǐ, dàn bù néng wéibèi qián liǎng tiáo.
+这三条定律虽然出自小说，却成为后来人们讨论机器人伦理的起点。	Zhè sān tiáo dìnglǜ suīrán chūzì xiǎoshuō, què chéngwéi hòulái rénmen tǎolùn jīqìrén lúnlǐ de qǐdiǎn.
+可是，现实世界远比小说复杂。	Kěshì, xiànshí shìjiè yuǎn bǐ xiǎoshuō fùzá.
+第一个问题是：当机器人必须在两种伤害之间做出选择时，它应该怎么办？	Dì-yī ge wèntí shì: dāng jīqìrén bìxū zài liǎng zhǒng shānghài zhījiān zuòchū xuǎnzé shí, tā yīnggāi zěnme bàn?
+以自动驾驶汽车为例，假如一辆无人驾驶汽车突然遇到紧急情况，向前开会撞到几个行人，向旁边转又会伤到车里的乘客，它应该优先保护谁？	Yǐ zìdòng jiàshǐ qìchē wéi lì, jiǎrú yí liàng wúrén jiàshǐ qìchē tūrán yùdào jǐnjí qíngkuàng, xiàng qián kāi huì zhuàngdào jǐ ge xíngrén, xiàng pángbiān zhuǎn yòu huì shāngdào chē li de chéngkè, tā yīnggāi yōuxiān bǎohù shéi?
+这样的问题对人类来说已经很难回答，而现在，工程师们却必须提前把答案写进程序里。	Zhèyàng de wèntí duì rénlèi lái shuō yǐjīng hěn nán huídá, ér xiànzài, gōngchéngshīmen què bìxū tíqián bǎ dá'àn xiějìn chéngxù li.
+第二个问题是责任的归属。	Dì-èr ge wèntí shì zérèn de guīshǔ.
+如果机器人在工作中出了差错，比如手术机器人造成了医疗事故，或者自动驾驶汽车撞了人，应该由谁来负责？是生产厂家、软件设计者、使用者，还是机器人本身？	Rúguǒ jīqìrén zài gōngzuò zhōng chūle chācuò, bǐrú shǒushù jīqìrén zàochéngle yīliáo shìgù, huòzhě zìdòng jiàshǐ qìchē zhuàngle rén, yīnggāi yóu shéi lái fùzé? Shì shēngchǎn chǎngjiā, ruǎnjiàn shèjìzhě, shǐyòngzhě, háishi jīqìrén běnshēn?
+现有的法律大多是针对人制定的，面对这些新情况，常常显得力不从心。	Xiànyǒu de fǎlǜ dàduō shì zhēnduì rén zhìdìng de, miànduì zhèxiē xīn qíngkuàng, chángcháng xiǎnde lìbùcóngxīn.
+第三个问题是就业。	Dì-sān ge wèntí shì jiùyè.
+机器人可以二十四小时不停地工作，不需要休息，不会抱怨，效率比人高得多。	Jīqìrén kěyǐ èrshísì xiǎoshí bù tíng de gōngzuò, bù xūyào xiūxi, bú huì bàoyuàn, xiàolǜ bǐ rén gāo de duō.
+越来越多的企业用机器人代替工人，一些重复性的工作岗位正在消失。	Yuè lái yuè duō de qǐyè yòng jīqìrén dàitì gōngrén, yìxiē chóngfùxìng de gōngzuò gǎngwèi zhèngzài xiāoshī.
+那些失去工作的人该怎么办？社会财富的分配会不会因此变得更加不公平？这些都是值得深思的问题。	Nàxiē shīqù gōngzuò de rén gāi zěnme bàn? Shèhuì cáifù de fēnpèi huì bu huì yīncǐ biàn de gèngjiā bù gōngpíng? Zhèxiē dōu shì zhíde shēnsī de wèntí.
+第四个问题与隐私和情感有关。	Dì-sì ge wèntí yǔ yǐnsī hé qínggǎn yǒuguān.
+家用机器人和智能音箱时刻在"听"和"看"，它们收集的大量个人信息如果被泄露或滥用，后果不堪设想。	Jiāyòng jīqìrén hé zhìnéng yīnxiāng shíkè zài "tīng" hé "kàn", tāmen shōují de dàliàng gèrén xìnxī rúguǒ bèi xièlòu huò lànyòng, hòuguǒ bùkān-shèxiǎng.
+在一些国家，陪伴机器人被用来照顾老人和孩子，它们会聊天、会讲故事，还能识别人的情绪。	Zài yìxiē guójiā, péibàn jīqìrén bèi yònglái zhàogù lǎorén hé háizi, tāmen huì liáotiān, huì jiǎng gùshi, hái néng shíbié rén de qíngxù.
+这固然可以缓解孤独，但如果人们把感情过多地寄托在机器上，会不会反而疏远了真实的人际关系？	Zhè gùrán kěyǐ huǎnjiě gūdú, dàn rúguǒ rénmen bǎ gǎnqíng guò duō de jìtuō zài jīqì shang, huì bu huì fǎn'ér shūyuǎnle zhēnshí de rénjì guānxi?
+更令人担忧的是机器人在军事上的应用。	Gèng lìng rén dānyōu de shì jīqìrén zài jūnshì shang de yìngyòng.
+如果把决定生死的权力交给没有感情的机器，让它们自主选择攻击目标，人类将面临巨大的风险。	Rúguǒ bǎ juédìng shēngsǐ de quánlì jiāo gěi méiyǒu gǎnqíng de jīqì, ràng tāmen zìzhǔ xuǎnzé gōngjī mùbiāo, rénlèi jiāng miànlín jùdà de fēngxiǎn.
+很多科学家和国际组织都呼吁，应该限制甚至禁止研发这类自主武器。	Hěn duō kēxuéjiā hé guójì zǔzhī dōu hūyù, yīnggāi xiànzhì shènzhì jìnzhǐ yánfā zhè lèi zìzhǔ wǔqì.
+面对这些挑战，越来越多的国家和机构开始制定人工智能和机器人的伦理规范。	Miànduì zhèxiē tiǎozhàn, yuè lái yuè duō de guójiā hé jīgòu kāishǐ zhìdìng réngōng zhìnéng hé jīqìrén de lúnlǐ guīfàn.
+例如，欧盟在二零二四年通过了专门的人工智能法案，根据风险的大小对人工智能的应用进行分级管理。	Lìrú, Ōuméng zài èr líng èr sì nián tōngguòle zhuānmén de réngōng zhìnéng fǎ'àn, gēnjù fēngxiǎn de dàxiǎo duì réngōng zhìnéng de yìngyòng jìnxíng fēnjí guǎnlǐ.
+虽然各国的规定不尽相同，但大多强调几个基本原则：机器人必须始终处于人类的控制之下；它的决策过程应该透明、可以解释；出现问题时，必须有人承担责任；它的设计和使用不能损害人的尊严和基本权利。	Suīrán gè guó de guīdìng bú jìn xiāngtóng, dàn dàduō qiángdiào jǐ ge jīběn yuánzé: jīqìrén bìxū shǐzhōng chǔyú rénlèi de kòngzhì zhī xià; tā de juécè guòchéng yīnggāi tòumíng, kěyǐ jiěshì; chūxiàn wèntí shí, bìxū yǒu rén chéngdān zérèn; tā de shèjì hé shǐyòng bù néng sǔnhài rén de zūnyán hé jīběn quánlì.
+技术本身是中立的，它既可以造福人类，也可能带来灾难，关键在于人类如何使用它。	Jìshù běnshēn shì zhōnglì de, tā jì kěyǐ zàofú rénlèi, yě kěnéng dàilái zāinàn, guānjiàn zàiyú rénlèi rúhé shǐyòng tā.
+正如有人所说，真正需要担心的，也许不是机器人会变得像人一样思考，而是人类会不会像机器一样失去思考。	Zhèng rú yǒu rén suǒ shuō, zhēnzhèng xūyào dānxīn de, yěxǔ bú shì jīqìrén huì biàn de xiàng rén yíyàng sīkǎo, ér shì rénlèi huì bu huì xiàng jīqì yíyàng shīqù sīkǎo.
+在机器越来越聪明的时代，人类更需要保持清醒的头脑和高尚的道德，让科技始终朝着有利于人类的方向发展。	Zài jīqì yuè lái yuè cōngming de shídài, rénlèi gèng xūyào bǎochí qīngxǐng de tóunǎo hé gāoshàng de dàodé, ràng kējì shǐzhōng cháozhe yǒulìyú rénlèi de fāngxiàng fāzhǎn.
+#BD257
+在世界历史上，很少有一种商品能像丝绸那样，把东方和西方紧紧地联系在一起。	Zài shìjiè lìshǐ shang, hěn shǎo yǒu yì zhǒng shāngpǐn néng xiàng sīchóu nàyàng, bǎ dōngfāng hé xīfāng jǐnjǐn de liánxì zài yìqǐ.
+丝绸柔软、光滑、色彩美丽，几千年来一直深受人们喜爱，它的故事也像丝线一样，绵长而动人。	Sīchóu róuruǎn, guānghuá, sècǎi měilì, jǐ qiān nián lái yìzhí shēn shòu rénmen xǐ'ài, tā de gùshi yě xiàng sīxiàn yíyàng, miáncháng ér dòngrén.
+中国是世界上最早养蚕、缫丝、织绸的国家。	Zhōngguó shì shìjiè shang zuì zǎo yǎng cán, sāo sī, zhī chóu de guójiā.
+关于丝绸的起源，中国民间流传着一个美丽的传说：黄帝的妻子嫘祖有一次在树下喝水，一个蚕茧掉进了她的碗里，她用手去拿，却拉出了一根又细又长的丝。	Guānyú sīchóu de qǐyuán, Zhōngguó mínjiān liúchuánzhe yí ge měilì de chuánshuō: Huángdì de qīzi Léizǔ yǒu yí cì zài shù xià hē shuǐ, yí ge cánjiǎn diàojìnle tā de wǎn li, tā yòng shǒu qù ná, què lā chūle yì gēn yòu xì yòu cháng de sī.
+受到启发，嫘祖开始教人们种桑养蚕、抽丝织布，后人尊称她为"蚕神"。	Shòudào qǐfā, Léizǔ kāishǐ jiāo rénmen zhòng sāng yǎng cán, chōu sī zhī bù, hòurén zūnchēng tā wéi "Cánshén".
+传说当然不能完全当真，但考古发现证明，早在五千多年前，中国人就已经掌握了养蚕和织丝的技术。	Chuánshuō dāngrán bù néng wánquán dàngzhēn, dàn kǎogǔ fāxiàn zhèngmíng, zǎo zài wǔqiān duō nián qián, Zhōngguó rén jiù yǐjīng zhǎngwòle yǎng cán hé zhī sī de jìshù.
+在古代中国，丝绸不仅是一种衣料，还是财富和身份的象征。	Zài gǔdài Zhōngguó, sīchóu bùjǐn shì yì zhǒng yīliào, hái shì cáifù hé shēnfen de xiàngzhēng.
+在很长一段时间里，丝绸甚至可以代替货币，用来交税、发工资和进行交易。	Zài hěn cháng yí duàn shíjiān li, sīchóu shènzhì kěyǐ dàitì huòbì, yònglái jiāo shuì, fā gōngzī hé jìnxíng jiāoyì.
+从皇帝的龙袍到书画的材料，从乐器的琴弦到普通百姓的嫁妆，丝绸渗透到了社会生活的各个方面。	Cóng huángdì de lóngpáo dào shūhuà de cáiliào, cóng yuèqì de qínxián dào pǔtōng bǎixìng de jiàzhuang, sīchóu shèntòu dàole shèhuì shēnghuó de gège fāngmiàn.
+公元前二世纪，西汉的张骞两次出使西域，开辟了一条从长安出发，经过中亚、西亚，一直到达地中海沿岸的贸易通道。	Gōngyuán qián èr shìjì, Xī Hàn de Zhāng Qiān liǎng cì chūshǐ Xīyù, kāipìle yì tiáo cóng Cháng'ān chūfā, jīngguò Zhōng Yà, Xī Yà, yìzhí dàodá Dìzhōng Hǎi yán'àn de màoyì tōngdào.
+在这条路上，中国的丝绸、瓷器、茶叶源源不断地运往西方，西方的葡萄、核桃、玻璃、香料等也传入了中国。	Zài zhè tiáo lù shang, Zhōngguó de sīchóu, cíqì, cháyè yuányuán-búduàn de yùnwǎng xīfāng, xīfāng de pútao, hétao, bōli, xiāngliào děng yě chuánrùle Zhōngguó.
+一八七七年，德国地理学家李希霍芬把这条道路命名为"丝绸之路"，这个名字很快就传遍了世界。	Yī bā qī qī nián, Déguó dìlǐxuéjiā Lǐxīhuòfēn bǎ zhè tiáo dàolù mìngmíng wéi "Sīchóu zhī Lù", zhège míngzi hěn kuài jiù chuánbiànle shìjiè.
+丝绸之路不只是一条商路，更是一条文化交流之路，佛教、音乐、舞蹈、天文、医学等文化成果也沿着这条路在东西方之间传播。	Sīchóu zhī Lù bù zhǐ shì yì tiáo shānglù, gèng shì yì tiáo wénhuà jiāoliú zhī lù, fójiào, yīnyuè, wǔdǎo, tiānwén, yīxué děng wénhuà chéngguǒ yě yánzhe zhè tiáo lù zài dōng xī fāng zhījiān chuánbō.
+据说，古罗马的贵族们对中国丝绸着了迷，一匹丝绸的价格甚至和同样重量的黄金差不多。	Jùshuō, gǔ Luómǎ de guìzúmen duì Zhōngguó sīchóu zháole mí, yì pǐ sīchóu de jiàgé shènzhì hé tóngyàng zhòngliàng de huángjīn chàbuduō.
+由于不知道丝绸是怎么做出来的，有的罗马学者还以为丝是从树上长出来的。	Yóuyú bù zhīdào sīchóu shì zěnme zuò chūlai de, yǒu de Luómǎ xuézhě hái yǐwéi sī shì cóng shù shang zhǎng chūlai de.
+很长时间里，养蚕的技术一直是中国严格保守的秘密。	Hěn cháng shíjiān li, yǎng cán de jìshù yìzhí shì Zhōngguó yángé bǎoshǒu de mìmì.
+直到公元六世纪，据说有几位僧人把蚕卵藏在空心的手杖里，偷偷带到了东罗马帝国，养蚕技术才在欧洲传播开来。	Zhídào gōngyuán liù shìjì, jùshuō yǒu jǐ wèi sēngrén bǎ cánluǎn cáng zài kōngxīn de shǒuzhàng li, tōutōu dàidàole Dōng Luómǎ Dìguó, yǎng cán jìshù cái zài Ōuzhōu chuánbō kāilai.
+除了陆上丝绸之路，还有一条海上丝绸之路，从中国东南沿海出发，经过东南亚、南亚，一直到达非洲东岸。	Chúle lùshàng Sīchóu zhī Lù, hái yǒu yì tiáo Hǎishàng Sīchóu zhī Lù, cóng Zhōngguó dōngnán yánhǎi chūfā, jīngguò Dōngnán Yà, Nán Yà, yìzhí dàodá Fēizhōu dōng'àn.
+越南正好位于海上丝绸之路的重要位置上，自古以来就与中国和其他国家有着密切的贸易往来。	Yuènán zhènghǎo wèiyú Hǎishàng Sīchóu zhī Lù de zhòngyào wèizhì shang, zìgǔ yǐlái jiù yǔ Zhōngguó hé qítā guójiā yǒuzhe mìqiè de màoyì wǎnglái.
+越南本身也有着悠久的养蚕织丝传统。	Yuènán běnshēn yě yǒuzhe yōujiǔ de yǎng cán zhī sī chuántǒng.
+河内附近的万福丝绸村已经有一千多年的历史，那里出产的丝绸细腻光滑，过去曾是宫廷的贡品。	Hénèi fùjìn de Wànfú sīchóucūn yǐjīng yǒu yìqiān duō nián de lìshǐ, nàlǐ chūchǎn de sīchóu xìnì guānghuá, guòqù céng shì gōngtíng de gòngpǐn.
+越南南部的林同省保禄市则被称为越南的"丝绸之都"，那里有大片的桑田和许多现代化的缫丝厂。	Yuènán nánbù de Líntóng Shěng Bǎolù Shì zé bèi chēngwéi Yuènán de "sīchóu zhī dū", nàlǐ yǒu dàpiàn de sāngtián hé xǔduō xiàndàihuà de sāosīchǎng.
+越南的传统服装奥黛，很多就是用丝绸做成的，穿在身上轻盈飘逸，展现出东方女性的优雅。	Yuènán de chuántǒng fúzhuāng àodài, hěn duō jiù shì yòng sīchóu zuòchéng de, chuān zài shēn shang qīngyíng piāoyì, zhǎnxiàn chū dōngfāng nǚxìng de yōuyǎ.
+进入现代社会以后，随着各种化学纤维的出现，丝绸已经不再是人们唯一的高级衣料。	Jìnrù xiàndài shèhuì yǐhòu, suízhe gè zhǒng huàxué xiānwéi de chūxiàn, sīchóu yǐjīng bú zài shì rénmen wéiyī de gāojí yīliào.
+但是，天然丝绸透气、亲肤、舒适的特点，仍然是人造材料难以完全代替的。	Dànshì, tiānrán sīchóu tòuqì, qīnfū, shūshì de tèdiǎn, réngrán shì rénzào cáiliào nányǐ wánquán dàitì de.
+二零零九年，"中国蚕桑丝织技艺"被列入联合国教科文组织人类非物质文化遗产代表作名录。	Èr líng líng jiǔ nián, "Zhōngguó Cánsāng Sīzhī Jìyì" bèi lièrù Liánhéguó Jiàokēwén Zǔzhī rénlèi fēiwùzhì wénhuà yíchǎn dàibiǎozuò mínglù.
+今天，越来越多的设计师把传统丝绸工艺与现代设计结合起来，让这种古老的材料焕发出新的光彩。	Jīntiān, yuè lái yuè duō de shèjìshī bǎ chuántǒng sīchóu gōngyì yǔ xiàndài shèjì jiéhé qǐlai, ràng zhè zhǒng gǔlǎo de cáiliào huànfā chū xīn de guāngcǎi.
+一根细细的蚕丝，连接起了不同的国家和民族，也见证了人类文明交流互鉴的漫长历史。	Yì gēn xìxì de cánsī, liánjiē qǐle bù tóng de guójiā hé mínzú, yě jiànzhèngle rénlèi wénmíng jiāoliú hù jiàn de màncháng lìshǐ.
+#BD258
+越南虽然国土面积不算大，却拥有丰富的自然和文化遗产。	Yuènán suīrán guótǔ miànjī bú suàn dà, què yōngyǒu fēngfù de zìrán hé wénhuà yíchǎn.
+到目前为止，越南已经有近十处遗产被联合国教科文组织列入《世界遗产名录》，涵盖了自然遗产、文化遗产以及自然与文化双重遗产。	Dào mùqián wéizhǐ, Yuènán yǐjīng yǒu jìn shí chù yíchǎn bèi Liánhéguó Jiàokēwén Zǔzhī lièrù 《Shìjiè Yíchǎn Mínglù》, hángàile zìrán yíchǎn, wénhuà yíchǎn yǐjí zìrán yǔ wénhuà shuāngchóng yíchǎn.
+这些遗产就像一颗颗明珠，从北到南散落在这片狭长的土地上，记录着越南的自然奇观和千年历史。	Zhèxiē yíchǎn jiù xiàng yì kēkē míngzhū, cóng běi dào nán sànluò zài zhè piàn xiácháng de tǔdì shang, jìlùzhe Yuènán de zìrán qíguān hé qiān nián lìshǐ.
+提到越南的自然遗产，人们首先想到的往往是下龙湾。	Tídào Yuènán de zìrán yíchǎn, rénmen shǒuxiān xiǎngdào de wǎngwǎng shì Xiàlóng Wān.
+在碧绿的海面上，耸立着一千多座形态各异的石灰岩岛屿，有的像巨龙，有的像斗鸡，有的像香炉，构成了一幅壮丽的山水画卷。	Zài bìlǜ de hǎimiàn shang, sǒnglìzhe yìqiān duō zuò xíngtài gè yì de shíhuīyán dǎoyǔ, yǒu de xiàng jù lóng, yǒu de xiàng dòujī, yǒu de xiàng xiānglú, gòuchéngle yì fú zhuànglì de shānshuǐ huàjuàn.
+传说很久以前，天上的神龙降落到这里，吐出无数颗宝珠，变成了这些岛屿，帮助越南人抵御外敌，"下龙"这个名字也由此而来。	Chuánshuō hěn jiǔ yǐqián, tiān shang de shénlóng jiàngluò dào zhèlǐ, tǔchū wúshù kē bǎozhū, biànchéngle zhèxiē dǎoyǔ, bāngzhù Yuènán rén dǐyù wàidí, "Xiàlóng" zhège míngzi yě yóucǐ ér lái.
+二零二三年，下龙湾与附近的吉婆群岛一起，被重新列为"下龙湾—吉婆群岛"世界自然遗产。	Èr líng èr sān nián, Xiàlóng Wān yǔ fùjìn de Jípó Qúndǎo yìqǐ, bèi chóngxīn lièwéi "Xiàlóng Wān—Jípó Qúndǎo" shìjiè zìrán yíchǎn.
+位于中部广平省的峰牙—者榜国家公园，则以壮观的溶洞闻名。	Wèiyú zhōngbù Guǎngpíng Shěng de Fēngyá—Zhěbǎng Guójiā Gōngyuán, zé yǐ zhuàngguān de róngdòng wénmíng.
+其中的韩松洞是目前已知的世界上最大的洞穴，洞里不仅有地下河，还有茂密的森林，甚至形成了自己的小气候，被称为"地球上的另一个世界"。	Qízhōng de Hánsōng Dòng shì mùqián yǐ zhī de shìjiè shang zuì dà de dòngxué, dòng li bùjǐn yǒu dìxià hé, hái yǒu màomì de sēnlín, shènzhì xíngchéngle zìjǐ de xiǎo qìhòu, bèi chēngwéi "dìqiú shang de lìng yí ge shìjiè".
+这个洞穴直到二十一世纪初才被科学家正式考察，至今仍然吸引着世界各地的探险者。	Zhège dòngxué zhídào èrshíyī shìjì chū cái bèi kēxuéjiā zhèngshì kǎochá, zhìjīn réngrán xīyǐnzhe shìjiè gè dì de tànxiǎnzhě.
+在文化遗产方面，越南同样拥有许多珍贵的宝藏。	Zài wénhuà yíchǎn fāngmiàn, Yuènán tóngyàng yōngyǒu xǔduō zhēnguì de bǎozàng.
+古都顺化的建筑群，见证了阮朝一百多年的辉煌与沧桑。	Gǔdū Shùnhuà de jiànzhùqún, jiànzhèngle Ruǎn cháo yìbǎi duō nián de huīhuáng yǔ cāngsāng.
+河内的升龙皇城遗址，是越南历代王朝政治中心的所在地，考古人员在这里发现了从七世纪到十九世纪不同时期的建筑遗迹和大量文物，层层叠叠，就像一部写在土地上的史书。	Hénèi de Shēnglóng Huángchéng yízhǐ, shì Yuènán lìdài wángcháo zhèngzhì zhōngxīn de suǒzàidì, kǎogǔ rényuán zài zhèlǐ fāxiànle cóng qī shìjì dào shíjiǔ shìjì bù tóng shíqī de jiànzhù yíjì hé dàliàng wénwù, céngcéng-diédié, jiù xiàng yí bù xiě zài tǔdì shang de shǐshū.
+中部的会安古镇，曾经是东南亚重要的国际贸易港口，中国、日本、欧洲的商人都曾在这里经商、居住。	Zhōngbù de Huì'ān gǔzhèn, céngjīng shì Dōngnán Yà zhòngyào de guójì màoyì gǎngkǒu, Zhōngguó, Rìběn, Ōuzhōu de shāngrén dōu céng zài zhèlǐ jīngshāng, jūzhù.
+古镇里保存着大量的老房子、会馆和寺庙，其中建于十七世纪的日本廊桥已经成为会安的象征。	Gǔzhèn li bǎocúnzhe dàliàng de lǎo fángzi, huìguǎn hé sìmiào, qízhōng jiàn yú shíqī shìjì de Rìběn Lángqiáo yǐjīng chéngwéi Huì'ān de xiàngzhēng.
+每到夜晚，五颜六色的灯笼挂满街头，河面上漂着点点花灯，古镇显得格外迷人。	Měi dào yèwǎn, wǔyán-liùsè de dēnglong guàmǎn jiētóu, hémiàn shang piāozhe diǎndiǎn huādēng, gǔzhèn xiǎnde géwài mírén.
+距离会安不远的美山圣地，则是古代占婆王国的宗教中心，保存着从四世纪到十三世纪修建的数十座红砖神庙，虽然在战争中遭到了严重破坏，但仍然能让人感受到占婆文明独特的魅力。	Jùlí Huì'ān bù yuǎn de Měishān Shèngdì, zé shì gǔdài Zhànpó Wángguó de zōngjiào zhōngxīn, bǎocúnzhe cóng sì shìjì dào shísān shìjì xiūjiàn de shù shí zuò hóngzhuān shénmiào, suīrán zài zhànzhēng zhōng zāodàole yánzhòng pòhuài, dàn réngrán néng ràng rén gǎnshòu dào Zhànpó wénmíng dútè de mèilì.
+还有一处特别的遗产，是北部宁平省的长安名胜群。	Hái yǒu yí chù tèbié de yíchǎn, shì běibù Níngpíng Shěng de Cháng'ān Míngshèngqún.
+它是东南亚第一处自然与文化双重遗产，那里石灰岩山峰林立，河流在溶洞之间穿行，游客可以坐着小船，穿过一个又一个山洞，欣赏"陆上下龙湾"的美景。	Tā shì Dōngnán Yà dì-yī chù zìrán yǔ wénhuà shuāngchóng yíchǎn, nàlǐ shíhuīyán shānfēng línlì, héliú zài róngdòng zhījiān chuānxíng, yóukè kěyǐ zuòzhe xiǎo chuán, chuānguò yí ge yòu yí ge shāndòng, xīnshǎng "lùshàng Xiàlóng Wān" de měijǐng.
+除了这些物质遗产，越南还有顺化宫廷雅乐、北宁官贺民歌、歌筹等多项非物质文化遗产被列入联合国教科文组织的名录。	Chúle zhèxiē wùzhì yíchǎn, Yuènán hái yǒu Shùnhuà Gōngtíng Yǎyuè, Běiníng Guānhè Míngē, Gēchóu děng duō xiàng fēiwùzhì wénhuà yíchǎn bèi lièrù Liánhéguó Jiàokēwén Zǔzhī de mínglù.
+世界遗产不仅是越南的骄傲，也为越南带来了巨大的旅游收入。	Shìjiè yíchǎn bùjǐn shì Yuènán de jiāo'ào, yě wèi Yuènán dàiláile jùdà de lǚyóu shōurù.
+然而，游客的大量涌入也给遗产保护带来了压力。	Rán'ér, yóukè de dàliàng yǒngrù yě gěi yíchǎn bǎohù dàiláile yālì.
+在一些热门景点，过度开发、环境污染、交通拥堵等问题日益突出。	Zài yìxiē rèmén jǐngdiǎn, guòdù kāifā, huánjìng wūrǎn, jiāotōng yōngdǔ děng wèntí rìyì tūchū.
+为了保护韩松洞脆弱的生态环境，当地政府严格限制了每年进入洞穴的游客人数，并且要求所有游客必须在专业向导的带领下进行探险。	Wèile bǎohù Hánsōng Dòng cuìruò de shēngtài huánjìng, dāngdì zhèngfǔ yángé xiànzhìle měi nián jìnrù dòngxué de yóukè rénshù, bìngqiě yāoqiú suǒyǒu yóukè bìxū zài zhuānyè xiàngdǎo de dàilǐng xià jìnxíng tànxiǎn.
+会安也规定了古镇的一些区域禁止机动车通行，并鼓励居民按照传统的方式修缮老房子。	Huì'ān yě guīdìngle gǔzhèn de yìxiē qūyù jìnzhǐ jīdòngchē tōngxíng, bìng gǔlì jūmín ànzhào chuántǒng de fāngshì xiūshàn lǎo fángzi.
+保护遗产，并不是要把它们关起来不让人看，而是要在开发和保护之间找到平衡，让后人也能欣赏到它们的美丽。	Bǎohù yíchǎn, bìng bú shì yào bǎ tāmen guān qǐlai bú ràng rén kàn, ér shì yào zài kāifā hé bǎohù zhījiān zhǎodào pínghéng, ràng hòurén yě néng xīnshǎng dào tāmen de měilì.
+对于每一位游客来说，尊重当地的文化，爱护一草一木、一砖一瓦，就是对世界遗产最好的保护。	Duìyú měi yí wèi yóukè lái shuō, zūnzhòng dāngdì de wénhuà, àihù yì cǎo yí mù, yì zhuān yí wǎ, jiù shì duì shìjiè yíchǎn zuì hǎo de bǎohù.
