@@ -1,12 +1,18 @@
 /* ================= Giáo trình New HSK (HSK 3.0 – bản tiếng Việt) ================= */
 /* Dữ liệu: newhsk.js (NHC). Trang: #nhc, #nhc-B (danh sách bài), #nhc-B-N (bài học). */
-const NHB={1:{n:"New HSK 1",c:"#e8505b",sub:"Giáo trình New HSK 1 · chuẩn HSK 3.0 · 15 bài"},2:{n:"New HSK 2",c:"#2b9fd9",sub:"Giáo trình New HSK 2 · chuẩn HSK 3.0"},3:{n:"New HSK 3",c:"#f08a24",sub:"Giáo trình New HSK 3 · chuẩn HSK 3.0"},4:{n:"New HSK 4",c:"#7c5cff",sub:"Giáo trình New HSK 4 (quyển thượng + hạ) · chuẩn HSK 3.0 · 20 bài · dịch tiếng Việt"}};
-const NHBOOKS=()=>Object.keys(typeof NHC!=="undefined"?NHC:{}).map(Number).sort();
+const NHB={1:{n:"New HSK 1",c:"#e8505b",sub:"Giáo trình New HSK 1 · chuẩn HSK 3.0 · 15 bài"},2:{n:"New HSK 2",c:"#2b9fd9",sub:"Giáo trình New HSK 2 · chuẩn HSK 3.0"},3:{n:"New HSK 3",c:"#f08a24",sub:"Giáo trình New HSK 3 · chuẩn HSK 3.0"},4:{n:"New HSK 4",c:"#7c5cff",sub:"Giáo trình New HSK 4 (quyển thượng + hạ) · chuẩn HSK 3.0 · 20 bài · dịch tiếng Việt"},
+ 11:{n:"BCT 1",c:"#0f9d8a",lv:1,bct:1,sub:"Tiếng Trung thương mại BCT 1 · 20 bài · dịch tiếng Việt"},12:{n:"BCT 2",c:"#0b7fb5",lv:2,bct:1,sub:"Tiếng Trung thương mại BCT 2 · dịch tiếng Việt"},13:{n:"BCT 3",c:"#6d4fd8",lv:3,bct:1,sub:"Tiếng Trung thương mại BCT 3 · dịch tiếng Việt"}};
+const nhLv=b=>(NHB[b]&&NHB[b].lv)||Math.min(b,7);
+const nhIsBct=b=>!!(NHB[b]&&NHB[b].bct);
+const nhBookTxt=b=>nhIsBct(b)?`<i>BCT标准教程 ${b-10} – Giáo trình tiếng Trung thương mại BCT ${b-10}</i> (bản tiếng Việt). Hội thoại công sở: chào hỏi, gọi điện, hẹn gặp, đi công tác, nhà hàng, khách sạn…`:`<i>新HSK教程 ${b} – Giáo trình New HSK ${b}</i> (bản tiếng Việt)`;
+const NHBOOKS=()=>Object.keys(typeof NHC!=="undefined"?NHC:{}).map(Number).sort((a,b)=>a-b);
+const NHBK=()=>NHBOOKS().filter(b=>!nhIsBct(b));
+const BCTBK=()=>NHBOOKS().filter(nhIsBct);
 /* từ vựng của sách → gắn bài & bổ sung từ còn thiếu vào kho từ */
 const NHWL={};
 (function(){if(typeof NHC==="undefined")return;const all=new Set();Object.keys(VOCAB).forEach(l=>VOCAB[l].forEach(v=>all.add(v[0])));
-  NHBOOKS().forEach(b=>NHC[b].forEach(L=>L.w.forEach(w=>{const lv=Math.min(b,7);if(NHWL[lv+"_"+w[0]]==null)NHWL[lv+"_"+w[0]]=L.n;
-    if(w[2]!=="riêng"&&!all.has(w[0])&&VOCAB[lv]){all.add(w[0]);VOCAB[lv].push([w[0],w[1],w[2],w[3],0,"","",""])}})))})();
+  NHBOOKS().forEach(b=>NHC[b].forEach(L=>L.w.forEach(w=>{const lv=nhLv(b);if(NHWL[lv+"_"+w[0]]==null)NHWL[lv+"_"+w[0]]=L.n;
+    if(!nhIsBct(b)&&w[2]!=="riêng"&&!all.has(w[0])&&VOCAB[lv]){all.add(w[0]);VOCAB[lv].push([w[0],w[1],w[2],w[3],0,"","",""])}})))})();
 const nhL=(b,n)=>(NHC[b]||[]).find(x=>x.n===n);
 let NH={py:true,vi:true};
 (function(){const st=document.createElement("style");st.textContent=`
@@ -39,14 +45,14 @@ function renderNhcHub(b){
   const bs=NHBOOKS();b=+(b||bs[0]||1);if(!NHC[b]){go("nhc-"+bs[0]);return}
   const Ls=NHC[b],D=nhDone(),nd=Ls.filter(L=>D[b+"-"+L.n]).length,info=NHB[b]||{n:"New HSK "+b,c:"#e8505b",sub:""};
   const stat=k=>Ls.reduce((a,L)=>a+(k==="s"?L.s.length:k==="l"?L.s.reduce((x,s)=>x+s.l.length,0):L[k].length),0);
-  $("#app").innerHTML=`<div class="hhead"><div><span class="lvpill" style="background:${info.c}">${info.n}</span><h1>📕 Giáo trình ${info.n} (HSK 3.0)</h1>
+  $("#app").innerHTML=`<div class="hhead"><div><span class="lvpill" style="background:${info.c}">${info.n}</span><h1>${nhIsBct(b)?"💼":"📕"} Giáo trình ${info.n}${nhIsBct(b)?" – tiếng Trung thương mại":" (HSK 3.0)"}</h1>
    <p>${Ls.length} bài · ${stat("s")} bài khoá (${stat("l")} câu thoại) · ${stat("w")} từ mới · ${stat("g")} điểm ngữ pháp · ${stat("q")+stat("e")} câu bài tập</p>
-   <p class="muted">Theo sách <i>新HSK教程 ${b} – Giáo trình New HSK ${b}</i> (bản tiếng Việt). Mỗi bài: mục tiêu · bài khoá có pinyin & nghĩa · từ mới · ngữ pháp · bài tập · luyện 4 kỹ năng.</p>
+   <p class="muted">Theo sách ${nhBookTxt(b)}. Mỗi bài: mục tiêu · bài khoá có pinyin & nghĩa · từ mới · ngữ pháp · bài tập · luyện 4 kỹ năng.</p>
    <div class="nhprog" style="max-width:420px"><i style="width:${Math.round(nd/Ls.length*100)}%"></i></div><small class="muted">Đã học ${nd}/${Ls.length} bài</small></div>
-   <div class="hfil nhbook">${bs.map(x=>`<button class="pill ${x==b?"blue":""}" onclick="go('nhc-${x}')">${(NHB[x]||{n:"Quyển "+x}).n}</button>`).join("")}<button class="pill" onclick="go('lop-${b}')">📘 Bài theo chủ đề</button></div></div>
+   <div class="hfil nhbook">${bs.filter(x=>nhIsBct(x)===nhIsBct(b)).map(x=>`<button class="pill ${x==b?"blue":""}" onclick="go('nhc-${x}')">${(NHB[x]||{n:"Quyển "+x}).n}</button>`).join("")}${nhIsBct(b)?"":`<button class="pill" onclick="go('lop-${b}')">📘 Bài theo chủ đề</button>`}</div></div>
   <div class="lgrid">${Ls.map(L=>`<div class="card lc" style="position:relative" onclick="go('nhc-${b}-${L.n}')">${D[b+"-"+L.n]?`<span class="nhdone">✓ Đã học</span>`:""}<span class="ln" style="background:${info.c}">Bài ${L.n}</span><div class="hz lt">${esc(L.t[0])}</div><div class="m">${esc(L.t[1])}</div>
    <div class="scn"><span>💬 ${L.s.length} bài khoá</span><span>📗 ${L.w.length} từ</span><span>📐 ${L.g.length} ngữ pháp</span></div></div>`).join("")}</div><div style="height:24px"></div>`;
-  document.title=`Giáo trình ${info.n} (HSK 3.0) – Hán Tự Việt`;
+  document.title=`Giáo trình ${info.n}${nhIsBct(b)?" (thương mại)":" (HSK 3.0)"} – Hán Tự Việt`;
 }
 function nhLine(L,l,k,j){const py=window.pinyinPro?autoPy(l[1]):"";return lineHtml(L,[l[0],l[1],py,l[2]],k,j)}
 function renderNhc(b,n){b=+b;const L=nhL(b,n);if(!L){go("nhc-"+b);return}
@@ -57,7 +63,7 @@ function renderNhc(b,n){b=+b;const L=nhL(b,n);if(!L){go("nhc-"+b);return}
   const wcard=w=>`<div class="w2" onclick="goWord('${esc(w[0])}')"><span class="sp">${sp(w[0])}</span><div class="hz">${esc(w[0])}</div><div class="p">${esc(w[1])}</div><div class="m">${esc(w[3])}</div><div class="ps">${w[2]==="riêng"?"Danh từ riêng":esc(posName(w[2])||"")}</div></div>`;
   $("#app").innerHTML=`<div class="crumb"><button class="pill" onclick="go('nhc-${b}')">← Danh sách bài</button><div class="path"><a onclick="go('home')">🏠 Trang chủ</a>›<a onclick="go('nhc-${b}')">Giáo trình ${info.n}</a>›<b>Bài ${n}</b></div>
    <button class="pill" ${i>0?"":"disabled"} onclick="go('nhc-${b}-${i>0?Ls[i-1].n:n}')">‹ Bài trước</button><button class="pill" ${i<Ls.length-1?"":"disabled"} onclick="go('nhc-${b}-${i<Ls.length-1?Ls[i+1].n:n}')">Bài sau ›</button></div>
-  <section class="card sec"><div class="lhead"><span class="lnum" style="background:${info.c}">${n}</span><div><small class="muted">${info.n} · chuẩn HSK 3.0</small><div class="hz" style="font-size:30px;color:var(--red2)">${esc(L.t[0])}</div><div class="p" style="color:var(--cyan)">${py(L.t[0])}</div><b>${esc(L.t[1])}</b></div></div>
+  <section class="card sec"><div class="lhead"><span class="lnum" style="background:${info.c}">${n}</span><div><small class="muted">${info.n} · ${nhIsBct(b)?"tiếng Trung thương mại":"chuẩn HSK 3.0"}</small><div class="hz" style="font-size:30px;color:var(--red2)">${esc(L.t[0])}</div><div class="p" style="color:var(--cyan)">${py(L.t[0])}</div><b>${esc(L.t[1])}</b></div></div>
    ${L.go.length?`<h4 style="margin:14px 0 0">🎯 Mục tiêu bài học <small class="muted">(tích khi bạn đã đạt)</small></h4><ul class="nhgoal">${L.go.map((g,k)=>`<li><input type="checkbox" ${G[key+"-"+k]?"checked":""} onchange="nhGoal('${key}-${k}',this.checked)"><div><div class="z hz">${esc(g[0])}</div><div class="v">${esc(g[1])}</div></div></li>`).join("")}</ul>`:""}
    <div class="ctl" style="margin-top:12px"><button class="tg ${NH.py?"on":""}" onclick="NH.py=!NH.py;HT.py=NH.py;renderNhc(${b},${n})">👁 Pinyin</button><button class="tg ${NH.vi?"on":""}" onclick="NH.vi=!NH.vi;HT.vi=NH.vi;renderNhc(${b},${n})">👁 Nghĩa Việt</button>
     <button class="tg" onclick="nhPlay(${b},${n})">▶ Nghe cả bài</button><button class="tg" onclick="nhRole(${b},${n})">🎭 Nhập vai</button><button class="tg" onclick="nhQuiz(${b},${n})">🎯 Kiểm tra từ mới</button>
@@ -124,4 +130,4 @@ function nhSay(t){const R=window.SpeechRecognition||window.webkitSpeechRecogniti
   try{const r=new R();r.lang="zh-CN";r.interimResults=false;toast("🎙️ Hãy đọc to câu này…");r.onresult=e=>{const said=e.results[0][0].transcript,a=[...t.replace(/[^一-鿿]/g,"")],s=new Set([...said]);const sc=Math.round(a.filter(c=>s.has(c)).length/a.length*100);
    openModal(`<h3>🎙️ Kết quả đọc thử</h3><p>Máy nghe được: <span class="hz" style="font-size:20px">${esc(said)}</span></p><div style="text-align:center;font-size:44px;margin:12px;color:${sc>=80?"#16a34a":sc>=50?"#f59e0b":"#dc2626"}">${sc} điểm</div><div class="ctl" style="justify-content:center"><button class="pill" onclick="closeModal();nhSay('${esc(t)}')">Đọc lại</button></div>`)};r.onerror=()=>toast("Không nghe rõ, hãy thử lại");r.start()}catch(e){toast("Không bật được micro")}}
 /* bổ sung bài khoá vào thư viện nghe – chép chính tả & trang luyện 4 kỹ năng */
-function nhDLib(L){if(typeof NHC==="undefined")return;NHBOOKS().forEach(b=>NHC[b].forEach(B=>B.s.forEach((s,k)=>L.push({id:`nh${b}-${B.n}-${k}`,lv:b,title:B.t[0],sub:`New HSK ${b} · Bài ${B.n} · Bài khoá ${k+1}: ${s.p[1]}`,src:`Giáo trình New HSK ${b} (HSK 3.0)`,emo:sceneEmoji(s.p[1]),sent:s.l.flatMap(l=>l[0]==="叙"&&typeof splitSent==="function"?splitSent(l[1]).map((x,j)=>({zh:x,py:"",vi:j===0?l[2]:""})):[{zh:l[1],py:"",vi:l[2]}])}))))}
+function nhDLib(L){if(typeof NHC==="undefined")return;NHBOOKS().forEach(b=>NHC[b].forEach(B=>B.s.forEach((s,k)=>L.push({id:`nh${b}-${B.n}-${k}`,lv:nhLv(b),title:B.t[0],sub:`${(NHB[b]||{n:"New HSK "+b}).n} · Bài ${B.n} · Bài khoá ${k+1}: ${s.p[1]}`,src:`Giáo trình New HSK ${b} (HSK 3.0)`,emo:sceneEmoji(s.p[1]),sent:s.l.flatMap(l=>l[0]==="叙"&&typeof splitSent==="function"?splitSent(l[1]).map((x,j)=>({zh:x,py:"",vi:j===0?l[2]:""})):[{zh:l[1],py:"",vi:l[2]}])}))))}
