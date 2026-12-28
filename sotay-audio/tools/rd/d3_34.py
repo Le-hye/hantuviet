@@ -104,7 +104,7 @@ Rúguǒ nóngcūn hé zhōngxiǎo chéngshì yě néng tígōng tǐmiàn de gōn
 Jìnnián lái, yuè lái yuè duō de niánqīngrén xuǎnzé huídào jiāxiāng fùjìn de chéngshì gōngzuò, huòzhě huídào nóngcūn fāzhǎn diànshāng, xiāngcūn lǚyóu hé xiàndài nóngyè.
 Zài Yuènán, yìxiē dìfang zhèngfǔ yě tuīchūle gǔlì qīngnián huí xiāng chuàngyè de zhèngcè, tígōng dàikuǎn hé jìshù péixùn.
 Chéngshì zhìlǐ de héxīn, guīgēn-dàodǐ shì rén.
-Chéngshì shǒuxiān shì rén de chéngshì, ér bú shì lóu de chéngshì.
+Chéngshì shǒuxiān shì rén de chéngshì, ér bú shì gāolóu de chéngshì.
 Yí zuò hǎo de chéngshì, bùjǐn yào yǒu piàoliang de gāolóu hé kuānkuò de mǎlù, gèng yào ràng měi yí ge zài zhèli shēnghuó hé gōngzuò de rén, wúlùn láizì nǎli, dōu néng gǎnshòu dào gōngpíng, zūnzhòng hé wēnnuǎn.
 Yǒu de chéngshì zài Chūnjié qījiān wèi liú zài chéng li guònián de wàilái wùgōng rényuán jǔbàn niányèfàn, yǒu de shèqū wèi wàilái rénkǒu de háizi kāishè miǎnfèi de kèhòu fǔdǎobān, zhèxiē kànsì xiǎoxiǎo de jǔdòng, què néng ràng rén gǎndào "zhè zuò chéngshì yě shì wǒ de jiā".
 Rénkǒu liúdòng shì xiàndàihuà jìnchéng zhōng bùkě bìmiǎn de xiànxiàng, tā jì dàiláile huólì, yě dàiláile tiǎozhàn.

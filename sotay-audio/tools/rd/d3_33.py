@@ -113,5 +113,5 @@ Búguò, zǒujìn bówùguǎn bù yīnggāi zhǐ shì yì nián yí cì de "jié
 Xià cì qù yí zuò xīn de chéngshì lǚxíng shí, bùfáng liúchū bàn tiān de shíjiān, qù dāngdì de bówùguǎn zǒu yi zǒu.
 Dàishang háizi, dàishang yì kē hàoqíxīn, mànmàn de kàn, rènzhēn de dú yi dú měi yí jiàn zhǎnpǐn pángbiān de wénzì shuōmíng.
 Zài nàli, nǐ yěxǔ huì fāxiàn, nàxiē kàn qilai bīnglěng de wénwù, qíshí dōu yǒuzhe wēnnuǎn de gùshi.
-Yí ge mínzú rúguǒ wàngjìle zìjǐ de guòqù, jiù hěn nán zǒuxiàng měihǎo de wèilái.
+Yí ge mínzú rúguǒ wàngjìle zìjǐ de guòqù, jiù hěn nán zǒuxiàng zhēnzhèng měihǎo de wèilái.
 Bówùguǎn shǒuhù de, zhèng shì wǒmen cóng nǎli lái de jìyì, yě shì wǒmen zǒuxiàng nǎli de qǐshì.
