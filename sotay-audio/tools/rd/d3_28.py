@@ -76,6 +76,7 @@ Chéngxiāng zhījiān, bù tóng niánlíng zhījiān, bù tóng shōurù hé j
 Zhōngguó Hùlián Wǎngluò Xìnxī Zhōngxīn de bàogào xiǎnshì, dào èr líng èr sì nián dǐ, Zhōngguó wǎngmín guīmó yǐjīng chāoguò shíyī yì, hùliánwǎng pǔjílǜ jiējìn bǎi fēn zhī bāshí.
 Dàn zhè yě yìwèizhe, réng yǒu liǎng yì duō rén méiyǒu shàngwǎng, tāmen zhōng yǒu xiāngdāng yí bùfen shì nóngcūn jūmín hé lǎoniánrén.
 Zài Yuènán, zhìnéng shǒujī hé yídòng hùliánwǎng de fāzhǎn yě fēicháng xùnsù, chéngshì li jīhū rénrén dōu zài yòng shǒujī gòuwù, jiào chē, kàn xīnwén, dàn zài yìxiē piānyuǎn de shānqū hé hǎidǎo, wǎngluò xìnhào réngrán bù wěndìng.
+Shùzì hónggōu jiù xiàng yì tiáo kàn bu jiàn de hé, bǎ rénmen fēngé zài liǎng àn.
 Zài shùzì hónggōu de lìng yì biān, lǎoniánrén shì zuì róngyì bèi hūshì de qúntǐ.
 Rújīn, guàhào kànbìng, jiǎonà shuǐdiànfèi, chéngzuò gōnggòng jiāotōng, lǐngqǔ yǎnglǎojīn, yuè lái yuè duō de shìqing dōu yào tōngguò shǒujī lái wánchéng.
 Duì niánqīngrén lái shuō, zhèxiē cāozuò zhǐ xūyào jǐ miǎozhōng; kěshì duìyú shìlì xiàjiàng, jìyìlì jiǎntuì de lǎorén lái shuō, fùzá de jièmiàn, xiǎoxiǎo de zìtǐ hé búduàn tánchū de guǎnggào, dōu xiàng yí dàodào nányǐ kuàyuè de ménkǎn.
