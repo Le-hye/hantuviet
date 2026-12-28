@@ -1013,7 +1013,7 @@ const NAV=[
 const NAVF={};
 function buildNav(){
   const h=location.hash.replace("#","")||"home",i=cur();
-  const act=t=>(t.go&&t.go===h)||(t.go==="home"&&!h)||(t.t==="Từ vựng"&&(i>=0||/^(tv|w)-|^khocau/.test(h)))||(t.t==="Hội thoại"&&/^(hoithoai|ht-)/.test(h))||(t.t==="Hán ngữ"&&/^(giaotrinh|bai-|nguphap|lop-)/.test(h))||(t.t==="New HSK"&&/^nhc/.test(h)&&!/^nhc-1[0-9]/.test(h))||(t.t==="Thương mại"&&/^nhc-1[0-9]/.test(h))||(t.t==="Luyện thi"&&/^(luyenthi|dekt)/.test(h))||(t.t==="Đọc hiểu"&&/^(dochieu|nghe6|hskk)/.test(h));
+  const act=t=>(t.go&&t.go===h)||(t.go==="home"&&!h)||(t.t==="Từ vựng"&&(i>=0||/^(tv|w)-|^khocau/.test(h)))||(t.t==="Hội thoại"&&/^(hoithoai|ht-)/.test(h))||(t.t==="Hán ngữ"&&/^(giaotrinh|bai-|nguphap|lop-)/.test(h))||(t.t==="New HSK"&&/^nhc/.test(h)&&!(typeof nhIsBct==="function"&&nhIsBct(+((h.match(/^nhc-(\d+)/)||[])[1]))))||(t.t==="Thương mại"&&typeof nhIsBct==="function"&&nhIsBct(+((h.match(/^nhc-(\d+)/)||[])[1])))||(t.t==="Luyện thi"&&/^(luyenthi|dekt)/.test(h))||(t.t==="Đọc hiểu"&&/^(dochieu|nghe6|hskk)/.test(h));
   $("#row2").innerHTML=NAV.map((t,k)=>{
     if(t.dd){t.dd.forEach((x,j)=>NAVF[k+"_"+j]=x[2]);
       return `<div class="dd"><button class="nv ${t.cls||""} ${act(t)?"on":""}"><span class="ni">${t.i}</span> ${t.t} <span class="car">▾</span></button><div class="ddm">${t.dd.map((x,j)=>`<button onclick="this.blur();NAVF['${k}_${j}']()">${x[0]} ${x[1]}${x[3]?`<small>${x[3]}</small>`:""}</button>`).join("")}</div></div>`}
