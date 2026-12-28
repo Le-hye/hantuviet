@@ -1,10 +1,10 @@
 /* ================= Giáo trình New HSK (HSK 3.0 – bản tiếng Việt) ================= */
 /* Dữ liệu: newhsk.js (NHC). Trang: #nhc, #nhc-B (danh sách bài), #nhc-B-N (bài học). */
 const NHB={1:{n:"New HSK 1",c:"#e8505b",sub:"Giáo trình New HSK 1 · chuẩn HSK 3.0 · 15 bài"},2:{n:"New HSK 2",c:"#2b9fd9",sub:"Giáo trình New HSK 2 · chuẩn HSK 3.0"},3:{n:"New HSK 3",c:"#f08a24",sub:"Giáo trình New HSK 3 · chuẩn HSK 3.0"},4:{n:"New HSK 4",c:"#7c5cff",sub:"Giáo trình New HSK 4 (quyển thượng + hạ) · chuẩn HSK 3.0 · 20 bài · dịch tiếng Việt"},
- 11:{n:"BCT 1",c:"#0f9d8a",lv:1,bct:1,sub:"Tiếng Trung thương mại BCT 1 · 20 bài · dịch tiếng Việt"},12:{n:"BCT 2",c:"#0b7fb5",lv:2,bct:1,sub:"Tiếng Trung thương mại BCT 2 · dịch tiếng Việt"},13:{n:"BCT 3",c:"#6d4fd8",lv:3,bct:1,sub:"Tiếng Trung thương mại BCT 3 · dịch tiếng Việt"}};
+ 11:{n:"BCT 1",c:"#0f9d8a",lv:1,bct:1,sub:"Tiếng Trung thương mại BCT 1 · 20 bài · dịch tiếng Việt"},12:{n:"BCT 2",c:"#0b7fb5",lv:2,bct:1,sub:"Tiếng Trung thương mại BCT 2 · dịch tiếng Việt"},13:{n:"BCT 3",c:"#6d4fd8",lv:3,bct:1,sub:"Tiếng Trung thương mại BCT 3 · dịch tiếng Việt"},14:{n:"Winning in China 1",c:"#c2410c",lv:1,bct:1,sub:"赢在中国 · 商务汉语 基础篇1 · 5 đơn vị, 15 bài khoá · dịch tiếng Việt",book:"<i>赢在中国：商务汉语系列教程 基础篇1 – Winning in China, Basic 1</i> (bản tiếng Việt). Tiếng Trung thương mại nhập môn: làm quen, quốc tịch, công việc, thời gian, mua sắm."}};
 const nhLv=b=>(NHB[b]&&NHB[b].lv)||Math.min(b,7);
 const nhIsBct=b=>!!(NHB[b]&&NHB[b].bct);
-const nhBookTxt=b=>nhIsBct(b)?`<i>BCT标准教程 ${b-10} – Giáo trình tiếng Trung thương mại BCT ${b-10}</i> (bản tiếng Việt). Hội thoại công sở: chào hỏi, gọi điện, hẹn gặp, đi công tác, nhà hàng, khách sạn…`:`<i>新HSK教程 ${b} – Giáo trình New HSK ${b}</i> (bản tiếng Việt)`;
+const nhBookTxt=b=>nhIsBct(b)?(NHB[b].book||`<i>BCT标准教程 ${b-10} – Giáo trình tiếng Trung thương mại BCT ${b-10}</i> (bản tiếng Việt). Hội thoại công sở: chào hỏi, gọi điện, hẹn gặp, đi công tác, nhà hàng, khách sạn…`):`<i>新HSK教程 ${b} – Giáo trình New HSK ${b}</i> (bản tiếng Việt)`;
 const NHBOOKS=()=>Object.keys(typeof NHC!=="undefined"?NHC:{}).map(Number).sort((a,b)=>a-b);
 const NHBK=()=>NHBOOKS().filter(b=>!nhIsBct(b));
 const BCTBK=()=>NHBOOKS().filter(nhIsBct);
