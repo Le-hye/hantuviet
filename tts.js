@@ -30,6 +30,7 @@ function play(text,opt,onend){
   tts(text,!!opt.male,opt.slow,onend);
 }
 window.speakTo=play;
+window.hasRec=t=>!!recOf(t);
 window.speak=function(text,opt){stopAll();play(text,opt||{})};
 window.playLines=function(lines){stopAll();playQ=lines.slice();step();
   function step(){document.querySelectorAll(".play").forEach(b=>b.classList.remove("play"));const it=playQ.shift();if(!it)return;
