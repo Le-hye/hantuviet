@@ -1,0 +1,26 @@
+# Khi sửa file dữ liệu gốc trên main, tự tách lại các gói trong d/ để trang hiện nội dung mới.
+name: Tách dữ liệu
+on:
+  push:
+    branches: [main]
+    paths: [vocab.js, newhsk.js, lessons.js, grammar.js, ext.js, conv23.js, data.js, nhc.js, strokes_all.js, strokes_ext.js, tools/build-data.js]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: build-data
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: node tools/build-data.js
+      - run: |
+          git add d
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Tách lại dữ liệu (tự động)"
+          git pull --rebase
+          git push

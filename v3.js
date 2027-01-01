@@ -1,16 +1,16 @@
 /* ================= v3: dữ liệu giáo trình ================= */
 const LV_INFO={1:{n:"HSK 1",c:"#8b7cf6",src:"Chuẩn HSK 3.0 (GF0025-2021) cấp 1 + từ mới Giáo trình chuẩn HSK 1 (15 bài)",goal:500},2:{n:"HSK 2",c:"#38bdf8",src:"Từ vựng HSK 2 tiêu chuẩn mới (file giáo trình) + đối chiếu chuẩn HSK 3.0",goal:772},3:{n:"HSK 3",c:"#f97316",src:"970 từ vựng HSK 3 mới (file giáo trình) + đối chiếu chuẩn HSK 3.0",goal:973},4:{n:"HSK 4",c:"#2fbf8f",src:"Từ vựng HSK 4 khung 9 bậc (file giáo trình) + đối chiếu chuẩn HSK 3.0",goal:1000},5:{n:"HSK 5",c:"#ec4899",src:"Từ vựng HSK 5 khung 9 bậc (file giáo trình); nghĩa Việt từ từ điển Trung–Việt CVDICT",goal:1071},6:{n:"HSK 6",c:"#a855f7",src:"Chuẩn HSK 3.0 (GF0025-2021) cấp 6; từ đa âm tách mục riêng; nghĩa Việt từ CVDICT",goal:1140},7:{n:"HSK 7–9",c:"#f5b83d",src:"Chuẩn HSK 3.0 bậc 7–9 (vocabulary_band789 – GF0025-2021) + từ mới giáo trình 顶石中文; nghĩa Việt từ CVDICT",goal:5636}};
 const LVS=Object.keys(VOCAB).sort((a,b)=>a-b);
-let __stx=null;function needStrokes(chars,cb){if(chars.every(c=>STROKES[c])||window.__STX){cb();return}if(!__stx){__stx=[];const sc=document.createElement("script");sc.src="strokes_ext.js";sc.onload=()=>{const q=__stx;__stx=[];q.forEach(f=>f())};document.head.appendChild(sc)}__stx.push(cb)}
+function needStrokes(chars,cb){if(chars.every(c=>STROKES[c])){cb();return}HTV.strokes(chars).then(cb,()=>toast("Chưa tải được nét chữ, hãy kiểm tra mạng"))}
 const POSN={"dt.":"Danh từ","đgt.":"Động từ","tt.":"Tính từ","phó.":"Phó từ","đt.":"Đại từ","lượng.":"Lượng từ","số.":"Số từ","trợ.":"Trợ từ","liên.":"Liên từ","giới.":"Giới từ","ct.":"Thán từ","đtnn.":"Động từ năng nguyện","sl.":"Số lượng từ"};
 const posName=p=>(p||"").split("/").map(x=>POSN[x]||x).filter(Boolean).join(" / ");
-const WIDX={};LVS.forEach(l=>VOCAB[l].forEach((w,i)=>{if(!WIDX[w[0]])WIDX[w[0]]=[+l,i]}));
+const WIDX={}; /* load.js điền khi từng cấp từ vựng tải xong */
 const wget=(l,i)=>{const w=VOCAB[l][i];return{w:w[0],py:w[1],pos:w[2],m:w[3],les:(l==1||l==7)&&w[4]?w[4]:null,lt:l==7?w[5]:"",zh:l==7?w[6]:"",en:w[7]||"",ex:(l==3||l==4)&&typeof w[4]=="string"&&w[4]?[w[4],w[5],w[6]]:null,lv:+l,i}};
 const mLabel=l=>"Nghĩa";
 function wordHref(w){if(w.length===1&&IDX[w]!=null)return"c-"+IDX[w];const x=WIDX[w];return x?`w-${x[0]}-${x[1]}`:null}
 function goWord(w){const h=wordHref(w);if(h)go(h);else speak(w)}
 const isHz=c=>/[一-鿿]/.test(c);
-function hzLinks(s,hit){return [...s].map(c=>isHz(c)&&wordHref(c)?`<span class="hzl ${hit&&hit.includes(c)?"hit":""}" onclick="event.stopPropagation();goWord('${c}')">${c}</span>`:esc(c)).join("")}
+function hzLinks(s,hit){return [...s].map(c=>isHz(c)&&(!HTV.vocab||wordHref(c))?`<span class="hzl ${hit&&hit.includes(c)?"hit":""}" onclick="event.stopPropagation();goWord('${c}')">${c}</span>`:esc(c)).join("")}
 
 /* tìm câu ví dụ trong toàn bộ dữ liệu */
 function findExamples(w,max=6){
@@ -27,7 +27,7 @@ function exHtml(e,w){return `<div class="ex"><div class="acts"><button onclick="
 
 /* ---------- trang danh sách từ vựng ---------- */
 let TV={q:"",les:"",n:60};
-const LWI={};Object.keys(LESSONS).forEach(l=>LESSONS[l].forEach((L,k)=>L.w.forEach(i=>LWI[l+"_"+i]=k+1)));
+const LWI={}; /* load.js điền */
 function renderVocabList(lv){
   const all=VOCAB[lv].map((w,i)=>wget(lv,i));
   const q=TV.q.trim(),qs=strip(q),qp=plain(q);

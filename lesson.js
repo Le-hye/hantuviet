@@ -7,7 +7,7 @@ function segWords(s){const W=wset(),out=[];let i=0;const ch=[...s];
     let f=1;for(let L=Math.min(WMAX,ch.length-i);L>1;L--){const w=ch.slice(i,i+L).join("");if(W.has(w)){f=L;break}}out.push(ch.slice(i,i+f).join(""));i+=f}
   return out}
 let __ppReq=null;
-function needPinyin(){if(window.pinyinPro)return Promise.resolve();if(!__ppReq)__ppReq=new Promise(r=>{const s=document.createElement("script");s.src="pinyinpro.js";s.onload=r;s.onerror=r;document.head.appendChild(s)});return __ppReq}
+function needPinyin(){if(window.pinyinPro)return Promise.resolve();if(!__ppReq)__ppReq=HTV.need([...HTV.ALLV,"py"]).then(()=>new Promise(r=>{const s=document.createElement("script");s.src="pinyinpro.js";s.onload=r;s.onerror=()=>{__ppReq=null;r()};document.head.appendChild(s)})).catch(()=>{__ppReq=null});return __ppReq}
 const PUNV={"，":",","。":".","！":"!","？":"?","、":",","；":";","：":":","“":"\"","”":"\""};
 function autoPy(s){if(!window.pinyinPro)return "";try{const arr=pinyinPro.pinyin(s,{type:"array",toneType:"symbol",nonZh:"spaced"});const ch=[...s];let i=0;const out=[];
   const D=pyDict();segWords(s).forEach(w=>{const n=[...w].length;if(isCJK(w)){out.push(n>1&&D[w]?D[w]:arr.slice(i,i+n).join(""))}else{const t=w.trim();if(t)out.push([...t].map(c=>PUNV[c]||c).join(""))}i+=n});
@@ -15,8 +15,8 @@ function autoPy(s){if(!window.pinyinPro)return "";try{const arr=pinyinPro.pinyin
 const pyOf=s=>s.py||autoPy(s.zh);
 /* từ điển pinyin chuẩn (từ 2 chữ trở lên) lấy từ kho từ vựng & giáo trình – giúp thanh nhẹ đúng (饺子 jiǎozi, 东西 dōngxi…) */
 let __PYD=null;function pyDict(){if(__PYD)return __PYD;__PYD={};const add=(w,py)=>{if(!w||!py||[...w].length<2||/[^\u4e00-\u9fff]/.test(w))return;py=String(py).split(/[\/;,，]/)[0].trim();if(!py||/\s{2,}/.test(py))return;if(__PYD[w]===undefined)__PYD[w]=py;else if(__PYD[w]!==py)__PYD[w]=null};
-  try{if(typeof NHC!=="undefined")Object.values(NHC).forEach(b=>b.forEach(L=>L.w.forEach(x=>add(x[0],x[2]==="riêng"?x[1]:x[1].toLowerCase()))))}catch(e){}
   try{LVS.forEach(l=>VOCAB[l].forEach(v=>add(v[0],v[1])))}catch(e){}
+  Object.assign(__PYD,PYX); /* phần lấy từ giáo trình New HSK */
   Object.keys(__PYD).forEach(k=>{if(!__PYD[k])delete __PYD[k]});return __PYD}
 
 /* --- lấy bài --- */

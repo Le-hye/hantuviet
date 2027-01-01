@@ -1,0 +1,68 @@
+#!/usr/bin/env node
+/* Tách dữ liệu lớn thành các gói nhỏ trong d/ để trang chỉ tải phần đang cần.
+   Nguồn (sửa ở đây): vocab.js, newhsk.js, lessons.js, grammar.js, ext.js, conv23.js, strokes_all.js, strokes_ext.js, data.js
+   Chạy lại sau mỗi lần sửa nguồn:  node tools/build-data.js */
+const fs = require("fs"), path = require("path"), vm = require("vm"), crypto = require("crypto");
+const root = path.join(__dirname, ".."), out = path.join(root, "d");
+
+const ctx = { window: {}, document: { createElement: () => ({}), head: { appendChild() {} } } };
+vm.createContext(ctx);
+const src = ["data.js", "strokes_all.js", "strokes_ext.js", "vocab.js", "grammar.js", "ext.js", "conv23.js", "lessons.js", "newhsk.js", "nhc.js"];
+// strokes_ext.js gộp thẳng vào STROKES; chữ đã có trong strokes_all.js được ưu tiên như khi chạy trên trang
+const code = src.map(f => {
+  const s = fs.readFileSync(path.join(root, f), "utf8");
+  return f === "strokes_ext.js" ? "{const first={...STROKES};" + s + ";Object.assign(STROKES,first)}" : s;
+}).join("\n;\n");
+vm.runInContext(code + "\n;this.o={DICT,STROKES,VOCAB,GRAMMAR,HSKK,LISTEN6,CONVS,LESSONS,NHC,nhLv,nhIsBct,NHBOOKS}", ctx);
+const { DICT, STROKES, VOCAB, GRAMMAR, HSKK, LISTEN6, CONVS, LESSONS, NHC, nhLv, nhIsBct, NHBOOKS } = ctx.o;
+
+/* từ của sách New HSK: gắn số bài, bổ sung từ còn thiếu vào kho từ (thứ tự phải giữ nguyên vì địa chỉ #w-<cấp>-<số> dựa vào nó) */
+const LVS = Object.keys(VOCAB), NHWL = {}, all = new Set();
+LVS.forEach(l => VOCAB[l].forEach(v => all.add(v[0])));
+NHBOOKS().forEach(b => NHC[b].forEach(L => L.w.forEach(w => {
+  const lv = nhLv(b);
+  NHWL[lv] = NHWL[lv] || {};
+  if (NHWL[lv][w[0]] == null) NHWL[lv][w[0]] = L.n;
+  if (!nhIsBct(b) && w[2] !== "riêng" && !all.has(w[0]) && VOCAB[lv]) { all.add(w[0]); VOCAB[lv].push([w[0], w[1], w[2], w[3], 0, "", "", ""]) }
+})));
+
+/* từ điển pinyin: phần sách New HSK bổ sung hoặc mâu thuẫn so với kho từ (null = bỏ). Quy tắc giống pyDict() trong lesson.js */
+function pyAdd(D, w, py) {
+  if (!w || !py || [...w].length < 2 || /[^\u4e00-\u9fff]/.test(w)) return;
+  py = String(py).split(/[\/;,，]/)[0].trim(); if (!py || /\s{2,}/.test(py)) return;
+  if (D[w] === undefined) D[w] = py; else if (D[w] !== py) D[w] = null;
+}
+const base = {}, full = {}, PYX = {};
+LVS.forEach(l => VOCAB[l].forEach(v => { pyAdd(base, v[0], v[1]); pyAdd(full, v[0], v[1]) }));
+Object.values(NHC).forEach(b => b.forEach(L => L.w.forEach(x => pyAdd(full, x[0], x[2] === "riêng" ? x[1] : x[1].toLowerCase()))));
+Object.keys(full).forEach(k => { if (full[k] !== base[k]) PYX[k] = full[k] });
+
+fs.rmSync(out, { recursive: true, force: true });
+fs.mkdirSync(path.join(out, "s"), { recursive: true });
+const hash = s => crypto.createHash("sha1").update(s).digest("hex").slice(0, 8);
+const ver = {};
+const pack = (n, data) => { const s = `HTV.got(${JSON.stringify(n)},${JSON.stringify(data)})`; ver[n] = hash(s); fs.writeFileSync(path.join(out, n + ".js"), s) };
+
+LVS.forEach(l => {
+  pack("v" + l, { V: VOCAB[l].map(w => w.slice(0, 7)), L: LESSONS[l], N: NHWL[l] || {} });
+  pack("e" + l, VOCAB[l].map(w => w[7] || ""));
+});
+NHBOOKS().forEach(b => pack("b" + b, NHC[b]));
+pack("conv", CONVS); pack("gram", GRAMMAR); pack("h6", { HSKK, LISTEN6 }); pack("py", PYX);
+const core = {}; DICT.forEach(d => { core[d.c] = STROKES[d.c] }); pack("st", core);
+
+/* nét chữ: 256 nhóm theo mã chữ */
+const bk = Array.from({ length: 256 }, () => ({}));
+Object.keys(STROKES).forEach(c => { bk[c.codePointAt(0) & 255][c] = STROKES[c] });
+const files = bk.map(o => `HTV.gotS(${JSON.stringify(o)})`);
+files.forEach((s, i) => fs.writeFileSync(path.join(out, "s", i.toString(16).padStart(2, "0") + ".js"), s));
+
+const len = o => Object.fromEntries(Object.keys(o).map(k => [k, o[k].length]));
+const meta = {
+  ver, sv: hash(files.join("")),
+  V: len(VOCAB), L: len(LESSONS), G: len(GRAMMAR), C: len(CONVS), K: HSKK.length, N6: LISTEN6.map(o => o.p.length),
+  // mỗi bài sách: [số bài, số bài khoá, tên bài] (tên chỉ cần cho sách New HSK, dùng trong bộ lọc từ vựng)
+  B: Object.fromEntries(NHBOOKS().map(b => [b, NHC[b].map(L => nhIsBct(b) ? [L.n, L.s.length] : [L.n, L.s.length, L.t, L.w.length])])),
+};
+fs.writeFileSync(path.join(out, "meta.js"), "/* Tự sinh bởi tools/build-data.js – đừng sửa tay */\nconst HTV_META=" + JSON.stringify(meta) + ";\n");
+console.log(`d/: ${Object.keys(ver).length} gói dữ liệu, 256 nhóm nét chữ`);
