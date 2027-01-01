@@ -10,10 +10,10 @@ const root = path.join(__dirname, ".."), read = f => fs.readFileSync(path.join(r
 
 const ctx = { window: {}, document: { createElement: () => ({}), head: { appendChild() {} } } };
 vm.createContext(ctx);
-vm.runInContext("var STROKES={};\n" + ["data.js", "vocab.js", "grammar.js", "ext.js", "conv23.js", "lessons.js", "newhsk.js", "nhc.js"].map(read).join("\n;\n")
-  + "\n;this.o={DICT,VOCAB,GRAMMAR,HSKK,LISTEN6,CONVS,NHC,NHBOOKS}", ctx);
+vm.runInContext("var STROKES={};\n" + ["data.js", "vocab.js", "grammar.js", "ext.js", "hskk.data.js", "conv23.js", "lessons.js", "newhsk.js", "nhc.js"].map(read).join("\n;\n")
+  + "\n;this.o={DICT,VOCAB,GRAMMAR,HSKK,HKA,LISTEN6,CONVS,NHC,NHBOOKS}", ctx);
 vm.runInContext(read("audm.js"), ctx);
-const { DICT, VOCAB, GRAMMAR, HSKK, LISTEN6, CONVS, NHC, NHBOOKS } = ctx.o, AUDM = ctx.window.AUDM;
+const { DICT, VOCAB, GRAMMAR, HSKK, HKA, LISTEN6, CONVS, NHC, NHBOOKS } = ctx.o, AUDM = ctx.window.AUDM;
 const IDX = new Set(read("sotay-audio/idx.txt").split(/\s+/));
 
 const fnv = s => { let x = 0x811c9dc5; for (const b of new TextEncoder().encode(s)) { x ^= b; x = Math.imul(x, 0x01000193) >>> 0 } return ("0000000" + x.toString(16)).slice(-8) };
@@ -33,6 +33,7 @@ Object.keys(CONVS).forEach(l => CONVS[l].forEach(L => L.s.forEach(s => s.l.forEa
 NHBOOKS().forEach(b => NHC[b].forEach(L => L.s.forEach(s => s.l.forEach(x => add(4, "bài khoá", x[1])))));
 Object.keys(GRAMMAR).forEach(l => GRAMMAR[l].forEach(g => g[3].forEach(e => add(+l, "ngữ pháp", e[0]))));
 HSKK.forEach(d => d[1].forEach(q => add(4, "hskk", q[0])));
+Object.values(HKA).forEach(a => a.p.forEach(p => add(6, "hskk", p[0])));
 LISTEN6.forEach(L => L.p.forEach(p => add(6, "nghe hsk 6", p[0])));
 
 /* nhóm = giọng + cấp (0: audio/, 1–7: kho Sổ tay theo cấp) + "+" nếu audio/ còn có giọng kia ở fnv("giọng|câu") */
