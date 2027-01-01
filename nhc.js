@@ -13,9 +13,7 @@ const NHBK=()=>NHBOOKS().filter(b=>!nhIsBct(b));
 const BCTBK=()=>NHBOOKS().filter(nhIsBct);
 /* từ vựng của sách → gắn bài & bổ sung từ còn thiếu vào kho từ */
 const NHWL={};
-(function(){if(typeof NHC==="undefined")return;const all=new Set();Object.keys(VOCAB).forEach(l=>VOCAB[l].forEach(v=>all.add(v[0])));
-  NHBOOKS().forEach(b=>NHC[b].forEach(L=>L.w.forEach(w=>{const lv=nhLv(b);if(NHWL[lv+"_"+w[0]]==null)NHWL[lv+"_"+w[0]]=L.n;
-    if(!nhIsBct(b)&&w[2]!=="riêng"&&!all.has(w[0])&&VOCAB[lv]){all.add(w[0]);VOCAB[lv].push([w[0],w[1],w[2],w[3],0,"","",""])}})))})();
+/* load.js điền; phần bổ sung từ nằm trong tools/build-data.js */
 const nhL=(b,n)=>(NHC[b]||[]).find(x=>x.n===n);
 let NH={py:true,vi:true};
 (function(){const st=document.createElement("style");st.textContent=`
