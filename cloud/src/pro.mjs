@@ -1,11 +1,11 @@
-// Gói PRO: khóa nội dung, trang mua bằng mã QR chuyển khoản, trang duyệt đơn cho chủ app.
+// Gói VIP: khóa nội dung, trang mua bằng mã QR chuyển khoản, trang duyệt đơn cho chủ app.
 // Khóa này chạy trong trình duyệt nên chỉ nhắc người học mua, không chống được người cố tình lách.
-// Quyền cấp PRO thì do firestore.rules giữ: chỉ tài khoản có trong `admins` mới ghi được `pro/{uid}`.
+// Quyền cấp VIP thì do firestore.rules giữ: chỉ tài khoản có trong `admins` mới ghi được `pro/{uid}`.
 import { doc, collection, getDoc, getDocs, setDoc, updateDoc, query, where, limit, runTransaction, serverTimestamp, Timestamp } from "firebase/firestore/lite";
 import qrcode from "qrcode-generator";
 import { vietQR, extend, newCode, FOREVER } from "./pay.mjs";
 
-/* global store, openModal, closeModal, closeDrawer, toast, esc, render, NHB */
+/* global store, openModal, closeModal, closeDrawer, toast, esc, render, VOCAB, LWI, CONVS, CONV, NHC, LISTEN6, DH */
 const P = window.HTV_PRO || {};
 const PLANS = P.plans || [], BANK = P.bank || {};
 // Chưa đủ thông tin nhận tiền thì không khóa gì cả
@@ -16,36 +16,69 @@ export function initPro({ db, user, rawSet, button: BTN }) {
   const vnd = n => n.toLocaleString("vi-VN") + "đ";
   const day = t => t >= FOREVER ? "trọn đời" : new Date(t).toLocaleDateString("vi-VN");
   const plan = id => PLANS.find(p => p.id === id);
-  const lock = { levels: [], exams: false, ...P.lock };
+  const lock = { free: 5, exams: true, ...P.lock }, FREE = lock.free;
   const isPro = () => { const u = user(), c = store.get("pro", null); return !!(u && c && c.uid === u.uid && c.until > Date.now()) };
-  const perks = [lock.levels.length && `Toàn bộ bài học và từ vựng HSK ${Math.min(...lock.levels)}–9`, lock.exams && "Đề thi thử HSK và HSKK"].filter(Boolean);
   let poll = null;
 
   /* ---------- khóa nội dung ---------- */
-  const shut = (lv, exam) => ON && !isPro() && (lock.levels.includes(+lv) || (exam && lock.exams));
-  const bookLv = b => { const n = typeof NHB !== "undefined" && NHB[b]; return n && n.lv || +b || 1 };
-  const same = lv => +lv || 1, six = () => 6, book = b => bookLv(b);
-  const GATES = {
-    renderVocabList: same, renderConvList: same, renderConv: same, renderCourse3: same, renderLesson3: same, renderGrammar: same,
-    renderNhcHub: book, renderNhc: book, renderListenList: six, renderListen: six, renderHSKK: six,
-    openQuizLv: same, openFlash: same, startExam: same, hskkRandom: six, renderDekt: () => 1,
+  // Mỗi trình độ (mỗi quyển) mở miễn phí FREE bài đầu. Tra từ, bộ thủ, kho câu và phòng luyện nói luôn mở.
+  const shut = () => ON && !isPro();
+  const pitch = () => `<p class="muted">Bạn được học miễn phí ${FREE} bài đầu của mỗi trình độ. Gói VIP mở toàn bộ các bài còn lại${lock.exams ? ", cùng đề thi thử HSK và HSKK" : ""}.</p>`;
+  const BOX = (title, home) => `<div class="card vipbox" style="max-width:520px;margin:32px auto;padding:28px;text-align:center"><div style="font-size:48px">👑</div><h2 style="font-size:22px;margin:8px 0">${title}</h2>${pitch()}<button ${BTN} onclick="openUpgrade()">Xem gói VIP</button>${home ? `<button class="pill" style="margin-top:12px" onclick="history.length>1?history.back():go('home')">← Quay lại</button>` : ""}</div>`;
+  const lockedPage = () => { $("#app").innerHTML = BOX("Phần này dành cho VIP", true) };
+  // Cắt danh sách dài trên trang vừa vẽ, chỉ để lại các mục đầu
+  const cut = (sel, title) => { const L = [...document.querySelectorAll("#app " + sel)].slice(FREE); if (!L.length) return; L[0].insertAdjacentHTML("beforebegin", BOX(title)); L.forEach(e => e.remove()) };
+  const tag = (el) => { const b = el.querySelector(".ln, b"); if (b && !el.querySelector(".viptag")) b.insertAdjacentHTML("afterend", ` <span class="viptag bdg red" style="font-style:normal">👑 VIP</span>`) };
+  const tagCards = () => document.querySelectorAll("#app .lgrid").forEach(g => [...g.children].slice(FREE).forEach(tag));
+  // Bài thứ mấy trong thư viện chép chính tả: mã có dạng "c1-6-0", "n6-3-1", "v4-7"
+  const dictNo = id => +(String(id).match(/^(?:c\d|n6|v4|g5)-(\d+)/) || String(id).match(/^nh\w*?-?\d+-(\d+)/) || [])[1] || 0;
+  // Chạy fn khi danh sách từ của cấp chỉ còn từ thuộc các bài miễn phí
+  function fewWords(lv, keepIndex, fn) {
+    const all = VOCAB[lv], few = []; // few có lỗ trống để số thứ tự của từ không đổi
+    all.forEach((w, i) => { if (LWI[lv + "_" + i] <= FREE) few[i] = w });
+    few.length = all.length;
+    VOCAB[lv] = keepIndex ? few : few.filter(() => true);
+    try { return fn() } finally { VOCAB[lv] = all }
+  }
+  const late = (list, at) => list ? list.findIndex(at) >= FREE : false;
+  const LESSON = { // trả về true nếu bài nằm ngoài phần miễn phí
+    renderLesson3: (lv, n) => n > FREE,
+    renderConv: (lv, n) => late(CONVS[lv], x => x.n === n),
+    renderNhc: (b, n) => late(NHC[b], x => x.n === n),
+    renderLesson: n => late(CONV, x => x.n === n),
+    renderListen: n => late(LISTEN6, x => x.n === n),
+    renderL: id => dictNo(id) > FREE,
   };
-  const EXAMS = ["startExam", "hskkRandom", "renderHSKK", "renderDekt"];
-  const pitch = () => `<p class="muted">Gói PRO mở: ${perks.join("; ")}.</p>`;
-  function lockedPage() {
-    $("#app").innerHTML = `<div class="card" style="max-width:520px;margin:40px auto;padding:28px;text-align:center"><div style="font-size:48px">👑</div><h1 style="font-size:22px;margin:8px 0">Phần này dành cho PRO</h1>${pitch()}<button ${BTN} onclick="openUpgrade()">Xem gói PRO</button><button class="pill" style="margin-top:12px" onclick="go('home')">Về trang chủ</button></div>`;
+  const EXAMS = ["startExam", "hskkRandom", "renderDekt"];
+  const AFTER = {
+    renderCourse3: tagCards, renderConvList: tagCards, renderNhcHub: tagCards, renderCourse: tagCards, renderListenList: tagCards,
+    renderDLib: () => document.querySelectorAll("#app .dcard").forEach(c => { const m = (c.getAttribute("onclick") || "").match(/'ct-([^']+)'/); if (m && dictNo(m[1]) > FREE) tag(c) }),
+    renderGrammar: () => { cut(".gp", "Các điểm ngữ pháp còn lại dành cho VIP"); [...document.querySelectorAll("#app .gtoc a")].slice(FREE).forEach(a => a.remove()) },
+    renderHSKK: () => cut(".gp", "Các đề còn lại dành cho VIP"),
+    renderReading: () => cut("details.rd", "Các bài đọc còn lại dành cho VIP"),
+  };
+  function guard(name, raw, self, a) {
+    if (!shut()) return raw.apply(self, a);
+    if (EXAMS.includes(name) ? lock.exams : LESSON[name] && LESSON[name](...a)) return name.startsWith("render") ? lockedPage() : window.openUpgrade();
+    if (name === "openFlash") return fewWords(a[0], false, () => raw.apply(self, a));
+    if (name === "openQuizLv") return a[1] ? raw.apply(self, a) : fewWords(a[0], false, () => raw.apply(self, a));
+    if (name === "renderVocabList") {
+      const r = fewWords(a[0], true, () => raw.apply(self, a));
+      $("#app").insertAdjacentHTML("beforeend", BOX("Các từ còn lại dành cho VIP"));
+      return r;
+    }
+    if (name === "renderReading" && DH.p >= FREE) { DH.p = FREE - 1; raw.apply(self, a); AFTER[name](); return window.openUpgrade() }
+    const r = raw.apply(self, a);
+    if (AFTER[name]) AFTER[name]();
+    return r;
   }
   // Gọi lại được nhiều lần: trang nạp thêm mã sau đó thì hàm mới cũng được khóa
   window.htvGate = () => {
     if (!ON) return;
-    for (const [name, level] of Object.entries(GATES)) {
+    for (const name of [...Object.keys(LESSON), ...EXAMS, ...Object.keys(AFTER), "openFlash", "openQuizLv", "renderVocabList"]) {
       const raw = window[name];
       if (typeof raw !== "function" || raw.gated) continue;
-      const exam = EXAMS.includes(name);
-      window[name] = function (...a) {
-        if (!shut(level(...a), exam)) return raw.apply(this, a);
-        if (name.startsWith("render")) lockedPage(); else window.openUpgrade();
-      };
+      window[name] = function (...a) { return guard(name, raw, this, a) };
       window[name].gated = true;
     }
   };
@@ -64,13 +97,13 @@ export function initPro({ db, user, rawSet, button: BTN }) {
   /* ---------- mua ---------- */
   window.openUpgrade = () => {
     clearInterval(poll);
-    if (!ON) return openModal(`<h3>👑 Gói PRO</h3><p>Gói PRO đang được chuẩn bị. Hiện tại bạn dùng miễn phí toàn bộ nội dung của Hán Tự Việt.</p>`);
+    if (!ON) return openModal(`<h3>👑 Gói VIP</h3><p>Gói VIP đang được chuẩn bị. Hiện tại bạn dùng miễn phí toàn bộ nội dung của Hán Tự Việt.</p>`);
     const c = store.get("pro", null), act = isPro();
-    // Bản app trên App Store không được bán bằng chuyển khoản: đặt sell: false để ẩn phần mua, quyền PRO vẫn theo tài khoản
-    if (P.sell === false) return openModal(`<h3>👑 Hán Tự Việt PRO</h3><p>${act ? `Bạn đang dùng PRO, hạn: <b>${day(c.until)}</b>.` : "Phần này dành cho tài khoản PRO."}</p>`);
-    openModal(`<h3>👑 Hán Tự Việt PRO</h3>${act ? `<p>Bạn đang dùng PRO, hạn: <b>${day(c.until)}</b>.</p>` : pitch()}
+    // Bản app trên App Store không được bán bằng chuyển khoản: đặt sell: false để ẩn phần mua, quyền VIP vẫn theo tài khoản
+    if (P.sell === false) return openModal(`<h3>👑 Hán Tự Việt VIP</h3><p>${act ? `Bạn đang dùng VIP, hạn: <b>${day(c.until)}</b>.` : "Phần này dành cho tài khoản VIP."}</p>`);
+    openModal(`<h3>👑 Hán Tự Việt VIP</h3>${act ? `<p>Bạn đang dùng VIP, hạn: <b>${day(c.until)}</b>.</p>` : pitch()}
     ${act && c.until >= FOREVER ? "" : PLANS.map(p => `<div class="plan" style="display:flex;align-items:center;gap:12px"><div style="flex:1"><b>${esc(p.name)}</b><div class="muted">${vnd(p.price)}</div></div><button class="pill blue" data-plan="${esc(p.id)}">${act ? "Gia hạn" : "Mua"}</button></div>`).join("")}
-    <div class="note">${user() ? "Chuyển khoản một lần, không tự động trừ tiền các kỳ sau." : "Bạn cần đăng nhập để PRO dùng được trên mọi thiết bị."}</div>`);
+    <div class="note">${user() ? "Chuyển khoản một lần, không tự động trừ tiền các kỳ sau." : "Bạn cần đăng nhập để VIP dùng được trên mọi thiết bị."}</div>`);
     document.querySelectorAll("#modal [data-plan]").forEach(b => b.onclick = () => user() ? buy(plan(b.dataset.plan), b) : window.openAuth("reg"));
   };
   async function buy(p, b) {
@@ -104,13 +137,13 @@ export function initPro({ db, user, rawSet, button: BTN }) {
   }
   function waiting() {
     rawSet("proWait", 1); clearInterval(poll);
-    $("#payNext").innerHTML = `<div class="note" id="payWait">Đã ghi nhận. PRO sẽ mở sau khi chúng tôi kiểm tra khoản tiền. Bạn có thể đóng cửa sổ này và học tiếp.</div>`;
+    $("#payNext").innerHTML = `<div class="note" id="payWait">Đã ghi nhận. VIP sẽ mở sau khi chúng tôi kiểm tra khoản tiền. Bạn có thể đóng cửa sổ này và học tiếp.</div>`;
     const before = (store.get("pro", null) || {}).until || 0;
     poll = setInterval(async () => {
       if (!$("#payWait") || !$("#mask").classList.contains("on") || !user()) return clearInterval(poll);
       await quiet();
       const c = store.get("pro", null);
-      if (c && c.until > before) { clearInterval(poll); rawSet("proWait", null); closeModal(); render(); toast("PRO đã mở, hạn: " + day(c.until)) }
+      if (c && c.until > before) { clearInterval(poll); rawSet("proWait", null); closeModal(); render(); toast("VIP đã mở, hạn: " + day(c.until)) }
     }, P.poll || 20000);
   }
 
@@ -128,7 +161,7 @@ export function initPro({ db, user, rawSet, button: BTN }) {
     });
   }
   window.openOrders = async () => {
-    openModal(`<h3>👑 Duyệt đơn PRO</h3><p class="muted">Chỉ bấm Duyệt khi tài khoản ngân hàng đã nhận đúng số tiền và nội dung.</p><div id="ords"><p class="muted">Đang tải…</p></div>`);
+    openModal(`<h3>👑 Duyệt đơn VIP</h3><p class="muted">Chỉ bấm Duyệt khi tài khoản ngân hàng đã nhận đúng số tiền và nội dung.</p><div id="ords"><p class="muted">Đang tải…</p></div>`);
     try {
       const s = await getDocs(query(collection(db, "orders"), where("st", "==", "wait"), limit(200)));
       if (!$("#ords")) return;
@@ -138,16 +171,16 @@ export function initPro({ db, user, rawSet, button: BTN }) {
         const o = L[+(b.dataset.ok || b.dataset.no)], box = b.closest(".rk"); box.querySelectorAll("button").forEach(x => x.disabled = true);
         try { await fn(o); box.remove(); toast(done) } catch (e) { console.warn(e); toast("Đơn đã thay đổi hoặc mất mạng, hãy mở lại danh sách") }
       });
-      act("[data-ok]", o => approve(o.id, o.code), "Đã mở PRO");
+      act("[data-ok]", o => approve(o.id, o.code), "Đã mở VIP");
       act("[data-no]", o => updateDoc(doc(db, "orders", o.id), { st: "no" }), "Đã bỏ đơn");
     } catch (e) { console.warn(e); if ($("#ords")) $("#ords").innerHTML = `<p class="muted">Chưa tải được danh sách đơn.</p>` }
   };
-  // Dòng PRO trong cửa sổ tài khoản
+  // Dòng VIP trong cửa sổ tài khoản
   async function accountRow(box) {
     if (!ON) return;
     const c = store.get("pro", null);
-    box.innerHTML = `<div class="rk"><div style="flex:1"><b>👑 PRO</b><div class="muted">${isPro() ? "Hạn: " + day(c.until) : "Chưa có"}</div></div><button class="pill" onclick="openUpgrade()">${isPro() ? "Gia hạn" : "Xem gói"}</button></div>`;
-    if (await isAdmin().catch(() => false)) box.insertAdjacentHTML("beforeend", `<div class="rk"><b style="flex:1">Đơn PRO chờ duyệt</b><button class="pill blue" onclick="openOrders()">Mở</button></div>`);
+    box.innerHTML = `<div class="rk"><div style="flex:1"><b>👑 VIP</b><div class="muted">${isPro() ? "Hạn: " + day(c.until) : "Chưa có"}</div></div><button class="pill" onclick="openUpgrade()">${isPro() ? "Gia hạn" : "Xem gói"}</button></div>`;
+    if (await isAdmin().catch(() => false)) box.insertAdjacentHTML("beforeend", `<div class="rk"><b style="flex:1">Đơn VIP chờ duyệt</b><button class="pill blue" onclick="openOrders()">Mở</button></div>`);
   }
 
   window.htvGate();

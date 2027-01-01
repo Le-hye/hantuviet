@@ -42,7 +42,7 @@ service cloud.firestore {
         && request.resource.data.t == request.time;
     }
 
-    // Gói PRO. Chủ app: tạo tay tài liệu admins/{uid} trong Firebase Console, không ai ghi được từ app.
+    // Gói VIP. Chủ app: tạo tay tài liệu admins/{uid} trong Firebase Console, không ai ghi được từ app.
     match /admins/{uid} { allow get: if owner(uid); }
     match /pro/{uid} {
       allow get: if owner(uid) || admin();

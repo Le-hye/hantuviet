@@ -1,4 +1,4 @@
-// Phần tính toán của gói PRO, không đụng tới trang hay mạng để dễ kiểm thử.
+// Phần tính toán của gói VIP, không đụng tới trang hay mạng để dễ kiểm thử.
 const tlv = (id, v) => id + String(v.length).padStart(2, "0") + v;
 
 export function crc16(s) {
