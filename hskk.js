@@ -56,7 +56,7 @@ function hkStop(){HK.play++;stopSpeak();document.querySelectorAll(".hk-p.play").
 function hkSay(k,j){hkStop();speak(HSKK[k][1][j][0])}
 /* đọc từng câu, tô sáng đoạn đang đọc; đóng đáp án hoặc rời trang thì dừng */
 function hkPlay(k,j,btn){hkStop();const me=HK.play,box=btn.closest(".hk-a"),ps=box.querySelectorAll(".hk-p");
-  const q=HKA[HSKK[k][1][j][3]].p.flatMap((p,i)=>splitSent(p[0]).map(s=>[s,i]));
+  const q=HKA[HSKK[k][1][j][3]].p.flatMap((p,i)=>hasRec(p[0])?[[p[0],i]]:splitSent(p[0]).map(s=>[s,i]));
   const nx=()=>{if(HK.play!==me)return;ps.forEach(e=>e.classList.remove("play"));const it=q.shift();if(!it||!box.isConnected||!box.offsetParent)return;ps[it[1]].classList.add("play");speakTo(it[0],{},()=>setTimeout(nx,250))};nx()}
 
 /* ---------- bấm giờ ---------- */

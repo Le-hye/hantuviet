@@ -73,7 +73,7 @@ function renderWord(lv,i){
     <div class="hl"><div class="hl-top">
       <div class="bigc ${x.w.length>1?"long":""}" onclick="speak('${x.w}')">${x.w}</div>
       <div><div class="pyrow"><span class="py">${esc(x.py)}</span><span class="lv" style="background:${LV_INFO[lv].c}">${LV_INFO[lv].n}</span>
-        <button class="au" onclick="speak('${x.w}',{male:1})">${ICO_SP} Nam</button><button class="au" onclick="speak('${x.w}')">${ICO_SP} Nữ</button></div>
+        <button class="au" onclick="speak('${x.w}',{male:1})">${ICO_SP} Nam</button><button class="au" onclick="speak('${x.w}',{female:1})">${ICO_SP} Nữ</button></div>
         <div class="mean">${esc(x.m)}</div>${x.en&&x.en!==x.m?`<div class="muted" style="margin-top:4px"><span class="lab en" style="font-size:10.5px;font-weight:700;padding:1px 5px;border-radius:4px;margin-right:6px">EN</span>${esc(x.en)}</div>`:""}${x.zh?`<div class="muted" style="margin-top:4px"><span class="lab vi" style="font-size:10.5px;font-weight:700;padding:1px 5px;border-radius:4px;margin-right:6px">中</span><span class="hz">${hzLinks(x.zh)}</span></div>`:""}${x.lt?`<div class="muted" style="margin-top:6px">顶石中文 – Bài ${x.les}: <span class="hz">${esc(x.lt)}</span></div>`:""}</div></div>
       <div class="chips">${x.pos?`<span class="chip c-grn">Loại từ: <b>${posName(x.pos)}</b></span>`:""}
         <span class="chip c-blu">Số chữ: <b>${chars.length}</b></span>${x.les&&lv==1?`<span class="chip c-yel" style="cursor:pointer" onclick="go('bai-${x.les}')">Giáo trình: <b>Bài ${x.les}</b></span>`:""}
