@@ -2,7 +2,7 @@
 <html lang="vi">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0b1220">
 <meta name="description" content="Hán Tự Việt – học tiếng Trung miễn phí theo chuẩn HSK 3.0: hơn 11.000 từ vựng HSK 1–9 có nghĩa tiếng Việt, nét bút, luyện viết, hội thoại, ngữ pháp, luyện nghe, thi thử HSK, luyện nói HSKK.">
 <meta name="keywords" content="học tiếng Trung, HSK 3.0, từ vựng HSK, HSK 1, HSK 2, HSK 3, HSK 4, HSK 5, HSK 6, HSK 7-9, chữ Hán, nét bút, luyện viết chữ Hán, ngữ pháp tiếng Trung, HSKK">
@@ -12,6 +12,10 @@
 <meta property="og:url" content="https://le-hye.github.io/hantuviet/">
 <link rel="canonical" href="https://le-hye.github.io/hantuviet/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23f0506e'/%3E%3Ctext x='32' y='45' font-size='38' text-anchor='middle' fill='white'%3E汉%3C/text%3E%3C/svg%3E">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-title" content="Hán Tự Việt">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
 <title>Hán Tự Việt – Tra chữ Hán HSK</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Noto+Serif+SC:wght@500;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
@@ -29,7 +33,7 @@
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%}
-body{font-family:"Be Vietnam Pro",system-ui,sans-serif;background:var(--bg);color:var(--tx);font-size:15px;line-height:1.5;min-height:100vh;padding-bottom:80px;
+body{font-family:"Be Vietnam Pro",system-ui,sans-serif;background:var(--bg);color:var(--tx);font-size:15px;line-height:1.5;min-height:100vh;padding:0 env(safe-area-inset-right) calc(80px + env(safe-area-inset-bottom)) env(safe-area-inset-left);
   background-image:radial-gradient(900px 400px at 10% -10%,rgba(59,108,246,.12),transparent),radial-gradient(700px 400px at 100% 0,rgba(240,80,110,.08),transparent)}
 button{font:inherit;color:inherit;cursor:pointer;border:none;background:none}
 input{font:inherit;color:inherit}
@@ -604,8 +608,8 @@ details.rd{border:1px solid var(--line);border-radius:12px;padding:10px 14px;mar
    <button class="hb h-org" onclick="openRank()">🔥 <b id="streak">1</b><span class="sep"></span><span class="gold">🏆 BXH</span></button>
    <div class="dd lg-only"><button class="hb ghost">📱 Tải app <span class="car">▾</span></button><div class="ddm">
      <button onclick="openInstall()">📲 Thêm vào màn hình chính</button>
-     <button onclick="soon('App Android','🤖','Bản APK cho Android đang được đóng gói.')">🤖 Android <small>sắp có</small></button>
-     <button onclick="soon('App iOS','🍎','Bản iOS đang được chuẩn bị cho App Store.')">🍎 iOS <small>sắp có</small></button></div></div>
+     <button onclick="openInstall('android')">🤖 Android</button>
+     <button onclick="openInstall('ios')">🍎 iPhone, iPad</button></div></div>
    <button class="hb ghost lg-only" onclick="openContact()">✉️ Liên hệ</button>
    <span class="vsep md-hide"></span>
    <div class="dd md-hide"><button class="hb ghost" style="background:var(--card2)"><b>VN</b> VI <span class="car">▾</span></button><div class="ddm right">
@@ -1067,10 +1071,6 @@ function doAuth(reg){const mail=$("#aMail").value.trim();const name=reg?$("#aNam
 function logout(){store.set("user",null);closeDrawer();closeModal();renderAuth();toast("Đã đăng xuất")}
 
 function soon(title,ic,desc){openModal(`<div class="soonbox"><div class="ic">${ic||"🚧"}</div><h3>${esc(title)}</h3><p class="muted" style="margin:8px 0 16px">${esc(desc||"Tính năng đang được phát triển.")}</p><span class="tag">⏳ Sắp ra mắt</span><div class="ctl" style="justify-content:center;margin-top:18px"><button class="pill blue" onclick="closeModal();go('home')">Học từ vựng HSK 1</button><button class="pill" onclick="closeModal()">Đóng</button></div></div>`)}
-function openInstall(){openModal(`<h3>📱 Cài Hán Tự Việt lên điện thoại</h3><p class="muted">Dùng như một ứng dụng, mở nhanh từ màn hình chính.</p>
-  <h5>Android (Chrome)</h5><p>Mở trang → bấm <b>⋮</b> góc trên → <b>Thêm vào màn hình chính</b>.</p>
-  <h5>iPhone (Safari)</h5><p>Mở trang → bấm nút <b>Chia sẻ</b> ⬆️ → <b>Thêm vào MH chính</b>.</p>
-  <div class="note">Bản app Android/iOS chính thức đang được đóng gói.</div>`)}
 function openContact(){openModal(`<h3>✉️ Liên hệ</h3><p class="muted">Góp ý, báo lỗi hoặc hợp tác.</p>
   <form onsubmit="event.preventDefault();const m=$('#cMsg').value.trim();if(!m)return;store.set('msgs',[...store.get('msgs',[]),{m,t:Date.now()}]);closeModal();toast('Đã lưu góp ý của bạn, cảm ơn!')">
   <label class="field"><span>Họ tên</span><input placeholder="Tên của bạn"></label>
@@ -1165,5 +1165,6 @@ function toggleTheme(){const l=document.documentElement.dataset.theme==="light";
 <script src="tts.js"></script>
 <script src="cloud-config.js"></script>
 <script src="cloud.js"></script>
+<script src="pwa.js"></script>
 </body>
 </html>
