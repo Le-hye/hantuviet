@@ -54,8 +54,8 @@ const HTV=(()=>{
     if(/^(vd|ct)-/.test(h))return[...ALLV,"conv","gram","h6",...ALLB];
     return[]}
 
-  const loading='<div class="card sec" style="margin:24px 0;text-align:center;padding:48px 20px"><div style="font-size:34px">📖</div><p class="muted" style="margin-top:8px">Đang tải nội dung…</p></div>';
-  const failed='<div class="card sec" style="margin:24px 0;text-align:center;padding:48px 20px"><div style="font-size:34px">📡</div><p style="margin:8px 0 16px">Chưa tải được nội dung. Hãy kiểm tra mạng rồi thử lại.</p><button class="pill blue" onclick="render()">Thử lại</button></div>';
+  const loading='<div class="card sec" style="margin:24px 0;text-align:center;padding:48px 20px"><p class="muted" style="margin-top:8px">Đang tải nội dung…</p></div>';
+  const failed='<div class="card sec" style="margin:24px 0;text-align:center;padding:48px 20px"><p style="margin:8px 0 16px">Chưa tải được nội dung. Hãy kiểm tra mạng rồi thử lại.</p><button class="pill blue" onclick="render()">Thử lại</button></div>';
   /* gọi trong render(): trả về true nếu đủ dữ liệu, ngược lại tải rồi tự vẽ lại */
   function page(h){
     const ns=forPage(h);if(has(ns))return true;
@@ -67,7 +67,7 @@ const HTV=(()=>{
   /* bọc các nút mở nhanh (không qua địa chỉ trang): đợi đủ dữ liệu rồi mới chạy */
   function wrap(name,needs){const f=window[name];
     window[name]=function(...a){const ns=needs(...a);if(has(ns))return f.apply(this,a);
-      const t=setTimeout(()=>toast("⏳ Đang tải dữ liệu…"),250);
+      const t=setTimeout(()=>toast("Đang tải dữ liệu…"),250);
       need(ns).then(()=>{clearTimeout(t);f.apply(this,a)},()=>{clearTimeout(t);toast("Chưa tải được, hãy kiểm tra mạng rồi thử lại")})}}
   function init(){
     wrap("openQuizLv",l=>["v"+l]);wrap("openFlash",l=>["v"+l]);wrap("openQuizWords",()=>["v1","v2"]);
