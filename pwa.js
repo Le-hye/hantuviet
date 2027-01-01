@@ -15,11 +15,11 @@
   const ANDROID = `<h5>Android</h5><p>Mở trang bằng Chrome → bấm <b>⋮</b> góc trên → <b>Thêm vào màn hình chính</b> → <b>Cài đặt</b>.</p>`;
 
   window.openInstall = function (os) {
-    const head = `<h3>📱 Cài app lên điện thoại</h3>`;
+    const head = `<h3>Cài app lên điện thoại</h3>`;
     if (installed()) return openModal(head + `<p class="muted">Bạn đang dùng bản đã cài rồi.</p>`);
     if (INAPP) return openModal(head + `<p>Bạn đang mở trang bên trong một ứng dụng khác nên chưa cài được. Hãy bấm menu <b>⋯</b> → <b>Mở bằng trình duyệt</b>, rồi bấm lại <b>Tải app</b>.</p>`);
     openModal(head + `<p class="muted">Mở nhanh từ màn hình chính, chạy toàn màn hình, xem lại được bài đã tải khi mất mạng.</p>
-      ${ask && os !== "ios" ? `<button class="hb h-blue" style="width:100%;justify-content:center;margin:14px 0 4px;height:46px" onclick="htvInstall()">📲 Cài ngay trên máy này</button>` : ""}
+      ${ask && os !== "ios" ? `<button class="hb h-blue" style="width:100%;justify-content:center;margin:14px 0 4px;height:46px" onclick="htvInstall()">Cài ngay trên máy này</button>` : ""}
       ${(os ? os === "ios" : IOS) ? IPHONE : os ? ANDROID : ANDROID + IPHONE}`);
   };
   window.htvInstall = async function () {
