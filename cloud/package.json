@@ -3,9 +3,10 @@
   "private": true,
   "scripts": {
     "build": "sh build.sh",
-    "test": "node --test test/merge.test.mjs",
-    "test:e2e": "firebase emulators:exec --project demo-htv \"node test/e2e.mjs\""
+    "test": "node --test test/merge.test.mjs test/pay.test.mjs",
+    "test:e2e": "firebase emulators:exec --project demo-htv \"node test/e2e.mjs\"",
+    "test:pro": "firebase emulators:exec --project demo-htv \"node test/pro.mjs\""
   },
-  "dependencies": { "firebase": "13.5.1" },
+  "dependencies": { "firebase": "13.5.1", "qrcode-generator": "2.0.4" },
   "devDependencies": { "esbuild": "0.28.2", "firebase-tools": "^14.27.0", "playwright-core": "1.66.1" }
 }

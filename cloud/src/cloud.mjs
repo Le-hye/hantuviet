@@ -11,6 +11,7 @@ import {
   addDoc, getDoc, getDocs, query, orderBy, limit, where, getCount, writeBatch,
 } from "firebase/firestore/lite";
 import { merge3, baseOf, same } from "./merge.mjs";
+import { initPro } from "./pro.mjs";
 import { SHARDS, SYNCED, readLocal, writeLocal, clearLocal, tidy, weekId } from "./local.mjs";
 
 /* global store, notes, toast, esc, openModal, closeModal, closeDrawer, updBadge, calcStreak, render, DLIB */
@@ -153,6 +154,7 @@ function start() {
     me = u;
     rawSet("user", u ? { uid: u.uid, mail: u.email, name: u.displayName || u.email.split("@")[0] } : null);
     renderAuth(); ready = true;
+    if (u) pro.load();
     if (u && !signingUp) sync();
   });
 
@@ -171,6 +173,7 @@ function start() {
   const ERRBOX = `<div id="aErr" role="alert" class="note" style="display:none;color:var(--red2)"></div>`;
   const BTN = `class="hb h-blue" style="width:100%;justify-content:center;margin-top:16px;height:46px"`;
   const LINK = `style="color:var(--pri2);cursor:pointer"`;
+  const pro = initPro({ db, user: () => me, rawSet, button: BTN });
   async function busy(form, fn) {
     const b = form.querySelector("button"); if (b.disabled) return; b.disabled = true;
     try { await fn() } catch (e) { fail(e) } finally { b.disabled = false }
@@ -217,7 +220,7 @@ function start() {
       <button ${BTN} onclick="openAuth('login')">Đăng nhập</button>`);
     });
   };
-  async function doLogout() { await signOut(auth); clearLocal(); localStorage.removeItem(BASE); localStorage.removeItem("htv_hideRank"); posted = ""; setStatus(""); refresh() }
+  async function doLogout() { await signOut(auth); clearLocal(); pro.clear(); localStorage.removeItem(BASE); localStorage.removeItem("htv_hideRank"); posted = ""; setStatus(""); refresh() }
   window.logout = async () => {
     closeDrawer(); closeModal();
     if (running) await running;
@@ -234,12 +237,13 @@ function start() {
   window.openAccount = () => {
     if (!me) return openAuth("login");
     openModal(`<h3>☁️ Tài khoản & đồng bộ</h3><p class="muted">${esc(me.email)}</p>
-    <div class="rk"><div style="flex:1"><b>Đồng bộ</b><div class="muted cloudst">${esc(status)}</div></div><button class="pill" id="acSync">Đồng bộ ngay</button></div>
+    <div class="rk"><div style="flex:1"><b>Đồng bộ</b><div class="muted cloudst">${esc(status)}</div></div><button class="pill" id="acSync">Đồng bộ ngay</button></div><div id="acPro"></div>
     <form><label class="field"><span>Tên hiển thị</span><input id="aName" required maxlength="40" value="${esc(me.displayName || "")}"></label>
     <label style="display:flex;gap:8px;align-items:center;margin-top:12px"><input type="checkbox" id="acShow" ${store.get("hideRank", false) ? "" : "checked"}> Hiện tên tôi trên bảng xếp hạng</label>
     ${ERRBOX}<button ${BTN}>Lưu</button></form>
     <p style="text-align:center;margin-top:16px"><a style="color:var(--red2);cursor:pointer" onclick="openDelete()">Xóa tài khoản</a></p>`);
     $("#acSync").onclick = () => sync();
+    pro.accountRow($("#acPro"));
     onForm(async () => {
       const name = $("#aName").value.trim(); if (!name) return;
       await updateProfile(me, { displayName: name });
@@ -257,7 +261,7 @@ function start() {
       await reauthenticateWithCredential(u, EmailAuthProvider.credential(u.email, $("#aPass").value));
       const b = writeBatch(db);
       SHARDS.filter(s => s !== "core").forEach(s => b.delete(shRef(s)));
-      b.delete(meRef()); b.delete(doc(db, "board", weekId(), "p", u.uid));
+      b.delete(meRef()); b.delete(doc(db, "board", weekId(), "p", u.uid)); pro.refs(u.uid).forEach(x => b.delete(x));
       await b.commit();
       me = null; clearTimeout(timer); timer = null;
       await deleteUser(u); await doLogout(); closeModal(); toast("Đã xóa tài khoản");
