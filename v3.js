@@ -262,23 +262,6 @@ function fcShow(){const w=FC.l[FC.k];openModal(`<h3>Thẻ ghi nhớ ${LV_INFO[FC
   <div class="flash ${FC.f?"f":""}" onclick="FC.f=!FC.f;fcShow()">${FC.f?`<div class="hz" style="font-size:44px">${w[0]}</div><div style="color:var(--cyan);font-size:20px">${w[1]}</div><div style="font-size:18px;margin-top:6px">${esc(w[3])}</div>`:`<div class="hz" style="font-size:64px">${w[0]}</div><small class="muted">Bấm để lật thẻ</small>`}</div>
   <div class="ctl" style="justify-content:center"><button class="pill" ${FC.k?"":"disabled"} onclick="FC.k--;FC.f=false;fcShow()">‹ Trước</button><button class="pill" onclick="speak('${w[0]}')">${ICO_SP}</button><button class="pill" onclick="toggleNote('${w[0]}');fcShow()">${notes.includes(w[0])?"★":"☆"}</button><button class="pill blue" ${FC.k<FC.l.length-1?"":"disabled"} onclick="FC.k++;FC.f=false;fcShow()">Sau ›</button></div>`)}
 
-/* ---------- HSKK luyện nói ---------- */
-function renderHSKK(){
-  $("#app").innerHTML=`<div class="hhead"><div><h1>🎤 Luyện nói HSKK cao cấp</h1><p>${HSKK.length} đề thi thật (${HSKK.reduce((a,d)=>a+d[1].length,0)} câu hỏi) · phần 三、回答问题 · nguồn: Đề thi thật HSKK cao cấp đến năm 2025</p></div></div>
-  <section class="card sec"><p class="gex">Mỗi câu: đọc đề → bấm <b>Bắt đầu nói</b> để có 2,5 phút trả lời (theo phần Trả lời câu hỏi của HSKK cao cấp). Bấm vào chữ để tra nghĩa.</p>
-   <div class="ctl"><button class="tb t3" onclick="hskkRandom()">🎲 Bốc đề ngẫu nhiên</button></div></section>
-  ${HSKK.map((d,k)=>`<section class="card sec gp"><h3><span class="dn">${k+1}</span>Đề ngày ${d[0]}</h3>${d[1].map((q,j)=>`<div class="ex"><div class="acts"><button onclick="speak('${esc(q[0])}')">${ICO_SP}</button></div><div style="flex:1"><div class="exzh hz">${hzLinks(q[0])}</div><div class="expy">${esc(q[1])}</div><div class="vi">${esc(q[2])}</div>
-    <div class="ctl"><button class="tg" onclick="speakTimer(${k},${j})">⏱ Bắt đầu nói</button></div></div></div>`).join("")}</section>`).join("")}<div style="height:24px"></div>`;
-  document.title="Luyện nói HSKK – Hán Tự Việt";
-}
-function hskkRandom(){const k=Math.random()*HSKK.length|0;speakTimer(k,Math.random()*HSKK[k][1].length|0)}
-let SPT=null;
-function speakTimer(k,j){const q=HSKK[k][1][j];clearInterval(SPT);let t=150;
-  openModal(`<h3>🎤 Đề ${HSKK[k][0]} – câu ${j+1}</h3><div class="hz" style="font-size:22px;margin:12px 0">${esc(q[0])}</div><div class="vi">${esc(q[2])}</div>
-   <div class="qq" style="font-family:inherit;font-weight:800" id="spt">2:30</div><p class="muted" style="text-align:center">Chuẩn bị ý: mở bài – 2, 3 luận điểm – ví dụ – kết luận.</p>
-   <div class="ctl" style="justify-content:center"><button class="pill" onclick="speak('${esc(q[0])}')">${ICO_SP} Nghe đề</button><button class="pill blue" onclick="hskkRandom()">Đề khác</button></div>`);
-  SPT=setInterval(()=>{t--;const el=$("#spt");if(!el||!$("#mask").classList.contains("on")){clearInterval(SPT);return}el.textContent=Math.floor(t/60)+":"+String(t%60).padStart(2,"0");if(t<=0){clearInterval(SPT);el.textContent="Hết giờ!";toast("Hết giờ!")}},1000)}
-
 /* ---------- Nghe hiểu HSK 6 ---------- */
 let NG={show:false,py:false};
 function renderListenList(){

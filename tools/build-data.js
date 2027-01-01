@@ -1,20 +1,20 @@
 #!/usr/bin/env node
 /* Tách dữ liệu lớn thành các gói nhỏ trong d/ để trang chỉ tải phần đang cần.
-   Nguồn (sửa ở đây): vocab.js, newhsk.js, lessons.js, grammar.js, ext.js, conv23.js, strokes_all.js, strokes_ext.js, data.js
+   Nguồn (sửa ở đây): vocab.js, newhsk.js, lessons.js, grammar.js, ext.js, hskk.data.js, conv23.js, strokes_all.js, strokes_ext.js, data.js
    Chạy lại sau mỗi lần sửa nguồn:  node tools/build-data.js */
 const fs = require("fs"), path = require("path"), vm = require("vm"), crypto = require("crypto");
 const root = path.join(__dirname, ".."), out = path.join(root, "d");
 
 const ctx = { window: {}, document: { createElement: () => ({}), head: { appendChild() {} } } };
 vm.createContext(ctx);
-const src = ["data.js", "strokes_all.js", "strokes_ext.js", "vocab.js", "grammar.js", "ext.js", "conv23.js", "lessons.js", "newhsk.js", "nhc.js"];
+const src = ["data.js", "strokes_all.js", "strokes_ext.js", "vocab.js", "grammar.js", "ext.js", "hskk.data.js", "conv23.js", "lessons.js", "newhsk.js", "nhc.js"];
 // strokes_ext.js gộp thẳng vào STROKES; chữ đã có trong strokes_all.js được ưu tiên như khi chạy trên trang
 const code = src.map(f => {
   const s = fs.readFileSync(path.join(root, f), "utf8");
   return f === "strokes_ext.js" ? "{const first={...STROKES};" + s + ";Object.assign(STROKES,first)}" : s;
 }).join("\n;\n");
-vm.runInContext(code + "\n;this.o={DICT,STROKES,VOCAB,GRAMMAR,HSKK,LISTEN6,CONVS,LESSONS,NHC,nhLv,nhIsBct,NHBOOKS}", ctx);
-const { DICT, STROKES, VOCAB, GRAMMAR, HSKK, LISTEN6, CONVS, LESSONS, NHC, nhLv, nhIsBct, NHBOOKS } = ctx.o;
+vm.runInContext(code + "\n;this.o={DICT,STROKES,VOCAB,GRAMMAR,HSKK,HKA,LISTEN6,CONVS,LESSONS,NHC,nhLv,nhIsBct,NHBOOKS}", ctx);
+const { DICT, STROKES, VOCAB, GRAMMAR, HSKK, HKA, LISTEN6, CONVS, LESSONS, NHC, nhLv, nhIsBct, NHBOOKS } = ctx.o;
 
 /* từ của sách New HSK: gắn số bài, bổ sung từ còn thiếu vào kho từ (thứ tự phải giữ nguyên vì địa chỉ #w-<cấp>-<số> dựa vào nó) */
 const LVS = Object.keys(VOCAB), NHWL = {}, all = new Set();
@@ -48,7 +48,7 @@ LVS.forEach(l => {
   pack("e" + l, VOCAB[l].map(w => w[7] || ""));
 });
 NHBOOKS().forEach(b => pack("b" + b, NHC[b]));
-pack("conv", CONVS); pack("gram", GRAMMAR); pack("h6", { HSKK, LISTEN6 }); pack("py", PYX);
+pack("conv", CONVS); pack("gram", GRAMMAR); pack("h6", LISTEN6); pack("hk", { HSKK, HKA }); pack("py", PYX);
 const core = {}; DICT.forEach(d => { core[d.c] = STROKES[d.c] }); pack("st", core);
 
 /* nét chữ: 256 nhóm theo mã chữ */
