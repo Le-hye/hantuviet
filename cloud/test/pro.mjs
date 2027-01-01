@@ -16,7 +16,7 @@ async function dev(port = 8124, w = 1280) {
 }
 const reg = async (p, name, mail) => { await p.evaluate(() => openAuth("reg")); await p.fill("#aName", name); await p.fill("#aMail", mail); await p.fill("#aPass", "matkhau1"); await p.click("#modal form button"); await p.waitForFunction(() => store.get("user") && !document.querySelector("#mask").classList.contains("on")); return p.evaluate(() => store.get("user").uid) };
 const LOCK = "Phần này dành cho VIP";
-const at = async (p, h) => { await p.evaluate(h => { closeModal(); go(h) }, h); await p.waitForTimeout(80); return p.textContent("#app") };
+const at = async (p, h) => { await p.evaluate(h => { closeModal(); go(h) }, h); await p.waitForTimeout(80); await p.waitForFunction(() => !/Đang tải nội dung/.test(document.querySelector("#app").textContent)); return p.textContent("#app") };
 const modal = p => p.textContent("#modal");
 const D = "http://127.0.0.1:8080/v1/projects/demo-htv/databases/(default)/documents/", own = { authorization: "Bearer owner", "content-type": "application/json" };
 try {
@@ -34,11 +34,12 @@ try {
   await at(B, "chinhta"); ok(await num(B, ".dcard") > 0, "danh sách gắn nhãn VIP cho bài từ số 6");
   const leak = async lv => B.evaluate(lv => { TV = { q: "", les: "", n: 9999 }; renderVocabList(lv); return [...document.querySelectorAll("#app .vc")].filter(e => !(LWI[lv + "_" + e.getAttribute("onclick").match(/-(\d+)'/)[1]] <= 5)).length + "/" + document.querySelectorAll("#app .vc").length }, lv);
   await at(B, "lop-5-9"); ok(await leak(5) === "0/74", "từ vựng chỉ hiện từ của 5 bài đầu");
+  ok(await ex.evaluate(async () => { openFlash(6); await HTV.need(["v6"]); await new Promise(r => setTimeout(r, 50)); return FC.lv === 6 && FC.l.every(w => LWI["6_" + VOCAB[6].indexOf(w)] <= 5) }), "thẻ ghi nhớ khi từ vựng chưa tải vẫn chỉ dùng từ miễn phí");
   ok(await B.evaluate(() => { const n = VOCAB[5].length; openFlash(5); const f = FC.l.every(w => LWI["5_" + VOCAB[5].indexOf(w)] <= 5); openQuizLv(5); openQuizLv(5, VOCAB[5][900][0]); return f && VOCAB[5].length === n && VOCAB[5].every(Boolean) }), "thẻ ghi nhớ dùng từ miễn phí, dữ liệu gốc không đổi");
   ok(await B.evaluate(() => { closeModal(); DH.p = 7; renderReading(); return DH.p === 4 }), "đọc câu dừng ở trang 5");
   await B.screenshot({ path: "/tmp/lock.png" });
   await B.evaluate(() => startExam("1")); ok((await modal(B)).includes("Hán Tự Việt VIP"), "thi thử cần VIP");
-  await at(ex, "home"); await ex.evaluate(() => startExam("1")); ok(!(await modal(ex)).includes("Hán Tự Việt VIP"), "mở đề thi bằng cấu hình được");
+  await at(ex, "home"); await ex.evaluate(() => startExam("1")); await ex.waitForFunction(() => /Thi thử HSK 1/.test(document.querySelector("#modal").textContent)); ok(!(await modal(ex)).includes("Hán Tự Việt VIP"), "mở đề thi bằng cấu hình được");
   await B.evaluate(() => openUpgrade()); await B.screenshot({ path: "/tmp/plans.png" }); await B.click('[data-plan="y1"]'); ok(/Tạo tài khoản/.test(await modal(B)), "chưa đăng nhập thì mời đăng ký");
 
   const uB = await reg(B, '<i>Mua</i>', `b${T}@t.vn`), uA = await reg(A, "Chủ", `a${T}@t.vn`);
@@ -67,7 +68,7 @@ try {
   await B.evaluate(() => openUpgrade()); await B.click('[data-plan="y1"]'); await B.waitForSelector("#payNext button"); ok(!(await modal(B)).includes(code), "gia hạn có mã mới"); await B.click("#payNext button"); await B.waitForSelector("#payWait");
   await A.evaluate(() => openOrders()); await A.click("[data-ok]");
   await B.waitForFunction(u => store.get("pro").until > u + 360 * 864e5, until); ok(1, "gia hạn cộng nối tiếp");
-  const led = await (await fetch(D + "paid", { headers: own })).json(); ok(led.documents.length === 2, "sổ thu tiền ghi đủ hai khoản");
+  const led = await (await fetch(D + "paid", { headers: own })).json(); ok(led.documents.filter(d => d.fields.uid.stringValue === uB).length === 2, "sổ thu tiền ghi đủ hai khoản");
 
   await B.evaluate(() => logout()); await B.waitForFunction(() => !store.get("user")); ok((await at(B, "lop-5-9")).includes(LOCK), "đăng xuất thì khóa lại");
   await B.evaluate(() => openAuth("login")); await B.fill("#aMail", `b${T}@t.vn`); await B.fill("#aPass", "matkhau1"); await B.click("#modal form button"); await B.waitForFunction(() => store.get("pro")); ok(1, "đăng nhập lại có VIP");

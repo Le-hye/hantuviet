@@ -5,7 +5,7 @@ import { doc, collection, getDoc, getDocs, setDoc, updateDoc, query, where, limi
 import qrcode from "qrcode-generator";
 import { vietQR, extend, newCode, FOREVER } from "./pay.mjs";
 
-/* global store, openModal, closeModal, closeDrawer, toast, esc, render, VOCAB, LWI, CONVS, CONV, NHC, LISTEN6, DH */
+/* global store, openModal, closeModal, closeDrawer, toast, esc, render, VOCAB, LWI, CONVS, CONV, NHC, LISTEN6, DH, HTV */
 const P = window.HTV_PRO || {};
 const PLANS = P.plans || [], BANK = P.bank || {};
 // Chưa đủ thông tin nhận tiền thì không khóa gì cả
@@ -60,8 +60,11 @@ export function initPro({ db, user, rawSet, button: BTN }) {
   function guard(name, raw, self, a) {
     if (!shut()) return raw.apply(self, a);
     if (EXAMS.includes(name) ? lock.exams : LESSON[name] && LESSON[name](...a)) return name.startsWith("render") ? lockedPage() : window.openUpgrade();
-    if (name === "openFlash") return fewWords(a[0], false, () => raw.apply(self, a));
-    if (name === "openQuizLv") return a[1] ? raw.apply(self, a) : fewWords(a[0], false, () => raw.apply(self, a));
+    if (name === "openFlash" || (name === "openQuizLv" && !a[1])) {
+      const few = () => fewWords(a[0], false, () => raw.apply(self, a)), pack = ["v" + a[0]];
+      // Từ vựng tải theo nhu cầu (load.js): phải có đủ rồi mới lọc được
+      return HTV.has(pack) ? few() : HTV.need(pack).then(few, () => toast("Chưa tải được, hãy kiểm tra mạng rồi thử lại"));
+    }
     if (name === "renderVocabList") {
       const r = fewWords(a[0], true, () => raw.apply(self, a));
       $("#app").insertAdjacentHTML("beforeend", BOX("Các từ còn lại dành cho VIP"));
