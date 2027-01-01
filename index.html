@@ -811,7 +811,7 @@ function renderChar(i){
         <div>
           <div class="pyrow"><span class="py">${d.py}</span><span class="lv">HSK ${d.lv}</span>
             <button class="au" onclick="speak('${d.c}',{male:1})">${ICO_SP} Nam</button>
-            <button class="au" onclick="speak('${d.c}')">${ICO_SP} Nữ</button></div>
+            <button class="au" onclick="speak('${d.c}',{female:1})">${ICO_SP} Nữ</button></div>
           <div class="mean">${esc(d.defs[0].vi)}.</div>
         </div>
       </div>
@@ -1166,7 +1166,7 @@ function toggleTheme(){const l=document.documentElement.dataset.theme==="light";
 HTV.init();
 (function(){const t=store.get("theme","dark");document.documentElement.dataset.theme=t;$("#themeBtn").textContent="☀️";calcStreak();renderAuth();updBadge();render()})();
 </script>
-<script src="audm.js"></script>
+<script src="audx.js" defer></script>
 <script src="tts.js"></script>
 <script src="nghe.js"></script>
 <script src="cloud-config.js"></script>

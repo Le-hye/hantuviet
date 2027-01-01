@@ -3,7 +3,7 @@ name: Tách dữ liệu
 on:
   push:
     branches: [main]
-    paths: [vocab.js, newhsk.js, lessons.js, grammar.js, ext.js, conv23.js, data.js, nhc.js, strokes_all.js, strokes_ext.js, tools/build-data.js]
+    paths: [vocab.js, newhsk.js, lessons.js, grammar.js, ext.js, conv23.js, data.js, nhc.js, strokes_all.js, strokes_ext.js, tools/build-data.js, tools/build-audio.js, audm.js, sotay-audio/idx.txt]
   workflow_dispatch:
 permissions:
   contents: write
@@ -16,8 +16,9 @@ jobs:
         with:
           ref: main
       - run: node tools/build-data.js
+      - run: node tools/build-audio.js
       - run: |
-          git add d
+          git add d audx.js
           git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
