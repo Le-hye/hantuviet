@@ -233,7 +233,7 @@ function start() {
 
   window.openAccount = () => {
     if (!me) return openAuth("login");
-    openModal(`<h3>☁️ Tài khoản & đồng bộ</h3><p class="muted">${esc(me.email)}</p>
+    openModal(`<h3>Tài khoản & đồng bộ</h3><p class="muted">${esc(me.email)}</p>
     <div class="rk"><div style="flex:1"><b>Đồng bộ</b><div class="muted cloudst">${esc(status)}</div></div><button class="pill" id="acSync">Đồng bộ ngay</button></div>
     <form><label class="field"><span>Tên hiển thị</span><input id="aName" required maxlength="40" value="${esc(me.displayName || "")}"></label>
     <label style="display:flex;gap:8px;align-items:center;margin-top:12px"><input type="checkbox" id="acShow" ${store.get("hideRank", false) ? "" : "checked"}> Hiện tên tôi trên bảng xếp hạng</label>
@@ -265,7 +265,7 @@ function start() {
   };
 
   /* ---------- menu ---------- */
-  const ITEM = cls => `<button ${cls} onclick="closeDrawer();openAccount()">☁️ Tài khoản & đồng bộ</button>`;
+  const ITEM = cls => `<button ${cls} onclick="closeDrawer();openAccount()">Tài khoản & đồng bộ</button>`;
   const rawRender = window.renderAuth;
   window.renderAuth = () => { rawRender(); const b = $('#authArea [onclick="logout()"]'); if (b) b.insertAdjacentHTML("beforebegin", ITEM("")) };
   const rawDrawer = window.openDrawer;
@@ -289,8 +289,8 @@ function start() {
   window.openRank = async () => {
     const box = (v, t) => `<div class="rk" style="flex-direction:column;gap:2px"><b class="big">${v}</b><small class="muted">${t}</small></div>`;
     const wk = store.get("wk", {})[weekId()] || 0;
-    openModal(`<h3>🏆 Bảng xếp hạng & Chuỗi ngày học</h3>
-     <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:12px">${box("🔥 " + store.get("streak", 1), "ngày liên tiếp")}${box("⭐ " + store.get("pts", 0), "tổng điểm")}${box("📒 " + notes.length, "chữ đã lưu")}</div>
+    openModal(`<h3>Bảng xếp hạng & Chuỗi ngày học</h3>
+     <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:12px">${box("" + store.get("streak", 1), "ngày liên tiếp")}${box("" + store.get("pts", 0), "tổng điểm")}${box("" + notes.length, "chữ đã lưu")}</div>
      <h5>Xếp hạng tuần này</h5><div id="rkList"><p class="muted">Đang tải…</p></div>
      <div class="note">Điểm tuần của bạn: ${wk}. Bảng tính lại từ đầu vào mỗi thứ Hai.</div>
      ${me ? "" : `<button ${BTN} onclick="openAuth('reg')">Đăng ký để vào bảng xếp hạng</button>`}`);
@@ -298,14 +298,14 @@ function start() {
     try {
       if (me && unsaved()) { await sync(); top = null }
       const t = await loadTop();
-      const row = (x, r) => `<div class="rk" ${me && x.id === me.uid ? 'style="outline:2px solid var(--pri)"' : ""}><b class="big">#${r}</b><span class="ava">${esc([...x.name][0].toUpperCase())}</span><div><b>${esc(x.name)}</b><div class="muted">${+x.pts} điểm · 🔥 ${+x.streak} ngày</div></div></div>`;
+      const row = (x, r) => `<div class="rk" ${me && x.id === me.uid ? 'style="outline:2px solid var(--pri)"' : ""}><b class="big">#${r}</b><span class="ava">${esc([...x.name][0].toUpperCase())}</span><div><b>${esc(x.name)}</b><div class="muted">${+x.pts} điểm · ${+x.streak} ngày</div></div></div>`;
       el.innerHTML = t.list.map((x, i) => row(x, i + 1)).join("") + (t.mine ? row(t.mine, t.mine.rank) : "") || `<p class="muted">Tuần này chưa có ai ghi điểm. Hãy là người đầu tiên!</p>`;
     } catch (e) { console.warn(e); el.innerHTML = `<p class="muted">Chưa tải được bảng xếp hạng. Bạn kiểm tra mạng rồi mở lại nhé.</p>` }
   };
 
   /* ---------- góp ý ---------- */
   window.openContact = () => {
-    openModal(`<h3>✉️ Liên hệ</h3><p class="muted">Góp ý, báo lỗi hoặc hợp tác.</p>
+    openModal(`<h3>Liên hệ</h3><p class="muted">Góp ý, báo lỗi hoặc hợp tác.</p>
     <form><label class="field"><span>Họ tên</span><input id="cName" maxlength="60" value="${esc(me ? me.displayName || "" : "")}"></label>
     <label class="field"><span>Email để nhận trả lời (không bắt buộc)</span><input id="cMail" type="email" maxlength="120" value="${esc(me ? me.email : "")}"></label>
     <label class="field"><span>Nội dung</span><textarea id="cMsg" rows="4" required maxlength="2000"></textarea></label>${ERRBOX}<button ${BTN}>Gửi</button></form>`);

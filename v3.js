@@ -22,7 +22,7 @@ function findExamples(w,max=6){
   ["3","4"].forEach(l=>VOCAB[l].forEach(v=>{if(out.length<max&&typeof v[4]=="string"&&v[4].includes(w))add(v[4],v[5],v[6],"Từ vựng HSK "+l)}));
   return out;
 }
-function exHtml(e,w){return `<div class="ex"><div class="acts"><button onclick="speak('${esc(e[0])}')">${ICO_SP}</button><button class="slow" onclick="speak('${esc(e[0])}',{slow:1})">🐢</button></div>
+function exHtml(e,w){return `<div class="ex"><div class="acts"><button onclick="speak('${esc(e[0])}')">${ICO_SP}</button><button class="slow" onclick="speak('${esc(e[0])}',{slow:1})">${UI("slow")}</button></div>
   <div><div class="hz exzh">${esc(e[0]).split(w).join(`<b class="hit">${w}</b>`)}</div><div class="expy">${esc(e[1])}</div><div class="vi">${esc(e[2])}</div>${e[3]?`<small class="muted">Nguồn: ${e[3]}</small>`:""}</div></div>`}
 
 /* ---------- trang danh sách từ vựng ---------- */
@@ -39,8 +39,8 @@ function renderVocabList(lv){
    <div class="hfil">${LVS.map(l=>`<button class="pill ${l==lv?"blue":""}" onclick="TV={q:'',les:'',n:60};go('tv-${l}')">${LV_INFO[l].n}</button>`).join("")}</div></div>
   <div class="card tvbar"><input id="tvq" placeholder="Lọc theo chữ Hán, pinyin hoặc nghĩa…" value="${esc(TV.q)}" oninput="TV.q=this.value;TV.n=60;renderVocabList(${lv});const i=$('#tvq');i.focus();i.setSelectionRange(i.value.length,i.value.length)">
    <select onchange="TV.les=this.value;TV.n=60;renderVocabList(${lv})"><option value="">Tất cả bài</option><optgroup label="Giáo trình HSK 3.0 – theo chủ đề">${LESSONS[lv].map((L,k)=>`<option value="b${k+1}" ${TV.les==="b"+(k+1)?"selected":""}>Bài ${k+1}: ${L.t} (${L.w.length} từ)</option>`).join("")}</optgroup>${lv==1?`<optgroup label="Sách Giáo trình chuẩn HSK 1 (bản cũ)">${Array.from({length:15},(_,k)=>`<option value="s${k+1}" ${TV.les==="s"+(k+1)?"selected":""}>Sách – Bài ${k+1} (${all.filter(x=>x.les===k+1).length} từ)</option>`).join("")}<option value="x" ${TV.les==="x"?"selected":""}>Không có trong sách (${all.filter(x=>!x.les).length} từ)</option></optgroup>`:""}${typeof NHC!=="undefined"&&NHC[lv]?`<optgroup label="Sách Giáo trình New HSK ${lv} (HSK 3.0)">${NHC[lv].map(L=>`<option value="n${L.n}" ${TV.les==="n"+L.n?"selected":""}>New HSK – Bài ${L.n}: ${esc(L.t[1])} (${all.filter(x=>NHWL[lv+"_"+x.w]===L.n).length} từ)</option>`).join("")}</optgroup>`:""}</select>
-   ${TV.les&&TV.les[0]==="b"?`<button class="pill blue" onclick="go('lop-${lv}-${TV.les.slice(1)}')">📘 Mở bài học</button>`:""}${TV.les&&TV.les[0]==="n"?`<button class="pill blue" onclick="go('nhc-${lv}-${TV.les.slice(1)}')">📕 Mở bài trong sách</button>`:""}
-   <button class="pill" onclick="openQuizLv(${lv})">🎯 Ôn ${LV_INFO[lv].n}</button><button class="pill" onclick="openFlash(${lv})">🃏 Thẻ ghi nhớ</button></div>
+   ${TV.les&&TV.les[0]==="b"?`<button class="pill blue" onclick="go('lop-${lv}-${TV.les.slice(1)}')">Mở bài học</button>`:""}${TV.les&&TV.les[0]==="n"?`<button class="pill blue" onclick="go('nhc-${lv}-${TV.les.slice(1)}')">Mở bài trong sách</button>`:""}
+   <button class="pill" onclick="openQuizLv(${lv})">Ôn ${LV_INFO[lv].n}</button><button class="pill" onclick="openFlash(${lv})">Thẻ ghi nhớ</button></div>
   <p class="muted" style="margin:10px 2px">Hiển thị ${list.length}/${total} từ</p>
 
   <div class="vgrid">${list.map(x=>`<div class="card vc" onclick="go('w-${lv}-${x.i}')">
@@ -63,8 +63,8 @@ function renderWord(lv,i){
   $("#app").innerHTML=`
   <div class="crumb">
     <button class="pill" onclick="history.length>1?history.back():go('tv-${lv}')">← Quay lại</button>
-    <div class="path"><a onclick="go('home')">🏠 Trang chủ</a>›<a onclick="go('tv-${lv}')">Từ vựng ${LV_INFO[lv].n}</a>›<b>Từ vựng: <span class="hz">${x.w}</span></b></div>
-    <button class="pill qk" onclick="focusSearch()">🔍 Tra nhanh từ khác <span class="kbd">Ctrl+K</span></button>
+    <div class="path"><a onclick="go('home')">Trang chủ</a>›<a onclick="go('tv-${lv}')">Từ vựng ${LV_INFO[lv].n}</a>›<b>Từ vựng: <span class="hz">${x.w}</span></b></div>
+    <button class="pill qk" onclick="focusSearch()">Tra nhanh từ khác <span class="kbd">Ctrl+K</span></button>
     <span class="pill blue" style="background:${LV_INFO[lv].c};border-color:${LV_INFO[lv].c}">${LV_INFO[lv].n}</span>
     <button class="pill" ${prev?"":"disabled"} onclick="go('w-${lv}-${i-1}')">‹ Từ trước</button>
     <button class="pill" ${next?"":"disabled"} onclick="go('w-${lv}-${i+1}')">Từ sau ›</button>
@@ -80,19 +80,19 @@ function renderWord(lv,i){
         ${chars.filter(c=>IDX[c]!=null).map(c=>`<span class="chip c-red" style="cursor:pointer" onclick="go('c-${IDX[c]}')">Phân tích chữ <b class="hz">${c}</b> →</span>`).join("")}</div>
     </div>
     <div class="box"><h4>Thứ tự nét bút <span id="nstk">${chars.length} chữ</span></h4>
-      <div class="wwr">${chars.map((c,k)=>`<div class="wcell"><div class="wbox">${GRID}<div id="ww${k}"></div></div><div class="ctl" style="justify-content:center;margin-top:6px"><button class="tg" onclick="wWriters[${k}]&&wWriters[${k}].animateCharacter()">▶</button><button class="tg" onclick="openWrite('${c}')">✏️</button>${wordHref(c)&&c!==x.w?`<button class="tg" onclick="goWord('${c}')">🔎</button>`:""}</div></div>`).join("")}</div></div>
+      <div class="wwr">${chars.map((c,k)=>`<div class="wcell"><div class="wbox">${GRID}<div id="ww${k}"></div></div><div class="ctl" style="justify-content:center;margin-top:6px"><button class="tg" onclick="wWriters[${k}]&&wWriters[${k}].animateCharacter()">${UI("play")}</button><button class="tg" onclick="openWrite('${c}')">${UI("pen")}</button>${wordHref(c)&&c!==x.w?`<button class="tg" onclick="goWord('${c}')">${UI("search")}</button>`:""}</div></div>`).join("")}</div></div>
     <div class="tools">
       <span class="lbl">CÔNG CỤ HỌC NHANH:</span>
       <button class="tb t1 ${saved?"on":""}" onclick="toggleNote('${x.w}')">${saved?"★ Đã lưu":"☆ Lưu sổ tay"}</button>
-      <button class="tb t2" onclick="openWrite('${chars[0]}')">✏️ Luyện viết</button>
-      <button class="tb t3" onclick="openQuizLv(${lv},'${x.w}')">🎯 Luyện tập</button>
-      <button class="tb t4" onclick="speak('${x.w}',{slow:1})">🎙️ Phát âm chậm</button>
-      ${exs.length?`<button class="tb t5" onclick="speak(${JSON.stringify(exs.map(e=>e[0]).join('。')).replace(/"/g,"&quot;")})">🔊 Nghe ví dụ</button>`:""}
+      <button class="tb t2" onclick="openWrite('${chars[0]}')">Luyện viết</button>
+      <button class="tb t3" onclick="openQuizLv(${lv},'${x.w}')">Luyện tập</button>
+      <button class="tb t4" onclick="speak('${x.w}',{slow:1})">Phát âm chậm</button>
+      ${exs.length?`<button class="tb t5" onclick="speak(${JSON.stringify(exs.map(e=>e[0]).join('。')).replace(/"/g,"&quot;")})">Nghe ví dụ</button>`:""}
     </div>
   </section>
-  <section class="card sec" style="margin:18px 0"><h3>📝 Câu ví dụ (${exs.length})</h3>
+  <section class="card sec" style="margin:18px 0"><h3>Câu ví dụ (${exs.length})</h3>
     ${exs.length?`<div class="exs" style="border:none;margin:0;padding:0">${exs.map(e=>exHtml(e,x.w)).join("")}</div>`:`<p class="muted">Chưa có câu ví dụ trong giáo trình cho từ này.</p>`}</section>
-  <section class="card sec" style="margin-bottom:18px"><h3>🏷️ Từ liên quan (cùng chữ)</h3>
+  <section class="card sec" style="margin-bottom:18px"><h3>Từ liên quan (cùng chữ)</h3>
     <div class="wgrid">${rel.length?rel.map(([l,j,v])=>`<div class="w" onclick="go('w-${l}-${j}')"><div class="hz">${[...v[0]].map(c=>chars.includes(c)?`<em>${c}</em>`:c).join("")}</div><div class="p">${esc(v[1])}</div><div class="m">${esc(v[3])}</div><small class="muted">${LV_INFO[l].n}</small></div>`).join(""):`<p class="muted">Không có.</p>`}</div></section>`;
   document.title=`${x.w} (${x.py}) – ${x.m} | Hán Tự Việt`;
   wWriters=[];
@@ -107,7 +107,7 @@ const CSRC={1:"Giáo trình chuẩn HSK 1",2:"Giáo trình chuẩn HSK 2",3:"Gi�
 const spkB=(L,sp)=>{const sps=[...new Set(L.s.flatMap(s=>s.l.map(l=>l[0])))];return sp==="B"||sp==="叙"?sp==="B":sps.indexOf(sp)%2===1};
 const spkShort=sp=>sp.length>2?sp.slice(-2):sp;
 function renderConvList(lv){lv=+(lv||HT.lv||1);HT.lv=lv;const C=CONVS[lv];
-  $("#app").innerHTML=`<div class="hhead"><div><h1>💬 Hội thoại HSK ${lv}</h1><p>${C.length} bài – ${C.reduce((a,l)=>a+l.s.length,0)} đoạn · nguồn: ${CSRC[lv]} (bản tiếng Việt)${lv==3?" · bài 18 thiếu trang trong file scan":""}</p></div>
+  $("#app").innerHTML=`<div class="hhead"><div><h1>Hội thoại HSK ${lv}</h1><p>${C.length} bài – ${C.reduce((a,l)=>a+l.s.length,0)} đoạn · nguồn: ${CSRC[lv]} (bản tiếng Việt)${lv==3?" · bài 18 thiếu trang trong file scan":""}</p></div>
    <div class="hfil">${[1,2,3].map(l=>`<button class="pill ${l==lv?"blue":""}" onclick="go('hoithoai-${l}')">HSK ${l}</button>`).join("")}</div></div>
   <div class="lgrid">${C.map(L=>`<div class="card lc" onclick="go('ht-${lv}-${L.n}')"><span class="ln" style="background:${LV_INFO[lv].c}">Bài ${L.n}</span><div class="hz lt">${L.t[0]}</div><div class="p">${L.t[1]}</div><div class="m">${L.t[2]}</div>
    <div class="scn">${L.s.map(s=>s.p[1]?`<span>${s.p[1]}</span>`:"").join("")}</div></div>`).join("")}</div>`;
@@ -119,14 +119,14 @@ function lineHtml(L,l,k,j){const B=spkB(L,l[0]),N=l[0]==="叙";return N?`<div cl
 const getL=(lv,n)=>CONVS[lv].find(x=>x.n===n);
 function renderConv(lv,n){lv=+lv;const C=CONVS[lv],L=getL(lv,n);if(!L){go("hoithoai-"+lv);return}HT.lv=lv;const i=C.indexOf(L);
   const words=lv==1?VOCAB[1].filter(w=>w[4]===n):[];
-  $("#app").innerHTML=`<div class="crumb"><button class="pill" onclick="go('hoithoai-${lv}')">← Danh sách bài</button><div class="path"><a onclick="go('home')">🏠 Trang chủ</a>›<a onclick="go('hoithoai-${lv}')">Hội thoại HSK ${lv}</a>›<b>Bài ${n}</b></div>
+  $("#app").innerHTML=`<div class="crumb"><button class="pill" onclick="go('hoithoai-${lv}')">← Danh sách bài</button><div class="path"><a onclick="go('home')">Trang chủ</a>›<a onclick="go('hoithoai-${lv}')">Hội thoại HSK ${lv}</a>›<b>Bài ${n}</b></div>
    <button class="pill" ${i>0?"":"disabled"} onclick="go('ht-${lv}-${i>0?C[i-1].n:n}')">‹ Bài trước</button><button class="pill" ${i<C.length-1?"":"disabled"} onclick="go('ht-${lv}-${i<C.length-1?C[i+1].n:n}')">Bài sau ›</button></div>
   <section class="card sec"><div class="lhead"><span class="lnum" style="background:${LV_INFO[lv].c}">${n}</span><div><small class="muted">HSK ${lv}</small><div class="hz" style="font-size:30px;color:var(--red2)">${L.t[0]}</div><div class="p" style="color:var(--cyan)">${L.t[1]}</div><b>${L.t[2]}</b></div></div>
-   <div class="ctl"><button class="tg ${HT.py?"on":""}" onclick="HT.py=!HT.py;renderConv(${lv},${n})">👁 Pinyin</button><button class="tg ${HT.vi?"on":""}" onclick="HT.vi=!HT.vi;renderConv(${lv},${n})">👁 Nghĩa Việt</button>
-    <button class="tg" onclick="playLesson(${lv},${n})">▶ Nghe cả bài</button><button class="tg" onclick="openRole(${lv},${n})">🎭 Nhập vai</button>${lv==1?`<button class="tg" onclick="go('bai-${n}')">📘 Từ mới bài ${n}</button>`:""}</div></section>
-  ${L.s.map((s,k)=>`<section class="card sec dlg"><h3><span class="dn">${k+1}</span>${s.p[0]&&s.p[0]!=="短文"?`<span class="hz">${s.p[0]}</span> · ${s.p[1]}`:s.p[1]||"Hội thoại "+(k+1)}<span class="r"><button class="tg" onclick="playScene(${lv},${n},${k})">▶ Nghe đoạn này</button></span></h3>
+   <div class="ctl"><button class="tg ${HT.py?"on":""}" onclick="HT.py=!HT.py;renderConv(${lv},${n})">Pinyin</button><button class="tg ${HT.vi?"on":""}" onclick="HT.vi=!HT.vi;renderConv(${lv},${n})">Nghĩa Việt</button>
+    <button class="tg" onclick="playLesson(${lv},${n})">Nghe cả bài</button><button class="tg" onclick="openRole(${lv},${n})">Nhập vai</button>${lv==1?`<button class="tg" onclick="go('bai-${n}')">Từ mới bài ${n}</button>`:""}</div></section>
+  ${L.s.map((s,k)=>`<section class="card sec dlg"><h3><span class="dn">${k+1}</span>${s.p[0]&&s.p[0]!=="短文"?`<span class="hz">${s.p[0]}</span> · ${s.p[1]}`:s.p[1]||"Hội thoại "+(k+1)}<span class="r"><button class="tg" onclick="playScene(${lv},${n},${k})">Nghe đoạn này</button></span></h3>
    ${s.l.map((l,j)=>lineHtml(L,l,k,j)).join("")}</section>`).join("")}
-  ${words.length?`<section class="card sec" style="margin:18px 0 24px"><h3>📗 Từ mới bài ${n} (${words.length})</h3><div class="wgrid">${words.map(w=>`<div class="w" onclick="goWord('${w[0]}')"><div class="hz">${w[0]}</div><div class="p">${w[1]}</div><div class="m">${esc(w[3])}</div></div>`).join("")}</div></section>`:`<div style="height:24px"></div>`}`;
+  ${words.length?`<section class="card sec" style="margin:18px 0 24px"><h3>Từ mới bài ${n} (${words.length})</h3><div class="wgrid">${words.map(w=>`<div class="w" onclick="goWord('${w[0]}')"><div class="hz">${w[0]}</div><div class="p">${w[1]}</div><div class="m">${esc(w[3])}</div></div>`).join("")}</div></section>`:`<div style="height:24px"></div>`}`;
   document.title=`Hội thoại HSK ${lv} bài ${n}: ${L.t[0]} – Hán Tự Việt`;
 }
 let playQ=[];
@@ -137,24 +137,24 @@ function playLines(lines){try{speechSynthesis.cancel()}catch(e){}playQ=lines.sli
 function playScene(lv,n,k){const L=getL(lv,n),s=L.s[k];playLines(s.l.map((l,j)=>({t:l[1],m:!spkB(L,l[0]),id:`ln-${k}-${j}`})))}
 function playLesson(lv,n){const L=getL(lv,n);playLines(L.s.flatMap((s,k)=>s.l.map((l,j)=>({t:l[1],m:!spkB(L,l[0]),id:`ln-${k}-${j}`}))))}
 function openRole(lv,n){const L=getL(lv,n);const sps=[...new Set(L.s.flatMap(s=>s.l.map(l=>l[0])))].filter(x=>x!=="叙");
-  openModal(`<h3>🎭 Nhập vai – HSK ${lv} bài ${n}</h3><p class="muted">Chọn vai của bạn. Lời của bạn sẽ bị che, hãy tự nói rồi bấm để xem đáp án.</p>
+  openModal(`<h3>Nhập vai – HSK ${lv} bài ${n}</h3><p class="muted">Chọn vai của bạn. Lời của bạn sẽ bị che, hãy tự nói rồi bấm để xem đáp án.</p>
   <div class="ctl" style="justify-content:center;margin:16px 0">${sps.map(sp=>`<button class="tb t2" onclick="HT.role='${sp}';roleRun(${lv},${n})"><span class="hz">${sp}</span></button>`).join("")}</div>`)}
-function roleRun(lv,n){const L=getL(lv,n);openModal(`<h3>🎭 Bạn là <span class="hz">${HT.role}</span> – Bài ${n}</h3>${L.s.map((s,k)=>`<h5>${s.p[1]||"Hội thoại "+(k+1)}</h5>`+s.l.filter(l=>l[0]!=="叙").map(l=>{const B=spkB(L,l[0]);return l[0]===HT.role?`<div class="bub ${B?"r":""}"><span class="who ${B?"b":""}">${esc(spkShort(l[0]))}</span><div class="bt hidden" onclick="this.classList.remove('hidden');speak('${esc(l[1])}')"><div class="vi">🇻🇳 ${esc(l[3])}</div><div class="sent hz">${esc(l[1])}</div><div class="expy">${esc(l[2])}</div></div></div>`:`<div class="bub ${B?"r":""}"><span class="who ${B?"b":""}">${esc(spkShort(l[0]))}</span><div class="bt"><div class="sent hz">${esc(l[1])}</div><div class="expy">${esc(l[2])}</div></div><button class="bsp" onclick="speak('${esc(l[1])}')">${ICO_SP}</button></div>`}).join("")).join("")}`)}
+function roleRun(lv,n){const L=getL(lv,n);openModal(`<h3>Bạn là <span class="hz">${HT.role}</span> – Bài ${n}</h3>${L.s.map((s,k)=>`<h5>${s.p[1]||"Hội thoại "+(k+1)}</h5>`+s.l.filter(l=>l[0]!=="叙").map(l=>{const B=spkB(L,l[0]);return l[0]===HT.role?`<div class="bub ${B?"r":""}"><span class="who ${B?"b":""}">${esc(spkShort(l[0]))}</span><div class="bt hidden" onclick="this.classList.remove('hidden');speak('${esc(l[1])}')"><div class="vi">${esc(l[3])}</div><div class="sent hz">${esc(l[1])}</div><div class="expy">${esc(l[2])}</div></div></div>`:`<div class="bub ${B?"r":""}"><span class="who ${B?"b":""}">${esc(spkShort(l[0]))}</span><div class="bt"><div class="sent hz">${esc(l[1])}</div><div class="expy">${esc(l[2])}</div></div><button class="bsp" onclick="speak('${esc(l[1])}')">${ICO_SP}</button></div>`}).join("")).join("")}`)}
 
 /* ---------- giáo trình (Hán ngữ) ---------- */
 function renderCourse(){
-  $("#app").innerHTML=`<div class="hhead"><div><h1>📘 Giáo trình chuẩn HSK 1</h1><p>15 bài · mỗi bài gồm từ mới, hội thoại, luyện tập</p></div><div class="hfil"><button class="pill" onclick="go('nguphap-1')">📐 Ngữ pháp</button></div></div>
-  <div class="lgrid">${CONV.map(L=>{const c=VOCAB[1].filter(w=>w[4]===L.n).length;return `<div class="card lc" onclick="go('bai-${L.n}')"><span class="ln">Bài ${L.n}</span><div class="hz lt">${L.t[0]}</div><div class="m">${L.t[2]}</div><div class="scn"><span>📗 ${c} từ mới</span><span>💬 ${L.s.length} hội thoại</span></div></div>`}).join("")}</div>`;
+  $("#app").innerHTML=`<div class="hhead"><div><h1>Giáo trình chuẩn HSK 1</h1><p>15 bài · mỗi bài gồm từ mới, hội thoại, luyện tập</p></div><div class="hfil"><button class="pill" onclick="go('nguphap-1')">Ngữ pháp</button></div></div>
+  <div class="lgrid">${CONV.map(L=>{const c=VOCAB[1].filter(w=>w[4]===L.n).length;return `<div class="card lc" onclick="go('bai-${L.n}')"><span class="ln">Bài ${L.n}</span><div class="hz lt">${L.t[0]}</div><div class="m">${L.t[2]}</div><div class="scn"><span>${c} từ mới</span><span>${L.s.length} hội thoại</span></div></div>`}).join("")}</div>`;
   document.title="Giáo trình HSK 1 – Hán Tự Việt";
 }
 function renderLesson(n){
   const L=CONV.find(x=>x.n===n);if(!L){go("giaotrinh");return}
   const words=VOCAB[1].map((w,i)=>[w,i]).filter(([w])=>w[4]===n);
-  $("#app").innerHTML=`<div class="crumb"><button class="pill" onclick="go('giaotrinh')">← Giáo trình</button><div class="path"><a onclick="go('home')">🏠 Trang chủ</a>›<a onclick="go('giaotrinh')">Giáo trình HSK 1</a>›<b>Bài ${n}</b></div>
+  $("#app").innerHTML=`<div class="crumb"><button class="pill" onclick="go('giaotrinh')">← Giáo trình</button><div class="path"><a onclick="go('home')">Trang chủ</a>›<a onclick="go('giaotrinh')">Giáo trình HSK 1</a>›<b>Bài ${n}</b></div>
    <button class="pill" ${n>1?"":"disabled"} onclick="go('bai-${n-1}')">‹ Bài trước</button><button class="pill" ${n<15?"":"disabled"} onclick="go('bai-${n+1}')">Bài sau ›</button></div>
   <section class="card sec"><div class="lhead"><span class="lnum">${n}</span><div><div class="hz" style="font-size:30px;color:var(--red2)">${L.t[0]}</div><div class="p" style="color:var(--cyan)">${L.t[1]}</div><b>${L.t[2]}</b></div></div>
-   <div class="ctl"><button class="tb t2" onclick="go('ht-1-${n}')">💬 Học hội thoại</button><button class="tb t3" onclick="openQuizWords(VOCAB[1].filter(w=>w[4]===${n}).map(w=>w[0]),'Bài ${n}')">🎯 Luyện tập từ mới</button><button class="tb t5" onclick="speak(VOCAB[1].filter(w=>w[4]===${n}).map(w=>w[0]).join('，'),{slow:1})">🔊 Nghe từ mới</button></div></section>
-  <section class="card sec" style="margin:18px 0 24px"><h3>📗 Từ mới (${words.length})</h3>
+   <div class="ctl"><button class="tb t2" onclick="go('ht-1-${n}')">Học hội thoại</button><button class="tb t3" onclick="openQuizWords(VOCAB[1].filter(w=>w[4]===${n}).map(w=>w[0]),'Bài ${n}')">Luyện tập từ mới</button><button class="tb t5" onclick="speak(VOCAB[1].filter(w=>w[4]===${n}).map(w=>w[0]).join('，'),{slow:1})">Nghe từ mới</button></div></section>
+  <section class="card sec" style="margin:18px 0 24px"><h3>Từ mới (${words.length})</h3>
    <table class="vt"><thead><tr><th>Từ</th><th>Pinyin</th><th>Từ loại</th><th>Nghĩa</th><th></th></tr></thead><tbody>
    ${words.map(([w,i])=>`<tr onclick="goWord('${w[0]}')"><td class="hz">${w[0]}</td><td style="color:var(--cyan)">${w[1]}</td><td class="muted">${w[2]}</td><td>${esc(w[3])}</td><td><button class="tg" onclick="event.stopPropagation();speak('${w[0]}')">${ICO_SP}</button></td></tr>`).join("")}</tbody></table></section>`;
   document.title=`Bài ${n}: ${L.t[0]} – Hán Tự Việt`;
@@ -163,7 +163,7 @@ function renderLesson(n){
 /* ---------- ngữ pháp ---------- */
 function renderGrammar(lv){
   const g=GRAMMAR[lv];
-  $("#app").innerHTML=`<div class="hhead"><div><h1>📐 Ngữ pháp HSK ${lv}</h1><p>${g.length} điểm ngữ pháp · nguồn: file ${lv>3?"Tổng hợp ngữ pháp":"Ngữ pháp"} HSK ${lv} trong giáo trình${lv>3?" (ví dụ chỉ có tiếng Trung, pinyin tạo tự động)":""}</p></div>
+  $("#app").innerHTML=`<div class="hhead"><div><h1>Ngữ pháp HSK ${lv}</h1><p>${g.length} điểm ngữ pháp · nguồn: file ${lv>3?"Tổng hợp ngữ pháp":"Ngữ pháp"} HSK ${lv} trong giáo trình${lv>3?" (ví dụ chỉ có tiếng Trung, pinyin tạo tự động)":""}</p></div>
    <div class="hfil">${Object.keys(GRAMMAR).map(l=>`<button class="pill ${l==lv?"blue":""}" onclick="go('nguphap-${l}')">HSK ${l}</button>`).join("")}</div></div>
   <div class="gtoc card">${g.map((p,k)=>`<a onclick="document.getElementById('gp${k}').scrollIntoView({behavior:'smooth'})">${k+1}. ${esc(p[0])}</a>`).join("")}</div>
   ${g.map((p,k)=>`<section class="card sec gp" id="gp${k}"><h3><span class="dn">${k+1}</span>${esc(p[0])}</h3>
@@ -178,14 +178,14 @@ function renderReading(){
   const S=VOCAB[3].filter(v=>v[4]&&v[4].length>5);const per=10,pages=Math.ceil(S.length/per);DH.p=Math.min(DH.p,pages-1);
   const cur=S.slice(DH.p*per,DH.p*per+per);
   const DW=CONVS[3].flatMap(L=>L.s.filter(s=>s.p[0]==="短文").map(s=>[L,s.l[0]]));
-  $("#app").innerHTML=`<div class="hhead"><div><h1>📰 Luyện đọc hiểu</h1><p>${DW.length} bài đọc đoạn văn HSK 3 (giáo trình chuẩn) + ${S.length} câu đọc</p></div></div>
-  <section class="card sec"><h3>📖 Bài đọc đoạn văn – Giáo trình chuẩn HSK 3</h3>${DW.map(([L,l],k)=>`<details class="rd"><summary><b>Bài ${L.n}</b> · <span class="hz">${esc(l[1].slice(0,22))}…</span></summary>
+  $("#app").innerHTML=`<div class="hhead"><div><h1>Luyện đọc hiểu</h1><p>${DW.length} bài đọc đoạn văn HSK 3 (giáo trình chuẩn) + ${S.length} câu đọc</p></div></div>
+  <section class="card sec"><h3>Bài đọc đoạn văn – Giáo trình chuẩn HSK 3</h3>${DW.map(([L,l],k)=>`<details class="rd"><summary><b>Bài ${L.n}</b> · <span class="hz">${esc(l[1].slice(0,22))}…</span></summary>
    <div class="rz" style="margin-top:8px">${hzLinks(l[1])}</div><div class="expy blur" onclick="this.classList.remove('blur')">${esc(l[2])}</div><div class="vi blur" onclick="this.classList.remove('blur')">${esc(l[3])}</div>
-   <div class="ctl"><button class="tg" onclick="speak(CONVS[3].find(x=>x.n===${L.n}).s.find(s=>s.p[0]==='短文').l[0][1])">▶ Nghe</button><button class="tg" onclick="go('ht-3-${L.n}')">💬 Xem cả bài ${L.n}</button></div></details>`).join("")}</section>
+   <div class="ctl"><button class="tg" onclick="speak(CONVS[3].find(x=>x.n===${L.n}).s.find(s=>s.p[0]==='短文').l[0][1])">Nghe</button><button class="tg" onclick="go('ht-3-${L.n}')">Xem cả bài ${L.n}</button></div></details>`).join("")}</section>
   <div class="hhead" style="margin-top:12px"><div><h1 style="font-size:22px">Luyện đọc câu</h1><p>${S.length} câu đọc HSK 3 từ giáo trình · đọc chữ Hán trước, rồi mở pinyin và nghĩa để kiểm tra</p></div></div>
   <section class="card sec"><div class="ctl" style="margin:0"><b style="align-self:center">Bài đọc ${DH.p+1}/${pages}</b>
-   <button class="tg ${DH.py?"on":""}" onclick="DH.py=!DH.py;renderReading()">👁 Pinyin</button><button class="tg ${DH.vi?"on":""}" onclick="DH.vi=!DH.vi;renderReading()">👁 Nghĩa Việt</button>
-   <button class="tg" onclick="speak(${JSON.stringify(cur.map(v=>v[4]).join('')).replace(/"/g,"&quot;")})">▶ Nghe cả bài</button>
+   <button class="tg ${DH.py?"on":""}" onclick="DH.py=!DH.py;renderReading()">Pinyin</button><button class="tg ${DH.vi?"on":""}" onclick="DH.vi=!DH.vi;renderReading()">Nghĩa Việt</button>
+   <button class="tg" onclick="speak(${JSON.stringify(cur.map(v=>v[4]).join('')).replace(/"/g,"&quot;")})">Nghe cả bài</button>
    <span style="margin-left:auto;display:flex;gap:6px"><button class="pill" ${DH.p?"":"disabled"} onclick="DH.p--;renderReading()">‹</button><select onchange="DH.p=+this.value;renderReading()">${Array.from({length:pages},(_,k)=>`<option value="${k}" ${k===DH.p?"selected":""}>Bài ${k+1}</option>`).join("")}</select><button class="pill" ${DH.p<pages-1?"":"disabled"} onclick="DH.p++;renderReading()">›</button></span></div></section>
   <section class="card sec" style="margin:18px 0">${cur.map((v,k)=>`<div class="rline"><span class="no">${DH.p*per+k+1}</span><div style="flex:1">
     <div class="sent rz">${hzLinks(v[4],v[0])}</div>
@@ -193,7 +193,7 @@ function renderReading(){
     <div class="vi ${DH.vi?"":"blur"}" onclick="this.classList.remove('blur')">${esc(v[6])}</div>
     <small class="muted">Từ trọng tâm: <a class="lnk" onclick="goWord('${v[0]}')">${v[0]} (${v[1]})</a></small></div>
     <button class="bsp" onclick="speak('${esc(v[4])}')">${ICO_SP}</button></div>`).join("")}</section>
-  <section class="card sec" style="margin-bottom:24px"><h3>✅ Kiểm tra đọc hiểu</h3><p class="muted">Chọn nghĩa đúng cho câu.</p><div class="ctl"><button class="tb t3" onclick="readQuiz(${DH.p})">Làm 5 câu hỏi</button></div></section>`;
+  <section class="card sec" style="margin-bottom:24px"><h3>Kiểm tra đọc hiểu</h3><p class="muted">Chọn nghĩa đúng cho câu.</p><div class="ctl"><button class="tb t3" onclick="readQuiz(${DH.p})">Làm 5 câu hỏi</button></div></section>`;
   document.title="Luyện đọc hiểu – Hán Tự Việt";
 }
 function readQuiz(p){const S=VOCAB[3].filter(v=>v[4]&&v[4].length>5);const cur=shuffle(S.slice(p*10,p*10+10)).slice(0,5);
@@ -233,9 +233,9 @@ let T=null;
 function runTest(qs,title,exam){T={qs,title,k:0,score:0,ans:[],exam,t0:Date.now()};tq()}
 function tq(){
   if(T.k>=T.qs.length){const sec=Math.round((Date.now()-T.t0)/1000),pct=Math.round(T.score/T.qs.length*100);store.set("tests",[...store.get("tests",[]),{t:T.title,s:T.score,n:T.qs.length,d:Date.now()}].slice(-30));
-    openModal(`<h3>🏆 ${esc(T.title)}</h3><div class="qq" style="font-family:inherit;font-size:54px;font-weight:800">${T.score}/${T.qs.length}</div>
+    openModal(`<h3>${esc(T.title)}</h3><div class="qq" style="font-family:inherit;font-size:54px;font-weight:800">${T.score}/${T.qs.length}</div>
     <p style="text-align:center" class="muted">${pct}% · ${Math.floor(sec/60)} phút ${sec%60} giây · ${pct>=80?"Xuất sắc!":pct>=60?"Đạt – cố thêm chút nữa!":"Chưa đạt – hãy ôn lại nhé."}</p>
-    <h5>Xem lại câu sai</h5>${T.ans.filter(a=>!a.ok).map(a=>`<div class="rk"><div style="flex:1">${a.q.replace(/<button[\s\S]*?<\/button>/g,"")}<div>✅ ${a.right}</div></div></div>`).join("")||`<p class="muted">Không sai câu nào 🎉</p>`}
+    <h5>Xem lại câu sai</h5>${T.ans.filter(a=>!a.ok).map(a=>`<div class="rk"><div style="flex:1">${a.q.replace(/<button[\s\S]*?<\/button>/g,"")}<div>${a.right}</div></div></div>`).join("")||`<p class="muted">Không sai câu nào </p>`}
     <div class="ctl" style="justify-content:center"><button class="pill" onclick="closeModal()">Đóng</button></div>`);return}
   const q=T.qs[T.k];
   openModal(`<h3>${esc(T.title)} · Câu ${T.k+1}/${T.qs.length}</h3>${q.part?`<span class="tag" style="margin-top:6px">${q.part}</span>`:""}<div class="qbar"><i style="width:${T.k/T.qs.length*100}%"></i></div>${q.q}
@@ -247,18 +247,18 @@ function tans(btn){const q=T.qs[T.k],ok=btn.dataset.ok==="1";document.querySelec
   T.ans.push({ok,q:q.q,right:q.o.find(o=>o[1])[0]});if(q.say)speak(q.say);T.k++;setTimeout(tq,ok?900:1600)}
 function renderExamHub(){
   const hist=store.get("tests",[]).slice(-6).reverse();
-  $("#app").innerHTML=`<div class="hhead"><div><h1>📝 Luyện thi HSK</h1><p>Đề tạo ngẫu nhiên từ từ vựng, hội thoại và câu ví dụ trong giáo trình – mỗi lần làm là một đề mới</p></div></div>
-  ${typeof dkHubCards==="function"?`<h3 style="margin:14px 0 6px">📄 Đề kiểm tra ôn tập (dạng đề giấy)</h3><div class="lgrid">${dkHubCards()}</div><h3 style="margin:18px 0 6px">🎲 Đề thi thử ngẫu nhiên</h3>`:""}<div class="lgrid">${LVS.map(l=>`<div class="card lc"><span class="ln" style="background:${LV_INFO[l].c}">${LV_INFO[l].n}</span><h3 style="margin:8px 0">Đề thi thử ${LV_INFO[l].n}</h3><small class="muted">${VOCAB[l].length} từ trong ngân hàng đề</small>
+  $("#app").innerHTML=`<div class="hhead"><div><h1>Luyện thi HSK</h1><p>Đề tạo ngẫu nhiên từ từ vựng, hội thoại và câu ví dụ trong giáo trình – mỗi lần làm là một đề mới</p></div></div>
+  ${typeof dkHubCards==="function"?`<h3 style="margin:14px 0 6px">Đề kiểm tra ôn tập (dạng đề giấy)</h3><div class="lgrid">${dkHubCards()}</div><h3 style="margin:18px 0 6px">Đề thi thử ngẫu nhiên</h3>`:""}<div class="lgrid">${LVS.map(l=>`<div class="card lc"><span class="ln" style="background:${LV_INFO[l].c}">${LV_INFO[l].n}</span><h3 style="margin:8px 0">Đề thi thử ${LV_INFO[l].n}</h3><small class="muted">${VOCAB[l].length} từ trong ngân hàng đề</small>
    <div class="m">20 câu · 4 phần: Nghe (5) · Chọn nghĩa (5) · Chọn từ (5) · Điền từ vào câu (5)</div>
-   <div class="ctl"><button class="pill blue" onclick="startExam(${l})">▶ Làm đề mới</button><button class="pill" onclick="openQuizLv(${l})">Ôn nhanh 10 câu</button></div></div>`).join("")}</div>
-  <section class="card sec" style="margin:18px 0 24px"><h3>🕘 Kết quả gần đây</h3>${hist.length?hist.map(h=>`<div class="rk"><b class="big">${h.s}/${h.n}</b><div><b>${esc(h.t)}</b><div class="muted">${new Date(h.d).toLocaleString("vi-VN")}</div></div></div>`).join(""):`<p class="muted">Chưa có bài thi nào.</p>`}</section>`;
+   <div class="ctl"><button class="pill blue" onclick="startExam(${l})">Làm đề mới</button><button class="pill" onclick="openQuizLv(${l})">Ôn nhanh 10 câu</button></div></div>`).join("")}</div>
+  <section class="card sec" style="margin:18px 0 24px"><h3>Kết quả gần đây</h3>${hist.length?hist.map(h=>`<div class="rk"><b class="big">${h.s}/${h.n}</b><div><b>${esc(h.t)}</b><div class="muted">${new Date(h.d).toLocaleString("vi-VN")}</div></div></div>`).join(""):`<p class="muted">Chưa có bài thi nào.</p>`}</section>`;
   document.title="Luyện thi HSK – Hán Tự Việt";
 }
 
 /* thẻ ghi nhớ */
 let FC=null;
 function openFlash(lv){FC={l:shuffle(VOCAB[lv]).slice(0,20),k:0,f:false,lv};fcShow()}
-function fcShow(){const w=FC.l[FC.k];openModal(`<h3>🃏 Thẻ ghi nhớ ${LV_INFO[FC.lv].n} · ${FC.k+1}/${FC.l.length}</h3>
+function fcShow(){const w=FC.l[FC.k];openModal(`<h3>Thẻ ghi nhớ ${LV_INFO[FC.lv].n} · ${FC.k+1}/${FC.l.length}</h3>
   <div class="flash ${FC.f?"f":""}" onclick="FC.f=!FC.f;fcShow()">${FC.f?`<div class="hz" style="font-size:44px">${w[0]}</div><div style="color:var(--cyan);font-size:20px">${w[1]}</div><div style="font-size:18px;margin-top:6px">${esc(w[3])}</div>`:`<div class="hz" style="font-size:64px">${w[0]}</div><small class="muted">Bấm để lật thẻ</small>`}</div>
   <div class="ctl" style="justify-content:center"><button class="pill" ${FC.k?"":"disabled"} onclick="FC.k--;FC.f=false;fcShow()">‹ Trước</button><button class="pill" onclick="speak('${w[0]}')">${ICO_SP}</button><button class="pill" onclick="toggleNote('${w[0]}');fcShow()">${notes.includes(w[0])?"★":"☆"}</button><button class="pill blue" ${FC.k<FC.l.length-1?"":"disabled"} onclick="FC.k++;FC.f=false;fcShow()">Sau ›</button></div>`)}
 
@@ -282,40 +282,40 @@ function speakTimer(k,j){const q=HSKK[k][1][j];clearInterval(SPT);let t=150;
 /* ---------- Nghe hiểu HSK 6 ---------- */
 let NG={show:false,py:false};
 function renderListenList(){
-  $("#app").innerHTML=`<div class="hhead"><div><h1>🎧 Nghe hiểu HSK 6</h1><p>${LISTEN6.length} bài · ${LISTEN6.reduce((a,o)=>a+o.p.length,0)} đoạn nghe · nguồn: Đáp án sách bài tập HSK 6 (quyển thượng & hạ – phần ghi âm)</p></div></div>
-  <div class="lgrid">${LISTEN6.map(o=>`<div class="card lc" onclick="go('nghe6-${o.n}')"><span class="ln" style="background:#ec4899">Bài ${o.n}</span><div class="hz lt" style="font-size:19px">${esc((o.t||"").replace(/^[^\\u4e00-\\u9fff“]+/,"")||"Bài "+o.n)}</div><div class="scn"><span>🎧 ${o.p.length} đoạn</span></div></div>`).join("")}</div>`;
+  $("#app").innerHTML=`<div class="hhead"><div><h1>Nghe hiểu HSK 6</h1><p>${LISTEN6.length} bài · ${LISTEN6.reduce((a,o)=>a+o.p.length,0)} đoạn nghe · nguồn: Đáp án sách bài tập HSK 6 (quyển thượng & hạ – phần ghi âm)</p></div></div>
+  <div class="lgrid">${LISTEN6.map(o=>`<div class="card lc" onclick="go('nghe6-${o.n}')"><span class="ln" style="background:#ec4899">Bài ${o.n}</span><div class="hz lt" style="font-size:19px">${esc((o.t||"").replace(/^[^\\u4e00-\\u9fff“]+/,"")||"Bài "+o.n)}</div><div class="scn"><span>${o.p.length} đoạn</span></div></div>`).join("")}</div>`;
   document.title="Nghe hiểu HSK 6 – Hán Tự Việt";
 }
 function renderListen(n){const o=LISTEN6.find(x=>x.n===n);if(!o){go("nghe6");return}const i=LISTEN6.indexOf(o);
-  $("#app").innerHTML=`<div class="crumb"><button class="pill" onclick="go('nghe6')">← Danh sách</button><div class="path"><a onclick="go('home')">🏠 Trang chủ</a>›<a onclick="go('nghe6')">Nghe hiểu HSK 6</a>›<b>Bài ${n}</b></div>
+  $("#app").innerHTML=`<div class="crumb"><button class="pill" onclick="go('nghe6')">← Danh sách</button><div class="path"><a onclick="go('home')">Trang chủ</a>›<a onclick="go('nghe6')">Nghe hiểu HSK 6</a>›<b>Bài ${n}</b></div>
    <button class="pill" ${i>0?"":"disabled"} onclick="go('nghe6-${i>0?LISTEN6[i-1].n:n}')">‹ Bài trước</button><button class="pill" ${i<LISTEN6.length-1?"":"disabled"} onclick="go('nghe6-${i<LISTEN6.length-1?LISTEN6[i+1].n:n}')">Bài sau ›</button></div>
-  <section class="card sec"><h3>🎧 Bài ${n}${o.t?` · <span class="hz">${esc(o.t.replace(/^[^\\u4e00-\\u9fff“]+/,""))}</span>`:""}</h3><p class="gex">Nghe trước, đoán nội dung, rồi mới mở lời văn để kiểm tra.</p>
-   <div class="ctl"><button class="tg ${NG.show?"on":""}" onclick="NG.show=!NG.show;renderListen(${n})">👁 Hiện lời văn</button><button class="tg ${NG.py?"on":""}" onclick="NG.py=!NG.py;renderListen(${n})">👁 Pinyin</button></div></section>
-  ${o.p.map((p,k)=>`<section class="card sec gp"><h3><span class="dn">${k+1}</span>Đoạn ${k+1}<span class="r"><button class="tg" onclick="speak(LISTEN6[${i}].p[${k}][0])">▶ Nghe</button><button class="tg" onclick="speak(LISTEN6[${i}].p[${k}][0],{slow:1})">🐢 Chậm</button></span></h3>
+  <section class="card sec"><h3>Bài ${n}${o.t?` · <span class="hz">${esc(o.t.replace(/^[^\\u4e00-\\u9fff“]+/,""))}</span>`:""}</h3><p class="gex">Nghe trước, đoán nội dung, rồi mới mở lời văn để kiểm tra.</p>
+   <div class="ctl"><button class="tg ${NG.show?"on":""}" onclick="NG.show=!NG.show;renderListen(${n})">Hiện lời văn</button><button class="tg ${NG.py?"on":""}" onclick="NG.py=!NG.py;renderListen(${n})">Pinyin</button></div></section>
+  ${o.p.map((p,k)=>`<section class="card sec gp"><h3><span class="dn">${k+1}</span>Đoạn ${k+1}<span class="r"><button class="tg" onclick="speak(LISTEN6[${i}].p[${k}][0])">Nghe</button><button class="tg" onclick="speak(LISTEN6[${i}].p[${k}][0],{slow:1})">Chậm</button></span></h3>
    <div class="rz ${NG.show?"":"blur"}" onclick="this.classList.remove('blur')">${hzLinks(p[0])}</div>${NG.py?`<div class="expy" style="margin-top:6px">${esc(p[1])}</div>`:""}</section>`).join("")}<div style="height:24px"></div>`;
   document.title=`Nghe hiểu HSK 6 – bài ${n}`;
 }
 
 /* ---------- Giáo trình HSK 3.0 theo chủ đề ---------- */
 function renderCourse3(lv){lv=+(lv||1);const Ls=LESSONS[lv];
-  $("#app").innerHTML=`<div class="hhead"><div><span class="lvpill" style="background:${LV_INFO[lv].c}">${LV_INFO[lv].n}</span><h1>📘 Giáo trình ${LV_INFO[lv].n} – chuẩn HSK 3.0</h1><p>${Ls.length} bài theo chủ đề · ${VOCAB[lv].length} từ (chuẩn ${LV_INFO[lv].goal}) · mỗi bài xếp từ thông dụng nhất đến ít dùng</p></div>
+  $("#app").innerHTML=`<div class="hhead"><div><span class="lvpill" style="background:${LV_INFO[lv].c}">${LV_INFO[lv].n}</span><h1>Giáo trình ${LV_INFO[lv].n} – chuẩn HSK 3.0</h1><p>${Ls.length} bài theo chủ đề · ${VOCAB[lv].length} từ (chuẩn ${LV_INFO[lv].goal}) · mỗi bài xếp từ thông dụng nhất đến ít dùng</p></div>
    <div class="hfil">${LVS.map(l=>`<button class="pill ${l==lv?"blue":""}" onclick="go('lop-${l}')">${LV_INFO[l].n}</button>`).join("")}</div></div>
   <div class="lgrid">${Ls.map((L,k)=>`<div class="card lc" onclick="go('lop-${lv}-${k+1}')"><span class="ln" style="background:${LV_INFO[lv].c}">Bài ${k+1}</span><div class="lt" style="font-size:18px;font-weight:700;color:var(--tx)">${esc(L.t)}</div><div class="hz" style="color:var(--red2)">${L.z}</div>
-   <div class="m hz" style="margin-top:6px">${L.w.slice(0,8).map(i=>VOCAB[lv][i][0]).join("、")}…</div><div class="scn"><span>📗 ${L.w.length} từ</span></div></div>`).join("")}</div>
+   <div class="m hz" style="margin-top:6px">${L.w.slice(0,8).map(i=>VOCAB[lv][i][0]).join("、")}…</div><div class="scn"><span>${L.w.length} từ</span></div></div>`).join("")}</div>
   ${lv==1?`<p class="muted" style="margin-bottom:24px">Muốn học theo sách cũ <i>Giáo trình chuẩn HSK 1</i> (15 bài, có hội thoại)? <a class="lnk" onclick="go('giaotrinh')">Mở tại đây</a>.</p>`:""}`;
   document.title=`Giáo trình ${LV_INFO[lv].n} (HSK 3.0) – Hán Tự Việt`;
 }
 function renderLesson3(lv,n){lv=+lv;const Ls=LESSONS[lv],L=Ls[n-1];if(!L){go("lop-"+lv);return}
   const ws=L.w.map(i=>[VOCAB[lv][i],i]);
   const ex=[],seen=new Set();for(const [w] of ws){if(ex.length>=10)break;for(const e of findExamples(w[0],3)){if(!seen.has(e[0])&&e[0].length<=40){seen.add(e[0]);ex.push([...e,w[0]]);break}}}
-  $("#app").innerHTML=`<div class="crumb"><button class="pill" onclick="go('lop-${lv}')">← Danh sách bài</button><div class="path"><a onclick="go('home')">🏠 Trang chủ</a>›<a onclick="go('lop-${lv}')">Giáo trình ${LV_INFO[lv].n}</a>›<b>Bài ${n}</b></div>
+  $("#app").innerHTML=`<div class="crumb"><button class="pill" onclick="go('lop-${lv}')">← Danh sách bài</button><div class="path"><a onclick="go('home')">Trang chủ</a>›<a onclick="go('lop-${lv}')">Giáo trình ${LV_INFO[lv].n}</a>›<b>Bài ${n}</b></div>
    <button class="pill" ${n>1?"":"disabled"} onclick="go('lop-${lv}-${n-1}')">‹ Bài trước</button><button class="pill" ${n<Ls.length?"":"disabled"} onclick="go('lop-${lv}-${n+1}')">Bài sau ›</button></div>
   <section class="card sec"><div class="lhead"><span class="lnum" style="background:${LV_INFO[lv].c}">${n}</span><div><small class="muted">${LV_INFO[lv].n} · chuẩn HSK 3.0</small><div style="font-size:24px;font-weight:800">${esc(L.t)}</div><div class="hz" style="color:var(--red2);font-size:20px">${L.z}</div></div></div>
-   <div class="ctl"><button class="tb t5" onclick="speak(LESSONS[${lv}][${n-1}].w.map(i=>VOCAB[${lv}][i][0]).join('，'),{slow:1})">🔊 Nghe từ mới</button><button class="tb t2" onclick="fcLesson(${lv},${n})">🃏 Thẻ ghi nhớ</button><button class="tb t3" onclick="openQuizWords(LESSONS[${lv}][${n-1}].w.map(i=>VOCAB[${lv}][i][0]),'${LV_INFO[lv].n} – Bài ${n}')">🎯 Luyện tập</button><button class="tb t1" onclick="openWrite('${[...ws[0][0][0]][0]}')">✏️ Luyện viết</button></div></section>
-  <section class="card sec" style="margin:18px 0"><h3>📗 Từ mới (${ws.length})</h3>
+   <div class="ctl"><button class="tb t5" onclick="speak(LESSONS[${lv}][${n-1}].w.map(i=>VOCAB[${lv}][i][0]).join('，'),{slow:1})">Nghe từ mới</button><button class="tb t2" onclick="fcLesson(${lv},${n})">Thẻ ghi nhớ</button><button class="tb t3" onclick="openQuizWords(LESSONS[${lv}][${n-1}].w.map(i=>VOCAB[${lv}][i][0]),'${LV_INFO[lv].n} – Bài ${n}')">Luyện tập</button><button class="tb t1" onclick="openWrite('${[...ws[0][0][0]][0]}')">Luyện viết</button></div></section>
+  <section class="card sec" style="margin:18px 0"><h3>Từ mới (${ws.length})</h3>
    <table class="vt"><thead><tr><th>#</th><th>Từ</th><th>Pinyin</th><th>Từ loại</th><th>Nghĩa</th><th></th></tr></thead><tbody>
    ${ws.map(([w,i],k)=>`<tr onclick="go('w-${lv}-${i}')"><td class="muted">${k+1}</td><td class="hz">${w[0]}</td><td style="color:var(--cyan)">${esc(w[1])}</td><td class="muted">${esc(w[2]||"")}</td><td>${esc(w[3])}</td><td><button class="tg" onclick="event.stopPropagation();speak('${w[0]}')">${ICO_SP}</button></td></tr>`).join("")}</tbody></table></section>
-  <section class="card sec" style="margin-bottom:24px"><h3>📝 Câu ví dụ dùng từ của bài (${ex.length})</h3>${ex.length?`<div class="exs" style="border:none;margin:0;padding:0">${ex.map(e=>exHtml(e,e[4])).join("")}</div>`:`<p class="muted">Chưa có câu ví dụ trong giáo trình cho các từ của bài này.</p>`}</section>`;
+  <section class="card sec" style="margin-bottom:24px"><h3>Câu ví dụ dùng từ của bài (${ex.length})</h3>${ex.length?`<div class="exs" style="border:none;margin:0;padding:0">${ex.map(e=>exHtml(e,e[4])).join("")}</div>`:`<p class="muted">Chưa có câu ví dụ trong giáo trình cho các từ của bài này.</p>`}</section>`;
   document.title=`${LV_INFO[lv].n} – Bài ${n}: ${L.t} – Hán Tự Việt`;
 }
 function fcLesson(lv,n){FC={l:LESSONS[lv][n-1].w.map(i=>VOCAB[lv][i]),k:0,f:false,lv};fcShow()}

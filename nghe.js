@@ -3,9 +3,9 @@
    Nạp sau tts.js vì dùng speakTo / stopSpeak / hasRec. */
 (function(){
 const MODES={
-  tu:{ic:"🔤",t:"Nghe từ",d:"Nghe một từ, chọn đúng chữ và nghĩa. Mỗi lượt 10 từ.",lvs:[1,2,3,4,5,6,7]},
-  cau:{ic:"💬",t:"Nghe câu",d:"Nghe một câu, chọn đúng nghĩa của câu. Mỗi lượt 10 câu.",lvs:[1,2,3,4,5,6]},
-  doan:{ic:"📖",t:"Nghe đoạn",d:"Nghe cả đoạn hội thoại hoặc bài đọc, trả lời câu hỏi rồi xem lời thoại.",lvs:[1,2,3,4,5,6]}};
+  tu:{t:"Nghe từ",d:"Nghe một từ, chọn đúng chữ và nghĩa. Mỗi lượt 10 từ.",lvs:[1,2,3,4,5,6,7]},
+  cau:{t:"Nghe câu",d:"Nghe một câu, chọn đúng nghĩa của câu. Mỗi lượt 10 câu.",lvs:[1,2,3,4,5,6]},
+  doan:{t:"Nghe đoạn",d:"Nghe cả đoạn hội thoại hoặc bài đọc, trả lời câu hỏi rồi xem lời thoại.",lvs:[1,2,3,4,5,6]}};
 const BOOKS={1:[1],2:[2],3:[3],4:[4],5:[20]};
 const PACKS={tu:l=>["v"+l],cau:l=>l==6?["h6"]:[...(l<4?["conv"]:[]),...BOOKS[l].map(b=>"b"+b)]};
 PACKS.doan=PACKS.cau;
@@ -67,22 +67,22 @@ const close0=closeModal;window.closeModal=function(){if(N){N=null;stopSpeak()}cl
 /* ---------- giao diện ---------- */
 const setting=m=>{const l=+store.get("lsLv",1)||1;return MODES[m].lvs.includes(l)?l:MODES[m].lvs[MODES[m].lvs.length-1]};
 window.openListen=function(){if(N){N=null;stopSpeak()}
-  openModal(`<h3>🎧 Luyện nghe</h3><p class="muted">Bạn muốn luyện nghe gì?</p><div class="spk2">${Object.keys(MODES).map(k=>{const M=MODES[k];
-    return `<button class="spkc lsm" onclick="lsStart('${k}')"><span class="ic">${M.ic}</span><span><b>${M.t}</b><p>${M.d}</p></span></button>`}).join("")}</div>`)};
+  openModal(`<h3>Luyện nghe</h3><p class="muted">Bạn muốn luyện nghe gì?</p><div class="spk2">${Object.keys(MODES).map(k=>{const M=MODES[k];
+    return `<button class="spkc lsm" onclick="lsStart('${k}')"><span><b>${M.t}</b><p>${M.d}</p></span></button>`}).join("")}</div>`)};
 window.lsStart=function(mode,lv){
   lv=lv||setting(mode);stopSpeak();const me=N={mode,lv,k:0,score:0,qs:null,pick:null,bad:[]};
-  openModal(head()+`<p class="muted" style="text-align:center;padding:36px 0">⏳ Đang tải bài nghe…</p>`);
+  openModal(head()+`<p class="muted" style="text-align:center;padding:36px 0">Đang tải bài nghe…</p>`);
   HTV.need(PACKS[mode](lv)).then(()=>{if(N!==me)return;me.qs=makeQs(mode,lv);draw();lsPlay()},
     ()=>{if(N===me)openModal(head()+`<p class="muted" style="text-align:center;padding:24px 0">Chưa tải được, hãy kiểm tra mạng rồi thử lại.</p><button class="gbtn" style="width:100%" onclick="lsStart('${mode}',${lv})">Thử lại</button>`)})};
 window.lsLv=l=>{store.set("lsLv",l);lsStart(N.mode,l)};
 function head(){const M=MODES[N.mode];
-  return `<h3>${M.ic} ${M.t}</h3><div class="ctl lsh"><button class="tg" onclick="openListen()">← Chọn kiểu nghe</button><select class="lssel" aria-label="Trình độ" onchange="lsLv(+this.value)">${M.lvs.map(l=>`<option value="${l}" ${l===N.lv?"selected":""}>${LV_INFO[l].n}</option>`).join("")}</select></div>`}
+  return `<h3>${M.t}</h3><div class="ctl lsh"><button class="tg" onclick="openListen()">← Chọn kiểu nghe</button><select class="lssel" aria-label="Trình độ" onchange="lsLv(+this.value)">${M.lvs.map(l=>`<option value="${l}" ${l===N.lv?"selected":""}>${LV_INFO[l].n}</option>`).join("")}</select></div>`}
 function draw(){
   const {mode,qs,k,pick}=N,n=qs.length;if(k>=n)return finish();
   const q=qs[k],zhOpt=/[\u4e00-\u9fff]/.test(q.a);
   const ask=mode==="tu"?"Bạn vừa nghe từ nào?":mode==="doan"?"Ý nào có trong đoạn vừa nghe?":zhOpt?"Bạn vừa nghe câu nào?":"Câu vừa nghe có nghĩa là gì?";
   openModal(head()+`<div class="qbar"><i style="width:${k/n*100}%"></i></div>
-   <div class="lsp"><button class="gbtn" onclick="lsPlay()">▶ ${mode==="doan"?"Nghe cả đoạn":"Nghe lại"}</button><button class="pill" onclick="lsPlay(1)">🐢 Chậm</button>${mode==="doan"?`<button class="pill" onclick="lsStop()">⏹ Dừng</button>`:""}</div>
+   <div class="lsp"><button class="gbtn" onclick="lsPlay()">${mode==="doan"?"Nghe cả đoạn":"Nghe lại"}</button><button class="pill" onclick="lsPlay(1)">Chậm</button>${mode==="doan"?`<button class="pill" onclick="lsStop()">Dừng</button>`:""}</div>
    <p class="muted" style="text-align:center">Câu ${k+1}/${n} · ${ask}</p>
    ${q.opts.map((o,i)=>`<button class="qopt ${pick===null?"":o.v===q.a?"ok":i===pick?"no":""}" ${pick===null?"":"disabled"} onclick="lsAns(${i})">${o.h}</button>`).join("")}
    ${pick===null?"":`${mode==="doan"?"":`<div class="note lsa"><div class="hz">${esc(q.zh)}</div><div class="expy">${esc(q.py||pyOf(q))}</div>${q.vi?`<div>${esc(q.vi)}</div>`:""}</div>`}<button class="gbtn" id="lsNext" style="width:100%;margin-top:12px" onclick="lsNext()">${k+1<n?"Câu tiếp ›":"Xem kết quả ›"}</button>`}`);
@@ -95,6 +95,6 @@ function finish(){const {mode,lv,score,qs,bad,p}=N,n=qs.length;
   const row=(l,i)=>`<div class="lsl"><button class="bsp" aria-label="Nghe" onclick="lsLine(${i})">${ICO_SP}</button><div>${l.who&&l.who!=="叙"?`<small class="muted hz">${esc(l.who)}</small>`:""}<div class="hz">${esc(l.zh)}</div>${mode!=="doan"?`<div class="expy">${esc(l.py||pyOf(l))}</div>`:""}${l.vi?`<div class="muted">${esc(l.vi)}</div>`:""}</div></div>`;
   openModal(head()+`<div class="qq" style="font-family:inherit;font-size:48px;font-weight:800">${score}/${n}</div>
    <p style="text-align:center" class="muted">${score===n?"Xuất sắc! Bạn nghe đúng hết.":score>=n/2?"Khá tốt, nghe lại những chỗ sai nhé.":"Cố lên, hãy nghe chậm và thử lại."}</p>
-   <div class="ctl" style="justify-content:center"><button class="gbtn" onclick="lsStart('${mode}',${lv})">${mode==="doan"?"Đoạn khác ›":"Lượt mới ›"}</button>${mode==="doan"?`<button class="pill" style="height:44px" onclick="lsPlay()">▶ Nghe lại cả đoạn</button>`:""}<button class="pill" style="height:44px" onclick="closeModal()">Đóng</button></div>
+   <div class="ctl" style="justify-content:center"><button class="gbtn" onclick="lsStart('${mode}',${lv})">${mode==="doan"?"Đoạn khác ›":"Lượt mới ›"}</button>${mode==="doan"?`<button class="pill" style="height:44px" onclick="lsPlay()">Nghe lại cả đoạn</button>`:""}<button class="pill" style="height:44px" onclick="closeModal()">Đóng</button></div>
    ${mode==="doan"?`<h5 class="lst">Lời thoại · ${esc(p.t)}</h5>${p.lines.map(row).join("")}`:bad.length?`<h5 class="lst">Nghe lại các câu sai</h5>${bad.map(row).join("")}`:""}`)}
 })();

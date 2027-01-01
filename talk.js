@@ -18,10 +18,10 @@ const isArtifact=()=>/claude|claudeusercontent|anthropic/.test(location.hostname
 
 /* ---------- Trang chọn chế độ luyện nói ---------- */
 function openSpeak(){
-  openModal(`<h3>🎤 Luyện nói</h3><p class="muted">Chọn cách luyện nói</p>
+  openModal(`<h3>Luyện nói</h3><p class="muted">Chọn cách luyện nói</p>
    <div class="spk2">
-    <div class="spkc" onclick="closeModal();go('hskk')"><div class="ic">🧑‍🎓</div><b>Phần 1 · Luyện nói một mình</b><p>31 đề HSKK cao cấp có đồng hồ, nhập vai hội thoại HSK 1–3, nghe – nhắc lại.</p></div>
-    <div class="spkc hot" onclick="closeModal();go('phongnoi')"><div class="ic">🎙️</div><b>Phần 2 · Phòng luyện nói trực tuyến <i class="bdg pink">LIVE</i></b><p>Tạo phòng, mời bạn bè vào nói chuyện bằng giọng nói trực tiếp, kèm gợi ý chủ đề.</p></div>
+    <div class="spkc" onclick="closeModal();go('hskk')"><b>Phần 1 · Luyện nói một mình</b><p>31 đề HSKK cao cấp có đồng hồ, nhập vai hội thoại HSK 1–3, nghe – nhắc lại.</p></div>
+    <div class="spkc hot" onclick="closeModal();go('phongnoi')"><b>Phần 2 · Phòng luyện nói trực tuyến <i class="bdg pink">LIVE</i></b><p>Tạo phòng, mời bạn bè vào nói chuyện bằng giọng nói trực tiếp, kèm gợi ý chủ đề.</p></div>
    </div>`);
 }
 
@@ -39,15 +39,15 @@ function lobbyConnect(){
 function drawStatus(){const el=$("#tkst");if(!el)return;const n=Object.values(TK.rooms).filter(r=>!r.priv).length;
   el.innerHTML=TK.ok?`<span class="dot g"></span> Đã kết nối máy chủ · ${n} phòng đang mở`:`<span class="dot r"></span> Đang kết nối máy chủ…`}
 function renderLobby(){
-  if(isArtifact()){$("#app").innerHTML=`<section class="card sec" style="margin:24px 0"><h3>🎙️ Phòng luyện nói trực tuyến</h3><p class="gex">Phòng luyện nói cần micro và kết nối mạng, chỉ hoạt động trên trang web chính:</p><p><a class="lnk" href="https://le-hye.github.io/hantuviet/#phongnoi">https://le-hye.github.io/hantuviet/#phongnoi</a></p></section>`;return}
+  if(isArtifact()){$("#app").innerHTML=`<section class="card sec" style="margin:24px 0"><h3>Phòng luyện nói trực tuyến</h3><p class="gex">Phòng luyện nói cần micro và kết nối mạng, chỉ hoạt động trên trang web chính:</p><p><a class="lnk" href="https://le-hye.github.io/hantuviet/#phongnoi">https://le-hye.github.io/hantuviet/#phongnoi</a></p></section>`;return}
   lobbyConnect();
   $("#app").innerHTML=`<div class="lob card">
-   <div class="lobh"><div class="lobi">⚡</div><div><h2>Sảnh Phòng Luyện Nói & Trò Chuyện</h2><div class="tkst" id="tkst"></div></div>
-    <button class="pill" style="margin-left:auto" onclick="go('hskk')">🧑‍🎓 Phần 1: Luyện nói một mình</button></div>
+   <div class="lobh"><div><h2>Sảnh Phòng Luyện Nói & Trò Chuyện</h2><div class="tkst" id="tkst"></div></div>
+    <button class="pill" style="margin-left:auto" onclick="go('hskk')">Phần 1: Luyện nói một mình</button></div>
    <div class="lobb">
-    <div class="mk"><div><b>Tự Tạo Phòng Luyện Nói Riêng Của Bạn 🎙️</b><p>Đặt tên phòng, chọn chủ đề đàm thoại và mời bạn bè vào nói chuyện trực tiếp</p></div><button class="gbtn" onclick="createRoomDlg()">＋ Tạo Phòng Mới</button></div>
+    <div class="mk"><div><b>Tự Tạo Phòng Luyện Nói Riêng Của Bạn </b><p>Đặt tên phòng, chọn chủ đề đàm thoại và mời bạn bè vào nói chuyện trực tiếp</p></div><button class="gbtn" onclick="createRoomDlg()">＋ Tạo Phòng Mới</button></div>
     <div class="qj"><span style="color:var(--pur);font-weight:800">#</span> <b>Vào nhanh bằng mã:</b><input id="jcode" placeholder="VD: TALK-888" onkeydown="if(event.key==='Enter')joinByCode()"><button class="gbtn sm" onclick="joinByCode()">Vào Phòng</button></div>
-    <div class="qs"><input id="rq" placeholder="🔍 Tìm kiếm phòng theo tên hoặc chủ đề…" oninput="drawRooms()"><button class="pill" onclick="TK.es&&TK.es.close();TK.es=null;TK.rooms={};lobbyConnect();drawRooms()" title="Làm mới">⟳</button></div>
+    <div class="qs"><input id="rq" placeholder="Tìm kiếm phòng theo tên hoặc chủ đề…" oninput="drawRooms()"><button class="pill" onclick="TK.es&&TK.es.close();TK.es=null;TK.rooms={};lobbyConnect();drawRooms()" title="Làm mới">⟳</button></div>
     <div id="rlist"></div>
    </div></div>`;
   drawStatus();drawRooms();document.title="Phòng luyện nói – Hán Tự Việt";
@@ -57,12 +57,12 @@ function drawRooms(){
   const q=strip(($("#rq")||{}).value||"");
   const rs=Object.values(TK.rooms).filter(r=>!r.priv&&(!q||strip(r.name+" "+r.topic+" "+r.code).includes(q))).sort((a,b)=>b.seen-a.seen);
   el.innerHTML=rs.length?`<div class="rgrid">${rs.map(r=>`<div class="rc"><div class="rct"><b>${esc(r.name)}</b><span class="lvb">${esc(r.level||"Mọi cấp")}</span></div>
-    <div class="muted">💬 ${esc(r.topic)}</div><div class="muted">👤 Chủ phòng: ${esc(r.host||"")}</div>
-    <div class="rcf"><span class="code">${r.code}</span><span>👥 ${r.count||1}/${r.max||8}</span><button class="gbtn sm" ${(r.count||1)>=(r.max||8)?"disabled":""} onclick="enterRoom('${r.code}')">${(r.count||1)>=(r.max||8)?"Đầy":"Vào phòng"}</button></div></div>`).join("")}</div>`
-   :`<div class="empty2"><div style="font-size:44px">🎙️</div><b>Chưa có phòng luyện nói nào đang mở</b><p class="muted">Các phòng học sẽ tự động được dọn dẹp khi thành viên rời đi.<br>Hãy tạo phòng mới ngay để bắt đầu luyện nói nhé!</p><button class="gbtn" onclick="createRoomDlg()">＋ Tạo Phòng Mới Ngay</button></div>`;
+    <div class="muted">${esc(r.topic)}</div><div class="muted">Chủ phòng: ${esc(r.host||"")}</div>
+    <div class="rcf"><span class="code">${r.code}</span><span>${r.count||1}/${r.max||8}</span><button class="gbtn sm" ${(r.count||1)>=(r.max||8)?"disabled":""} onclick="enterRoom('${r.code}')">${(r.count||1)>=(r.max||8)?"Đầy":"Vào phòng"}</button></div></div>`).join("")}</div>`
+   :`<div class="empty2"><b>Chưa có phòng luyện nói nào đang mở</b><p class="muted">Các phòng học sẽ tự động được dọn dẹp khi thành viên rời đi.<br>Hãy tạo phòng mới ngay để bắt đầu luyện nói nhé!</p><button class="gbtn" onclick="createRoomDlg()">＋ Tạo Phòng Mới Ngay</button></div>`;
 }
 function createRoomDlg(){
-  openModal(`<h3>🎙️ Tạo phòng luyện nói</h3>
+  openModal(`<h3>Tạo phòng luyện nói</h3>
    <form onsubmit="event.preventDefault();createRoom()">
     <label class="field"><span>Tên của bạn</span><input id="rnm" required maxlength="24" value="${esc(myName())}" placeholder="VD: Huyền"></label>
     <label class="field"><span>Tên phòng</span><input id="rname" required maxlength="40" placeholder="VD: Luyện nói HSK 2 buổi tối"></label>
@@ -95,16 +95,16 @@ function renderRoom(code){
 }
 function drawRoom(){
   const R=TK.room;if(!R)return;const i=R.info;
-  $("#app").innerHTML=`<div class="crumb"><button class="pill" onclick="leaveRoom();go('phongnoi')">← Rời phòng</button><div class="path"><a onclick="go('phongnoi')">🎙️ Sảnh phòng</a>›<b>${esc(i.name)}</b></div><span class="pill blue">${R.code}</span><button class="pill" onclick="copyCode()">📋 Sao chép lời mời</button></div>
+  $("#app").innerHTML=`<div class="crumb"><button class="pill" onclick="leaveRoom();go('phongnoi')">← Rời phòng</button><div class="path"><a onclick="go('phongnoi')">Sảnh phòng</a>›<b>${esc(i.name)}</b></div><span class="pill blue">${R.code}</span><button class="pill" onclick="copyCode()">Sao chép lời mời</button></div>
   <div class="rmg">
-   <section class="card sec"><h3>🎙️ ${esc(i.name)}</h3><p class="muted">💬 ${esc(i.topic)} · ${esc(i.level||"Mọi cấp")} · tối đa ${i.max||8} người</p>
+   <section class="card sec"><h3>${esc(i.name)}</h3><p class="muted">${esc(i.topic)} · ${esc(i.level||"Mọi cấp")} · tối đa ${i.max||8} người</p>
     <div id="mstat" class="note" style="margin:10px 0">Đang bật micro…</div>
     <div class="mems" id="mems"></div>
-    <div class="ctl" style="justify-content:center;margin-top:16px"><button class="gbtn" id="mbtn" onclick="toggleMute()">🎤 Tắt micro</button><button class="pill" onclick="leaveRoom();go('phongnoi')" style="border-color:var(--red);color:var(--red2)">📞 Rời phòng</button></div>
+    <div class="ctl" style="justify-content:center;margin-top:16px"><button class="gbtn" id="mbtn" onclick="toggleMute()">Tắt micro</button><button class="pill" onclick="leaveRoom();go('phongnoi')" style="border-color:var(--red);color:var(--red2)">Rời phòng</button></div>
     <div id="auds" style="display:none"></div>
-    <h5>💡 Gợi ý câu hỏi luyện nói</h5><div id="sug"></div><button class="pill" onclick="drawSug()">🎲 Gợi ý khác</button>
+    <h5>Gợi ý câu hỏi luyện nói</h5><div id="sug"></div><button class="pill" onclick="drawSug()">Gợi ý khác</button>
    </section>
-   <section class="card sec chatb"><h3>💬 Trò chuyện</h3><div class="chat" id="chat"></div>
+   <section class="card sec chatb"><h3>Trò chuyện</h3><div class="chat" id="chat"></div>
     <form class="chf" onsubmit="event.preventDefault();sendChat()"><input id="chin" maxlength="300" placeholder="Nhắn tin (gõ được tiếng Trung)…" autocomplete="off"><button class="gbtn sm">Gửi</button></form></section>
   </div>`;
   drawMembers();drawChat();drawSug();document.title=i.name+" – Phòng luyện nói";
@@ -116,7 +116,7 @@ function drawSug(){const el=$("#sug");if(!el)return;const pool=[];
   el.innerHTML=shuffle(P).slice(0,3).map(q=>`<div class="ex"><div class="acts"><button onclick="speak('${esc(q[0])}')">${ICO_SP}</button></div><div><div class="hz exzh">${hzLinks(q[0])}</div><div class="expy">${esc(q[1])}</div><div class="vi">${esc(q[2])}</div></div></div>`).join("")}
 function drawMembers(){const R=TK.room,el=$("#mems");if(!R||!el)return;
   const ms=[{uid:getUid(),name:myName(),me:1,muted:R.muted},...Object.values(R.members)];
-  el.innerHTML=ms.map(m=>`<div class="mem ${m.speaking?"spk":""}"><div class="av">${esc((m.name||"?")[0].toUpperCase())}</div><b>${esc(m.name)}${m.me?" (bạn)":""}</b><small>${m.muted?"🔇":"🎤"} ${m.me?"":(R.calls[m.uid]?"đã kết nối":"đang kết nối…")}</small></div>`).join("");
+  el.innerHTML=ms.map(m=>`<div class="mem ${m.speaking?"spk":""}"><div class="av">${esc((m.name||"?")[0].toUpperCase())}</div><b>${esc(m.name)}${m.me?" (bạn)":""}</b><small>${m.muted?"Tắt mic · ":""}${m.me?"":(R.calls[m.uid]?"đã kết nối":"đang kết nối…")}</small></div>`).join("");
   const n=ms.length;if(R.info)R.info.count=n}
 function drawChat(){const el=$("#chat");if(!el)return;const R=TK.room;
   el.innerHTML=R.chat.map(c=>c.sys?`<div class="cs">${esc(c.text)}</div>`:`<div class="cm ${c.uid===getUid()?"me":""}"><b>${esc(c.name)}</b><div>${hzLinks(c.text)}</div></div>`).join("")||`<div class="cs">Chưa có tin nhắn. Hãy chào mọi người: 大家好！</div>`;el.scrollTop=el.scrollHeight}
@@ -128,16 +128,16 @@ const peerId=(code,u)=>TK.ns+"-"+code.replace("TALK-","")+"-"+u;
 async function startRoom(){
   const R=TK.room;
   try{R.stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true}})}
-  catch(e){$("#mstat").innerHTML="⚠️ Không bật được micro. Bạn vẫn nghe và nhắn tin được; hãy cho phép micro trong trình duyệt rồi vào lại phòng.";R.stream=null}
+  catch(e){$("#mstat").innerHTML="Không bật được micro. Bạn vẫn nghe và nhắn tin được; hãy cho phép micro trong trình duyệt rồi vào lại phòng.";R.stream=null}
   // tín hiệu phòng
   R.es=ntfySub("r-"+R.code,"2m",(m)=>{if(TK.room!==R)return;onRoomMsg(m)},null,null);
   // peer
   if(!window.Peer){await new Promise(res=>{const s=document.createElement("script");s.src="peerjs.min.js";s.onload=res;s.onerror=res;document.head.appendChild(s)})}
-  if(!window.Peer){$("#mstat").textContent="⚠️ Không tải được bộ kết nối giọng nói. Kiểm tra mạng rồi thử lại.";return}
+  if(!window.Peer){$("#mstat").textContent="Không tải được bộ kết nối giọng nói. Kiểm tra mạng rồi thử lại.";return}
   R.peer=new Peer(peerId(R.code,getUid()),{config:{iceServers:[{urls:"stun:stun.l.google.com:19302"},{urls:"stun:stun1.l.google.com:19302"}]}});
-  R.peer.on("open",()=>{if(TK.room!==R)return;if(R.stream)$("#mstat").innerHTML="✅ Micro đang bật. Mọi người trong phòng sẽ nghe thấy bạn.";hello("join");});
+  R.peer.on("open",()=>{if(TK.room!==R)return;if(R.stream)$("#mstat").innerHTML="Micro đang bật. Mọi người trong phòng sẽ nghe thấy bạn.";hello("join");});
   R.peer.on("call",call=>{call.answer(R.stream||undefined);wireCall(R,call,call.peer.split("-").pop())});
-  R.peer.on("error",e=>{if(e.type==="unavailable-id"){$("#mstat").textContent="⚠️ Bạn đang mở phòng này ở tab khác."}});
+  R.peer.on("error",e=>{if(e.type==="unavailable-id"){$("#mstat").textContent="Bạn đang mở phòng này ở tab khác."}});
   R.hb=setInterval(()=>hello("here"),40000);
   addEventListener("beforeunload",leaveRoomQuick);
 }
@@ -161,7 +161,7 @@ function wireCall(R,call,u){R.calls[u]=call;
 function watchLevel(u,st){try{const ac=new (window.AudioContext||window.webkitAudioContext)();const an=ac.createAnalyser();ac.createMediaStreamSource(st).connect(an);const buf=new Uint8Array(an.frequencyBinCount);
   const tick=()=>{const R=TK.room;if(!R||!R.members[u])return;an.getByteFrequencyData(buf);const v=buf.reduce((a,b)=>a+b,0)/buf.length;const s=v>12;if(s!==!!R.members[u].speaking){R.members[u].speaking=s;drawMembers()}setTimeout(tick,250)};tick()}catch(e){}}
 function dropMember(u){const R=TK.room;if(!R)return;delete R.members[u];if(R.calls[u]){try{R.calls[u].close()}catch(e){}delete R.calls[u]}const a=document.getElementById("au-"+u);if(a)a.remove();drawMembers()}
-function toggleMute(){const R=TK.room;if(!R||!R.stream)return;R.muted=!R.muted;R.stream.getAudioTracks().forEach(t=>t.enabled=!R.muted);$("#mbtn").textContent=R.muted?"🔇 Bật micro":"🎤 Tắt micro";ntfyPub("r-"+R.code,{t:"mute",uid:getUid(),muted:R.muted});drawMembers()}
+function toggleMute(){const R=TK.room;if(!R||!R.stream)return;R.muted=!R.muted;R.stream.getAudioTracks().forEach(t=>t.enabled=!R.muted);$("#mbtn").textContent=R.muted?"Bật micro":"Tắt micro";ntfyPub("r-"+R.code,{t:"mute",uid:getUid(),muted:R.muted});drawMembers()}
 function leaveRoomQuick(){const R=TK.room;if(!R)return;try{navigator.sendBeacon&&navigator.sendBeacon(ntfyURL("r-"+R.code),JSON.stringify({t:"leave",uid:getUid(),name:myName()}))}catch(e){}
   if(Object.keys(R.members).length===0){try{navigator.sendBeacon(ntfyURL("lobby"),JSON.stringify({t:"close",code:R.code}))}catch(e){}}}
 function leaveRoom(silent){const R=TK.room;if(!R)return;
