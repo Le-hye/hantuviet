@@ -3,7 +3,7 @@ name: Tách dữ liệu
 on:
   push:
     branches: [main]
-    paths: [vocab.js, newhsk.js, lessons.js, grammar.js, ext.js, conv23.js, data.js, nhc.js, strokes_all.js, strokes_ext.js, tools/build-data.js]
+    paths: [vocab.js, newhsk.js, lessons.js, grammar.js, ext.js, hskk.data.js, conv23.js, data.js, nhc.js, strokes_all.js, strokes_ext.js, tools/build-data.js]
   workflow_dispatch:
 permissions:
   contents: write
