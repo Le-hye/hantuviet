@@ -1,0 +1,10 @@
+import {test} from "node:test";import a from "node:assert/strict";
+import {merge3,baseOf,mergeStreak} from "../src/merge.mjs";
+const D=n=>new Date(2027,0,n).toDateString();
+test("thêm ở hai máy",()=>a.deepEqual(merge3({},{"note:a":1},{"note:b":1}),{"note:b":1,"note:a":1}));
+test("xóa không sống lại",()=>{const b=baseOf({"note:a":1,"note:b":1});a.deepEqual(merge3(b,{"note:b":1},{"note:a":1,"note:b":1}),{"note:b":1});a.deepEqual(merge3(b,{"note:a":1,"note:b":1},{"note:b":1}),{"note:b":1})});
+test("xóa một bên, sửa bên kia thì giữ bản sửa",()=>a.deepEqual(merge3(baseOf({"lesson:1":{a:1}}),{},{"lesson:1":{a:2}}),{"lesson:1":{a:2}}));
+test("điểm cộng dồn",()=>a.equal(merge3({"n:pts":100},{"n:pts":130},{"n:pts":150})["n:pts"],180));
+test("điểm không đếm đôi",()=>a.equal(merge3({"n:pts":100},{"n:pts":100},{"n:pts":100})["n:pts"],100));
+test("bài học giữ câu điểm cao",()=>{const r=merge3({},{"dprog:x":{res:[{score:90},null],done:false,score:45,t:2}},{"dprog:x":{res:[{score:50},{score:80}],done:true,score:65,t:1}})["dprog:x"];a.deepEqual(r.res.map(x=>x.score),[90,80]);a.equal(r.done,true)});
+test("chuỗi ngày",()=>{a.deepEqual(mergeStreak({d:D(6),s:1},{d:D(5),s:5}),{d:D(6),s:6});a.equal(mergeStreak({d:D(6),s:1},{d:D(3),s:5}).s,1);a.equal(mergeStreak({d:D(6),s:3},{d:D(3),s:5}).s,8);a.equal(mergeStreak({d:D(6),s:2},{d:D(6),s:7}).s,7)});

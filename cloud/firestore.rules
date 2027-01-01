@@ -1,0 +1,43 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function owner(uid) { return request.auth != null && request.auth.uid == uid; }
+
+    // Dữ liệu học: chỉ chủ tài khoản
+    match /users/{uid} {
+      allow read, delete: if owner(uid);
+      allow create, update: if owner(uid)
+        && request.resource.data.keys().hasOnly(['core', 'rev', 't'])
+        && request.resource.data.core is string && request.resource.data.rev is map;
+      match /s/{shard} {
+        allow read, delete: if owner(uid);
+        allow create, update: if owner(uid) && shard.matches('custom|p[0-9]{1,2}')
+          && request.resource.data.keys().hasOnly(['v']) && request.resource.data.v is string;
+      }
+    }
+
+    // Bảng xếp hạng tuần: ai cũng xem được, mỗi người chỉ ghi dòng của mình
+    match /board/{week}/p/{uid} {
+      allow get: if true;
+      allow list: if request.query.limit <= 1000;
+      allow delete: if owner(uid);
+      allow create, update: if owner(uid) && week.matches('20[0-9]{2}-[0-9]{2}-[0-9]{2}')
+        && request.resource.data.keys().hasOnly(['name', 'pts', 'streak', 't'])
+        && request.resource.data.name is string && request.resource.data.name.size() > 0 && request.resource.data.name.size() <= 40
+        && request.resource.data.pts is int && request.resource.data.pts > 0 && request.resource.data.pts <= 50000
+        && request.resource.data.streak is int && request.resource.data.streak >= 0 && request.resource.data.streak <= 5000
+        && request.resource.data.t == request.time;
+    }
+
+    // Góp ý: chỉ gửi, không ai đọc được ngoài chủ dự án (xem trong Firebase Console)
+    match /feedback/{id} {
+      allow create: if request.resource.data.keys().hasOnly(['m', 'name', 'mail', 'uid', 'page', 't'])
+        && request.resource.data.m is string && request.resource.data.m.size() > 0 && request.resource.data.m.size() <= 2000
+        && request.resource.data.name is string && request.resource.data.name.size() <= 60
+        && request.resource.data.mail is string && request.resource.data.mail.size() <= 120
+        && request.resource.data.page is string && request.resource.data.page.size() <= 100
+        && (request.resource.data.uid == null || owner(request.resource.data.uid))
+        && request.resource.data.t == request.time;
+    }
+  }
+}
