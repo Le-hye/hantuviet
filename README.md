@@ -9,6 +9,8 @@ Trang không tải thẳng các file dữ liệu lớn (`vocab.js`, `newhsk.js`,
 
 Sau khi sửa file gốc, chạy `node tools/build-data.js` rồi commit cả thư mục `d/`. Nếu quên, GitHub Actions sẽ tự làm khi đẩy lên `main`. Đừng sửa tay trong `d/`.
 
+Trang Shadowing (`shadow.js`) dùng mục lục `d/shi.js`, sinh từ `buildDLib()` trong `dict.js`: sửa hàm đó thì cũng phải chạy lại lệnh trên.
+
 ## Giọng đọc
 
 Toàn trang dùng hai giọng: nam 云扬 (Yunyang), nữ 晓晓 (Xiaoxiao), tốc độ -8%. File ghi âm ở `audio/` (danh sách `audm.js`) và `sotay-audio/` (danh sách `idx.txt`); trang chỉ tải `audx.js`, gộp từ hai danh sách đó.

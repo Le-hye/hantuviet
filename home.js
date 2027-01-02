@@ -67,6 +67,7 @@ const hmItems=l=>[
 const HM_SKILL=[
   ["Luyện nghe","từ, câu, đoạn",()=>openListen()],
   ["Luyện nói","một mình hoặc cùng bạn",()=>openSpeak()],
+  ["Shadowing","nghe và nói đuổi",()=>go("shadowing")],
   ["Chép chính tả","nghe và chép câu",()=>go("chinhta")],
   ["Luyện đọc","bài đọc HSK 3",()=>go("dochieu")]];
 /* bộ sách thương mại: tên đầy đủ trong NHB bắt đầu bằng tên bộ, phần còn lại thành nút chọn quyển */

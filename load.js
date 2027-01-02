@@ -1,7 +1,7 @@
 /* ================= Tải dữ liệu theo nhu cầu =================
    Trang mở với số liệu trong d/meta.js (số từ, số bài…); nội dung thật nằm trong các gói d/*.js, chỉ tải khi cần.
    Gói do tools/build-data.js sinh ra từ vocab.js, newhsk.js, ext.js… – sửa dữ liệu ở các file gốc đó rồi chạy lại.
-   v<cấp> từ vựng · e<cấp> nghĩa tiếng Anh · b<sách> giáo trình · conv hội thoại · gram ngữ pháp · h6 nghe HSK 6 · hk đề nói HSKK + đáp án · py pinyin · st nét 30 chữ chi tiết */
+   v<cấp> từ vựng · e<cấp> nghĩa tiếng Anh · b<sách> giáo trình · conv hội thoại · gram ngữ pháp · h6 nghe HSK 6 · hk đề nói HSKK + đáp án · py pinyin · shi mục lục Shadowing · st nét 30 chữ chi tiết */
 /* Chỗ giữ sẵn: mảng rỗng đúng độ dài, forEach/reduce tự bỏ qua ô trống nên trang chủ và menu vẫn đếm đúng */
 const __hold=o=>Object.fromEntries(Object.keys(o).map(k=>[k,new Array(o[k])]));
 const STROKES={},VOCAB=__hold(HTV_META.V),LESSONS=__hold(HTV_META.L),GRAMMAR=__hold(HTV_META.G),CONVS=__hold(HTV_META.C);
@@ -19,6 +19,7 @@ const HTV=(()=>{
     else if(n==="h6")LISTEN6=d;
     else if(n==="hk"){HSKK=d.HSKK;HKA=d.HKA}
     else if(n==="py")PYX=d;
+    else if(n==="shi")SHI=d;
     else if(n==="st")Object.assign(STROKES,d);
     else if(n[0]==="b")NHC[k]=d;
     else if(n[0]==="v"){VOCAB[k]=d.V;LESSONS[k]=d.L;
@@ -51,7 +52,10 @@ const HTV=(()=>{
     if(/^nghe6(-\d+)?$/.test(h))return["h6"];
     if(m=h.match(/^nhc(?:-(\d+))?(-\d+)?$/)){const b=m[1]?+m[1]:1;return NHC[b]?["b"+b]:[]}
     if(h==="chinhta")return["v4","conv","gram","h6",...ALLB];
-    if(/^(vd|ct)-/.test(h))return[...ALLV,"conv","gram","h6",...ALLB];
+    if(h==="shadowing")return["shi"];
+    if(/^vd-/.test(h)){const c=store.get("dcustom",[]).find(x=>"vd-"+x.id===h);return c&&c.nosub?[]:ALLV}
+    if(/^ct-yt_/.test(h))return[];
+    if(/^ct-/.test(h))return[...ALLV,"conv","gram","h6",...ALLB];
     return[]}
 
   const loading='<div class="card sec" style="margin:24px 0;text-align:center;padding:48px 20px"><p class="muted" style="margin-top:8px">Đang tải nội dung…</p></div>';
