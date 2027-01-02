@@ -34,7 +34,8 @@ async function data(e) {
 
 async function networkFirst(e, name, key) {
   try {
-    const res = await fetch(e.request);
+    // file của trang: luôn hỏi lại máy chủ, để không trộn file mới với file cũ còn trong bộ nhớ trình duyệt
+    const res = await (name === PAGE ? fetch(e.request, { cache: "no-cache" }) : fetch(e.request));
     if (res.status === 200 || res.type === "opaque") e.waitUntil(save(name, key, res.clone()));
     return res;
   } catch (err) {
