@@ -51,9 +51,12 @@ function play(text,opt,onend){
   const a=new Audio(r.src);a.playbackRate=r.r*(opt.slow?0.72:1);try{a.preservesPitch=true}catch(e){}
   let done=false;const bad=()=>{if(done||cur!==a)return;done=true;tts(text,r.v==="M",opt.slow,onend)};
   a.onended=()=>{if(done)return;done=true;onend&&onend()};a.onerror=bad;
-  cur=a;a.play().catch(bad);
+  a.txt=text;cur=a;a.play().catch(bad);
 }
 window.speakTo=play;
+window.saying=()=>cur;
+/* các file ghi âm sẽ phát cho câu này (để vẽ sóng âm giọng mẫu) */
+window.recSrc=t=>{const r=recOf(t);if(r)return[r.src];const p=parts(t,"");return p?p.map(x=>recOf(x).src):[]};
 window.hasRec=t=>!!recOf(t);
 window.speak=function(text,opt){stopAll();play(text,opt||{})};
 window.playLines=function(lines){stopAll();const me=run;playQ=lines.slice();step();
