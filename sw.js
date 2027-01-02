@@ -17,6 +17,7 @@ self.addEventListener("activate", e => e.waitUntil((async () => {
 
 const save = async (name, key, res) => { try { await (await caches.open(name)).put(key, res) } catch (e) { /* hết dung lượng: bỏ qua */ } };
 
+const kai = u => u.startsWith(ROOT + "font/") && u.endsWith(".woff2"); // tên file có mã, đổi font là đổi tên
 const versioned = u => u.startsWith(ROOT + "d/") && new URL(u).searchParams.has("v");
 async function saveData(url, res) {
   const c = await caches.open(DATA);
@@ -82,6 +83,7 @@ self.addEventListener("fetch", e => {
   if (u.hostname === "fonts.googleapis.com") return e.respondWith(networkFirst(e, FONT, r));
   if (!r.url.startsWith(ROOT)) return; // Firebase, YouTube, ntfy…: để trình duyệt tự xử lý
   if (u.pathname.endsWith(".mp3")) return e.respondWith(audio(e));
+  if (kai(r.url)) return e.respondWith(cacheFirst(e, FONT));
   if (versioned(r.url)) return e.respondWith(data(e));
   const home = r.mode === "navigate" && (u.origin + u.pathname === ROOT || u.pathname.endsWith("/index.html"));
   e.respondWith(networkFirst(e, PAGE, home ? ROOT : r));
@@ -93,9 +95,9 @@ self.addEventListener("message", e => {
   e.waitUntil((async () => {
     for (const u of [ROOT, ...e.data.urls]) {
       if (!u.startsWith(ROOT) || u.endsWith(".mp3")) continue;
-      const v = versioned(u);
-      if (await (await caches.open(v ? DATA : PAGE)).match(u)) continue;
-      try { const res = await fetch(u); if (res.status === 200) await (v ? saveData(u, res) : save(PAGE, u, res)) } catch (err) { /* thử lại lần mở sau */ }
+      const v = versioned(u), name = v ? DATA : kai(u) ? FONT : PAGE;
+      if (await (await caches.open(name)).match(u)) continue;
+      try { const res = await fetch(u); if (res.status === 200) await (v ? saveData(u, res) : save(name, u, res)) } catch (err) { /* thử lại lần mở sau */ }
     }
   })());
 });
