@@ -5,8 +5,8 @@ function splitSent(t){return (t.match(/[^。！？!?；]+[。！？!?；]?/g)||[
 function buildDLib(){
   if(DLIB.list)return DLIB.list;const L=[];
   [1,2,3].forEach(lv=>CONVS[lv].forEach(B=>B.s.forEach((s,k)=>{
-    const lines=s.l.flatMap(l=>l[0]==="叙"?splitSent(l[1]).map((x,j,a)=>[x,"",j===0?l[3]:""]):[[l[1],l[2],l[3]]]);
-    L.push({id:`c${lv}-${B.n}-${k}`,lv,title:B.t[0],sub:`Bài ${B.n} · đoạn ${k+1}: ${s.p[0]==="短文"?"Đoạn văn":(s.p[1]||"Hội thoại")}`,src:`Giáo trình chuẩn HSK ${lv}`,sent:lines.map(x=>({zh:x[0],py:x[1]||"",vi:x[2]||""}))})})));
+    const lines=s.l.flatMap(l=>l[0]==="叙"?splitSent(l[1]).map((x,j,a)=>[x,"",j===0?l[3]:""]):[[l[1],l[2],l[3],l[0]]]);
+    L.push({id:`c${lv}-${B.n}-${k}`,lv,title:B.t[0],sub:`Bài ${B.n} · đoạn ${k+1}: ${s.p[0]==="短文"?"Đoạn văn":(s.p[1]||"Hội thoại")}`,src:`Giáo trình chuẩn HSK ${lv}`,sent:lines.map(x=>({zh:x[0],py:x[1]||"",vi:x[2]||"",who:x[3]||""}))})})));
   // HSK 4: câu ví dụ từ vựng, 8 câu/bài
   const s4=VOCAB[4].filter(v=>typeof v[4]=="string"&&v[4].length>=6&&v[4].length<=30).map(v=>({zh:v[4],py:v[5],vi:v[6],w:v[0]}));
   for(let i=0;i<s4.length;i+=8){const g=s4.slice(i,i+8);if(g.length<5)break;L.push({id:"v4-"+(i/8+1),lv:4,title:`Nghe câu HSK 4 – số ${i/8+1}`,sub:"Trọng tâm: "+g.map(x=>x.w).join("、"),src:"Từ vựng HSK 4 (khung 9 bậc)",sent:g})}

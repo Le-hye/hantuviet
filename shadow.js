@@ -269,10 +269,57 @@ function sdSetLen(n){clearInterval(LX.tm);store.set("shseg",n);sdSeg(LX.x.dur||6
 /* câu được tính là đã luyện khi người học ghi âm xong, hoặc khi chế độ tự động đi qua */
 function shMark(i){if(!LX.shr[i]){LX.shr[i]={score:100};addPts(2)}const n=LX.x.sent.length,k=LX.x.sent.filter((_,j)=>LX.shr[j]).length,P=dProg();
   P["sh:"+LX.id]={res:Array.from({length:n},(_,j)=>LX.shr[j]?{score:100}:null),done:k===n,score:Math.round(k/n*100),t:Date.now(),...(LX.x.nosub?{seg:sdLen()}:{})};store.set("dprog",P)}
-function shPanel(){const s=curS(),R=LX.rec[LX.i],ns=LX.x.nosub;
-  return lHead("Shadowing")+(ns?`<div class="vrow"><span class="muted">Mỗi đoạn</span>${[4,6,10].map(n=>`<button class="tg ${sdLen()===n?"on":""}" onclick="sdSetLen(${n})">${n} giây</button>`).join("")}<button class="tg" style="margin-left:auto" onclick="sdSubDlg()">Thêm lời thoại</button></div>`:"")+lDots()+
-  `<div class="vin shb">${ns?`<div class="sd-seg">${fmtT(s.t)} – ${fmtT(s.e)}</div><div class="muted">Nghe đoạn này rồi nói theo</div>`:`<div class="hz" style="font-size:28px;line-height:1.5">${hzLinks(s.zh)}</div><div class="expy" style="font-size:15px">${esc(pyOf(s))}</div><div class="vi">${esc(s.vi||"")}</div>`}</div>
-  <div class="ctl" style="justify-content:center;margin-top:12px"><button class="gbtn" onclick="lPlay()">Nghe</button>${LX.x.tt?"":`<button class="pill" onclick="lPlay(1)">Chậm</button>`}
-   <button class="pill ${LX.recOn?"recon":""}" onclick="shRec()">${LX.recOn?"Dừng ghi":"Ghi âm giọng tôi"}</button>${R?`<button class="pill" onclick="new Audio(LX.rec[${LX.i}]).play()">Nghe lại giọng tôi</button>`:""}</div>
-  <div class="note" style="margin-top:12px">Nghe câu mẫu, bấm <b>Ghi âm</b> rồi nói theo cho giống ngữ điệu và tốc độ, sau đó nghe lại giọng mình để so sánh.</div>
-  <div class="vbot"><button class="pill" onclick="shAuto()">${LX.auto?"Dừng tự động":"Tự động cả bài"}</button><button class="gbtn" style="flex:1" onclick="lGo(1);setTimeout(()=>lPlay(),250)">${ns?"Đoạn":"Câu"} tiếp ›</button></div>`}
+function shPanel(){const s=curS(),R=LX.rec[LX.i],ns=LX.x.nosub,st=!sdMedia(LX.x);
+  const big=(k,ic,t,sub,fn,c="")=>`<button class="sh-b ${c}" onclick="${fn}"><span>${UI(ic)}</span><b>${t}</b><small>${sub}</small></button>`;
+  return lHead("Shadowing")+(ns?`<div class="vrow"><span class="muted">Mỗi đoạn</span>${[4,6,10].map(n=>`<button class="tg ${sdLen()===n?"on":""}" onclick="sdSetLen(${n})">${n} giây</button>`).join("")}<button class="tg" style="margin-left:auto" onclick="sdSubDlg()">Thêm lời thoại</button></div>`:"")+
+  (st?"":`<div class="vin shb">${ns?`<div class="sd-seg">${fmtT(s.t)} – ${fmtT(s.e)}</div><div class="muted">Nghe đoạn này rồi nói theo</div>`:`<div class="hz" style="font-size:28px;line-height:1.5">${hzLinks(s.zh)}</div><div class="expy" style="font-size:15px">${esc(pyOf(s))}</div><div class="vi">${esc(s.vi||"")}</div>`}</div>`)+
+  `<div class="sh-3">${big(1,"play","Nghe","Giọng mẫu","lPlay()")}${big(2,LX.recOn?"stop":"mic",LX.recOn?"Dừng":"Nói theo",LX.recOn?"Đang ghi âm":"Ghi âm","shRec()","m"+(LX.recOn?" on":""))}${R?big(3,"headphones","Nghe lại","Giọng của bạn","shMine()"):big(3,"headphones","Nghe lại","Ghi âm trước","toast('Bấm Nói theo để ghi âm trước')","off")}</div>
+  ${R?`<div class="sh-w"><div><small>Giọng mẫu</small><canvas id="shw1"></canvas></div><div><small>Giọng bạn</small><canvas id="shw2"></canvas></div></div>`:""}
+  ${lDots()}<div class="vbot">${LX.x.tt?"":`<button class="pill" onclick="lPlay(1)">Nghe chậm</button>`}<button class="pill" onclick="shAuto()">${LX.auto?"Dừng tự động":"Tự động cả bài"}</button><button class="sh-n" onclick="lGo(1);setTimeout(()=>lPlay(),250)">${ns?"Đoạn":"Câu"} tiếp ›</button></div>`}
+function shMine(){try{stopSpeak()}catch(e){}stStop();new Audio(LX.rec[LX.i]).play()}
+
+/* ---------- sân khấu: bài không có video thì vẽ cảnh hội thoại, chữ sáng dần theo giọng đọc ---------- */
+const ST={v:new URLSearchParams(location.search).get("st")||"A",tm:0};
+const ST_C=["#ffcf70","#8fd0c4"];
+const stWho=()=>[...new Set(LX.x.sent.map(s=>s.who).filter(Boolean))];
+const stSide=w=>Math.max(0,stWho().indexOf(w))%2;
+const stF=n=>/女|妈|奶|姐|妹|婆|姨|月|丽|莉|红|芳|娜|婷|玲|燕|静|妮|美|雪|梅|兰|琳/.test(n);
+/* nhân vật vẽ bằng SVG: tóc và áo đổi theo tên */
+function stMan(n,side){const f=stF(n),old=/爷|奶|老/.test(n),h=old?"#b9b2aa":["#2a1a18","#3b2418"][side],c=["#a91b26","#1f6f6b"][side],c2=["#7c111b","#134e4b"][side],sk="#f3cfae";
+  return `<svg viewBox="0 0 160 190" aria-hidden="true">${f?`<path d="M38 74c0-34 20-52 42-52s42 18 42 52v44c0 8-10 10-14 4H52c-4 6-14 4-14-4z" fill="${h}"/>`:""}
+  <path d="M14 190c0-44 26-62 66-62s66 18 66 62z" fill="${c}"/><path d="M66 112h28v22l-14 14-14-14z" fill="#e5b892"/><path d="M58 130l22 24 22-24 10 4-32 40-32-40z" fill="#fff6e6"/><path d="M80 166v24" stroke="${c2}" stroke-width="3"/>
+  <circle cx="45" cy="82" r="8" fill="${sk}"/><circle cx="115" cy="82" r="8" fill="${sk}"/><path d="M46 70c0-24 14-36 34-36s34 12 34 36v14c0 22-16 38-34 38S46 106 46 84z" fill="${sk}"/>
+  ${f?`<path d="M44 76c2-30 16-44 38-44 20 0 32 14 34 44-12-4-20-12-24-22-8 12-26 20-48 22z" fill="${h}"/>`:`<path d="M42 78c-4-36 14-54 40-54 24 0 40 18 36 54-4-4-6-12-8-20-14 4-40 4-54-4-6 6-10 14-14 24z" fill="${h}"/>`}
+  <circle class="st-e" cx="66" cy="84" r="3.6" fill="#2a1a18"/><circle class="st-e" cx="94" cy="84" r="3.6" fill="#2a1a18"/><circle cx="58" cy="96" r="5" fill="#ee9d8a" opacity=".6"/><circle cx="102" cy="96" r="5" fill="#ee9d8a" opacity=".6"/>
+  <ellipse class="st-m" cx="80" cy="104" rx="6" ry="2" fill="#8f2b2b"/></svg>`}
+/* phòng có cửa sổ tròn nhìn ra núi, màu tường theo chủ đề */
+function stRoom(c){return `<svg class="st-bg" viewBox="0 0 900 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs>
+  <linearGradient id="sw" x1="0" y1="0" x2="0" y2="1"><stop stop-color="color-mix(in srgb,${c} 34%,#5a2420)"/><stop offset="1" stop-color="color-mix(in srgb,${c} 22%,#2c1013)"/></linearGradient>
+  <linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f7b26a"/><stop offset="1" stop-color="#fde7c2"/></linearGradient><clipPath id="sc"><circle cx="450" cy="196" r="148"/></clipPath></defs>
+  <rect width="900" height="420" fill="url(#sw)"/>
+  <g clip-path="url(#sc)"><rect x="300" y="40" width="300" height="310" fill="url(#sk)"/><circle cx="520" cy="128" r="30" fill="#fff6e0"/><path d="M290 250l70-62 48 36 62-84 66 78 34-26 50 50v120H290z" fill="#d98a6a" opacity=".55"/><path d="M290 286l60-36 56 24 70-50 58 44 76-26v110H290z" fill="#8c4a4a" opacity=".75"/><path d="M290 318c60-26 110-10 160-4s110-14 160-2v60H290z" fill="#4f2a35"/><path d="M350 112q16-12 30 0q20-6 26 8h-66q0-8 10-8z" fill="#fff6e0" opacity=".8"/></g>
+  <circle cx="450" cy="196" r="152" fill="none" stroke="#5b2018" stroke-width="12"/><circle cx="450" cy="196" r="143" fill="none" stroke="#ffcf70" stroke-width="2" opacity=".7"/>
+  <rect y="356" width="900" height="64" fill="#3a1a1c"/><rect y="352" width="900" height="6" fill="#ffcf70" opacity=".55"/>
+  ${[90,810].map(x=>`<g class="st-l" style="transform-origin:${x}px 0"><path d="M${x} 0v46M${x} 104v34" stroke="#ffcf70" stroke-width="3"/><ellipse cx="${x}" cy="76" rx="38" ry="30" fill="#d32f2f"/><path d="M${x-14} 48q-14 28 0 56M${x+14} 48q14 28 0 56M${x} 46v60" stroke="#8f1420" stroke-width="2" fill="none"/><rect x="${x-16}" y="42" width="32" height="7" rx="2" fill="#ffcf70"/><rect x="${x-16}" y="102" width="32" height="7" rx="2" fill="#ffcf70"/></g>`).join("")}</svg>`}
+const stZh=z=>[...z].map(c=>`<i>${esc(c)}</i>`).join("");
+function stDraw(){const el=$("#stg");const V=$(".vlay");if(!el||!V||!LX)return;const x=LX.x,s=curS(),sh=LX.tab==="sh",hide=LX.tab==="ln"||LX.tab==="bt";
+  V.className="vlay"+(sh?" st"+ST.v:"");const row=SHI.find(r=>r[0]===x.id),tp=SD_T[row&&row[2]]||SD_T.ds,ctx=row&&row[5]||"",n=[...s.zh].length,fs=n>60?1:n>36?2:n>18?3:4;
+  const py=sh?pyOf(s):"",key=[LX.i,LX.tab,LX.id,py].join();if(el.dataset.k===key)return;el.dataset.k=key;
+  const txt=hide?`<div class="st-h">Câu ${LX.i+1}</div>`:`<div class="st-z hz f${fs}" id="stz">${stZh(s.zh)}</div>${sh?`<div class="st-p">${esc(py)}</div><div class="st-v">${esc(s.vi||"")}</div>`:""}`;
+  if(ST.v==="B"&&sh){const S=x.sent,nb=k=>S[k]?`<div class="st-o hz" onclick="lGo(${k-LX.i})">${esc(S[k].zh)}</div>`:`<div class="st-o"></div>`;
+    el.className="stg b";el.style.setProperty("--c",tp[1]);el.innerHTML=`<div class="st-wm hz">${esc([...s.zh].find(isCJK)||"")}</div>${nb(LX.i-1)}${s.who?`<span class="st-w">${esc(s.who)}</span>`:""}${txt}<div class="st-eq">${Array.from({length:48},(_,i)=>`<i style="--h:${22+Math.round(Math.abs(Math.sin(i*1.7)+Math.sin(i*.6))*38)}%;--d:${(i*137%700)/1000}s"></i>`).join("")}</div>${nb(LX.i+1)}`;return}
+  const W=stWho(),me=s.who?stSide(s.who):-1,who=k=>k===me?s.who:[...x.sent.slice(0,LX.i).reverse(),...x.sent.slice(LX.i)].map(q=>q.who).find(w=>w&&stSide(w)===k);
+  el.className="stg a"+(me<0?" n":" s"+me);el.innerHTML=stRoom(tp[1])+(ctx&&sh?`<div class="st-c">${esc(ctx)}</div>`:"")+`<div class="st-b">${txt}</div>`+(me<0?"":[0,1].map(k=>{const w=who(k);return w?`<div class="st-man k${k} ${k===me?"on":""}">${stMan(w,k)}<b class="hz">${esc(w)}</b></div>`:""}).join(""))}
+/* chữ sáng dần: theo file ghi âm đang phát, video, hoặc ước lượng khi dùng giọng máy */
+function stPlay(){clearInterval(ST.tm);const el=$("#stg");if(!el)return;el.classList.add("go");const z=()=>document.querySelectorAll("#stz i"),t0=Date.now(),zh=curS().zh,me=LX.i;let from=0,last=null;
+  ST.tm=setInterval(()=>{if(!LX||LX.i!==me||!el.isConnected)return stStop();const I=z(),a=saying();let k;
+    if(a&&a.duration){if(a!==last){last=a;const p=zh.indexOf(a.txt,from);from=p<0?0:p}k=from+a.currentTime/a.duration*a.txt.length}else k=a?0:(Date.now()-t0)/260;
+    I.forEach((e,j)=>e.classList.toggle("lit",j<k))},60)}
+function stStop(){clearInterval(ST.tm);const el=$("#stg");if(el)el.classList.remove("go");document.querySelectorAll("#stz i").forEach(e=>e.classList.remove("lit"))}
+/* sóng âm để so nhịp ngắt giữa giọng mẫu và giọng người học */
+let stAC=null;
+async function stWave(id,urls,c){const cv=$("#"+id);if(!cv||!urls.length){if(cv)cv.parentElement.remove();return}
+  try{stAC=stAC||new AudioContext();const B=await Promise.all(urls.map(u=>fetch(u).then(r=>r.arrayBuffer()).then(b=>stAC.decodeAudioData(b)))),d=B.flatMap(b=>{const D=b.getChannelData(0),o=[];const st=Math.round(b.sampleRate*.02);for(let i=0;i<D.length;i+=st){let m=0;for(let j=i;j<i+st&&j<D.length;j+=8)m=Math.max(m,Math.abs(D[j]));o.push(m)}return o});
+    const mx=Math.max(...d),a=d.findIndex(v=>v>mx*.08),e=d.length-[...d].reverse().findIndex(v=>v>mx*.08),q=d.slice(Math.max(0,a),e),r=devicePixelRatio||1,w=cv.clientWidth,h=cv.clientHeight,N=Math.floor(w/5);cv.width=w*r;cv.height=h*r;const g=cv.getContext("2d");g.scale(r,r);g.fillStyle=c;
+    for(let i=0;i<N;i++){const s=q.slice(Math.floor(i*q.length/N),Math.max(1+Math.floor(i*q.length/N),Math.floor((i+1)*q.length/N))),v=Math.max(3,Math.max(...s,0)/mx*h);g.beginPath();g.roundRect(i*5,(h-v)/2,3,v,2);g.fill()}}catch(e){if(cv.isConnected)cv.parentElement.remove()}}
+function stWaves(){if(!$("#shw2"))return;const t=LX.x.sent[LX.i];stWave("shw1",t.t!=null&&sdMedia(LX.x)?[]:recSrc(t.zh),"#ffcf70");stWave("shw2",[LX.rec[LX.i]],"#f0506e")}

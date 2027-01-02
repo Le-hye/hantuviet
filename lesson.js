@@ -40,7 +40,7 @@ function renderL(id,tab){
     ${x.custom?`<span class="lhx"><button class="tg" onclick="vExport('${id}')">${UI("share")}</button><button class="tg" onclick="vDelete('${id}')">${UI("trash")}</button></span>`:""}</div>
   <div class="vlay">
    <div>
-    <div id="vbox" class="vbox">${sdMedia(x)||`<div class="dplayer" style="background:linear-gradient(135deg,${GRADS[id.length%GRADS.length].join(",")})"><div class="dsub hz" id="lcap"><span style="font:600 16px 'Be Vietnam Pro',sans-serif">Bấm nút nghe để bắt đầu</span></div></div>`}</div>
+    <div id="vbox" class="vbox">${sdMedia(x)||`<div class="stg" id="stg"></div>`}</div>
     ${!timed&&(x.yt||x.tt||x.file)?`<div class="note">Lời thoại không có mốc thời gian nên câu được đọc bằng giọng máy.</div>`:""}
     <section class="card sec" style="margin-top:14px"><h3>${x.nosub?"Các đoạn":"Phụ đề"} <span class="muted" id="vcnt"></span><span class="r"><button class="tg" id="vsubt" onclick="LX.showSub=!LX.showSub;lSubs()">⌃ Ẩn</button></span></h3><div id="vsubs" class="vsubs"></div></section>
    </div>
@@ -66,25 +66,25 @@ function lSetMode(k){LX.mode=k;store.set("lmode",k);store.set("lmodeSet",true);c
 /* --- phát âm thanh --- */
 function lRange(){const n=LX.x.sent.length,a=LX.i,b=LX.tab==="ln"&&LX.mode==="ct"?Math.min(n,a+LX.per):a+1;return [a,b]}
 const lRef=()=>{const [a,b]=lRange();return LX.x.sent.slice(a,b).map(s=>s.zh).join("")};
-function lPlay(slow,cb){const [a,b]=lRange(),S=LX.x.sent,s0=S[a],s1=S[b-1];const cap=$("#lcap");if(cap)cap.textContent=LX.tab==="ln"?"Câu "+(a+1):s0.zh;
+function lPlay(slow,cb){const [a,b]=lRange(),S=LX.x.sent,s0=S[a],s1=S[b-1];stPlay();const cb0=cb;cb=ms=>{stStop();cb0&&cb0(ms)};
   if(LX.yp&&LX.ready&&s0.t!=null){const st=Math.max(0,s0.t-0.15),en=(s1.e!=null?s1.e:s1.t+6)+0.2;try{LX.yp.setPlaybackRate(slow?0.75:1);LX.yp.seekTo(st,true);LX.yp.playVideo()}catch(e){}
     clearInterval(LX.tm);LX.tm=setInterval(()=>{try{if(LX.yp.getCurrentTime()>=en){LX.yp.pauseVideo();clearInterval(LX.tm);cb&&cb((en-st)*1000)}}catch(e){clearInterval(LX.tm)}},100)}
   else if(!LX.ready&&(LX.x.tt||LX.x.nosub)){/* TikTok chỉ nhận lệnh sau khi người học bấm phát trong video lần đầu */
     if(LX.auto){LX.auto=false;lPanel()}toast(LX.x.tt?"Bấm phát trong video TikTok một lần, sau đó dùng được nút Nghe":"Video đang tải, thử lại sau vài giây")}
-  else{try{stopSpeak();const t0=Date.now();speakTo(lRef(),{slow},()=>cb&&cb(Date.now()-t0))}catch(e){}}}
+  else{try{stopSpeak();const t0=Date.now();speakTo(lRef(),{slow},()=>cb(Date.now()-t0))}catch(e){}}}
 
 /* --- danh sách phụ đề --- */
 function lSubs(){const x=LX.x,el=$("#vsubs");if(!el)return;const RS=lRes(),done=x.sent.filter((_,k)=>RS[k]&&RS[k].score>=90).length;$("#vcnt").textContent=`(${done}/${x.sent.length})`;$("#vsubt").textContent=LX.showSub?"⌃ Ẩn":"⌄ Hiện";
   if(!LX.showSub){el.innerHTML="";return}const [a,b]=lRange();const hide=LX.tab==="ln"||LX.tab==="bt";
-  el.innerHTML=x.sent.map((s,k)=>{const r=RS[k],ok=r&&r.score>=90,show=!hide||ok;return `<div class="vsub ${k>=a&&k<b?"cur":""} ${ok?"ok":""}" onclick="LX.i=${k};LX.hint=0;LX.checked=false;lPanel();lSubs();lPlay()"><div class="vsh"><span class="vn">${k+1}</span><b>${x.nosub?"ĐOẠN":"CÂU"} ${k+1}</b>${s.t!=null?`<small class="muted">${fmtT(s.t)}</small>`:""}${ok?`<span class="vdone">${LX.tab==="sh"?"Đã luyện":"Đã hoàn thành"}</span>`:r?`<span class="vdone bad">${r.score}%</span>`:""}</div>
+  el.innerHTML=x.sent.map((s,k)=>{const r=RS[k],ok=r&&r.score>=90,show=!hide||ok;return `<div class="vsub ${k>=a&&k<b?"cur":""} ${ok?"ok":""} ${s.who?"w"+stSide(s.who):""}" onclick="LX.i=${k};LX.hint=0;LX.checked=false;lPanel();lSubs();lPlay()"><div class="vsh"><span class="vn">${k+1}</span><b>${s.who?esc(s.who):(x.nosub?"ĐOẠN":"CÂU")+" "+(k+1)}</b>${s.t!=null?`<small class="muted">${fmtT(s.t)}</small>`:""}${ok?`<span class="vdone">${LX.tab==="sh"?"Đã luyện":"Đã hoàn thành"}</span>`:r?`<span class="vdone bad">${r.score}%</span>`:""}</div>
    ${x.nosub?"":show?`<div class="hz" style="font-size:18px">${hzLinks(s.zh)}</div><div class="expy">${esc(pyOf(s))}</div>${s.vi?`<div class="muted" style="border-top:1px dashed var(--line2);margin-top:6px;padding-top:6px">${esc(s.vi)}</div>`:""}`:`<div class="muted">${"＿".repeat(Math.min(16,[...s.zh].filter(isCJK).length))}</div>`}</div>`}).join("");
   const c=el.querySelector(".cur");if(c&&el.scrollHeight>el.clientHeight){const a=c.getBoundingClientRect(),b=el.getBoundingClientRect();if(a.top<b.top)el.scrollTop-=b.top-a.top;else if(a.bottom>b.bottom)el.scrollTop+=a.bottom-b.bottom}}
 
 /* --- khung phải --- */
 function lDots(){const x=LX.x,[a,b]=lRange();return `<div class="vdots-w"><button class="vnav" onclick="lGo(-1)">‹</button><div class="vdots">${x.sent.map((s,k)=>{const r=lRes()[k];const cls=k>=a&&k<b?"cur":r?(r.score>=90?"ok":"bad"):"";return `<button class="vdot ${cls}" onclick="LX.i=${k};LX.hint=0;LX.checked=false;lPanel();lSubs();lPlay()">${r&&r.score>=90&&!(k>=a&&k<b)?"✓":k+1}</button>`}).join("")}</div><button class="vnav" onclick="lGo(1)">›</button></div>`}
 function lGo(d){const n=LX.x.sent.length,[a,b]=lRange();let i=LX.i+d*(b-a);if(i>=n){lFinish();return}LX.i=Math.max(0,i);LX.hint=0;LX.checked=false;stopRecog();lPanel();lSubs()}
-function lPanel(){const el=$("#lpanel");if(!el)return;const t=LX.tab;
-  if(t==="sh")el.innerHTML=shPanel();else if(t==="pa")el.innerHTML=paPanel();else if(t==="bt")el.innerHTML=btPanel();
+function lPanel(){const el=$("#lpanel");if(!el)return;const t=LX.tab;stDraw();
+  if(t==="sh"){el.innerHTML=shPanel();stWaves()}else if(t==="pa")el.innerHTML=paPanel();else if(t==="bt")el.innerHTML=btPanel();
   else el.innerHTML=LX.mode==="dt"?fillPanel():LX.mode==="ld"?ldPanel():ctPanel();
   const c=el.querySelector(".vdot.cur");if(c)c.parentElement.scrollLeft+=c.getBoundingClientRect().left-c.parentElement.getBoundingClientRect().left-c.parentElement.clientWidth/2+20;
   const ta=el.querySelector("textarea,.fin");if(ta){setTimeout(()=>ta.focus(),30)}
@@ -149,7 +149,7 @@ function ldCheck(){const s=curS();if(LX.sub.ld&&LX.sub.ld.i===LX.i){lGo(1);retur
 /* shPanel, shMark: shadow.js */
 async function shRec(){if(LX.recOn){try{LX.mr.stop()}catch(e){}return}
   try{const st=await navigator.mediaDevices.getUserMedia({audio:true});const mr=new MediaRecorder(st);const ch=[],me=LX,at=LX.i;LX.mr=mr;LX.recOn=true;lPanel();
-    mr.ondataavailable=e=>ch.push(e.data);mr.onstop=()=>{st.getTracks().forEach(t=>t.stop());if(me!==LX)return;LX.rec[at]=URL.createObjectURL(new Blob(ch,{type:mr.mimeType}));LX.recOn=false;shMark(at);lPanel();lSubs()};mr.start();setTimeout(()=>{if(mr.state==="recording")mr.stop()},20000)}
+    mr.ondataavailable=e=>ch.push(e.data);mr.onstop=()=>{st.getTracks().forEach(t=>t.stop());if(me!==LX)return;const bl=new Blob(ch,{type:mr.mimeType});LX.rec[at]=URL.createObjectURL(bl);LX.recOn=false;shMark(at);lPanel();lSubs()};mr.start();setTimeout(()=>{if(mr.state==="recording")mr.stop()},20000)}
   catch(e){toast("Không bật được micro – hãy cho phép micro trong trình duyệt")}}
 function shAuto(){LX.auto=!LX.auto;lPanel();if(!LX.auto)return;const step=()=>{if(!LX.auto||LX.tab!=="sh")return;lPlay(false,ms=>{setTimeout(()=>{if(!LX.auto)return;shMark(LX.i);if(LX.i>=LX.x.sent.length-1){LX.auto=false;lPanel();lSubs();return}LX.i++;lPanel();lSubs();step()},Math.max(1500,ms*1.4))})};step()}
 
