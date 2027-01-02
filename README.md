@@ -16,3 +16,7 @@ Trang Shadowing (`shadow.js`) dùng mục lục `d/shi.js`, sinh từ `buildDLib
 Toàn trang dùng hai giọng: nam 云扬 (Yunyang), nữ 晓晓 (Xiaoxiao), tốc độ -8%. File ghi âm ở `audio/` (danh sách `audm.js`) và `sotay-audio/` (danh sách `idx.txt`); trang chỉ tải `audx.js`, gộp từ hai danh sách đó.
 
 Thêm nội dung mới thì: `node tools/build-audio.js --thieu thieu.json` để biết câu nào chưa có ghi âm, `python3 tools/gen-audio.py DANH_SACH.json` để thu, rồi chạy lại `node tools/build-audio.js`.
+
+## Video mới cho trang Shadowing
+
+`.github/workflows/yt-moi.yml` chạy mỗi ngày, lấy video mới của các kênh trong `tools/yt-kenh.json` và ghi `yt-moi.json`. Cần secret `YT_KEY` (mã YouTube Data API v3) trong Settings → Secrets → Actions. Thêm hoặc bớt kênh thì sửa `tools/yt-kenh.json`; `cap` là trình độ HSK dùng khi tên video không ghi cấp.
