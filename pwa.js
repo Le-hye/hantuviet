@@ -29,12 +29,6 @@
     if ((await a.userChoice).outcome === "accepted") closeModal();
   };
 
-  /* thanh trạng thái điện thoại đổi màu theo giao diện sáng/tối */
-  const meta = document.querySelector('meta[name="theme-color"]');
-  const tint = () => { meta.content = getComputedStyle(document.documentElement).getPropertyValue("--bg").trim() };
-  new MutationObserver(tint).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
-  tint();
-
   if (!("serviceWorker" in navigator)) return;
   const start = async () => {
     try {
