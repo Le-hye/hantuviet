@@ -13,6 +13,8 @@ Trang Shadowing (`shadow.js`) dùng mục lục `d/shi.js`, sinh từ `buildDLib
 
 ## Bố cục các trang
 
+`nhapvai.js` là phần Nhập vai: máy đọc lời người kia, đến lượt người học thì ghi âm, cuối đoạn phát lại cả hai giọng. Bản ghi chỉ nằm trong trình duyệt và bị xóa khi đóng bảng.
+
 `bocuc.js` giữ màu, tranh đầu trang và kiểu bày của từng nhóm trang (giáo trình, hội thoại, từ vựng…). Trang danh sách mới thì gọi `bcHead({...})` và thêm địa chỉ trang vào `BC_PG`. Trang chủ (`home.js`) và Shadowing (`shadow.js`) có giao diện riêng, không dùng file này.
 
 ## Giọng đọc

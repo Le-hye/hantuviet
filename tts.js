@@ -57,12 +57,14 @@ window.speakTo=play;
 window.saying=()=>cur;
 /* các file ghi âm sẽ phát cho câu này (để vẽ sóng âm giọng mẫu) */
 window.recSrc=t=>{const r=recOf(t);if(r)return[r.src];const p=parts(t,"");return p?p.map(x=>recOf(x).src):[]};
+/* chọn giọng nam/nữ cho một lời thoại; thiếu đúng giọng thì dùng ghi âm giọng kia */
+window.voiceOpt=(t,m)=>({male:m&&!!(recOf(t,"M")||!recOf(t)),female:!m&&!!recOf(t,"L")});
 window.hasRec=t=>!!recOf(t);
 window.speak=function(text,opt){stopAll();play(text,opt||{})};
 window.playLines=function(lines){stopAll();const me=run;playQ=lines.slice();step();
   function step(){if(me!==run)return;document.querySelectorAll(".play").forEach(b=>b.classList.remove("play"));const it=playQ.shift();if(!it)return;
     const el=document.getElementById(it.id);if(el){el.classList.add("play");el.scrollIntoView({block:"center",behavior:"smooth"})}
-    play(it.t,{male:it.m&&(recOf(it.t,"M")||!recOf(it.t)),female:!it.m&&recOf(it.t,"L")},()=>setTimeout(step,350))}};
+    play(it.t,voiceOpt(it.t,it.m),()=>setTimeout(step,350))}};
 window.dPlayAll=function(){stopAll();const me=run;const ss=DX.x.sent.map(s=>s.zh);let i=0;const nx=()=>{if(me===run&&i<ss.length)play(ss[i++],{},()=>setTimeout(nx,500))};nx()};
 window.addEventListener("hashchange",stopAll);
 window.stopSpeak=stopAll;

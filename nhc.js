@@ -106,13 +106,7 @@ function nhFill(k,btn){const box=$("#nhf"+k),bl=[...box.querySelectorAll(".bl")]
    fb.innerHTML=ok?`<b style="color:#16a34a">✓ Chính xác!</b>`:`<b style="color:#dc2626">✗ Chưa đúng.</b> Đáp án: <span class="hz">${esc(ans.join(" … "))}</span>`;
    if(ok){try{addPts&&addPts(1)}catch(_){}const s=box.querySelector(".st").textContent.replace(/^\(\d+\)\s*/,"");speak(s.replace(/^[^：:]+[：:]/,""))}}}
 function nhFillReset(k){const box=$("#nhf"+k);box.querySelectorAll(".bl").forEach(x=>x.textContent="　");box.querySelector(".fb").innerHTML=""}
-function nhRole(b,n){const L=nhL(b,n);const sps=[...new Set(L.s.flatMap(s=>s.l.map(l=>l[0])))];
-  openModal(`<h3>Nhập vai – Bài ${n}</h3><p class="muted">Chọn vai của bạn. Lời của bạn sẽ bị che – hãy tự nói rồi bấm để xem đáp án.</p>
-  <div class="ctl" style="justify-content:center;margin:16px 0">${sps.map(sp=>`<button class="tb t2" onclick="nhRoleRun(${b},${n},'${esc(sp)}')"><span class="hz">${esc(sp)}</span></button>`).join("")}</div>`)}
-function nhRoleRun(b,n,role){const L=nhL(b,n),LL={s:L.s.map(s=>({l:s.l}))};
-  openModal(`<h3>Bạn là <span class="hz">${esc(role)}</span> – Bài ${n}</h3>${L.s.map((s,k)=>`<h5>Bài khoá ${k+1}: ${esc(s.p[1])}</h5>`+s.l.map(l=>{const B=spkB(LL,l[0]),py=window.pinyinPro?esc(autoPy(l[1])):"";
-   return l[0]===role?`<div class="bub ${B?"r":""}"><span class="who ${B?"b":""}" style="width:auto;padding:0 8px;border-radius:12px;font-size:13px">${esc(l[0])}</span><div class="bt hidden" onclick="this.classList.remove('hidden');speak('${esc(l[1])}')"><div class="vi">${esc(l[2])}</div><div class="sent hz">${esc(l[1])}</div><div class="expy">${py}</div></div></div>`
-   :`<div class="bub ${B?"r":""}"><span class="who ${B?"b":""}" style="width:auto;padding:0 8px;border-radius:12px;font-size:13px">${esc(l[0])}</span><div class="bt"><div class="sent hz">${esc(l[1])}</div><div class="expy">${py}</div></div><button class="bsp" onclick="speak('${esc(l[1])}')">${ICO_SP}</button></div>`}).join("")).join("")}`)}
+/* nhRole (Nhập vai): nhapvai.js */
 /* kiểm tra từ mới: 10 câu, xen kẽ "nhìn chữ chọn nghĩa" và "nghe chọn chữ" */
 let NHQ=null;
 function nhQuiz(b,n){const L=nhL(b,n),ws=L.w.filter(w=>w[2]!=="riêng");if(ws.length<4){toast("Bài này ít từ quá");return}
