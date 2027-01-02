@@ -131,10 +131,7 @@ function playLines(lines){try{speechSynthesis.cancel()}catch(e){}playQ=lines.sli
     try{const u=new SpeechSynthesisUtterance(it.t);u.lang="zh-CN";u.rate=.85;u.pitch=it.m?.75:1.15;const cn=voices.filter(v=>/CN|cmn/i.test(v.lang));if(cn.length)u.voice=it.m?cn[cn.length-1]:cn[0];u.onend=()=>setTimeout(step,350);speechSynthesis.speak(u)}catch(e){}}}
 function playScene(lv,n,k){const L=getL(lv,n),s=L.s[k];playLines(s.l.map((l,j)=>({t:l[1],m:!spkB(L,l[0]),id:`ln-${k}-${j}`})))}
 function playLesson(lv,n){const L=getL(lv,n);playLines(L.s.flatMap((s,k)=>s.l.map((l,j)=>({t:l[1],m:!spkB(L,l[0]),id:`ln-${k}-${j}`}))))}
-function openRole(lv,n){const L=getL(lv,n);const sps=[...new Set(L.s.flatMap(s=>s.l.map(l=>l[0])))].filter(x=>x!=="叙");
-  openModal(`<h3>Nhập vai – HSK ${lv} bài ${n}</h3><p class="muted">Chọn vai của bạn. Lời của bạn sẽ bị che, hãy tự nói rồi bấm để xem đáp án.</p>
-  <div class="ctl" style="justify-content:center;margin:16px 0">${sps.map(sp=>`<button class="tb t2" onclick="HT.role='${sp}';roleRun(${lv},${n})"><span class="hz">${sp}</span></button>`).join("")}</div>`)}
-function roleRun(lv,n){const L=getL(lv,n);openModal(`<h3>Bạn là <span class="hz">${HT.role}</span> – Bài ${n}</h3>${L.s.map((s,k)=>`<h5>${s.p[1]||"Hội thoại "+(k+1)}</h5>`+s.l.filter(l=>l[0]!=="叙").map(l=>{const B=spkB(L,l[0]);return l[0]===HT.role?`<div class="bub ${B?"r":""}"><span class="who ${B?"b":""}">${esc(spkShort(l[0]))}</span><div class="bt hidden" onclick="this.classList.remove('hidden');speak('${esc(l[1])}')"><div class="vi">${esc(l[3])}</div><div class="sent hz">${esc(l[1])}</div><div class="expy">${esc(l[2])}</div></div></div>`:`<div class="bub ${B?"r":""}"><span class="who ${B?"b":""}">${esc(spkShort(l[0]))}</span><div class="bt"><div class="sent hz">${esc(l[1])}</div><div class="expy">${esc(l[2])}</div></div><button class="bsp" onclick="speak('${esc(l[1])}')">${ICO_SP}</button></div>`}).join("")).join("")}`)}
+/* openRole (Nhập vai): nhapvai.js */
 
 /* ---------- giáo trình (Hán ngữ) ---------- */
 function renderCourse(){
