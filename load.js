@@ -54,6 +54,7 @@ const HTV=(()=>{
     if(h==="chinhta")return["v4","conv","gram","h6",...ALLB];
     if(h==="shadowing")return["shi"];
     if(/^vd-/.test(h)){const c=store.get("dcustom",[]).find(x=>"vd-"+x.id===h);return c&&c.nosub?[]:ALLV}
+    if(/^ct-yt_/.test(h))return[];
     if(/^ct-/.test(h))return[...ALLV,"conv","gram","h6",...ALLB];
     return[]}
 

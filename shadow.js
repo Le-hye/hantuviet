@@ -46,7 +46,7 @@ document.head.insertAdjacentHTML("beforeend",`<style>
 .sd-c{scroll-snap-align:start;text-align:left;display:flex;flex-direction:column;min-width:0}
 .sd-t{width:100%;aspect-ratio:16/9;border-radius:15px;position:relative;overflow:hidden;color:#fff;background:linear-gradient(140deg,var(--c),color-mix(in srgb,var(--c) 52%,#10131f));display:grid;place-items:center;padding:10px 16px 34px;transition:filter .15s}
 .sd-c:hover .sd-t{filter:brightness(1.1)}
-.sd-t>svg{position:absolute;right:-12px;top:-12px;width:92px;height:92px;opacity:.16}
+.sd-t:has(img)>.hz{opacity:0}.sd-t>svg{position:absolute;right:-12px;top:-12px;width:92px;height:92px;opacity:.16}
 .sd-t .hz{font-size:21px;line-height:1.35;font-weight:600;text-align:center;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;position:relative}
 .sd-t img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .sd-b{position:absolute;bottom:8px;height:25px;padding:0 9px;border-radius:99px;background:rgba(0,0,0,.72);font-size:13px;font-weight:700;display:flex;align-items:center;gap:5px}.sd-b.l{left:8px}.sd-b.r{right:8px}.sd-b svg{width:14px;height:14px;color:var(--vang)}
@@ -60,9 +60,10 @@ document.head.insertAdjacentHTML("beforeend",`<style>
 .sd-days small{display:flex;justify-content:space-between;color:var(--tx2);font-size:13px}.sd-days .hz{display:block;font-size:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}
 .sd-days .ok{border-color:var(--grn)}.sd-days .ok small b{color:var(--grn)}.sd-days .now{border-color:var(--son);box-shadow:inset 0 0 0 1px var(--son)}
 .sd-seg{font-size:34px;font-weight:800;font-variant-numeric:tabular-nums}
+.vlay>*,.vlay .card{min-width:0}.vrow{flex-wrap:wrap}.vrow .tg,.vrow .muted{white-space:nowrap}@media (max-width:980px){.vlay>div{display:contents}.vlay .vpanel{order:1}.vlay>div>.card{order:2;margin-top:0!important}}@media (max-width:420px){.vrow .tg{padding:0 8px}}
 .ytw video{position:absolute;inset:0;width:100%;height:100%;background:#000}
 @media (max-width:1100px){.sd-row{grid-auto-columns:calc((100% - 36px)/3)}.sd-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.sd-hero{grid-template-columns:minmax(0,1fr)}.sd-art{display:none}.sd-days{grid-template-columns:repeat(4,1fr)}}
-@media (max-width:720px){.sd-h{margin:14px 0 12px;gap:8px}.sd-h h1{flex:1 0 100%;font-size:23px}.sd-v{flex:1;justify-content:center;padding:0 6px;height:42px;font-size:14px}.sd-h .sd-i{display:none}
+@media (max-width:720px){.sd-h{margin:14px 0 12px;gap:8px}.sd-h h1{flex:1 0 100%;font-size:23px}.sd-v{flex:1 0 40%;justify-content:center;padding:0 6px;height:42px;font-size:14px}.sd-h .sd-i{display:none}
  .sd-hero{margin:0 -16px;border-radius:0;padding:18px 16px 20px}.sd-hero h2{font-size:20px;margin-bottom:12px}.sd-tabs button{padding:0 11px;font-size:14px;gap:6px}.sd-tabs .sd-i{width:16px}.sd-f{grid-template-columns:1fr 1fr}.sd-f>:first-child,.sd-f .sd-go{grid-column:1/-1}.sd-box{padding:14px}
  .sd-bar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.sd-sel{padding-left:14px;min-width:0;font-size:14px;white-space:nowrap}.sd-sel select{flex:1;min-width:0;width:0}.sd-sel:nth-child(2){grid-column:1/-1;order:-1}.sd-plan{font-size:14px;justify-content:center;padding:0 8px}.sd-q{width:auto;min-width:0;margin:0}
  .sd-chips{flex-wrap:nowrap;overflow-x:auto;margin:0 -16px;padding:0 16px;scrollbar-width:none}.sd-chips::-webkit-scrollbar{display:none}
@@ -85,6 +86,45 @@ const SD_P={all:'<rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y
 const sdI=n=>`<svg class="sd-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${SD_P[n]}</svg>`;
 const SD_T={ds:["Đời sống","#2563eb"],gd:["Gia đình, bạn bè","#be3a72"],an:["Ăn uống","#c2570c"],ms:["Mua sắm","#a1620a"],dl:["Du lịch, đi lại","#0b7a8f"],sk:["Sức khỏe, thể thao","#15803d"],ht:["Học tập","#6d3fd1"],cv:["Công việc","#3f5573"],kd:["Kinh doanh","#8a6116"],vh:["Văn hóa","#a91b26"],me:["Video của bạn","#9f1239"]};
 const SD_GOAL={"":["Chưa chọn",[]],gt:["Giao tiếp hằng ngày",["ds","gd","an","ms","sk"]],dl:["Đi du lịch",["dl","an","ms"]],cv:["Đi làm",["cv","kd"]],hsk:["Học theo sách HSK",[]]};
+/* Video YouTube chọn sẵn cho mục Khám phá: phát bằng trình phát nhúng của YouTube, trang không lưu video hay phụ đề.
+   [mã YouTube, trình độ, chủ đề, tên chữ Hán, nghĩa, kênh, số giây] */
+const SD_YT=[
+ ["KoWJ7YrCuf0", 1, "ds", "我爱星期日", "Tôi yêu Chủ nhật", "Mandarin Click", 161],
+ ["iBxODc9EYOk", 1, "ms", "买苹果", "Mua táo", "Mandarin Click", 197],
+ ["QsIZAfU4ysw", 1, "ds", "初级中文视频日志", "Vlog chậm, chỉ dùng từ HSK 1", "jiayouchinese", 637],
+ ["rbLlUXT72C4", 1, "gd", "我的家", "Gia đình tôi", "Mandarin Click", 210],
+ ["Ebme2W0yF18", 1, "an", "我爱吃披萨", "Tôi thích ăn pizza", "Mandarin Click", 152],
+ ["GxSqTx9l1Oo", 1, "ht", "胡安学中文", "Juan học tiếng Trung", "Mandarin Click", 153],
+ ["PcergOJuC1M", 1, "ds", "一周的生活", "Cuộc sống trong một tuần", "Mandarin Click", 327],
+ ["OBIrTIVxOhU", 1, "ds", "猫和狗", "Mèo và chó", "Mandarin Click", 196],
+ ["o51Dsn7YTjw", 1, "ds", "玛丽的生活", "Cuộc sống của Mary", "Mandarin Click", 209],
+ ["l5eMUEGHv5Y", 1, "ds", "日常中文听力", "Nghe tiếng Trung đời thường", "Chilling Chinese", 268],
+ ["GbDCWkTeOgA", 1, "ms", "忘带钱了", "Quên mang tiền", "Storytime in Chinese", 322],
+ ["iamQclBCfoY", 2, "sk", "我感冒了", "Tôi bị cảm rồi", "Mandarin Click", 383],
+ ["ive5H8hCBFs", 2, "ms", "在超市买东西", "Đi siêu thị mua đồ", "jiayouchinese", 440],
+ ["TAvSslliSQw", 2, "ds", "早上", "Buổi sáng", "Mandarin Click", 142],
+ ["oLHfnK9IVZs", 2, "an", "我的一日三餐", "Một ngày tôi ăn gì", "jiayouchinese", 960],
+ ["ysSWaCguaQY", 2, "cv", "新工作", "Công việc mới", "Mandarin Click", 198],
+ ["kvG7QF89Ddo", 2, "cv", "工作面试", "Phỏng vấn xin việc", "Easy Chinese Club", 664],
+ ["_LSjOuxbAts", 2, "ht", "大学生活", "Cuộc sống đại học", "Mandarin Click", 458],
+ ["5QsC5JUnt0o", 2, "gd", "看朋友", "Thăm bạn", "Mandarin Click", 199],
+ ["R-FEgwP-yVs", 2, "cv", "工作和假期", "Công việc và kỳ nghỉ", "Mandarin Click", 167],
+ ["AJWSQh6FKfU", 2, "dl", "小王在北京", "Tiểu Vương ở Bắc Kinh", "Mandarin Click", 177],
+ ["wzNw1VVtGBo", 2, "sk", "王医生", "Bác sĩ Vương", "Mandarin Click", 196],
+ ["V6SrjHDisDs", 2, "ds", "慢速中文视频日志", "Vlog tiếng Trung chậm", "ShuoshuoChinese", 482],
+ ["ETiCICpcmmc", 3, "ds", "我的生活", "Cuộc sống của tôi", "Mandarin Click", 354],
+ ["b1QIeHCcKK4", 3, "ms", "逛中国超市", "Dạo siêu thị Trung Quốc", "Chinese with Nicole", 1079],
+ ["wZDej3Logc4", 3, "sk", "慢慢吃，对身体好", "Ăn chậm tốt cho sức khỏe", "Chinese Daily Podcast", 868],
+ ["kVsxl4gbPrw", 3, "vh", "春节为什么这么重要？", "Vì sao Tết quan trọng đến vậy", "Chinese Daily Podcast", 947],
+ ["FxRYdtmnhdc", 3, "dl", "和朋友一起逛顺德", "Cùng bạn khám phá Thuận Đức", "Chinese with Nicole", 1685],
+ ["axmAzYilZKA", 3, "ds", "快节奏生活和慢生活", "Sống nhanh và sống chậm", "Chinese Daily Podcast", 1174],
+ ["k9KCJsU0DKU", 3, "cv", "面试前要准备什么？", "Chuẩn bị gì trước khi phỏng vấn", "Chinese Daily Podcast", 1296],
+ ["dXmVSbZLf-I", 4, "ds", "选择", "Lựa chọn", "Mandarin Click", 298],
+ ["Ao4DU5yfCco", 4, "vh", "中国人了解世界吗？", "Người Trung Quốc hiểu thế giới đến đâu", "Mandarin Corner", 847],
+ ["rEKiitMeHxk", 4, "sk", "多喝热水", "Uống nhiều nước nóng", "Chill Chinese", 1091],
+ ["V1xjCi-1EKU", 4, "ds", "聊聊习惯", "Trò chuyện về thói quen", "Learn Chinese Through Podcast", 1623],
+ ["ZoYg34o8rqI", 4, "ms", "逛菜市场", "Dạo chợ ở Trung Quốc", "Mandarin Corner", 2654],
+ ["-ownBOodoXw", 4, "kd", "一小时商务中文", "Một giờ tiếng Trung thương mại", "每日中文课", 3573]];
 let SHI=[]; /* load.js gán khi tải xong gói shi */
 const SD={view:"lib",tab:"yt",lv:"",topic:"",st:"",q:"",lim:20,plan:false,sec:false};
 
@@ -92,10 +132,13 @@ const SD={view:"lib",tab:"yt",lv:"",topic:"",st:"",q:"",lim:20,plan:false,sec:fa
 /* mọi bài về cùng một dạng: {id,lv,tp,t,vi,sub,zh,n,sec,own,yt} */
 const sdRow=r=>({id:r[0],lv:r[1],tp:r[2],t:/^n6-/.test(r[0])?r[6]:r[3],vi:r[4],sub:/^n6-/.test(r[0])?"Nghe hiểu HSK 6 · "+r[3]:r[5],zh:r[6],n:r[7],sec:Math.max(4,Math.round(r[8]/3.6+r[7]*.5)),key:r[0].replace(/-\d+$/,""),bk:/^nh[1-4]-/.test(r[0])});
 const sdMine=()=>store.get("dcustom",[]).slice().reverse().map(c=>{const z=(c.sent[0]||{}).zh||"",l=c.sent[c.sent.length-1]||{};return{id:c.id,lv:c.lvl||0,tp:"me",t:c.title,vi:"",sub:c.nosub?"Nghe và nhại theo từng đoạn":c.sub,zh:z||(c.file?"我的视频":"视频跟读"),n:c.nosub?0:c.sent.length,sec:c.dur||l.e||0,own:1,yt:c.yt,key:c.id}});
+const sdYt=()=>SD_YT.map(r=>({id:"yt_"+r[0],lv:r[1],tp:r[2],t:r[3],vi:r[4],sub:r[5],zh:r[3],n:0,sec:r[6],yt:r[0],key:r[0]}));
+/* bài ảo cho video Khám phá, dùng trong getLesson() */
+function sdYtLesson(id){const r=SD_YT.find(r=>"yt_"+r[0]===id);return r&&{id,lv:r[1],title:r[3],sub:r[5],src:r[5],yt:r[0],nosub:1,sent:sdSegs(r[6])}}
 const sdProg=id=>dProg()["sh:"+id];
 const sdStat=id=>{const p=sdProg(id);return p?p.done?"done":"doing":"todo"};
 function sdCard(x){const p=sdProg(x.id),T=SD_T[x.tp];
-  return `<button class="sd-c" style="--c:${T[1]}" onclick="sdOpen('${x.id}',${x.own?1:0})"><span class="sd-t">${x.yt?`<img src="https://i.ytimg.com/vi/${x.yt}/mqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">`:sdI(x.own?"yt":x.tp)+`<span class="hz">${esc(x.zh)}</span>`}
+  return `<button class="sd-c" style="--c:${T[1]}" onclick="sdOpen('${x.id}',${x.own?1:0})"><span class="sd-t">${x.yt?`<span class="hz">${esc(x.zh)}</span><img src="https://i.ytimg.com/vi/${x.yt}/mqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">`:sdI(x.own?"yt":x.tp)+`<span class="hz">${esc(x.zh)}</span>`}
    ${x.n?`<span class="sd-b l">${sdI("ear")}${x.n} câu</span>`:""}${x.sec?`<span class="sd-b r">${sdI("clock")}${fmtT(x.sec)}</span>`:""}${p&&!p.done?`<span class="sd-p"><i style="width:${p.score}%"></i></span>`:""}</span>
    <span class="sd-n ${/[\u4e00-\u9fff]/.test(x.t)?"hz":""}">${esc(x.t)}</span><span class="sd-m">${esc([x.vi,x.sub].filter(Boolean).join(" · "))}</span>
    <span class="sd-k"><b>${T[0]}</b><span>${p?p.done?"Đã xong":"Đang học "+p.score+"%":x.lv?LV_INFO[x.lv].n:""}</span></span></button>`}
@@ -107,7 +150,7 @@ function sdArr(r){const w=r.parentElement;w.querySelector(".l").hidden=r.scrollL
 
 /* ---------- lọc ---------- */
 function sdList(){const q=strip(SD.q.trim());
-  let a=SD.view==="mine"?sdMine():SHI.map(sdRow);
+  let a=SD.view==="mine"?sdMine():SD.view==="yt"?sdYt():SHI.map(sdRow);
   if(SD.view==="short")a=a.filter(x=>x.n<=4);
   if(SD.view!=="mine"){if(SD.lv)a=a.filter(x=>x.lv===+SD.lv);if(SD.topic)a=a.filter(x=>x.tp===SD.topic)}
   if(SD.st)a=a.filter(x=>sdStat(x.id)===SD.st);
@@ -128,7 +171,7 @@ function sdPlan(){const lv=+SD.lv||1;let a=SHI.map(sdRow).filter(x=>x.lv===lv&&x
 function renderShadow(){
   if(!SD.init){SD.init=1;SD.lv=store.get("shlv",String(Math.min(6,+HM.lv)))}
   const opt=(o,v)=>o.map(([k,t])=>`<option value="${k}" ${String(k)===String(v)?"selected":""}>${t}</option>`).join("");
-  $("#app").innerHTML=`<div class="sd-h"><h1>Shadowing</h1>${[["lib","Thư viện"],["mine","Video của tôi"],["short","Bài ngắn"]].map(([k,t])=>`<button class="sd-v" data-v="${k}" onclick="sdSet({view:'${k}',topic:'',st:'',plan:false})">${sdI(k)}${t}</button>`).join("")}</div>
+  $("#app").innerHTML=`<div class="sd-h"><h1>Shadowing</h1>${[["lib","Thư viện"],["yt","Khám phá"],["mine","Video của tôi"],["short","Bài ngắn"]].map(([k,t])=>`<button class="sd-v" data-v="${k}" onclick="sdSet({view:'${k}',topic:'',st:'',plan:false})">${sdI(k)}${t}</button>`).join("")}</div>
   <section class="sd-hero"><div><h2>Biến video bạn thích thành bài luyện nói đuổi</h2>
     <div class="sd-tabs">${[["yt","YouTube, TikTok"],["up","Tải lên"],["tx","Văn bản"]].map(([k,t])=>`<button data-t="${k}" onclick="sdTab('${k}')">${sdI(k)}${t}</button>`).join("")}</div><form class="sd-box" id="sdForm" onsubmit="event.preventDefault();sdMake()"></form></div>
    <div class="sd-art" aria-hidden="true"><i></i><b>跟读</b><svg viewBox="0 0 250 30" preserveAspectRatio="none">${Array.from({length:42},(_,i)=>{const h=4+22*Math.abs(Math.sin(i*.9)*Math.cos(i*.33));return `<rect x="${i*6+1}" y="${(15-h/2).toFixed(1)}" width="3" height="${h.toFixed(1)}" rx="1.500" fill="${i<18?"#a91b26":"#eebfae"}"/>`}).join("")}</svg></div></section>
@@ -149,10 +192,10 @@ function sdBody(){
   if(SD.plan){const P=sdPlan(),now=P.findIndex(x=>sdStat(x.id)!=="done");
     el.innerHTML=sdHead("Lộ trình 30 ngày",`${LV_INFO[+SD.lv||1].n} · mỗi ngày một bài · đã xong ${P.filter(x=>sdStat(x.id)==="done").length}/${P.length}`)+`<div class="sd-days">${P.map((x,i)=>{const d=sdStat(x.id)==="done";return `<button class="${d?"ok":i===now?"now":""}" onclick="sdOpen('${x.id}')"><small><span>Ngày ${i+1}</span><b>${d?"Đã xong":i===now?"Học tiếp":fmtT(x.sec)}</b></small><span class="hz">${esc(x.t)}</span></button>`}).join("")}</div>`;return}
   if(SD.view==="lib"&&!SD.topic&&!SD.st&&!SD.q.trim()){
-    const mine=sdMine(),all=[...mine,...SHI.map(sdRow)],P=dProg(),go1=all.filter(x=>sdStat(x.id)==="doing").sort((x,y)=>P["sh:"+y.id].t-P["sh:"+x.id].t).slice(0,10),rec=sdPick(a,15);
-    el.innerHTML=(go1.length?sdHead("Học tiếp")+sdCards(go1):"")+(rec.length?sdHead("Dành cho bạn",lvT,"sdSet({view:'lib',st:'todo'})")+sdCards(rec):"")+(mine.length?sdHead("Video của bạn","","sdSet({view:'mine'})")+sdCards(mine.slice(0,10)):"")
+    const mine=sdMine(),yt=sdYt().filter(x=>!SD.lv||x.lv===+SD.lv),all=[...mine,...sdYt(),...SHI.map(sdRow)],P=dProg(),go1=all.filter(x=>sdStat(x.id)==="doing").sort((x,y)=>P["sh:"+y.id].t-P["sh:"+x.id].t).slice(0,10),rec=sdPick(a,15);
+    el.innerHTML=(go1.length?sdHead("Học tiếp")+sdCards(go1):"")+(rec.length?sdHead("Dành cho bạn",lvT,"sdSet({view:'lib',st:'todo'})")+sdCards(rec):"")+(yt.length?sdHead("Khám phá video",lvT,"sdSet({view:'yt',topic:'',st:''})")+sdCards(yt.slice(0,12)):"")+(mine.length?sdHead("Video của bạn","","sdSet({view:'mine'})")+sdCards(mine.slice(0,10)):"")
      +Object.keys(SD_T).map(k=>{const g=a.filter(x=>x.tp===k);return g.length>=3?sdHead(SD_T[k][0],g.length+" bài",`sdSet({topic:'${k}'});document.querySelector('#sdChips').scrollIntoView({block:'center'})`)+sdCards(sdMix(g).slice(0,12)):""}).join("");return}
-  el.innerHTML=a.length?sdHead(SD.view==="mine"?"Video của tôi":SD.topic?SD_T[SD.topic][0]:SD.view==="short"?"Bài ngắn":"Tất cả bài",a.length+" bài")+`<div class="sd-grid">${a.slice(0,SD.lim).map(sdCard).join("")}</div>${a.length>SD.lim?`<div style="text-align:center;margin-top:24px"><button class="sd-v" onclick="SD.lim+=20;sdBody()">Xem thêm</button></div>`:""}`
+  el.innerHTML=a.length?sdHead(SD.view==="mine"?"Video của tôi":SD.topic?SD_T[SD.topic][0]:SD.view==="short"?"Bài ngắn":SD.view==="yt"?"Khám phá video":"Tất cả bài",a.length+(SD.view==="yt"?" video YouTube chọn sẵn":" bài"))+`<div class="sd-grid">${a.slice(0,SD.lim).map(sdCard).join("")}</div>${a.length>SD.lim?`<div style="text-align:center;margin-top:24px"><button class="sd-v" onclick="SD.lim+=20;sdBody()">Xem thêm</button></div>`:""}`
     :`<div class="empty2" style="margin-top:20px"><b>${SD.view==="mine"&&!SD.q&&!SD.st?"Bạn chưa có video nào. Dán link ở ô phía trên để tạo bài đầu tiên.":"Không có bài nào hợp với bộ lọc này."}</b></div>`}
 
 /* ---------- ô tạo bài ---------- */
@@ -185,8 +228,9 @@ async function sdMake(){const o=sdChk();if(!o)return;
 const sdEdit=(id,f)=>{const a=store.get("dcustom",[]),c=a.find(x=>x.id===id);if(c){f(c);store.set("dcustom",a);DLIB.list=null}return c};
 /* thêm lời thoại cho bài đang chia đoạn */
 function sdSubDlg(){openModal(`<h3>Thêm lời thoại</h3><p class="muted">Có lời thoại thì học được theo từng câu, kèm pinyin, chép chính tả và bài tập.</p><div class="sd-box sd-sub" style="padding:0;margin-top:12px">${sdSubBox.replace(' oninput="sdChk()"',"")}${SD_HELP}</div><button class="gbtn" style="width:100%;margin-top:14px" onclick="sdSubSave()">Lưu</button>`)}
-function sdSubSave(){const s=parseTr($("#sdZ").value);if(!s.length){toast("Chưa thấy câu tiếng Trung nào");return}const id=LX.id;
-  sdEdit(id,c=>{c.sent=s.map(x=>({zh:x.zh,py:"",vi:x.vi,t:x.t,e:x.e}));delete c.nosub});const P=dProg();delete P["sh:"+id];store.set("dprog",P);closeModal();render()}
+function sdSubSave(){const s=parseTr($("#sdZ").value);if(!s.length){toast("Chưa thấy câu tiếng Trung nào");return}let id=LX.id;
+  if(!LX.x.custom){id="tc"+Date.now().toString(36);store.set("dcustom",[...store.get("dcustom",[]),{id,title:LX.x.title,lvl:LX.x.lv,sub:"Video YouTube",src:"Bài của bạn",yt:LX.x.yt,tt:"",url:"",nosub:1,sent:[]}])}
+  const own=LX.x.custom;sdEdit(id,c=>{c.sent=s.map(x=>({zh:x.zh,py:"",vi:x.vi,t:x.t,e:x.e}));delete c.nosub});const P=dProg();delete P["sh:"+id];store.set("dprog",P);closeModal();if(own)render();else sdOpen(id,1)}
 
 /* ---------- file trên máy ---------- */
 function sdDB(f){return new Promise((ok,no)=>{const r=indexedDB.open("htv-media",1);r.onupgradeneeded=()=>r.result.createObjectStore("f");r.onerror=()=>no(r.error);
@@ -199,7 +243,7 @@ function sdRefile(i){const f=i.files[0];if(f)sdFile(LX.id,f).then(render,()=>toa
    Mọi loại video đều cho ra một đối tượng có getCurrentTime / seekTo / setPlaybackRate / playVideo / pauseVideo như trình phát YouTube. */
 const sdMedia=x=>x.yt?`<div class="ytw"><div id="ytp"></div></div>`:x.tt?`<div class="ttw"><iframe id="ttp" src="https://www.tiktok.com/player/v1/${x.tt}?rel=0" allow="autoplay;encrypted-media;fullscreen" allowfullscreen></iframe></div>`:x.file?`<div class="ytw" id="vfw"><video id="ytp" playsinline controls preload="metadata"></video></div>`:"";
 function sdPlayer(x){const me=LX,ready=d=>{if(me!==LX)return;me.ready=true;if(x.nosub&&d>0)sdSeg(d)};
-  if(x.yt)ytAPI().then(()=>{if(me!==LX||!$("#ytp"))return;const P=me.yp=new YT.Player("ytp",{videoId:x.yt,playerVars:{rel:0,playsinline:1,modestbranding:1,cc_load_policy:x.nosub?1:0,cc_lang_pref:"zh-Hans",iv_load_policy:3},events:{
+  if(x.yt)ytAPI().then(()=>{if(me!==LX||!$("#ytp"))return;const P=me.yp=new YT.Player("ytp",{videoId:x.yt,playerVars:{rel:0,playsinline:1,modestbranding:1,cc_load_policy:x.nosub?1:0,cc_lang_pref:"zh",iv_load_policy:3},events:{
     onReady:()=>{ready(P.getDuration());const t=(P.getVideoData&&P.getVideoData()||{}).title;if(x.auto&&t){x.title=t.slice(0,80);sdEdit(x.id,c=>{c.title=x.title;delete c.auto});if(me===LX){$(".lht").textContent=x.title;document.title=x.title+" – Hán Tự Việt"}}},
     onStateChange:()=>{if(x.nosub&&me===LX&&!x.dur&&P.getDuration()>0)sdSeg(P.getDuration())},
     onError:()=>{if(me===LX)$("#vbox").innerHTML=`<div class="note">Video này không cho phát ngoài YouTube hoặc đã bị gỡ. <a class="lnk" href="https://www.youtube.com/watch?v=${x.yt}" target="_blank" rel="noopener">Mở trên YouTube</a></div>`;me.ready=false}}})});

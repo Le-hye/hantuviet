@@ -20,7 +20,7 @@ let __PYD=null;function pyDict(){if(__PYD)return __PYD;__PYD={};const add=(w,py)
   Object.keys(__PYD).forEach(k=>{if(!__PYD[k])delete __PYD[k]});return __PYD}
 
 /* --- lấy bài --- */
-function getLesson(id){const c=store.get("dcustom",[]).find(x=>x.id===id);if(c)return{...c,lv:"tc",custom:1,sent:c.nosub?sdSegs(c.dur||60):c.sent};
+function getLesson(id){const c=store.get("dcustom",[]).find(x=>x.id===id);if(c)return{...c,lv:"tc",custom:1,sent:c.nosub?sdSegs(c.dur||60):c.sent};if(id.startsWith("yt_"))return sdYtLesson(id);
   return buildDLib().find(x=>x.id===id)}
 let LX=null;
 const LTABS=[["sh","Shadowing"],["pa","Phát âm"],["ln","Luyện nghe"],["bt","Bài tập"]];
@@ -76,7 +76,7 @@ function lSubs(){const x=LX.x,el=$("#vsubs");if(!el)return;const RS=lRes(),done=
   if(!LX.showSub){el.innerHTML="";return}const [a,b]=lRange();const hide=LX.tab==="ln"||LX.tab==="bt";
   el.innerHTML=x.sent.map((s,k)=>{const r=RS[k],ok=r&&r.score>=90,show=!hide||ok;return `<div class="vsub ${k>=a&&k<b?"cur":""} ${ok?"ok":""}" onclick="LX.i=${k};LX.hint=0;LX.checked=false;lPanel();lSubs();lPlay()"><div class="vsh"><span class="vn">${k+1}</span><b>${x.nosub?"ĐOẠN":"CÂU"} ${k+1}</b>${s.t!=null?`<small class="muted">${fmtT(s.t)}</small>`:""}${ok?`<span class="vdone">${LX.tab==="sh"?"Đã luyện":"Đã hoàn thành"}</span>`:r?`<span class="vdone bad">${r.score}%</span>`:""}</div>
    ${x.nosub?"":show?`<div class="hz" style="font-size:18px">${hzLinks(s.zh)}</div><div class="expy">${esc(pyOf(s))}</div>${s.vi?`<div class="muted" style="border-top:1px dashed var(--line2);margin-top:6px;padding-top:6px">${esc(s.vi)}</div>`:""}`:`<div class="muted">${"＿".repeat(Math.min(16,[...s.zh].filter(isCJK).length))}</div>`}</div>`}).join("");
-  const c=el.querySelector(".cur");if(c&&el.scrollHeight>el.clientHeight)c.scrollIntoView({block:"nearest"})}
+  const c=el.querySelector(".cur");if(c&&el.scrollHeight>el.clientHeight){const a=c.getBoundingClientRect(),b=el.getBoundingClientRect();if(a.top<b.top)el.scrollTop-=b.top-a.top;else if(a.bottom>b.bottom)el.scrollTop+=a.bottom-b.bottom}}
 
 /* --- khung phải --- */
 function lDots(){const x=LX.x,[a,b]=lRange();return `<div class="vdots-w"><button class="vnav" onclick="lGo(-1)">‹</button><div class="vdots">${x.sent.map((s,k)=>{const r=lRes()[k];const cls=k>=a&&k<b?"cur":r?(r.score>=90?"ok":"bad"):"";return `<button class="vdot ${cls}" onclick="LX.i=${k};LX.hint=0;LX.checked=false;lPanel();lSubs();lPlay()">${r&&r.score>=90&&!(k>=a&&k<b)?"✓":k+1}</button>`}).join("")}</div><button class="vnav" onclick="lGo(1)">›</button></div>`}
@@ -84,7 +84,7 @@ function lGo(d){const n=LX.x.sent.length,[a,b]=lRange();let i=LX.i+d*(b-a);if(i>
 function lPanel(){const el=$("#lpanel");if(!el)return;const t=LX.tab;
   if(t==="sh")el.innerHTML=shPanel();else if(t==="pa")el.innerHTML=paPanel();else if(t==="bt")el.innerHTML=btPanel();
   else el.innerHTML=LX.mode==="dt"?fillPanel():LX.mode==="ld"?ldPanel():ctPanel();
-  const c=el.querySelector(".vdot.cur");if(c)c.scrollIntoView({inline:"center",block:"nearest"});
+  const c=el.querySelector(".vdot.cur");if(c)c.parentElement.scrollLeft+=c.getBoundingClientRect().left-c.parentElement.getBoundingClientRect().left-c.parentElement.clientWidth/2+20;
   const ta=el.querySelector("textarea,.fin");if(ta){setTimeout(()=>ta.focus(),30)}
   el.querySelectorAll("textarea").forEach(x=>x.addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();(LX.mode==="ld"&&t==="ln"?ldCheck:ctMain)()}}));
   el.querySelectorAll(".fin").forEach(x=>x.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();fillCheck()}}));
