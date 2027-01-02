@@ -86,7 +86,7 @@ const SD_P={all:'<rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y
 const sdI=n=>`<svg class="sd-i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${SD_P[n]}</svg>`;
 const SD_T={ds:["Đời sống","#2563eb"],gd:["Gia đình, bạn bè","#be3a72"],an:["Ăn uống","#c2570c"],ms:["Mua sắm","#a1620a"],dl:["Du lịch, đi lại","#0b7a8f"],sk:["Sức khỏe, thể thao","#15803d"],ht:["Học tập","#6d3fd1"],cv:["Công việc","#3f5573"],kd:["Kinh doanh","#8a6116"],vh:["Văn hóa","#a91b26"],me:["Video của bạn","#9f1239"]};
 const SD_GOAL={"":["Chưa chọn",[]],gt:["Giao tiếp hằng ngày",["ds","gd","an","ms","sk"]],dl:["Đi du lịch",["dl","an","ms"]],cv:["Đi làm",["cv","kd"]],hsk:["Học theo sách HSK",[]]};
-/* Video YouTube chọn sẵn cho mục Khám phá: phát bằng trình phát nhúng của YouTube, trang không lưu video hay phụ đề.
+/* Video YouTube dự phòng cho mục Khám phá, chỉ hiện khi chưa có yt-moi.json (danh sách tự cập nhật mỗi ngày, xem tools/yt-moi.js): phát bằng trình phát nhúng của YouTube, trang không lưu video hay phụ đề.
    [mã YouTube, trình độ, chủ đề, tên chữ Hán, nghĩa, kênh, số giây] */
 const SD_YT=[
  ["KoWJ7YrCuf0", 1, "ds", "我爱星期日", "Tôi yêu Chủ nhật", "Mandarin Click", 161],
@@ -132,9 +132,11 @@ const SD={view:"lib",tab:"yt",lv:"",topic:"",st:"",q:"",lim:20,plan:false,sec:fa
 /* mọi bài về cùng một dạng: {id,lv,tp,t,vi,sub,zh,n,sec,own,yt} */
 const sdRow=r=>({id:r[0],lv:r[1],tp:r[2],t:/^n6-/.test(r[0])?r[6]:r[3],vi:r[4],sub:/^n6-/.test(r[0])?"Nghe hiểu HSK 6 · "+r[3]:r[5],zh:r[6],n:r[7],sec:Math.max(4,Math.round(r[8]/3.6+r[7]*.5)),key:r[0].replace(/-\d+$/,""),bk:/^nh[1-4]-/.test(r[0])});
 const sdMine=()=>store.get("dcustom",[]).slice().reverse().map(c=>{const z=(c.sent[0]||{}).zh||"",l=c.sent[c.sent.length-1]||{};return{id:c.id,lv:c.lvl||0,tp:"me",t:c.title,vi:"",sub:c.nosub?"Nghe và nhại theo từng đoạn":c.sub,zh:z||(c.file?"我的视频":"视频跟读"),n:c.nosub?0:c.sent.length,sec:c.dur||l.e||0,own:1,yt:c.yt,key:c.id}});
-const sdYt=()=>SD_YT.map(r=>({id:"yt_"+r[0],lv:r[1],tp:r[2],t:r[3],vi:r[4],sub:r[5],zh:r[3],n:0,sec:r[6],yt:r[0],key:r[0]}));
+let SD_NEW=[];
+function sdYtLoad(){if(SD.yt)return;SD.yt=1;fetch("yt-moi.json").then(r=>r.ok?r.json():[]).then(a=>{SD_NEW=a.filter(r=>/^[\w-]{11}$/.test(r[0])&&SD_T[r[2]]);if(SD_NEW.length&&h0()==="shadowing")sdBody()}).catch(()=>{SD.yt=0})}
+const sdYt=()=>(SD_NEW.length?SD_NEW:SD_YT).map(r=>({id:"yt_"+r[0],lv:r[1],tp:r[2],t:r[3],vi:r[4],sub:r[5],zh:r[3],n:0,sec:r[6],yt:r[0],key:r[0]}));
 /* bài ảo cho video Khám phá, dùng trong getLesson() */
-function sdYtLesson(id){const r=SD_YT.find(r=>"yt_"+r[0]===id);return r&&{id,lv:r[1],title:r[3],sub:r[5],src:r[5],yt:r[0],nosub:1,sent:sdSegs(r[6])}}
+function sdYtLesson(id){const k=id.slice(3),r=[...SD_NEW,...SD_YT].find(r=>r[0]===k);if(!r)return/^[\w-]{11}$/.test(k)?{id,lv:0,title:"Video YouTube",auto:1,yt:k,nosub:1,sent:sdSegs(60)}:undefined;return{id,lv:r[1],title:r[3],sub:r[5],src:r[5],yt:r[0],nosub:1,sent:sdSegs(r[6])}}
 const sdProg=id=>dProg()["sh:"+id];
 const sdStat=id=>{const p=sdProg(id);return p?p.done?"done":"doing":"todo"};
 function sdCard(x){const p=sdProg(x.id),T=SD_T[x.tp];
@@ -181,7 +183,7 @@ function renderShadow(){
    <label class="sd-sel">Tiến độ: <select id="sdSt" onchange="sdSet({st:this.value,plan:false})">${opt([["","Tất cả"],["todo","Chưa học"],["doing","Đang học"],["done","Đã xong"]],SD.st)}</select></label>
    <input class="sd-q" type="search" placeholder="Tìm bài" aria-label="Tìm bài Shadowing" value="${esc(SD.q)}" oninput="SD.q=this.value;SD.lim=20;SD.plan=false;sdBody()"></div>
   <div class="sd-chips" id="sdChips"></div><div id="sdBody"></div><div style="height:30px"></div>`;
-  sdTab(SD.tab);sdBody();document.title="Shadowing – Hán Tự Việt"}
+  sdTab(SD.tab);sdBody();sdYtLoad();document.title="Shadowing – Hán Tự Việt"}
 function sdSet(o){Object.assign(SD,o,{lim:20});if(o.lv!=null)store.set("shlv",o.lv);sdBody()}
 function sdBody(){
   document.querySelectorAll(".sd-v").forEach(b=>{b.classList.toggle("on",b.dataset.v===SD.view);b.setAttribute("aria-pressed",b.dataset.v===SD.view)});
@@ -195,7 +197,7 @@ function sdBody(){
     const mine=sdMine(),yt=sdYt().filter(x=>!SD.lv||x.lv===+SD.lv),all=[...mine,...sdYt(),...SHI.map(sdRow)],P=dProg(),go1=all.filter(x=>sdStat(x.id)==="doing").sort((x,y)=>P["sh:"+y.id].t-P["sh:"+x.id].t).slice(0,10),rec=sdPick(a,15);
     el.innerHTML=(go1.length?sdHead("Học tiếp")+sdCards(go1):"")+(rec.length?sdHead("Dành cho bạn",lvT,"sdSet({view:'lib',st:'todo'})")+sdCards(rec):"")+(yt.length?sdHead("Khám phá video",lvT,"sdSet({view:'yt',topic:'',st:''})")+sdCards(yt.slice(0,12)):"")+(mine.length?sdHead("Video của bạn","","sdSet({view:'mine'})")+sdCards(mine.slice(0,10)):"")
      +Object.keys(SD_T).map(k=>{const g=a.filter(x=>x.tp===k);return g.length>=3?sdHead(SD_T[k][0],g.length+" bài",`sdSet({topic:'${k}'});document.querySelector('#sdChips').scrollIntoView({block:'center'})`)+sdCards(sdMix(g).slice(0,12)):""}).join("");return}
-  el.innerHTML=a.length?sdHead(SD.view==="mine"?"Video của tôi":SD.topic?SD_T[SD.topic][0]:SD.view==="short"?"Bài ngắn":SD.view==="yt"?"Khám phá video":"Tất cả bài",a.length+(SD.view==="yt"?" video YouTube chọn sẵn":" bài"))+`<div class="sd-grid">${a.slice(0,SD.lim).map(sdCard).join("")}</div>${a.length>SD.lim?`<div style="text-align:center;margin-top:24px"><button class="sd-v" onclick="SD.lim+=20;sdBody()">Xem thêm</button></div>`:""}`
+  el.innerHTML=a.length?sdHead(SD.view==="mine"?"Video của tôi":SD.topic?SD_T[SD.topic][0]:SD.view==="short"?"Bài ngắn":SD.view==="yt"?"Khám phá video":"Tất cả bài",a.length+(SD.view==="yt"?" video":" bài"))+`<div class="sd-grid">${a.slice(0,SD.lim).map(sdCard).join("")}</div>${a.length>SD.lim?`<div style="text-align:center;margin-top:24px"><button class="sd-v" onclick="SD.lim+=20;sdBody()">Xem thêm</button></div>`:""}`
     :`<div class="empty2" style="margin-top:20px"><b>${SD.view==="mine"&&!SD.q&&!SD.st?"Bạn chưa có video nào. Dán link ở ô phía trên để tạo bài đầu tiên.":"Không có bài nào hợp với bộ lọc này."}</b></div>`}
 
 /* ---------- ô tạo bài ---------- */

@@ -2,6 +2,7 @@
 /* Tách dữ liệu lớn thành các gói nhỏ trong d/ để trang chỉ tải phần đang cần.
    Nguồn (sửa ở đây): vocab.js, newhsk.js, lessons.js, grammar.js, ext.js, hskk.data.js, conv23.js, strokes_all.js, strokes_ext.js, data.js
    Chạy lại sau mỗi lần sửa nguồn:  node tools/build-data.js */
+const TOPICS = require("./topics.js");
 const fs = require("fs"), path = require("path"), vm = require("vm"), crypto = require("crypto");
 const root = path.join(__dirname, ".."), out = path.join(root, "d");
 
@@ -51,17 +52,6 @@ NHBOOKS().forEach(b => pack("b" + b, NHC[b]));
 pack("conv", CONVS); pack("gram", GRAMMAR); pack("h6", LISTEN6); pack("hk", { HSKK, HKA }); pack("py", PYX);
 /* mục lục trang Shadowing (shadow.js): cùng mã bài với buildDLib() trong dict.js, chỉ giữ phần cần để vẽ thẻ và lọc.
    Mỗi bài: [mã, trình độ, chủ đề, tên chữ Hán, nghĩa, dòng phụ, câu đầu, số câu, số chữ] */
-const TOPICS = {
-  cv: /上班|下班|公司|同事|经理|老板|加班|面试|简历|招聘|应聘|会议|开会|办公室|出差|职员|秘书|工资|辞职|请假|名片|打印|部门/g,
-  kd: /合同|客户|价格|报价|产品|市场|销售|投资|贷款|谈判|利润|广告|订单|交货|付款|贸易|企业|品牌|股票|经济|消费|商务|代理|工厂|展览/g,
-  an: /吃|喝|菜|饭|餐厅|饭馆|茶|咖啡|水果|苹果|面条|饺子|烤鸭|好吃|辣|牛奶|点餐|服务员|火锅|蛋糕/g,
-  ms: /买|卖|多少钱|便宜|贵|商店|超市|衣服|裙子|裤子|鞋|颜色|打折|网购|购物|件|试试|快递/g,
-  dl: /机场|飞机|火车|高铁|地铁|出租车|打车|公共汽车|宾馆|酒店|旅游|旅行|护照|签证|行李|地图|怎么走|车站|房卡|票/g,
-  sk: /医院|医生|生病|感冒|发烧|头疼|身体|锻炼|跑步|运动|篮球|足球|游泳|健康|减肥|药|疼|太极拳|爬山|体育/g,
-  ht: /学习|学校|老师|同学|考试|作业|上课|大学|汉语|中文|汉字|图书馆|教室|留学|毕业|专业|成绩|词典|读书/g,
-  gd: /爸爸|妈妈|儿子|女儿|孩子|丈夫|妻子|哥哥|姐姐|弟弟|妹妹|爷爷|奶奶|结婚|男朋友|女朋友|朋友|家庭|父母|生日|爱情|邻居/g,
-  vh: /春节|中秋|节日|传统|文化|京剧|历史|故宫|长城|书法|艺术|音乐|故事|古代|成语|诗|电影|民族|功夫/g,
-};
 const topicOf = x => {
   const t = x.title.repeat(2) + x.sent.map(s => s.zh).join(""), n = [...t].length;
   const r = Object.entries(TOPICS).map(([k, re]) => [k, (t.match(re) || []).length]).sort((a, b) => b[1] - a[1])[0];
