@@ -20,7 +20,8 @@ let __PYD=null;function pyDict(){if(__PYD)return __PYD;__PYD={};const add=(w,py)
   Object.keys(__PYD).forEach(k=>{if(!__PYD[k])delete __PYD[k]});return __PYD}
 
 /* --- lấy bài --- */
-function getLesson(id){return buildDLib().find(x=>x.id===id)}
+function getLesson(id){const c=store.get("dcustom",[]).find(x=>x.id===id);if(c)return{...c,lv:"tc",custom:1,sent:c.nosub?sdSegs(c.dur||60):c.sent};
+  return buildDLib().find(x=>x.id===id)}
 let LX=null;
 const LTABS=[["sh","Shadowing"],["pa","Phát âm"],["ln","Luyện nghe"],["bt","Bài tập"]];
 const LMODES={ct:["Chép chính tả","Nghe và gõ lại nội dung để cải thiện độ chính xác khi nghe","#00c16a","headphones"],dt:["Điền từ","Nghe từng câu và điền những từ vựng quan trọng còn thiếu","#3b82f6","pen"],ld:["Luyện dịch","Hiểu ngữ cảnh, dùng từ chuẩn như người bản xứ","#f0974a","globe"]};
@@ -29,29 +30,34 @@ function renderL(id,tab){
   const x=getLesson(id);if(!x){go("chinhta");return}
   if(LX&&LX.tm)clearInterval(LX.tm);
   const P=dProg()[id]||{};
-  LX={x,id,tab:tab||store.get("ltab","ln"),mode:store.get("lmode","ct"),i:0,per:store.get("vper",1),res:P.res||[],easy:store.get("veasy",false),hint:0,checked:false,yp:null,ready:false,showSub:true,hideV:false,
+  LX={x,id,tab:x.nosub?"sh":tab||store.get("ltab","ln"),mode:store.get("lmode","ct"),i:0,per:store.get("vper",1),res:P.res||[],shr:[],easy:store.get("veasy",false),hint:0,checked:false,yp:null,ready:false,showSub:true,hideV:false,
       sub:{},rec:{},recog:null};
-  const f=x.sent.findIndex((_,k)=>!LX.res[k]||LX.res[k].score<90);LX.i=f<0?0:f;
-  const timed=x.yt&&x.sent.some(s=>s.t!=null);
-  $("#app").innerHTML=`<div class="lhd"><button class="pill" onclick="go('chinhta')">←</button><b class="lht">${esc(x.title)}${x.lv&&x.lv!=="tc"?` | HSK${x.lv}`:""}</b>
-    <div class="ltabs">${LTABS.map(([k,t])=>`<button class="ltab ${LX.tab===k?"on":""}" data-t="${k}" onclick="lTab('${k}')">${t}</button>`).join("")}</div>
+  const sp=sdProg(id);if(sp&&(!x.nosub||sp.seg===sdLen()))LX.shr=sp.res||[];
+  LX.i=lFirst();
+  const timed=(x.yt||x.tt||x.file)&&x.sent.some(s=>s.t!=null);
+  $("#app").innerHTML=`<div class="lhd"><button class="pill" onclick="go(lHome())" aria-label="Về thư viện">←</button><b class="lht">${esc(x.title)}${x.lv&&x.lv!=="tc"?` | HSK${x.lv}`:""}</b>
+    <div class="ltabs">${(x.nosub?[]:LTABS).map(([k,t])=>`<button class="ltab ${LX.tab===k?"on":""}" data-t="${k}" onclick="lTab('${k}')">${t}</button>`).join("")}</div>
     ${x.custom?`<span class="lhx"><button class="tg" onclick="vExport('${id}')">${UI("share")}</button><button class="tg" onclick="vDelete('${id}')">${UI("trash")}</button></span>`:""}</div>
   <div class="vlay">
    <div>
-    <div id="vbox" class="vbox">${x.yt?`<div class="ytw"><div id="ytp"></div></div>`:x.tt?`<div class="ttw"><iframe src="https://www.tiktok.com/embed/v2/${x.tt}" allow="encrypted-media;fullscreen" allowfullscreen></iframe></div>`:`<div class="dplayer" style="background:linear-gradient(135deg,${GRADS[id.length%GRADS.length].join(",")})"><div class="dsub hz" id="lcap"><span style="font:600 16px 'Be Vietnam Pro',sans-serif">Bấm nút nghe để bắt đầu</span></div></div>`}</div>
-    ${!timed&&(x.yt||x.tt)?`<div class="note">Không có mốc thời gian${x.tt?" / TikTok không cho tua từng câu":""} – câu được đọc bằng giọng máy.</div>`:""}
-    <section class="card sec" style="margin-top:14px"><h3>Phụ đề <span class="muted" id="vcnt"></span><span class="r"><button class="tg" id="vsubt" onclick="LX.showSub=!LX.showSub;lSubs()">⌃ Ẩn</button></span></h3><div id="vsubs" class="vsubs"></div></section>
+    <div id="vbox" class="vbox">${sdMedia(x)||`<div class="dplayer" style="background:linear-gradient(135deg,${GRADS[id.length%GRADS.length].join(",")})"><div class="dsub hz" id="lcap"><span style="font:600 16px 'Be Vietnam Pro',sans-serif">Bấm nút nghe để bắt đầu</span></div></div>`}</div>
+    ${!timed&&(x.yt||x.tt||x.file)?`<div class="note">Lời thoại không có mốc thời gian nên câu được đọc bằng giọng máy.</div>`:""}
+    <section class="card sec" style="margin-top:14px"><h3>${x.nosub?"Các đoạn":"Phụ đề"} <span class="muted" id="vcnt"></span><span class="r"><button class="tg" id="vsubt" onclick="LX.showSub=!LX.showSub;lSubs()">⌃ Ẩn</button></span></h3><div id="vsubs" class="vsubs"></div></section>
    </div>
    <section class="card sec vpanel" id="lpanel"></section>
   </div>`;
   document.title=x.title+" – Hán Tự Việt";
-  if(x.yt){ytAPI().then(()=>{LX.yp=new YT.Player("ytp",{videoId:x.yt,playerVars:{rel:0,playsinline:1,modestbranding:1,cc_load_policy:0,iv_load_policy:3},events:{onReady:()=>{LX.ready=true}}})})}
-  needPinyin().then(()=>{if(LX&&LX.id===id){lPanel();lSubs()}});
+  sdPlayer(x);
+  if(!x.nosub)needPinyin().then(()=>{if(LX&&LX.id===id){lPanel();lSubs()}});
   lPanel();lSubs();
   if(LX.tab==="ln"&&!store.get("lmodeSet",false))setTimeout(lModeDlg,200);
 }
+/* tab Shadowing có tiến độ riêng (LX.shr), các tab khác dùng điểm chép chính tả (LX.res) */
+const lRes=()=>LX.tab==="sh"?LX.shr:LX.res;
+const lFirst=()=>{const f=LX.x.sent.findIndex((_,k)=>!lRes()[k]||lRes()[k].score<90);return f<0?0:f};
+const lHome=()=>LX.tab==="sh"?"shadowing":"chinhta";
 function lTab(k){if(k==="ln"){LX.tab="ln";store.set("ltab","ln");document.querySelectorAll(".ltab").forEach(b=>b.classList.toggle("on",b.dataset.t===k));lModeDlg();return}
-  LX.tab=k;store.set("ltab",k);document.querySelectorAll(".ltab").forEach(b=>b.classList.toggle("on",b.dataset.t===k));stopRecog();LX.i=0;LX.hint=0;LX.checked=false;lPanel();lSubs()}
+  LX.tab=k;store.set("ltab",k);document.querySelectorAll(".ltab").forEach(b=>b.classList.toggle("on",b.dataset.t===k));stopRecog();LX.i=k==="sh"?lFirst():0;LX.hint=0;LX.checked=false;lPanel();lSubs()}
 function lModeDlg(){openModal(`<div style="text-align:center"><h2 style="font-size:24px">Chọn chế độ học</h2><p class="muted">Chọn cách bạn muốn luyện tập với bài này</p></div>
   <div class="lmodes">${Object.entries(LMODES).map(([k,[t,d,c,ic]])=>`<div class="lmode" style="--c:${c}"><div class="lmi">${UI(ic)}</div><b>${t}</b><p>${d}</p><button style="background:${c}" onclick="lSetMode('${k}')">Chọn</button></div>`).join("")}</div>`);
   $("#modal").classList.add("wide")}
@@ -66,14 +72,14 @@ function lPlay(slow,cb){const [a,b]=lRange(),S=LX.x.sent,s0=S[a],s1=S[b-1];const
   else{try{stopSpeak();const t0=Date.now();speakTo(lRef(),{slow},()=>cb&&cb(Date.now()-t0))}catch(e){}}}
 
 /* --- danh sách phụ đề --- */
-function lSubs(){const x=LX.x,el=$("#vsubs");if(!el)return;const done=x.sent.filter((_,k)=>LX.res[k]&&LX.res[k].score>=90).length;$("#vcnt").textContent=`(${done}/${x.sent.length})`;$("#vsubt").textContent=LX.showSub?"⌃ Ẩn":"⌄ Hiện";
+function lSubs(){const x=LX.x,el=$("#vsubs");if(!el)return;const RS=lRes(),done=x.sent.filter((_,k)=>RS[k]&&RS[k].score>=90).length;$("#vcnt").textContent=`(${done}/${x.sent.length})`;$("#vsubt").textContent=LX.showSub?"⌃ Ẩn":"⌄ Hiện";
   if(!LX.showSub){el.innerHTML="";return}const [a,b]=lRange();const hide=LX.tab==="ln"||LX.tab==="bt";
-  el.innerHTML=x.sent.map((s,k)=>{const r=LX.res[k],ok=r&&r.score>=90,show=!hide||ok;return `<div class="vsub ${k>=a&&k<b?"cur":""} ${ok?"ok":""}" onclick="LX.i=${k};LX.hint=0;LX.checked=false;lPanel();lSubs();lPlay()"><div class="vsh"><span class="vn">${k+1}</span><b>CÂU ${k+1}</b>${s.t!=null?`<small class="muted">${fmtT(s.t)}</small>`:""}${ok?`<span class="vdone">Đã hoàn thành</span>`:r?`<span class="vdone bad">${r.score}%</span>`:""}</div>
-   ${show?`<div class="hz" style="font-size:18px">${hzLinks(s.zh)}</div><div class="expy">${esc(pyOf(s))}</div>${s.vi?`<div class="muted" style="border-top:1px dashed var(--line2);margin-top:6px;padding-top:6px">${esc(s.vi)}</div>`:""}`:`<div class="muted">${"＿".repeat(Math.min(16,[...s.zh].filter(isCJK).length))}</div>`}</div>`}).join("");
+  el.innerHTML=x.sent.map((s,k)=>{const r=RS[k],ok=r&&r.score>=90,show=!hide||ok;return `<div class="vsub ${k>=a&&k<b?"cur":""} ${ok?"ok":""}" onclick="LX.i=${k};LX.hint=0;LX.checked=false;lPanel();lSubs();lPlay()"><div class="vsh"><span class="vn">${k+1}</span><b>${x.nosub?"ĐOẠN":"CÂU"} ${k+1}</b>${s.t!=null?`<small class="muted">${fmtT(s.t)}</small>`:""}${ok?`<span class="vdone">${LX.tab==="sh"?"Đã luyện":"Đã hoàn thành"}</span>`:r?`<span class="vdone bad">${r.score}%</span>`:""}</div>
+   ${x.nosub?"":show?`<div class="hz" style="font-size:18px">${hzLinks(s.zh)}</div><div class="expy">${esc(pyOf(s))}</div>${s.vi?`<div class="muted" style="border-top:1px dashed var(--line2);margin-top:6px;padding-top:6px">${esc(s.vi)}</div>`:""}`:`<div class="muted">${"＿".repeat(Math.min(16,[...s.zh].filter(isCJK).length))}</div>`}</div>`}).join("");
   const c=el.querySelector(".cur");if(c&&el.scrollHeight>el.clientHeight)c.scrollIntoView({block:"nearest"})}
 
 /* --- khung phải --- */
-function lDots(){const x=LX.x,[a,b]=lRange();return `<div class="vdots-w"><button class="vnav" onclick="lGo(-1)">‹</button><div class="vdots">${x.sent.map((s,k)=>{const r=LX.res[k];const cls=k>=a&&k<b?"cur":r?(r.score>=90?"ok":"bad"):"";return `<button class="vdot ${cls}" onclick="LX.i=${k};LX.hint=0;LX.checked=false;lPanel();lSubs();lPlay()">${r&&r.score>=90&&!(k>=a&&k<b)?"✓":k+1}</button>`}).join("")}</div><button class="vnav" onclick="lGo(1)">›</button></div>`}
+function lDots(){const x=LX.x,[a,b]=lRange();return `<div class="vdots-w"><button class="vnav" onclick="lGo(-1)">‹</button><div class="vdots">${x.sent.map((s,k)=>{const r=lRes()[k];const cls=k>=a&&k<b?"cur":r?(r.score>=90?"ok":"bad"):"";return `<button class="vdot ${cls}" onclick="LX.i=${k};LX.hint=0;LX.checked=false;lPanel();lSubs();lPlay()">${r&&r.score>=90&&!(k>=a&&k<b)?"✓":k+1}</button>`}).join("")}</div><button class="vnav" onclick="lGo(1)">›</button></div>`}
 function lGo(d){const n=LX.x.sent.length,[a,b]=lRange();let i=LX.i+d*(b-a);if(i>=n){lFinish();return}LX.i=Math.max(0,i);LX.hint=0;LX.checked=false;stopRecog();lPanel();lSubs()}
 function lPanel(){const el=$("#lpanel");if(!el)return;const t=LX.tab;
   if(t==="sh")el.innerHTML=shPanel();else if(t==="pa")el.innerHTML=paPanel();else if(t==="bt")el.innerHTML=btPanel();
@@ -83,7 +89,7 @@ function lPanel(){const el=$("#lpanel");if(!el)return;const t=LX.tab;
   el.querySelectorAll("textarea").forEach(x=>x.addEventListener("keydown",e=>{if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();(LX.mode==="ld"&&t==="ln"?ldCheck:ctMain)()}}));
   el.querySelectorAll(".fin").forEach(x=>x.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();fillCheck()}}));
 }
-const lHead=(title,extra="")=>{const x=LX.x,n=x.sent.length,done=x.sent.filter((_,k)=>LX.res[k]&&LX.res[k].score>=90).length,[a,b]=lRange();
+const lHead=(title,extra="")=>{const x=LX.x,n=x.sent.length,done=x.sent.filter((_,k)=>lRes()[k]&&lRes()[k].score>=90).length,[a,b]=lRange();
   return `<div style="display:flex;align-items:center;gap:10px"><b>${title}</b>${extra}<span class="pill" style="margin-left:auto;height:30px">${a+1}${b-a>1?"–"+b:""}/${n}</span></div><div class="qbar"><i style="width:${done/n*100}%"></i></div>`};
 const curS=()=>LX.x.sent[LX.i];
 
@@ -105,8 +111,8 @@ function lRedo(){const [a,b]=lRange();for(let k=a;k<b;k++)LX.res[k]=null;lSave()
 function lSave(){const P=dProg(),n=LX.x.sent.length,rs=LX.res.filter(Boolean);P[LX.id]={res:LX.res.map(r=>r?{score:r.score}:null),done:LX.x.sent.every((_,k)=>LX.res[k]),score:Math.round(rs.reduce((a,r)=>a+r.score,0)/n),t:Date.now()};store.set("dprog",P);DLIB.list&&0}
 function lHideV(){LX.hideV=!LX.hideV;$("#vbox").classList.toggle("hid",LX.hideV);lPanel()}
 function lFinish(){const n=LX.x.sent.length,sc=Math.round(LX.res.reduce((a,r)=>a+(r?r.score:0),0)/n);
-  openModal(`<div class="soonbox"><h3>Hết bài!</h3>${LX.tab==="ln"&&LX.mode==="ct"?`<div class="qq" style="font-family:inherit;font-weight:800">${sc}%</div>`:""}<div class="ctl" style="justify-content:center"><button class="gbtn" onclick="closeModal();LX.i=0;lPanel();lSubs()">Làm lại từ đầu</button><button class="pill" onclick="closeModal();dNextLesson2()">Bài tiếp ›</button><button class="pill" onclick="closeModal();go('chinhta')">Thư viện</button></div></div>`)}
-function dNextLesson2(){const L=buildDLib();const i=L.findIndex(y=>y.id===LX.id);const nx=L.slice(i+1).find(y=>y.lv===LX.x.lv);if(nx)go((nx.custom?"vd-":"ct-")+nx.id)}
+  openModal(`<div class="soonbox"><h3>Hết bài!</h3>${LX.tab==="ln"&&LX.mode==="ct"?`<div class="qq" style="font-family:inherit;font-weight:800">${sc}%</div>`:""}<div class="ctl" style="justify-content:center"><button class="gbtn" onclick="closeModal();LX.i=0;lPanel();lSubs()">Làm lại từ đầu</button>${LX.x.nosub?"":`<button class="pill" onclick="closeModal();dNextLesson2()">Bài tiếp ›</button>`}<button class="pill" onclick="closeModal();go(lHome())">Thư viện</button></div></div>`)}
+function dNextLesson2(){if(LX.x.custom){const C=store.get("dcustom",[]),n=C[C.findIndex(y=>y.id===LX.id)+1];if(n)go("vd-"+n.id);else toast("Đây là bài cuối của bạn");return}const L=buildDLib();const i=L.findIndex(y=>y.id===LX.id);const nx=L.slice(i+1).find(y=>y.lv===LX.x.lv);if(nx)go((nx.custom?"vd-":"ct-")+nx.id)}
 
 /* ===== Luyện nghe: 2) Điền từ ===== */
 function blanksFor(s){const ws=segWords(s.zh);const cand=ws.map((w,i)=>[w,i]).filter(([w])=>isCJK(w)&&wset().has(w)&&!/^[的了吗呢吧啊是在有和也都很不]$/.test(w));
@@ -138,18 +144,12 @@ function ldCheck(){const s=curS();if(LX.sub.ld&&LX.sub.ld.i===LX.i){lGo(1);retur
   lPanel();lSubs();lPlay()}
 
 /* ===== Shadowing ===== */
-function shPanel(){const s=curS(),R=LX.rec[LX.i];
-  return lHead("Shadowing – nghe & nói đuổi")+lDots()+
-  `<div class="vin shb"><div class="hz" style="font-size:28px;line-height:1.5">${hzLinks(s.zh)}</div><div class="expy" style="font-size:15px">${esc(pyOf(s))}</div><div class="vi">${esc(s.vi||"")}</div></div>
-  <div class="ctl" style="justify-content:center;margin-top:12px"><button class="gbtn" onclick="lPlay()">Nghe</button><button class="pill" onclick="lPlay(1)">Chậm</button>
-   <button class="pill ${LX.recOn?"recon":""}" onclick="shRec()">${LX.recOn?"Dừng ghi":"Ghi âm giọng tôi"}</button>${R?`<button class="pill" onclick="new Audio(LX.rec[${LX.i}]).play()">Nghe lại giọng tôi</button>`:""}</div>
-  <div class="note" style="margin-top:12px">Cách luyện: nghe câu → bấm <b>Ghi âm</b> và nói đuổi theo (bắt chước ngữ điệu, tốc độ) → nghe lại giọng mình để so sánh.</div>
-  <div class="vbot"><button class="pill" onclick="shAuto()">${LX.auto?"Dừng tự động":"Tự động: nghe – nhại cả bài"}</button><button class="gbtn" style="flex:1" onclick="lGo(1);setTimeout(()=>lPlay(),250)">Câu tiếp ›</button></div>`}
+/* shPanel, shMark: shadow.js */
 async function shRec(){if(LX.recOn){try{LX.mr.stop()}catch(e){}return}
-  try{const st=await navigator.mediaDevices.getUserMedia({audio:true});const mr=new MediaRecorder(st);const ch=[];LX.mr=mr;LX.recOn=true;lPanel();
-    mr.ondataavailable=e=>ch.push(e.data);mr.onstop=()=>{st.getTracks().forEach(t=>t.stop());LX.rec[LX.i]=URL.createObjectURL(new Blob(ch,{type:mr.mimeType}));LX.recOn=false;LX.res[LX.i]=LX.res[LX.i]||null;lPanel()};mr.start();setTimeout(()=>{if(mr.state==="recording")mr.stop()},20000)}
+  try{const st=await navigator.mediaDevices.getUserMedia({audio:true});const mr=new MediaRecorder(st);const ch=[],me=LX,at=LX.i;LX.mr=mr;LX.recOn=true;lPanel();
+    mr.ondataavailable=e=>ch.push(e.data);mr.onstop=()=>{st.getTracks().forEach(t=>t.stop());if(me!==LX)return;LX.rec[at]=URL.createObjectURL(new Blob(ch,{type:mr.mimeType}));LX.recOn=false;shMark(at);lPanel();lSubs()};mr.start();setTimeout(()=>{if(mr.state==="recording")mr.stop()},20000)}
   catch(e){toast("Không bật được micro – hãy cho phép micro trong trình duyệt")}}
-function shAuto(){LX.auto=!LX.auto;lPanel();if(!LX.auto)return;const step=()=>{if(!LX.auto||LX.tab!=="sh")return;lPlay(false,ms=>{setTimeout(()=>{if(!LX.auto)return;if(LX.i>=LX.x.sent.length-1){LX.auto=false;lPanel();return}LX.i++;lPanel();lSubs();step()},Math.max(1500,ms*1.4))})};step()}
+function shAuto(){LX.auto=!LX.auto;lPanel();if(!LX.auto)return;const step=()=>{if(!LX.auto||LX.tab!=="sh")return;lPlay(false,ms=>{setTimeout(()=>{if(!LX.auto)return;shMark(LX.i);if(LX.i>=LX.x.sent.length-1){LX.auto=false;lPanel();lSubs();return}LX.i++;lPanel();lSubs();step()},Math.max(1500,ms*1.4))})};step()}
 
 /* ===== Phát âm (nhận dạng giọng nói) ===== */
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;

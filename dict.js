@@ -18,7 +18,7 @@ function buildDLib(){
   // Giáo trình New HSK (HSK 3.0)
   if(typeof nhDLib==="function")nhDLib(L);
   // Tự chọn
-  store.get("dcustom",[]).forEach(c=>L.push({...c,lv:"tc",custom:1}));
+  store.get("dcustom",[]).filter(c=>!c.nosub).forEach(c=>L.push({...c,lv:"tc",custom:1}));
   DLIB.list=L;return L;
 }
 function dStat(id){const p=store.get("dprog",{})[id];if(!p)return"todo";return p.done?"done":"doing"}

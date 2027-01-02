@@ -49,7 +49,7 @@ function vSave(){const u=$("#vl").value.trim(),y=ytId(u),t=ttId(u);const segs=pa
 function vExport(id){const c=store.get("dcustom",[]).find(x=>x.id===id);if(!c)return;const code=btoa(unescape(encodeURIComponent(JSON.stringify(c))));
   openModal(`<h3>Chia sẻ bài</h3><p class="muted">Gửi mã này cho học viên. Họ vào <b>Chép chính tả → Tự chọn → Tạo bài → Nhập bài từ mã</b>.</p><textarea class="dta" rows="6" style="font-size:12px;font-family:monospace" onclick="this.select()" readonly>${code}</textarea><div class="ctl"><button class="gbtn sm" onclick="navigator.clipboard.writeText(document.querySelector('#modal textarea').value).then(()=>toast('Đã sao chép mã'),()=>toast('Hãy bôi đen và Ctrl+C'))">Sao chép mã</button></div>`)}
 function vImport(){try{const c=JSON.parse(decodeURIComponent(escape(atob($("#vimp").value.trim()))));if(!c.sent)throw 0;c.id="tc"+Date.now().toString(36);store.set("dcustom",[...store.get("dcustom",[]),c]);DLIB.list=null;closeModal();toast("Đã nhập bài");store.set("ltab","ln");go("vd-"+c.id)}catch(e){toast("Mã bài không hợp lệ")}}
-function vDelete(id){if(!window.__delOk){window.__delOk=1;toast("Bấm Xoá lần nữa để xác nhận");setTimeout(()=>window.__delOk=0,3000);return}store.set("dcustom",store.get("dcustom",[]).filter(x=>x.id!==id));const P=dProg();delete P[id];store.set("dprog",P);DLIB.list=null;go("chinhta")}
+function vDelete(id){if(!window.__delOk){window.__delOk=1;toast("Bấm Xoá lần nữa để xác nhận");setTimeout(()=>window.__delOk=0,3000);return}store.set("dcustom",store.get("dcustom",[]).filter(x=>x.id!==id));const P=dProg();delete P[id];store.set("dprog",P);sdForget(id);DLIB.list=null;go(lHome())}
 
 /* ---------- học ---------- */
 let VX=null;

@@ -668,6 +668,7 @@ details.rd{border:1px solid var(--line);border-radius:12px;padding:10px 14px;mar
 <script src="dekt.js"></script>
 <script src="v3.js"></script>
 <script src="hskk.js"></script>
+<script src="shadow.js"></script>
 <script src="home.js"></script>
 <script src="s57.js"></script>
 <script>
@@ -725,12 +726,13 @@ function render(){
   document.querySelectorAll(".bnav button").forEach(b=>b.classList.toggle("on",b.dataset.b==="home"&&i<0));
   closeDrawer();closePal();
   const h=location.hash.slice(1);let m;
-  if(typeof LX!=="undefined"&&LX){clearInterval(LX.tm);LX.auto=false;stopRecog();try{LX.yp&&LX.yp.pauseVideo()}catch(e){}}
+  if(typeof LX!=="undefined"&&LX){clearInterval(LX.tm);LX.auto=false;stopRecog();try{LX.yp&&LX.yp.pauseVideo()}catch(e){}if(LX.blob){URL.revokeObjectURL(LX.blob);LX.blob=null}}
   if(typeof TK!=="undefined"&&TK.room&&h!=="phong-"+TK.room.code)leaveRoom(true);
   if(!HTV.page(h)){buildNav();window.scrollTo({top:0});return}
   if(h==="radicals")renderRadicals();
   else if(h==="phongnoi")renderLobby();
   else if(h==="chinhta")renderDLib();
+  else if(h==="shadowing")renderShadow();
   else if(m=h.match(/^(?:vd|ct)-(.+)$/))renderL(decodeURIComponent(m[1]));
   else if(m=h.match(/^phong-(TALK-\d+)$/i))renderRoom(m[1].toUpperCase());
   else if(m=h.match(/^tv-(\d)$/))renderVocabList(m[1]);
@@ -989,9 +991,9 @@ const NAV=[
   ["Theo trình độ",LVS.map(l=>[LV_INFO[l].n,VOCAB[l].length+" từ",()=>tvGo(l)])],
   ["Tra cứu",[["Dịch câu","",()=>openTranslate()],["Kho câu ví dụ","40.000 câu",()=>go("khocau")],["Bộ thủ","",()=>go("radicals")],["Sổ tay của tôi",'<span class="nbadge">0</span> từ',()=>openNotes()]]]]},
  {t:"Ngữ pháp",on:/^nguphap/,g:[["",Object.keys(GRAMMAR).map(l=>["HSK "+l,GRAMMAR[l].length+" điểm",()=>go("nguphap-"+l)])]]},
- {t:"Luyện tập",on:/^(nghe6|hskk|phong|dochieu|chinhta|ct-|vd-)/,g:[
+ {t:"Luyện tập",on:/^(nghe6|hskk|phong|dochieu|chinhta|shadowing|ct-|vd-)/,g:[
   ["Nghe",[["Luyện nghe","",()=>openListen()],["Nghe hiểu HSK 6","",()=>go("nghe6")],["Nghe và chép từ","",()=>openDictation()],["Nghe và chép câu","",()=>{DLIB.lv="all";go("chinhta")}],["Chép theo video","",()=>{DLIB.lv="tc";go("chinhta")}]]],
-  ["Nói",[["Luyện nói HSKK","",()=>go("hskk")],["Phòng luyện nói","",()=>go("phongnoi")]]],
+  ["Nói",[["Shadowing","",()=>go("shadowing")],["Luyện nói HSKK","",()=>go("hskk")],["Phòng luyện nói","",()=>go("phongnoi")]]],
   ["Đọc và viết",[["Luyện đọc HSK 3","",()=>go("dochieu")],["Luyện viết chữ","",()=>openWrite(DICT[Math.random()*DICT.length|0].c)],["Thẻ ghi nhớ","",()=>openFlash(1)]]],
   ["Ôn từ vựng",LVS.map(l=>[LV_INFO[l].n,"",()=>openQuizLv(l)])]]},
  {t:"Luyện thi",on:/^(luyenthi|dekt)/,g:[
