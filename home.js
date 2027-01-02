@@ -30,6 +30,9 @@ document.head.insertAdjacentHTML("beforeend",`<style>
 .hm-it button{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 20px;height:72px;border-radius:14px;background:var(--card);border:1px solid var(--line);font-weight:700;font-size:16px;text-align:left}
 .hm-it button:hover,.hm-c button:hover{border-color:var(--tx3);background:var(--card2)}
 .hm-it span{font-weight:500;font-size:14px;color:var(--tx2);white-space:nowrap}
+.hm-it button{position:relative;overflow:hidden;height:92px;flex-direction:column;align-items:flex-start;justify-content:center;gap:0;font-size:18px;color:#fff8ec;border:0;background:linear-gradient(110deg,var(--a),var(--b))}.hm-it button:before{content:attr(data-z);position:absolute;right:-6px;top:50%;transform:translateY(-50%) rotate(-8deg);font:500 112px/1 var(--hz);color:rgba(255,255,255,.13);transition:.25s}
+.hm-it button:hover{background:linear-gradient(110deg,var(--a),var(--b));filter:brightness(1.14)}.hm-it button:hover:before{transform:translateY(-50%) rotate(0) scale(1.1)}.hm-it span{position:relative;color:#f6e3cf}
+.hm-it button{--a:#8e1a2a;--b:#4f1020}.hm-it [data-z="词"]{--a:#1c6b65;--b:#0e3f40}.hm-it [data-z="书"]{--a:#8a5a17;--b:#50330a}.hm-it [data-z="语"]{--a:#5a4386;--b:#2f2350}.hm-it [data-z="话"]{--a:#8a4a22;--b:#4c2413}.hm-it [data-z="听"]{--a:#27589a;--b:#142f58}.hm-it [data-z="说"]{--a:#8a3568;--b:#48193a}.hm-it [data-z="练"]{--a:#3c6b2f;--b:#1e3d1c}.hm-it [data-z="考"]{--a:#2c6080;--b:#14344c}
 .hm-2{display:grid;grid-template-columns:1fr 1fr;gap:28px}
 .hm-l{border-radius:14px;background:var(--card);border:1px solid var(--line);overflow:hidden}
 .hm-l>*{display:flex;width:100%;align-items:center;gap:12px;min-height:58px;padding:9px 18px;text-align:left}
@@ -48,7 +51,7 @@ document.head.insertAdjacentHTML("beforeend",`<style>
 @media (max-width:720px){.hm-hero{padding:26px 0 28px;gap:22px}.hm-hero h1{font-size:31px;letter-spacing:-.6px}.hm-hero p{font-size:15.5px;margin:10px 0 18px}.hm-go button{flex:1;padding:0 12px}
  .hm-day{grid-template-columns:112px 1fr;gap:14px;padding:14px;max-width:none}.hm-sq{width:112px;height:112px;font-size:88px}.hm-day b{font-size:20px}.hm-day .a{margin-top:4px}
  .hm-h{margin:26px 0 12px}.hm-h h2{font-size:19px}.hm-h{gap:8px}.hm-lv{grid-template-columns:repeat(4,1fr)}.hm-lv button:last-child{grid-column:span 2}
- .hm-it{gap:8px}.hm-it button{height:66px;padding:0 14px;flex-direction:column;align-items:flex-start;justify-content:center;gap:1px;font-size:15px}.hm-it span{font-size:13px}
+ .hm-it{gap:8px}.hm-it button{height:76px;padding:0 14px;flex-direction:column;align-items:flex-start;justify-content:center;gap:1px;font-size:15px}.hm-it span{font-size:13px}
  .hm-l>*{padding:9px 14px}.hm-set{flex-wrap:wrap}.hm-set b{flex:1 0 100%}.hm-k{justify-content:flex-start}.hm-c{grid-template-columns:repeat(5,1fr);gap:8px}}
 </style>`);
 
@@ -64,6 +67,8 @@ const hmItems=l=>[
   l==="7"&&["Luyện nói HSKK",HSKK.length+" đề",()=>go("hskk")],
   ["Ôn nhanh","10 câu",()=>openQuizLv(l)],
   ["Thi thử","20 câu",()=>startExam(l)]].filter(Boolean);
+/* chữ chìm trên từng ô, theo tiếng đầu của tên */
+const HM_Z={"Bài":"课","Từ":"词","Sách":"书","Ngữ":"语","Hội":"话","Nghe":"听","Luyện":"说","Ôn":"练","Thi":"考"};
 const HM_SKILL=[
   ["Luyện nghe","từ, câu, đoạn",()=>openListen()],
   ["Luyện nói","một mình hoặc cùng bạn",()=>openSpeak()],
@@ -83,7 +88,7 @@ function hmWrite(){const e=$("#hmSq"),c=hmDay().c,d=STROKES[c];if(!e||!d)return;
   e.innerHTML=`<svg viewBox="0 0 1024 1024" role="img" aria-label="${c}"><g transform="translate(0,900) scale(1,-1)">${d.strokes.map((s,i)=>`<clipPath id="hmc${i}"><path d="${s}"/></clipPath><path d="${s}" fill="#f3d9cd"/>`).join("")}${d.medians.map((m,i)=>`<path class="m" clip-path="url(#hmc${i})" pathLength="1" style="animation-delay:${(.3+i*.55).toFixed(2)}s" d="M${m.map(p=>p.join(" ")).join("L")}"/>`).join("")}</g></svg>`}
 
 const hmLvHtml=()=>{const l=HM.lv,I=hmItems(l);return `<div class="hm-lv" role="group" aria-label="Chọn trình độ">${LVS.map(x=>`<button class="${String(x)===l?"on":""}" aria-pressed="${String(x)===l}" onclick="hmLv('${x}')">${LV_INFO[x].n}</button>`).join("")}</div>
-  <div class="hm-it ${I.length===7?"c4":""} ${I.length%2?"odd":""}">${I.map((x,i)=>`<button onclick="hmItems('${l}')[${i}][2]()">${x[0]}<span>${x[1]}</span></button>`).join("")}</div>`};
+  <div class="hm-it ${I.length===7?"c4":""} ${I.length%2?"odd":""}">${I.map((x,i)=>`<button data-z="${HM_Z[x[0].split(" ")[0]]||"学"}" onclick="hmItems('${l}')[${i}][2]()">${x[0]}<span>${x[1]}</span></button>`).join("")}</div>`};
 function hmLv(l){store.set("homeLv",l);$("#hmLv").innerHTML=hmLvHtml();$("#hmGo").textContent="Học "+LV_INFO[l].n;const b=$("#hmLv .on");b&&b.focus({preventScroll:true})}
 function hmChars(){
   const own=DICT.map((d,i)=>[d,i]).filter(([d])=>notes.includes(d.c));if(!own.length)HM.saved=false;

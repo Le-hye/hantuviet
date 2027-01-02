@@ -1,6 +1,6 @@
 /* ================= Thư viện chép chính tả (Phần 2) ================= */
 const DLIB={list:null,lv:"all",st:"all"};
-const GRADS=[["#3b6cf6","#38bdf8"],["#a855f7","#ec4899"],["#f97316","#f5b83d"],["#2fbf8f","#38bdf8"],["#ec4899","#f0506e"],["#8b7cf6","#3b6cf6"],["#0ea5e9","#2fbf8f"]];
+const GRADS=[["#27589a","#16345f"],["#1c6b65","#0e3f40"],["#8e1a2a","#4f1020"],["#8a5a17","#50330a"],["#5a4386","#2f2350"],["#56702a","#2d3d17"],["#8a3568","#48193a"]];
 function splitSent(t){return (t.match(/[^。！？!?；]+[。！？!?；]?/g)||[t]).map(s=>s.trim()).filter(s=>s.replace(/[，。！？、；：“”‘’（）\s]/g,"").length>0)}
 function buildDLib(){
   if(DLIB.list)return DLIB.list;const L=[];
@@ -38,8 +38,7 @@ function renderDLib(){
   const groups={};show.forEach(x=>(groups[x.lv]=groups[x.lv]||[]).push(x));
   const lvName=l=>l==="tc"?"Tự chọn":"HSK "+l, lvCol=l=>l==="tc"?"#64748b":(LV_INFO[l]||{}).c;
   const LIM=DLIB.lim||12;
-  $("#app").innerHTML=`<div class="hhead"><div><h1>Thư viện chép chính tả</h1><p>${L.length} bài nghe từ giáo trình · nghe từng câu, gõ lại, máy chấm từng chữ</p></div><div class="hfil"><button class="pill" onclick="openDictation()">Phần 1: Nghe – chép từ</button></div></div>
-  <div class="dtabs card">${[["all","Tất cả"],[1,"HSK 1"],[2,"HSK 2"],[3,"HSK 3"],[4,"HSK 4"],[5,"HSK 5"],[6,"HSK 6"],["tc","Tự chọn"]].map(([k,t])=>`<button class="${String(DLIB.lv)===String(k)?"on":""}" onclick="DLIB.lv='${k}';DLIB.lim=12;renderDLib()">${t}</button>`).join("")}</div>
+  $("#app").innerHTML=`${bcHead({t:"Chép chính tả",p:`${L.length} bài nghe từ giáo trình. Nghe từng câu, gõ lại, máy chấm từng chữ.`,art:"ng",acts:`<button class="bh-b" onclick="openDictation()">Nghe và chép từ</button>`,tabs:[["all","Tất cả"],[1,"HSK 1"],[2,"HSK 2"],[3,"HSK 3"],[4,"HSK 4"],[5,"HSK 5"],[6,"HSK 6"],["tc","Tự chọn"]].map(([k,t])=>[t,`DLIB.lv='${k}';DLIB.lim=12;renderDLib()`,String(DLIB.lv)===String(k)])})}
   <div class="dtabs card st">${[["all","Tất cả",cnt.all],["done","✓ Đã làm",cnt.done],["doing","Đang làm",cnt.doing],["todo","Chưa làm",cnt.todo]].map(([k,t,n])=>`<button class="${DLIB.st===k?"on":""} s-${k}" onclick="DLIB.st='${k}';renderDLib()">${t} <span class="nb2">${n}</span></button>`).join("")}</div>
   ${DLIB.lv==="tc"?`<div class="card sec" style="margin-bottom:18px"><div class="mk" style="margin:0"><div><b>Học qua video YouTube / TikTok </b><p>Dán link video + lời thoại (bản chép lời YouTube, file .srt…) – web chia từng câu theo thời gian để nghe và chép.</p></div><button class="gbtn" onclick="vCreateDlg()">＋ Tạo bài từ video</button></div></div>`:""}
   ${Object.keys(groups).sort((a,b)=>(a==="tc")-(b==="tc")||a-b).map(l=>{const g=groups[l];const lim=DLIB.lv==="all"?6:LIM;return `<div class="dgh"><span class="lvp" style="background:${lvCol(l)}">${lvName(l)}</span><span class="muted">${g.length} bài học</span>${DLIB.lv==="all"&&g.length>lim?`<a class="lnk" style="margin-left:auto" onclick="DLIB.lv='${l}';DLIB.lim=12;renderDLib()">Xem tất cả →</a>`:""}</div>
@@ -49,7 +48,7 @@ function renderDLib(){
 function dCard(x,k){const st=dStat(x.id),p=dProg()[x.id],gr=GRADS[(String(x.id).length+k)%GRADS.length];
   const yt=x.yt?`https://i.ytimg.com/vi/${x.yt}/hqdefault.jpg`:"";
   return `<div class="dcard" onclick="store.set('ltab','ln');go('${x.custom?"vd-":"ct-"}${x.id}')"><div class="dthumb" style="background:${yt?`url(${yt}) center/cover`:`linear-gradient(135deg,${gr[0]},${gr[1]})`}">
-   ${yt?"":`<div class="dbub hz">${esc(x.sent[0].zh.slice(0,14))}${x.sent[0].zh.length>14?"…":""}</div>`}
+   ${yt?"":`<div class="dman">${stMan(["小丽","小明","老师","妈妈","大卫"][k%5],k%2)}</div><div class="dbub hz">${esc(x.sent[0].zh.slice(0,14))}${x.sent[0].zh.length>14?"…":""}</div>`}
    <span class="dst ${st}">${st==="done"?"✓ Đã làm":st==="doing"?"Đang làm":"Chưa làm"}</span><span class="dfree">${x.custom?"Của bạn":"Miễn phí"}</span>
    <span class="dlen">${x.sent.length} câu</span></div>
    <div class="dbody"><b><span class="hz">${esc(x.title)}</span> | ${x.lv==="tc"?"Tự chọn":"HSK"+x.lv}</b><div class="muted">${esc(x.sub)}</div>

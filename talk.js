@@ -41,15 +41,11 @@ function drawStatus(){const el=$("#tkst");if(!el)return;const n=Object.values(TK
 function renderLobby(){
   if(isArtifact()){$("#app").innerHTML=`<section class="card sec" style="margin:24px 0"><h3>Phòng luyện nói trực tuyến</h3><p class="gex">Phòng luyện nói cần micro và kết nối mạng, chỉ hoạt động trên trang web chính:</p><p><a class="lnk" href="https://le-hye.github.io/hantuviet/#phongnoi">https://le-hye.github.io/hantuviet/#phongnoi</a></p></section>`;return}
   lobbyConnect();
-  $("#app").innerHTML=`<div class="lob card">
-   <div class="lobh"><div><h2>Sảnh Phòng Luyện Nói & Trò Chuyện</h2><div class="tkst" id="tkst"></div></div>
-    <button class="pill" style="margin-left:auto" onclick="go('hskk')">Phần 1: Luyện nói một mình</button></div>
-   <div class="lobb">
-    <div class="mk"><div><b>Tự Tạo Phòng Luyện Nói Riêng Của Bạn </b><p>Đặt tên phòng, chọn chủ đề đàm thoại và mời bạn bè vào nói chuyện trực tiếp</p></div><button class="gbtn" onclick="createRoomDlg()">＋ Tạo Phòng Mới</button></div>
-    <div class="qj"><span style="color:var(--pur);font-weight:800">#</span> <b>Vào nhanh bằng mã:</b><input id="jcode" placeholder="VD: TALK-888" onkeydown="if(event.key==='Enter')joinByCode()"><button class="gbtn sm" onclick="joinByCode()">Vào Phòng</button></div>
-    <div class="qs"><input id="rq" placeholder="Tìm kiếm phòng theo tên hoặc chủ đề…" oninput="drawRooms()"><button class="pill" onclick="TK.es&&TK.es.close();TK.es=null;TK.rooms={};lobbyConnect();drawRooms()" title="Làm mới">⟳</button></div>
-    <div id="rlist"></div>
-   </div></div>`;
+  $("#app").innerHTML=bcHead({t:"Phòng luyện nói",p:"Nói chuyện trực tiếp với người học khác, theo chủ đề bạn chọn.",art:"ht",acts:`<button class="bh-b" onclick="go('hskk')">Luyện nói một mình</button>`})+
+  `<div class="lbx"><div class="tkt"><b>Mở phòng của bạn</b><p>Đặt tên phòng, chọn chủ đề rồi mời bạn bè.</p><button onclick="createRoomDlg()">Tạo phòng mới</button><hr>
+    <b>Có mã phòng?</b><div class="cd"><input id="jcode" placeholder="TALK-888" aria-label="Mã phòng" onkeydown="if(event.key==='Enter')joinByCode()"><button onclick="joinByCode()">Vào</button></div></div>
+   <div><div class="tkst" id="tkst" style="margin-bottom:12px"></div><div class="qs" style="margin-bottom:16px"><input id="rq" placeholder="Tìm phòng theo tên hoặc chủ đề…" oninput="drawRooms()"><button class="pill" style="height:44px" onclick="TK.es&&TK.es.close();TK.es=null;TK.rooms={};lobbyConnect();drawRooms()">${UI("redo")}</button></div>
+    <div id="rlist"></div></div></div>`;
   drawStatus();drawRooms();document.title="Phòng luyện nói – Hán Tự Việt";
 }
 function drawRooms(){
@@ -59,7 +55,7 @@ function drawRooms(){
   el.innerHTML=rs.length?`<div class="rgrid">${rs.map(r=>`<div class="rc"><div class="rct"><b>${esc(r.name)}</b><span class="lvb">${esc(r.level||"Mọi cấp")}</span></div>
     <div class="muted">${esc(r.topic)}</div><div class="muted">Chủ phòng: ${esc(r.host||"")}</div>
     <div class="rcf"><span class="code">${r.code}</span><span>${r.count||1}/${r.max||8}</span><button class="gbtn sm" ${(r.count||1)>=(r.max||8)?"disabled":""} onclick="enterRoom('${r.code}')">${(r.count||1)>=(r.max||8)?"Đầy":"Vào phòng"}</button></div></div>`).join("")}</div>`
-   :`<div class="empty2"><b>Chưa có phòng luyện nói nào đang mở</b><p class="muted">Các phòng học sẽ tự động được dọn dẹp khi thành viên rời đi.<br>Hãy tạo phòng mới ngay để bắt đầu luyện nói nhé!</p><button class="gbtn" onclick="createRoomDlg()">＋ Tạo Phòng Mới Ngay</button></div>`;
+   :`<div class="empty2"><svg class="tbl2" viewBox="0 0 250 130" aria-hidden="true"><path d="M30 130V62q0-10 10-10h14q10 0 10 10v68M186 130V62q0-10 10-10h14q10 0 10 10v68" fill="#a91b26"/><ellipse cx="125" cy="78" rx="62" ry="13" fill="#8a5a2c"/><path d="M118 88h14v34h20v8H98v-8h20z" fill="#6b3a1e"/><path d="M96 58h20v8q0 9-10 9t-10-9zM134 58h20v8q0 9-10 9t-10-9z" fill="#fff8ec"/><path d="M103 50q-4-6 0-11M141 50q-4-6 0-11" stroke="#fff8ec" stroke-width="2.5" fill="none" opacity=".6"/></svg><b>Chưa có phòng nào đang mở</b><p class="muted">Bạn mở phòng đầu tiên nhé. Phòng tự đóng khi mọi người rời đi.</p></div>`;
 }
 function createRoomDlg(){
   openModal(`<h3>Tạo phòng luyện nói</h3>

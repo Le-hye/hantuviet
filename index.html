@@ -698,6 +698,7 @@ details.rd{border:1px solid var(--line);border-radius:12px;padding:10px 14px;mar
 <script src="data.js"></script>
 <script src="d/meta.js"></script>
 <script src="load.js"></script>
+<script src="bocuc.js"></script>
 <script src="talk.js"></script>
 <script src="dict.js"></script>
 <script src="yt.js"></script>
@@ -764,7 +765,7 @@ function render(){
   const i=cur();
   document.querySelectorAll(".bnav button").forEach(b=>b.classList.toggle("on",b.dataset.b==="home"&&i<0));
   closeDrawer();closePal();
-  const h=location.hash.slice(1);let m;
+  const h=location.hash.slice(1);let m;bcPage(h);
   if(typeof LX!=="undefined"&&LX){clearInterval(LX.tm);LX.auto=false;stopRecog();try{LX.yp&&LX.yp.pauseVideo()}catch(e){}if(LX.blob){URL.revokeObjectURL(LX.blob);LX.blob=null}}
   if(typeof TK!=="undefined"&&TK.room&&h!=="phong-"+TK.room.code)leaveRoom(true);
   if(!HTV.page(h)){buildNav();window.scrollTo({top:0});return}
@@ -1161,8 +1162,8 @@ function doTr(){
 function renderRadicals(){
   const g={};DICT.forEach(d=>{(g[d.rad[0]]=g[d.rad[0]]||{r:d.rad,cs:[]}).cs.push(d.c)});
   const list=Object.values(g).sort((a,b)=>b.cs.length-a.cs.length);
-  $("#app").innerHTML=`<div class="hhead"><div><h1>Bộ thủ</h1><p>${list.length} bộ thủ xuất hiện trong ${DICT.length} chữ HSK 1 · bấm vào chữ để học</p></div></div>
-  <div class="radg">${list.map(x=>`<div class="card radc"><div class="top2"><span class="hz">${x.r[0]}</span><div><b>Bộ ${x.r[1]}</b><div class="muted">${x.r[2]} · ${esc(x.r[3])}</div></div></div><div class="chs">${x.cs.map(c=>`<span onclick="go('c-${IDX[c]}')">${c}</span>`).join("")}</div></div>`).join("")}</div>`;
+  $("#app").innerHTML=bcHead({t:"Bộ thủ",p:`${list.length} bộ thủ và ${DICT.length} chữ HSK 1 mọc ra từ đó. Bấm vào chữ để học.`,art:"bt"})+
+  `<div class="rts">${list.map(x=>`<div><span class="r0">${x.r[0]}</span><div class="rr"><b>Bộ ${x.r[1]}</b><div class="muted">${x.r[2]} · ${esc(x.r[3])}</div><div class="cs">${x.cs.map(c=>`<button onclick="go('c-${IDX[c]}')">${c}</button>`).join("")}</div></div></div>`).join("")}</div>`;
   document.title="Bộ thủ – Hán Tự Việt";
 }
 

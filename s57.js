@@ -9,13 +9,12 @@ function s57Row(l,s,hl){const py=window.pinyinPro?esc(autoPy(s)):"";const z=hl?e
    <button class="bsp" onclick="speak('${esc(s)}')">${ICO_SP}</button><button class="bsp" title="Dịch sang tiếng Việt" onclick="window.open('https://translate.google.com/?sl=zh-CN&tl=vi&text='+encodeURIComponent('${esc(s)}'),'_blank')">${UI("globe")}</button></div>`}
 let KC={q:"",lv:0,page:0};
 function renderKhoCau(q){if(q!=null)KC.q=decodeURIComponent(q);
-  $("#app").innerHTML=`<div class="hhead"><div><h1>Kho câu ví dụ</h1><p>Khoảng 40.000 câu tiếng Trung xếp theo cấp chữ Hán HSK 1–9 · gõ một từ để xem nó được dùng trong câu thế nào, nghe đọc, xem pinyin</p>
-   <p class="muted" style="font-size:12px">Nguồn: “Learn Chinese with 57000 Sentences (HSK 1–9)” – đã lọc bỏ câu lỗi, câu trùng. Câu không kèm bản dịch; bấm nút quả địa cầu để xem nghĩa.</p></div></div>
-  <section class="card sec"><div class="ctl"><input id="kcq" class="dkin hz" style="flex:1;min-width:200px;font-size:18px;padding:9px 12px;border-radius:10px;border:1px solid var(--bd);background:var(--card);color:var(--tx)" placeholder="Nhập từ tiếng Trung, ví dụ: 已经、因为、把…" value="${esc(KC.q)}" onkeydown="if(event.key==='Enter')kcGo()">
-   <button class="gbtn" onclick="kcGo()">Tìm câu</button><button class="pill" onclick="kcRandom()">Câu ngẫu nhiên</button></div>
-   <div class="ctl" style="margin-top:8px">${[0,...S57LV].map(l=>`<button class="pill ${KC.lv===l?"blue":""}" onclick="KC.lv=${l};kcGo()">${l?S57N[l]:"Tất cả cấp"}</button>`).join("")}</div>
-   <div id="kcRes" style="margin-top:10px"><p class="muted">Nhập một từ rồi bấm “Tìm câu”, hoặc bấm “Câu ngẫu nhiên” để luyện đọc.</p></div></section><div style="height:24px"></div>`;
-  document.title="Kho câu ví dụ – Hán Tự Việt";if(KC.q)kcGo()}
+  $("#app").innerHTML=bcHead({t:"Kho câu ví dụ",p:"Khoảng 40.000 câu tiếng Trung HSK 1–9. Gõ một từ để xem người ta dùng nó thế nào.",art:"kc",acts:"<span style='height:30px'></span>"})+
+  `<div class="kcs"><input id="kcq" placeholder="Nhập từ tiếng Trung" aria-label="Nhập từ tiếng Trung" value="${esc(KC.q)}" onkeydown="if(event.key==='Enter')kcGo()"><button class="g" onclick="kcGo()">Tìm câu</button><button onclick="$('#kcq').value='';KC.q='';kcRandom()">Câu ngẫu nhiên</button></div>
+  <div class="kcw"><span class="muted">Thử với</span>${["已经","因为","觉得","虽然","一边","把","终于","习惯"].map(w=>`<button class="hz" onclick="$('#kcq').value='${w}';kcGo()">${w}</button>`).join("")}</div>
+  <div class="ctl">${[0,...S57LV].map(l=>`<button class="pill ${KC.lv===l?"blue":""}" onclick="KC.q=$('#kcq').value.trim();KC.lv=${l};renderKhoCau()">${l?S57N[l]:"Tất cả cấp"}</button>`).join("")}</div>
+  <div id="kcRes"></div><p class="bsrc">Nguồn: “Learn Chinese with 57000 Sentences (HSK 1–9)”, đã lọc câu lỗi và câu trùng. Câu không kèm bản dịch, bấm hình quả địa cầu để xem nghĩa.</p>`;
+  document.title="Kho câu ví dụ – Hán Tự Việt";if(KC.q)kcGo();else kcRandom()}
 function kcGo(){const q=($("#kcq").value||"").trim();KC.q=q;const box=$("#kcRes");if(!q){kcRandom();return}
   box.innerHTML=`<p class="muted">Đang tải kho câu…</p>`;const lvs=KC.lv?[KC.lv]:S57LV;
   Promise.all([needS57(lvs),needPinyin()]).then(()=>{const r=s57Find(q,60,lvs);
