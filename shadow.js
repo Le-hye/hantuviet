@@ -279,8 +279,7 @@ function shPanel(){const s=curS(),R=LX.rec[LX.i],ns=LX.x.nosub,st=!sdMedia(LX.x)
 function shMine(){try{stopSpeak()}catch(e){}stStop();new Audio(LX.rec[LX.i]).play()}
 
 /* ---------- sân khấu: bài không có video thì vẽ cảnh hội thoại, chữ sáng dần theo giọng đọc ---------- */
-const ST={v:new URLSearchParams(location.search).get("st")||"A",tm:0};
-const ST_C=["#ffcf70","#8fd0c4"];
+const ST={tm:0};
 const stWho=()=>[...new Set(LX.x.sent.map(s=>s.who).filter(Boolean))];
 const stSide=w=>Math.max(0,stWho().indexOf(w))%2;
 const stF=n=>/女|妈|奶|姐|妹|婆|姨|月|丽|莉|红|芳|娜|婷|玲|燕|静|妮|美|雪|梅|兰|琳/.test(n);
@@ -303,13 +302,12 @@ function stRoom(c){return `<svg class="st-bg" viewBox="0 0 900 420" preserveAspe
   ${[90,810].map(x=>`<g class="st-l" style="transform-origin:${x}px 0"><path d="M${x} 0v46M${x} 104v34" stroke="#ffcf70" stroke-width="3"/><ellipse cx="${x}" cy="76" rx="38" ry="30" fill="#d32f2f"/><path d="M${x-14} 48q-14 28 0 56M${x+14} 48q14 28 0 56M${x} 46v60" stroke="#8f1420" stroke-width="2" fill="none"/><rect x="${x-16}" y="42" width="32" height="7" rx="2" fill="#ffcf70"/><rect x="${x-16}" y="102" width="32" height="7" rx="2" fill="#ffcf70"/></g>`).join("")}</svg>`}
 const stZh=z=>[...z].map(c=>`<i>${esc(c)}</i>`).join("");
 function stDraw(){const el=$("#stg");const V=$(".vlay");if(!el||!V||!LX)return;const x=LX.x,s=curS(),sh=LX.tab==="sh",hide=LX.tab==="ln"||LX.tab==="bt";
-  V.className="vlay"+(sh?" st"+ST.v:"");const row=SHI.find(r=>r[0]===x.id),tp=SD_T[row&&row[2]]||SD_T.ds,ctx=row&&row[5]||"",n=[...s.zh].length,fs=n>60?1:n>36?2:n>18?3:4;
+  V.className="vlay"+(sh?" st":"");const row=SHI.find(r=>r[0]===x.id),tp=SD_T[row&&row[2]]||SD_T.ds,ctx=row&&row[5]||"",n=[...s.zh].length,fs=n>60?1:n>36?2:n>18?3:4;
   const py=sh?pyOf(s):"",key=[LX.i,LX.tab,LX.id,py].join();if(el.dataset.k===key)return;el.dataset.k=key;
   const txt=hide?`<div class="st-h">Câu ${LX.i+1}</div>`:`<div class="st-z hz f${fs}" id="stz">${stZh(s.zh)}</div>${sh?`<div class="st-p">${esc(py)}</div><div class="st-v">${esc(s.vi||"")}</div>`:""}`;
-  if(ST.v==="B"&&sh){const S=x.sent,nb=k=>S[k]?`<div class="st-o hz" onclick="lGo(${k-LX.i})">${esc(S[k].zh)}</div>`:`<div class="st-o"></div>`;
-    el.className="stg b";el.style.setProperty("--c",tp[1]);el.innerHTML=`<div class="st-wm hz">${esc([...s.zh].find(isCJK)||"")}</div>${nb(LX.i-1)}${s.who?`<span class="st-w">${esc(s.who)}</span>`:""}${txt}<div class="st-eq">${Array.from({length:48},(_,i)=>`<i style="--h:${22+Math.round(Math.abs(Math.sin(i*1.7)+Math.sin(i*.6))*38)}%;--d:${(i*137%700)/1000}s"></i>`).join("")}</div>${nb(LX.i+1)}`;return}
-  const W=stWho(),me=s.who?stSide(s.who):-1,who=k=>k===me?s.who:[...x.sent.slice(0,LX.i).reverse(),...x.sent.slice(LX.i)].map(q=>q.who).find(w=>w&&stSide(w)===k);
-  el.className="stg a"+(me<0?" n":" s"+me);el.innerHTML=stRoom(tp[1])+(ctx&&sh?`<div class="st-c">${esc(ctx)}</div>`:"")+`<div class="st-b">${txt}</div>`+(me<0?"":[0,1].map(k=>{const w=who(k);return w?`<div class="st-man k${k} ${k===me?"on":""}">${stMan(w,k)}<b class="hz">${esc(w)}</b></div>`:""}).join(""))}
+  const me=s.who?stSide(s.who):-1,who=k=>k===me?s.who:[...x.sent.slice(0,LX.i).reverse(),...x.sent.slice(LX.i)].map(q=>q.who).find(w=>w&&stSide(w)===k);
+  const eq=`<div class="st-eq">${Array.from({length:40},(_,i)=>`<i style="--h:${22+Math.round(Math.abs(Math.sin(i*1.7)+Math.sin(i*.6))*38)}%;--d:${(i*137%700)/1000}s"></i>`).join("")}</div>`;
+  el.className="stg"+(me<0?" n":" s"+me)+(sh?" big":"");el.innerHTML=stRoom(tp[1])+(ctx&&sh?`<div class="st-c">${esc(ctx)}</div>`:"")+`<div class="st-b">${txt}</div>`+eq+(me<0?"":[0,1].map(k=>{const w=who(k);return w?`<div class="st-man k${k} ${k===me?"on":""}">${stMan(w,k)}<b class="hz">${esc(w)}</b></div>`:""}).join(""))}
 /* chữ sáng dần: theo file ghi âm đang phát, video, hoặc ước lượng khi dùng giọng máy */
 function stPlay(){clearInterval(ST.tm);const el=$("#stg");if(!el)return;el.classList.add("go");const z=()=>document.querySelectorAll("#stz i"),t0=Date.now(),zh=curS().zh,me=LX.i;let from=0,last=null;
   ST.tm=setInterval(()=>{if(!LX||LX.i!==me||!el.isConnected)return stStop();const I=z(),a=saying();let k;
