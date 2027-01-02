@@ -48,13 +48,12 @@ function renderNhcHub(b){
   const bs=NHBOOKS();b=+(b||bs[0]||1);if(!NHC[b]){go("nhc-"+bs[0]);return}
   const Ls=NHC[b],D=nhDone(),nd=Ls.filter(L=>D[b+"-"+L.n]).length,info=NHB[b]||{n:"New HSK "+b,c:"#e8505b",sub:""};
   const stat=k=>Ls.reduce((a,L)=>a+(k==="s"?L.s.length:k==="l"?L.s.reduce((x,s)=>x+s.l.length,0):L[k].length),0);
-  $("#app").innerHTML=`<div class="hhead"><div><span class="lvpill" style="background:${info.c}">${info.n}</span><h1>Giáo trình ${info.n}${nhIsBct(b)?" – tiếng Trung thương mại":" (HSK 3.0)"}</h1>
-   <p>${Ls.length} bài · ${stat("s")} bài khoá (${stat("l")} câu thoại) · ${stat("w")} từ mới · ${stat("g")} điểm ngữ pháp · ${stat("q")+stat("e")} câu bài tập</p>
-   <p class="muted">Theo sách ${nhBookTxt(b)}. Mỗi bài: mục tiêu · bài khoá có pinyin & nghĩa · từ mới · ngữ pháp · bài tập · luyện 4 kỹ năng.</p>
-   <div class="nhprog" style="max-width:420px"><i style="width:${Math.round(nd/Ls.length*100)}%"></i></div><small class="muted">Đã học ${nd}/${Ls.length} bài</small></div>
-   <div class="hfil nhbook">${bs.filter(x=>nhIsBct(x)===nhIsBct(b)).map(x=>`<button class="pill ${x==b?"blue":""}" onclick="go('nhc-${x}')">${nhShort(x)}</button>`).join("")}${nhIsBct(b)?"":`<button class="pill" onclick="go('lop-${b}')">Bài theo chủ đề</button>`}</div></div>
-  <div class="lgrid">${Ls.map(L=>`<div class="card lc" style="position:relative" onclick="go('nhc-${b}-${L.n}')">${D[b+"-"+L.n]?`<span class="nhdone">✓ Đã học</span>`:""}<span class="ln" style="background:${info.c}">Bài ${L.n}</span><div class="hz lt">${esc(L.t[0])}</div><div class="m">${esc(L.t[1])}</div>
-   <div class="scn"><span>${L.s.length} bài khoá</span><span>${L.w.length} từ</span><span>${L.g.length} ngữ pháp</span></div></div>`).join("")}</div><div style="height:24px"></div>`;
+  const bct=nhIsBct(b),nx=bcNext(b+"-",Ls.map(L=>L.n),D),zh=bct?(((info.book||"").match(/[一-鿿]{4,}/)||["商务汉语"])[0].slice(0,4)):"新HSK教程";
+  $("#app").innerHTML=bcHead({t:"Giáo trình "+info.n,p:`${Ls.length} bài, ${stat("s")} bài khoá, ${stat("w")} từ mới, ${stat("g")} điểm ngữ pháp, ${stat("q")+stat("e")} câu bài tập.`,
+   low:`<div class="shelf">${bs.filter(x=>nhIsBct(x)===bct).map((x,k)=>`<button class="${x==b?"on":""}" style="--c:${(NHB[x]||info).c};--h:${[152,166,146,160][k%4]}px" ${x==b?'aria-current="page"':""} onclick="go('nhc-${x}')">${nhShort(x)}</button>`).join("")}${bct?"":`<button class="tx" onclick="go('lop-${b}')">Bài theo chủ đề</button>`}</div>`})+
+  bcBook({zh,n:info.n,no:bct?(info.n.match(/\d/)||[""])[0]:b,c:info.c,sub:bct?"Tiếng Trung thương mại":"Chuẩn HSK 3.0",
+   prog:`<div class="bk-p">Đã học ${nd}/${Ls.length} bài<div class="nhprog"><i style="width:${Math.round(nd/Ls.length*100)}%"></i></div></div><button class="pill blue" onclick="go('nhc-${b}-${nx}')">${nd?"Học tiếp":"Bắt đầu"} bài ${nx}</button>`,
+   rows:Ls.map(L=>[L.n,L.t[0],L.t[1],[L.s.length+" bài khoá",L.w.length+" từ",L.g.length+" ngữ pháp"],`go('nhc-${b}-${L.n}')`,D[b+"-"+L.n]])})+`<p class="bsrc">Theo sách ${nhBookTxt(b)}</p>`;
   document.title=`Giáo trình ${info.n}${nhIsBct(b)?" (thương mại)":" (HSK 3.0)"} – Hán Tự Việt`;
 }
 function nhLine(L,l,k,j){const py=window.pinyinPro?autoPy(l[1]):"";return lineHtml(L,[l[0],l[1],py,l[2]],k,j)}
@@ -72,7 +71,7 @@ function renderNhc(b,n){b=+b;const L=nhL(b,n);if(!L){go("nhc-"+b);return}
     <button class="tg" onclick="nhPlay(${b},${n})">Nghe cả bài</button><button class="tg" onclick="nhRole(${b},${n})">Nhập vai</button><button class="tg" onclick="nhQuiz(${b},${n})">Kiểm tra từ mới</button>
     <button class="tg ${D[key]?"on":""}" onclick="nhMark('${key}')">${D[key]?"✓ Đã học xong":"Đánh dấu đã học"}</button></div>
    <div class="nhchips"><a onclick="nhJump('nh-s0')">Bài khoá</a><a onclick="nhJump('nh-w')">Từ mới (${L.w.length})</a>${L.g.length?`<a onclick="nhJump('nh-g')">Ngữ pháp (${L.g.length})</a>`:""}${L.q.length+L.e.length?`<a onclick="nhJump('nh-x')">Bài tập (${L.q.length+L.e.length})</a>`:""}${L.r.length?`<a onclick="nhJump('nh-r')">Ngữ âm</a>`:""}<a onclick="nhJump('nh-v')">Luyện viết</a></div></section>
-  ${L.s.map((s,k)=>`<section class="card sec dlg" id="nh-s${k}"><h3><span class="dn">${k+1}</span>课文${k+1} · Bài khoá ${k+1}<span class="r"><button class="tg" onclick="nhPlay(${b},${n},${k})">Nghe</button><button class="tg" onclick="go('vd-nh${b}-${n}-${k}')">Luyện nghe · nói · chép</button></span></h3>
+  ${L.s.map((s,k)=>`<section class="card sec dlg" id="nh-s${k}"><h3><span class="dn">${k+1}</span>课文${k+1} · Bài khoá ${k+1}<span class="r"><button class="tg" onclick="nhPlay(${b},${n},${k})">Nghe</button><button class="tg" onclick="go('ct-nh${b}-${n}-${k}')">Luyện nghe · nói · chép</button></span></h3>
    <p class="muted" style="margin:0 0 6px"><span class="hz">${esc(s.p[0])}</span><br>${esc(s.p[1])}</p>
    ${(s.tp||[]).map(t=>`<div class="nhtip"><b>Tiểu Ngữ giúp sức</b><div><div class="z hz">${esc(t[0])}</div><div>${esc(t[1])}</div></div></div>`).join("")}
    ${s.l.map((l,j)=>nhLine(LL,l,k,j)).join("")}

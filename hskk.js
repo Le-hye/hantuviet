@@ -39,12 +39,14 @@ function hkAnswer(k,j){const a=HKA[HSKK[k][1][j][3]];
 function hkRow(k,j){const q=HSKK[k][1][j],id=k+"-"+j,on=HK.open.has(id);
   return `<div class="hk-q" id="hk-${id}"><div class="hk-r"><div class="hk-t"><div class="hz">${j+1}. ${hzLinks(q[0])}</div>${HK.py?`<div class="hk-py">${esc(q[1])}</div>`:""}${HK.vi?`<div class="hk-vi">${esc(q[2])}</div>`:""}</div>
    <div class="hk-ac"><button class="hk-b ic" title="Nghe câu hỏi" aria-label="Nghe câu hỏi" onclick="hkSay(${k},${j})">${ICO_SP}</button><button class="hk-b ${on?"on":""}" aria-expanded="${on}" onclick="hkToggle(${k},${j})">${on?"Ẩn đáp án":"Đáp án"}</button><button class="hk-b pri" onclick="speakTimer(${k},${j})">Luyện nói</button></div></div>${on?hkAnswer(k,j):""}</div>`}
+/* ngày thi vẽ thành tờ lịch */
+const hkCal=d=>{const m=d.match(/(\d+)\/(\d+)\/(\d{4})(.*)/);return m?`<span class="cal"><i>Tháng ${+m[2]}</i><b>${m[1]}</b><u>${m[3]}${esc(m[4])}</u></span>`:"Đề ngày "+esc(d)};
 function renderHSKK(){
   const L=HSKK.map((d,k)=>k).reverse().filter(k=>!HK.y||HSKK[k][0].includes("/"+HK.y)),years=[...new Set(HSKK.map(d=>d[0].match(/\d{4}/)[0]))].reverse();
-  $("#app").innerHTML=`<div class="hhead"><div><h1>Luyện nói HSKK cao cấp</h1><p>${HSKK.length} đề thi thật, ${HSKK.reduce((a,d)=>a+d[1].length,0)} câu hỏi có đáp án tham khảo. Mỗi câu nói trong 2,5 phút.</p></div></div>
+  $("#app").innerHTML=`${bcHead({t:"Luyện nói HSKK cao cấp",p:`${HSKK.length} đề thi thật, ${HSKK.reduce((a,d)=>a+d[1].length,0)} câu hỏi có đáp án tham khảo. Mỗi câu nói trong 2,5 phút.`,art:"no",acts:`<button class="bh-b g" onclick="hskkRandom()">Bốc đề ngẫu nhiên</button>`})}
   <div class="hk-bar">${["",...years].map(y=>`<button class="hk-b ${HK.y===y?"on":""}" onclick="hkSet('y','${y}')">${y||"Tất cả"}</button>`).join("")}<span class="sp"></span>
-   <button class="hk-b ${HK.py?"on":""}" aria-pressed="${HK.py}" onclick="hkSet('py',!HK.py)">Pinyin</button><button class="hk-b ${HK.vi?"on":""}" aria-pressed="${HK.vi}" onclick="hkSet('vi',!HK.vi)">Nghĩa Việt</button><button class="hk-b pri" onclick="hskkRandom()">Bốc đề ngẫu nhiên</button></div>
-  ${L.slice(0,HK.n).map(k=>`<section class="card gp hk-d"><h3>Đề ngày ${esc(HSKK[k][0])}</h3>${HSKK[k][1].map((_,j)=>hkRow(k,j)).join("")}</section>`).join("")}
+   <button class="hk-b ${HK.py?"on":""}" aria-pressed="${HK.py}" onclick="hkSet('py',!HK.py)">Pinyin</button><button class="hk-b ${HK.vi?"on":""}" aria-pressed="${HK.vi}" onclick="hkSet('vi',!HK.vi)">Nghĩa Việt</button></div>
+  ${L.slice(0,HK.n).map(k=>`<section class="card gp hk-d"><h3>${hkCal(HSKK[k][0])}</h3>${HSKK[k][1].map((_,j)=>hkRow(k,j)).join("")}</section>`).join("")}
   ${L.length>HK.n?`<div style="text-align:center;margin:18px 0"><button class="hk-b" onclick="hkSet('n',99)">Xem thêm ${L.length-HK.n} đề</button></div>`:""}<div style="height:24px"></div>`;
   document.title="Luyện nói HSKK – Hán Tự Việt";
 }

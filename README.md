@@ -11,6 +11,10 @@ Sau khi sửa file gốc, chạy `node tools/build-data.js` rồi commit cả th
 
 Trang Shadowing (`shadow.js`) dùng mục lục `d/shi.js`, sinh từ `buildDLib()` trong `dict.js`: sửa hàm đó thì cũng phải chạy lại lệnh trên.
 
+## Bố cục các trang
+
+`bocuc.js` giữ màu, tranh đầu trang và kiểu bày của từng nhóm trang (giáo trình, hội thoại, từ vựng…). Trang danh sách mới thì gọi `bcHead({...})` và thêm địa chỉ trang vào `BC_PG`. Trang chủ (`home.js`) và Shadowing (`shadow.js`) có giao diện riêng, không dùng file này.
+
 ## Giọng đọc
 
 Toàn trang dùng hai giọng: nam 云扬 (Yunyang), nữ 晓晓 (Xiaoxiao), tốc độ -8%. File ghi âm ở `audio/` (danh sách `audm.js`) và `sotay-audio/` (danh sách `idx.txt`); trang chỉ tải `audx.js`, gộp từ hai danh sách đó.

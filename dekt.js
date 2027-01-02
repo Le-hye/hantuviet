@@ -22,9 +22,8 @@ textarea.dkin{min-height:90px;font-family:inherit}
 @media print{.dkbar,.crumb,header,#row2,.noprint{display:none!important}.dkex{display:block}}
 `;document.head.appendChild(st)})();
 function dkHubCards(){if(typeof DEKT==="undefined")return "";return Object.entries(DEKT).map(([k,d])=>{const b=store.get("dekt_"+k,null);
-  return `<div class="card lc"><span class="ln" style="background:#e8505b">Đề giấy</span><h3 style="margin:8px 0">${esc(d.title)}</h3><small class="muted">${d.time} phút · 7 phần · 100 điểm</small>
-  <div class="m">Trắc nghiệm · Đọc hiểu · Sắp xếp câu · Sửa câu sai · Tự luận · Dịch Trung→Việt · Dịch Việt→Trung — có đáp án & giải thích từng câu</div>
-  ${b?`<div class="muted">Lần gần nhất: <b>${b.s}/${b.n}</b> điểm phần tự chấm</div>`:""}<div class="ctl"><button class="pill blue" onclick="go('dekt-${k}')">Làm đề</button></div></div>`}).join("")}
+  return `<div class="ppr"><div><h3>${esc(d.title)}</h3><small class="muted">${d.time} phút, 7 phần, 100 điểm</small>
+  <div class="m" style="margin-top:8px">Trắc nghiệm, đọc hiểu, sắp xếp câu, sửa câu sai, tự luận, dịch hai chiều. Có đáp án và giải thích từng câu.</div>${b?`<div class="muted">Lần gần nhất: <b>${b.s}/${b.n}</b> điểm phần tự chấm</div>`:""}</div><button onclick="go('dekt-${k}')">Làm đề</button></div>`}).join("")}
 function renderDekt(id){const d=(typeof DEKT!=="undefined")&&DEKT[id];if(!d){go("luyenthi");return}
   clearInterval(DK&&DK.tm);DK={id,d,t0:0,tm:null,done:false,iii:d.IIIw.map(()=>[])};
   const py=t=>window.pinyinPro?esc(autoPy(t)):"";const sp=t=>`<button class="bsp" onclick="speak('${esc(t)}')">${ICO_SP}</button>`;
