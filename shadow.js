@@ -241,8 +241,8 @@ function sdRefile(i){const f=i.files[0];if(f)sdFile(LX.id,f).then(render,()=>toa
 
 /* ---------- trình phát trong trang học ----------
    Mọi loại video đều cho ra một đối tượng có getCurrentTime / seekTo / setPlaybackRate / playVideo / pauseVideo như trình phát YouTube. */
-const sdMedia=x=>x.yt?`<div class="ytw"><div id="ytp"></div></div>`:x.tt?`<div class="ttw"><iframe id="ttp" src="https://www.tiktok.com/player/v1/${x.tt}?rel=0" allow="autoplay;encrypted-media;fullscreen" allowfullscreen></iframe></div>`:x.file?`<div class="ytw" id="vfw"><video id="ytp" playsinline controls preload="metadata"></video></div>`:"";
-function sdPlayer(x){const me=LX,ready=d=>{if(me!==LX)return;me.ready=true;if(x.nosub&&d>0)sdSeg(d)};
+const sdMedia=x=>x.yt?`<div class="ytw"><div id="ytp"></div></div>`:x.tt?`<div class="ttw"><iframe id="ttp" src="https://www.tiktok.com/player/v1/${x.tt}?rel=0" allow="autoplay;encrypted-media;fullscreen" allowfullscreen></iframe></div><div class="note" id="ttn">Bấm phát trong video một lần để bắt đầu, sau đó dùng nút Nghe cho từng đoạn.</div>`:x.file?`<div class="ytw" id="vfw"><video id="ytp" playsinline controls preload="metadata"></video></div>`:"";
+function sdPlayer(x){const me=LX,ready=d=>{if(me!==LX)return;me.ready=true;const nt=$("#ttn");if(nt)nt.remove();if(x.nosub&&d>0)sdSeg(d)};
   if(x.yt)ytAPI().then(()=>{if(me!==LX||!$("#ytp"))return;const P=me.yp=new YT.Player("ytp",{videoId:x.yt,playerVars:{rel:0,playsinline:1,modestbranding:1,cc_load_policy:x.nosub?1:0,cc_lang_pref:"zh",iv_load_policy:3},events:{
     onReady:()=>{ready(P.getDuration());const t=(P.getVideoData&&P.getVideoData()||{}).title;if(x.auto&&t){x.title=t.slice(0,80);sdEdit(x.id,c=>{c.title=x.title;delete c.auto});if(me===LX){$(".lht").textContent=x.title;document.title=x.title+" – Hán Tự Việt"}}},
     onStateChange:()=>{if(x.nosub&&me===LX&&!x.dur&&P.getDuration()>0)sdSeg(P.getDuration())},

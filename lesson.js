@@ -69,6 +69,8 @@ const lRef=()=>{const [a,b]=lRange();return LX.x.sent.slice(a,b).map(s=>s.zh).jo
 function lPlay(slow,cb){const [a,b]=lRange(),S=LX.x.sent,s0=S[a],s1=S[b-1];const cap=$("#lcap");if(cap)cap.textContent=LX.tab==="ln"?"Câu "+(a+1):s0.zh;
   if(LX.yp&&LX.ready&&s0.t!=null){const st=Math.max(0,s0.t-0.15),en=(s1.e!=null?s1.e:s1.t+6)+0.2;try{LX.yp.setPlaybackRate(slow?0.75:1);LX.yp.seekTo(st,true);LX.yp.playVideo()}catch(e){}
     clearInterval(LX.tm);LX.tm=setInterval(()=>{try{if(LX.yp.getCurrentTime()>=en){LX.yp.pauseVideo();clearInterval(LX.tm);cb&&cb((en-st)*1000)}}catch(e){clearInterval(LX.tm)}},100)}
+  else if(!LX.ready&&(LX.x.tt||LX.x.nosub)){/* TikTok chỉ nhận lệnh sau khi người học bấm phát trong video lần đầu */
+    if(LX.auto){LX.auto=false;lPanel()}toast(LX.x.tt?"Bấm phát trong video TikTok một lần, sau đó dùng được nút Nghe":"Video đang tải, thử lại sau vài giây")}
   else{try{stopSpeak();const t0=Date.now();speakTo(lRef(),{slow},()=>cb&&cb(Date.now()-t0))}catch(e){}}}
 
 /* --- danh sách phụ đề --- */
