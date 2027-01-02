@@ -13,6 +13,20 @@ function autoPy(s){if(!window.pinyinPro)return "";try{const arr=pinyinPro.pinyin
   const D=pyDict();segWords(s).forEach(w=>{const n=[...w].length;if(isCJK(w)){out.push(n>1&&D[w]?D[w]:arr.slice(i,i+n).join(""))}else{const t=w.trim();if(t)out.push([...t].map(c=>PUNV[c]||c).join(""))}i+=n});
   return out.join(" ").replace(/\s+([,.!?;:])/g,"$1")}catch(e){return ""}}
 const pyOf=s=>s.py||autoPy(s.zh);
+/* pinyin của từng chữ, để đặt trên đầu chữ Hán. Tách chuỗi pinyin có sẵn theo các âm đọc có thể của mỗi chữ;
+   chuỗi không khớp (viết số bằng chữ, sai lệch) thì dùng pinyin tự động */
+const pyBare=s=>s.normalize("NFD").replace(/[\u0300\u0301\u0304\u030c]/g,"").normalize("NFC").toLowerCase();
+function pySplit(ch,py,exp){const L=[...py.normalize("NFC")].filter(c=>/[a-z]/i.test(c.normalize("NFD")[0])),B=L.map(pyBare),out=ch.map(()=>"");let n=0;
+  const go=(i,p)=>{if(++n>20000)return false;if(i===ch.length)return p===L.length;const c=ch[i];
+    if(!isCJK(c))return/[a-z]/i.test(c)?B[p]===c.toLowerCase()&&go(i+1,p+1):go(i+1,p);
+    const C=[pyBare(exp[i]||"")];try{C.push(...pinyinPro.pinyin(c,{type:"array",multiple:true}).map(pyBare))}catch(e){}if(c==="儿")C.push("r");
+    for(const q of new Set(C))if(q&&B.slice(p,p+q.length).join("")===q&&go(i+1,p+q.length)){out[i]=L.slice(p,p+q.length).join("").toLowerCase();return true}
+    return false};
+  return go(0,0)?out:null}
+function pyChars(s){if(!window.pinyinPro)return null;if(s.pc&&s.pcz===s.zh)return s.pc;const ch=[...s.zh];let out=null;try{const arr=pinyinPro.pinyin(s.zh,{type:"array",toneType:"symbol",nonZh:"spaced"});
+  out=s.py?pySplit(ch,s.py,arr):null;
+  if(!out){out=ch.map((c,i)=>isCJK(c)?arr[i]||"":"");const D=pyDict();let i=0;segWords(s.zh).forEach(w=>{const n=[...w].length;if(n>1&&isCJK(w)&&D[w]){const r=pySplit([...w],D[w],arr.slice(i,i+n));if(r)r.forEach((v,k)=>out[i+k]=v)}i+=n})}}catch(e){return null}
+  s.pcz=s.zh;return s.pc=out}
 /* từ điển pinyin chuẩn (từ 2 chữ trở lên) lấy từ kho từ vựng & giáo trình – giúp thanh nhẹ đúng (饺子 jiǎozi, 东西 dōngxi…) */
 let __PYD=null;function pyDict(){if(__PYD)return __PYD;__PYD={};const add=(w,py)=>{if(!w||!py||[...w].length<2||/[^\u4e00-\u9fff]/.test(w))return;py=String(py).split(/[\/;,，]/)[0].trim();if(!py||/\s{2,}/.test(py))return;if(__PYD[w]===undefined)__PYD[w]=py;else if(__PYD[w]!==py)__PYD[w]=null};
   try{LVS.forEach(l=>VOCAB[l].forEach(v=>add(v[0],v[1])))}catch(e){}
@@ -77,7 +91,7 @@ function lPlay(slow,cb){const [a,b]=lRange(),S=LX.x.sent,s0=S[a],s1=S[b-1];stPla
 function lSubs(){const x=LX.x,el=$("#vsubs");if(!el)return;const RS=lRes(),done=x.sent.filter((_,k)=>RS[k]&&RS[k].score>=90).length;$("#vcnt").textContent=`(${done}/${x.sent.length})`;$("#vsubt").textContent=LX.showSub?"⌃ Ẩn":"⌄ Hiện";
   if(!LX.showSub){el.innerHTML="";return}const [a,b]=lRange();const hide=LX.tab==="ln"||LX.tab==="bt";
   el.innerHTML=x.sent.map((s,k)=>{const r=RS[k],ok=r&&r.score>=90,show=!hide||ok;return `<div class="vsub ${k>=a&&k<b?"cur":""} ${ok?"ok":""} ${s.who?"w"+stSide(s.who):""}" onclick="LX.i=${k};LX.hint=0;LX.checked=false;lPanel();lSubs();lPlay()"><div class="vsh"><span class="vn">${k+1}</span><b>${s.who?esc(s.who):(x.nosub?"ĐOẠN":"CÂU")+" "+(k+1)}</b>${s.t!=null?`<small class="muted">${fmtT(s.t)}</small>`:""}${ok?`<span class="vdone">${LX.tab==="sh"?"Đã luyện":"Đã hoàn thành"}</span>`:r?`<span class="vdone bad">${r.score}%</span>`:""}</div>
-   ${x.nosub?"":show?`<div class="hz" style="font-size:18px">${hzLinks(s.zh)}</div><div class="expy">${esc(pyOf(s))}</div>${s.vi?`<div class="muted" style="border-top:1px dashed var(--line2);margin-top:6px;padding-top:6px">${esc(s.vi)}</div>`:""}`:`<div class="muted">${"＿".repeat(Math.min(16,[...s.zh].filter(isCJK).length))}</div>`}</div>`}).join("");
+   ${x.nosub?"":show?`<div class="hz" style="font-size:18px">${LX.tab==="sh"?shZh(s,1)+"</div>":hzLinks(s.zh)+`</div><div class="expy">${esc(pyOf(s))}</div>`}${s.vi?`<div class="muted" style="border-top:1px dashed var(--line2);margin-top:6px;padding-top:6px">${esc(s.vi)}</div>`:""}`:`<div class="muted">${"＿".repeat(Math.min(16,[...s.zh].filter(isCJK).length))}</div>`}</div>`}).join("");
   const c=el.querySelector(".cur");if(c&&el.scrollHeight>el.clientHeight){const a=c.getBoundingClientRect(),b=el.getBoundingClientRect();if(a.top<b.top)el.scrollTop-=b.top-a.top;else if(a.bottom>b.bottom)el.scrollTop+=a.bottom-b.bottom}}
 
 /* --- khung phải --- */

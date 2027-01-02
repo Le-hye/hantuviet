@@ -271,8 +271,8 @@ function shMark(i){if(!LX.shr[i]){LX.shr[i]={score:100};addPts(2)}const n=LX.x.s
   P["sh:"+LX.id]={res:Array.from({length:n},(_,j)=>LX.shr[j]?{score:100}:null),done:k===n,score:Math.round(k/n*100),t:Date.now(),...(LX.x.nosub?{seg:sdLen()}:{})};store.set("dprog",P)}
 function shPanel(){const s=curS(),R=LX.rec[LX.i],ns=LX.x.nosub,st=!sdMedia(LX.x);
   const big=(k,ic,t,sub,fn,c="")=>`<button class="sh-b ${c}" onclick="${fn}"><span>${UI(ic)}</span><b>${t}</b><small>${sub}</small></button>`;
-  return lHead("Shadowing")+(ns?`<div class="vrow"><span class="muted">Mỗi đoạn</span>${[4,6,10].map(n=>`<button class="tg ${sdLen()===n?"on":""}" onclick="sdSetLen(${n})">${n} giây</button>`).join("")}<button class="tg" style="margin-left:auto" onclick="sdSubDlg()">Thêm lời thoại</button></div>`:"")+
-  (st?"":`<div class="vin shb">${ns?`<div class="sd-seg">${fmtT(s.t)} – ${fmtT(s.e)}</div><div class="muted">Nghe đoạn này rồi nói theo</div>`:`<div class="hz" style="font-size:28px;line-height:1.5">${hzLinks(s.zh)}</div><div class="expy" style="font-size:15px">${esc(pyOf(s))}</div><div class="vi">${esc(s.vi||"")}</div>`}</div>`)+
+  return lHead("Shadowing",st||ns?"":shPyBtn())+(ns?`<div class="vrow"><span class="muted">Mỗi đoạn</span>${[4,6,10].map(n=>`<button class="tg ${sdLen()===n?"on":""}" onclick="sdSetLen(${n})">${n} giây</button>`).join("")}<button class="tg" style="margin-left:auto" onclick="sdSubDlg()">Thêm lời thoại</button></div>`:"")+
+  (st?"":`<div class="vin shb">${ns?`<div class="sd-seg">${fmtT(s.t)} – ${fmtT(s.e)}</div><div class="muted">Nghe đoạn này rồi nói theo</div>`:`<div class="hz" style="font-size:28px;line-height:1.5">${shZh(s,1)}</div><div class="vi">${esc(s.vi||"")}</div>`}</div>`)+
   `<div class="sh-3">${big(1,"play","Nghe","Giọng mẫu","lPlay()")}${big(2,LX.recOn?"stop":"mic",LX.recOn?"Dừng":"Nói theo",LX.recOn?"Đang ghi âm":"Ghi âm","shRec()","m"+(LX.recOn?" on":""))}${R?big(3,"headphones","Nghe lại","Giọng của bạn","shMine()"):big(3,"headphones","Nghe lại","Ghi âm trước","toast('Bấm Nói theo để ghi âm trước')","off")}</div>
   ${R?`<div class="sh-w"><div><small>Giọng mẫu</small><canvas id="shw1"></canvas></div><div><small>Giọng bạn</small><canvas id="shw2"></canvas></div></div>`:""}
   ${lDots()}<div class="vbot">${LX.x.tt?"":`<button class="pill" onclick="lPlay(1)">Nghe chậm</button>`}<button class="pill" onclick="shAuto()">${LX.auto?"Dừng tự động":"Tự động cả bài"}</button><button class="sh-n" onclick="lGo(1);setTimeout(()=>lPlay(),250)">${ns?"Đoạn":"Câu"} tiếp ›</button></div>`}
@@ -300,14 +300,18 @@ function stRoom(c){return `<svg class="st-bg" viewBox="0 0 900 420" preserveAspe
   <circle cx="450" cy="196" r="152" fill="none" stroke="#5b2018" stroke-width="12"/><circle cx="450" cy="196" r="143" fill="none" stroke="#ffcf70" stroke-width="2" opacity=".7"/>
   <rect y="356" width="900" height="64" fill="#3a1a1c"/><rect y="352" width="900" height="6" fill="#ffcf70" opacity=".55"/>
   ${[90,810].map(x=>`<g class="st-l" style="transform-origin:${x}px 0"><path d="M${x} 0v46M${x} 104v34" stroke="#ffcf70" stroke-width="3"/><ellipse cx="${x}" cy="76" rx="38" ry="30" fill="#d32f2f"/><path d="M${x-14} 48q-14 28 0 56M${x+14} 48q14 28 0 56M${x} 46v60" stroke="#8f1420" stroke-width="2" fill="none"/><rect x="${x-16}" y="42" width="32" height="7" rx="2" fill="#ffcf70"/><rect x="${x-16}" y="102" width="32" height="7" rx="2" fill="#ffcf70"/></g>`).join("")}</svg>`}
-const stZh=z=>[...z].map(c=>`<i>${esc(c)}</i>`).join("");
+/* chữ Hán có pinyin trên đầu; nút Pinyin ẩn hiện (nhớ lựa chọn) */
+const shPyOn=()=>store.get("shpy",true);
+function shZh(s,links){const P=shPyOn()&&pyChars(s);return[...s.zh].map((c,i)=>{const t=links?hzLinks(c):esc(c),h=P&&P[i]?`<ruby>${t}<rt>${esc(P[i])}</rt></ruby>`:t;return links?h:`<i>${h}</i>`}).join("")}
+const shPyBtn=()=>`<button class="sh-py ${shPyOn()?"on":""}" aria-pressed="${shPyOn()}" onclick="shPyTog()">${shPyOn()?"Ẩn pinyin":"Hiện pinyin"}</button>`;
+function shPyTog(){store.set("shpy",!shPyOn());lPanel();lSubs()}
 function stDraw(){const el=$("#stg");const V=$(".vlay");if(!el||!V||!LX)return;const x=LX.x,s=curS(),sh=LX.tab==="sh",hide=LX.tab==="ln"||LX.tab==="bt";
   V.className="vlay"+(sh?" st":"");const row=SHI.find(r=>r[0]===x.id),tp=SD_T[row&&row[2]]||SD_T.ds,ctx=row&&row[5]||"",n=[...s.zh].length,fs=n>60?1:n>36?2:n>18?3:4;
-  const py=sh?pyOf(s):"",key=[LX.i,LX.tab,LX.id,py].join();if(el.dataset.k===key)return;el.dataset.k=key;
-  const txt=hide?`<div class="st-h">Câu ${LX.i+1}</div>`:`<div class="st-z hz f${fs}" id="stz">${stZh(s.zh)}</div>${sh?`<div class="st-p">${esc(py)}</div><div class="st-v">${esc(s.vi||"")}</div>`:""}`;
+  const py=sh?shPyOn()+!!window.pinyinPro:"",key=[LX.i,LX.tab,LX.id,py].join();if(el.dataset.k===key)return;el.dataset.k=key;
+  const txt=hide?`<div class="st-h">Câu ${LX.i+1}</div>`:`<div class="st-z hz f${fs}" id="stz">${sh?shZh(s):[...s.zh].map(c=>`<i>${esc(c)}</i>`).join("")}</div>${sh?`<div class="st-v">${esc(s.vi||"")}</div>`:""}`;
   const me=s.who?stSide(s.who):-1,who=k=>k===me?s.who:[...x.sent.slice(0,LX.i).reverse(),...x.sent.slice(LX.i)].map(q=>q.who).find(w=>w&&stSide(w)===k);
   const eq=`<div class="st-eq">${Array.from({length:40},(_,i)=>`<i style="--h:${22+Math.round(Math.abs(Math.sin(i*1.7)+Math.sin(i*.6))*38)}%;--d:${(i*137%700)/1000}s"></i>`).join("")}</div>`;
-  el.className="stg"+(me<0?" n":" s"+me)+(sh?" big":"");el.innerHTML=stRoom(tp[1])+(ctx&&sh?`<div class="st-c">${esc(ctx)}</div>`:"")+`<div class="st-b">${txt}</div>`+eq+(me<0?"":[0,1].map(k=>{const w=who(k);return w?`<div class="st-man k${k} ${k===me?"on":""}">${stMan(w,k)}<b class="hz">${esc(w)}</b></div>`:""}).join(""))}
+  el.className="stg"+(me<0?" n":" s"+me)+(sh?" big":"");el.innerHTML=stRoom(tp[1])+(sh?`<div class="st-top">${ctx?`<div class="st-c">${esc(ctx)}</div>`:""}${shPyBtn()}</div>`:"")+`<div class="st-b">${txt}</div>`+eq+(me<0?"":[0,1].map(k=>{const w=who(k);return w?`<div class="st-man k${k} ${k===me?"on":""}">${stMan(w,k)}<b class="hz">${esc(w)}</b></div>`:""}).join(""))}
 /* chữ sáng dần: theo file ghi âm đang phát, video, hoặc ước lượng khi dùng giọng máy */
 function stPlay(){clearInterval(ST.tm);const el=$("#stg");if(!el)return;el.classList.add("go");const z=()=>document.querySelectorAll("#stz i"),t0=Date.now(),zh=curS().zh,me=LX.i;let from=0,last=null;
   ST.tm=setInterval(()=>{if(!LX||LX.i!==me||!el.isConnected)return stStop();const I=z(),a=saying();let k;
